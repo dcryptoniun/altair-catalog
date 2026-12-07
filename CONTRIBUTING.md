@@ -1,10 +1,10 @@
 # Contributing to Altair Catalog
 
-Thank you for helping grow Altair App Store's curated Windows catalog!
+Thank you for helping grow Altair App Store's curated Windows catalog! Every merged submission flows out automatically in the nightly catalog release without waiting for an Altair binary release.
 
 ## 1-PR App Submission (Recommended)
 
-Add a single file under `catalog/apps/<slug>.toml` (using lowercase kebab-case, e.g. `catalog/apps/sharex.toml`):
+Add a single file under `catalog/apps/<slug>.toml` (lowercase kebab-case filename matching `slug`, e.g. `catalog/apps/sharex.toml`):
 
 ```toml
 [[apps]]
@@ -12,6 +12,7 @@ slug = "sharex"
 name = "ShareX"
 publisher = "ShareX Team"
 summary = "Open-source screen capture, file sharing, and productivity tool."
+description = "Optional multi-sentence summary displayed on the App Detail page."
 categories = ["utilities", "design"]
 tags = ["screenshot", "recorder", "foss"]
 badges = ["foss", "portable", "verified", "no-telemetry"]
@@ -23,19 +24,29 @@ popularity_score = 88
 [apps.sources]
 winget = "ShareX.ShareX"
 scoop = "sharex"
+# Optional:
+# choco = "sharex"
+# github_repo = "ShareX/ShareX"
 portable_available = true
 ```
 
-## Valid Category Slugs
+## Schema Rules & Verification Guidelines
 
-`browsers`, `developer`, `media`, `design`, `productivity`, `utilities`, `gaming`, `security`, `communication`, `ai`, `cloud`, `foss-gems`
-
-## Valid Trust Badges
-
-`foss`, `portable`, `verified`, `no-telemetry`, `self-updating`, `no-admin`
+- **`slug`:** Globally unique, lowercase `a-z`, `0-9`, and `-`.
+- **Identifiers (`winget`, `scoop`, `choco`):** Must match the upstream WinGet (`winget show <Id>`), Scoop bucket/package, or Chocolatey package ID cleanly without spaces or leading `-` / `/`.
+- **URLs (`homepage`, `repository`):** Must be valid `https://` URLs.
+- **Categories (at least 1):** `browsers`, `developer`, `media`, `design`, `productivity`, `utilities`, `gaming`, `security`, `communication`, `ai`, `cloud`, `foss-gems`.
+- **Trust Badges:** Apply only verified attributes: `foss`, `portable`, `verified`, `no-telemetry`, `self-updating`, `no-admin`.
+- **Starter Packs (`catalog/starter_packs.toml`):** Every slug inside `app_slugs` must exist in `catalog/curated.toml` or `catalog/apps/*.toml`.
 
 ## Check Locally Before Opening a PR
 
 ```bash
 python3 scripts/build_catalog.py --check
 ```
+
+## Review & Publish Policy
+
+- `.github/workflows/validate-pr.yml` automatically checks every PR for duplicate slugs, missing required fields, invalid categories/badges, broken Starter Pack references, and builds a test `catalog.sqlite.zst` archive.
+- Maintainers review metadata accuracy and WinGet/Scoop IDs before merging to `main`.
+- Merged additions are published automatically by `.github/workflows/nightly-catalog.yml` (or manual workflow dispatch).
