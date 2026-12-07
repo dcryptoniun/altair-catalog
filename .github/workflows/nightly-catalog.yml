@@ -1,0 +1,55 @@
+name: Nightly Catalog Build & Publish
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "catalog/**"
+      - "scripts/**"
+      - ".github/workflows/nightly-catalog.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-catalog:
+    name: Build & Publish catalog.sqlite.zst + manifest.json
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install zstd
+        run: sudo apt-get update && sudo apt-get install -y zstd
+
+      - name: Build catalog.sqlite.zst and manifest.json
+        id: build
+        run: |
+          VER="$(date -u +%Y.%m.%d)-${{ github.run_number }}"
+          python3 scripts/build_catalog.py --version "$VER" --out-dir dist
+          echo "version=$VER" >> "$GITHUB_OUTPUT"
+
+      - name: Publish catalog release feed
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: catalog-${{ steps.build.outputs.version }}
+          name: Altair Catalog ${{ steps.build.outputs.version }}
+          make_latest: true
+          draft: false
+          prerelease: false
+          body: |
+            Automated nightly SQLite + FTS5 catalog feed (`${{ steps.build.outputs.version }}`) for **Altair App Store**.
+
+            - `manifest.json` — SHA-256 & feed metadata
+            - `catalog.sqlite.zst` — zstd-compressed curated SQLite + FTS5 database
+          files: |
+            dist/manifest.json
+            dist/catalog.sqlite.zst
