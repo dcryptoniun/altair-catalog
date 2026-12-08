@@ -1,0 +1,241 @@
+[[apps]]
+slug = "epic-games"
+name = "Epic Games Launcher"
+publisher = "Epic Games, Inc."
+summary = "PC digital storefront, Unreal Engine portal, and weekly free game library."
+categories = ["gaming"]
+tags = ["storefront", "games", "unreal"]
+badges = ["verified", "self-updating"]
+license = "Proprietary"
+homepage = "https://epicgames.com/download"
+version = "1.3.210.0"
+installer_type = "wix"
+self_updating = true
+popularity_score = 90
+
+[apps.sources]
+winget = "EpicGames.EpicGamesLauncher"
+
+[[apps]]
+slug = "ea-app"
+name = "EA App"
+publisher = "Electronic Arts"
+summary = "Electronic Arts desktop PC launcher for EA Play, Battlefield, Sims, and Apex Legends."
+categories = ["gaming"]
+tags = ["storefront", "games", "ea"]
+badges = ["verified", "self-updating"]
+license = "Proprietary"
+homepage = "https://www.ea.com/ea-app"
+version = "13.836.0.6349"
+installer_type = "burn"
+self_updating = true
+popularity_score = 82
+
+[apps.sources]
+winget = "ElectronicArts.EADesktop"
+
+[[apps]]
+slug = "ubisoft-connect"
+name = "Ubisoft Connect"
+publisher = "Ubisoft"
+summary = "Ubisoft PC game launcher with cross-progression, challenges, and library sync."
+categories = ["gaming"]
+tags = ["storefront", "games", "ubisoft"]
+badges = ["verified", "self-updating"]
+license = "Proprietary"
+homepage = "https://ubisoftconnect.com/"
+version = "175.2.0.13423"
+installer_type = "nullsoft"
+self_updating = true
+popularity_score = 80
+
+[apps.sources]
+winget = "Ubisoft.Connect"
+
+[[apps]]
+slug = "battle-net"
+name = "Battle.net"
+publisher = "Blizzard Entertainment"
+summary = "Blizzard and Activision desktop launcher for Diablo, Overwatch, Warcraft, and Hearthstone."
+categories = ["gaming"]
+tags = ["storefront", "games", "blizzard"]
+badges = ["verified", "self-updating"]
+license = "Proprietary"
+homepage = "https://download.battle.net/en-us/desktop"
+version = "2.0.0.4232"
+installer_type = "exe"
+self_updating = true
+popularity_score = 84
+
+[apps.sources]
+winget = "Blizzard.BattleNet"
+
+[[apps]]
+slug = "modrinth-app"
+name = "Modrinth App"
+publisher = "Modrinth"
+summary = "Open-source fast Minecraft launcher built in Rust/Tauri with isolated modpack profiles."
+categories = ["gaming", "foss-gems"]
+tags = ["minecraft", "mods", "rust"]
+badges = ["foss", "verified", "self-updating"]
+license = "GPL-3.0"
+homepage = "https://modrinth.com/app"
+repository = "https://github.com/modrinth/code"
+version = "0.24.0"
+installer_type = "nullsoft"
+self_updating = true
+popularity_score = 87
+
+[apps.sources]
+winget = "Modrinth.ModrinthApp"
+github_repo = "modrinth/code"
+
+[[apps]]
+slug = "curseforge"
+name = "CurseForge"
+publisher = "Overwolf"
+summary = "Mod manager and launcher for Minecraft, World of Warcraft, and modded PC titles."
+categories = ["gaming"]
+tags = ["mods", "minecraft", "wow"]
+badges = ["verified", "self-updating"]
+license = "Proprietary"
+homepage = "https://curseforge.overwolf.com/"
+version = "0.220.1-9343"
+installer_type = "nullsoft"
+self_updating = true
+popularity_score = 83
+
+[apps.sources]
+winget = "Overwolf.CurseForge"
+
+[[apps]]
+slug = "atlauncher"
+name = "ATLauncher"
+publisher = "ATLauncher"
+summary = "Lightweight open-source Minecraft modpack launcher supporting CurseForge & Modrinth."
+categories = ["gaming"]
+tags = ["minecraft", "launcher", "foss"]
+badges = ["foss", "verified"]
+license = "GNU GENERAL PUBLIC LICENSE"
+homepage = "https://atlauncher.com/about"
+repository = "https://github.com/ATLauncher/ATLauncher"
+version = "1.3.0.0"
+installer_type = "inno"
+popularity_score = 78
+
+[apps.sources]
+winget = "ATLauncher.ATLauncher"
+github_repo = "ATLauncher/ATLauncher"
+
+[[apps]]
+slug = "ppsspp"
+name = "PPSSPP"
+publisher = "PPSSPP Project"
+summary = "Fast open-source PSP emulator rendering PlayStation Portable titles in crisp HD."
+categories = ["gaming", "foss-gems"]
+tags = ["emulator", "psp", "foss"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://www.ppsspp.org/"
+repository = "https://github.com/hrydgard/ppsspp"
+version = "1.20.4"
+installer_type = "inno"
+popularity_score = 84
+
+[apps.sources]
+winget = "PPSSPPTeam.PPSSPP"
+github_repo = "hrydgard/ppsspp"
+
+[[apps]]
+slug = "cemu"
+name = "Cemu"
+publisher = "Cemu"
+summary = "Open-source Wii U emulator delivering 60+ FPS, Vulkan rendering, and community graphic packs."
+categories = ["gaming"]
+tags = ["emulator", "wiiu", "vulkan"]
+badges = ["foss", "portable", "verified", "no-telemetry"]
+license = "MPL-2.0"
+homepage = "https://github.com/cemu-project/Cemu"
+repository = "https://github.com/cemu-project/Cemu"
+version = "2.6"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "Cemu.Cemu"
+github_repo = "cemu-project/Cemu"
+portable_available = true
+
+[[apps]]
+slug = "scummvm"
+name = "ScummVM"
+publisher = "The ScummVM Team"
+summary = "Portable open-source interpreter running classic point-and-click adventure games."
+categories = ["gaming"]
+tags = ["emulator", "retro", "adventures"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://www.scummvm.org/"
+repository = "https://github.com/scummvm/scummvm"
+version = "2026.4.0"
+installer_type = "inno"
+popularity_score = 79
+
+[apps.sources]
+winget = "ScummVM.ScummVM"
+github_repo = "scummvm/scummvm"
+
+[[apps]]
+slug = "dosbox-x"
+name = "DOSBox-X"
+publisher = "joncampbell123 [DOSBox-X Team]"
+summary = "Feature-complete cross-platform DOS and Windows 9x hardware emulator fork."
+categories = ["gaming", "utilities"]
+tags = ["dos", "retro", "emulator"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://github.com/joncampbell123/dosbox-x"
+repository = "https://github.com/joncampbell123/dosbox-x"
+version = "2026.12.01"
+installer_type = "inno"
+popularity_score = 80
+
+[apps.sources]
+winget = "joncampbell123.DOSBox-X"
+github_repo = "joncampbell123/dosbox-x"
+
+[[apps]]
+slug = "unity-hub"
+name = "Unity Hub"
+publisher = "Unity Technologies Inc."
+summary = "Project launcher and editor version manager for Unity 3D, 2D, and XR game development."
+categories = ["developer", "gaming"]
+tags = ["game-engine", "unity", "3d"]
+badges = ["verified", "self-updating"]
+license = "Proprietary"
+homepage = "https://unity.com/unity-hub"
+version = "4.0.2.65535"
+installer_type = "msix"
+self_updating = true
+popularity_score = 85
+
+[apps.sources]
+winget = "Unity.UnityHub"
+
+[[apps]]
+slug = "voicemeeter-banana"
+name = "Voicemeeter Banana"
+publisher = "VB-Audio Software"
+summary = "Advanced virtual audio mixer routing microphones, Discord, OBS, and ASIO channels."
+categories = ["media", "gaming"]
+tags = ["audio", "mixer", "streaming"]
+badges = ["verified"]
+license = "Donationware"
+homepage = "https://vb-audio.com/Voicemeeter/banana.htm"
+version = "2.1.2.2"
+installer_type = "exe (zip)"
+popularity_score = 83
+
+[apps.sources]
+winget = "VB-Audio.Voicemeeter.Banana"
