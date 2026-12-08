@@ -15,8 +15,34 @@ permissions:
   contents: write
 
 jobs:
+  enrich-winget:
+    name: Enrich Versions & Hashes via winget show
+    runs-on: windows-latest
+    continue-on-error: true
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Query latest versions and installer metadata via winget show
+        run: python scripts/enrich_winget.py --catalog-dir catalog --out dist/winget_enrichment.json
+
+      - name: Upload enrichment payload
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: winget-enrichment
+          path: dist/winget_enrichment.json
+          if-no-files-found: ignore
+
   publish-catalog:
     name: Build & Publish catalog.sqlite.zst + manifest.json
+    needs: enrich-winget
+    if: always()
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -30,11 +56,18 @@ jobs:
       - name: Install zstd
         run: sudo apt-get update && sudo apt-get install -y zstd
 
+      - name: Download WinGet enrichment metadata (if available)
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: winget-enrichment
+          path: dist
+
       - name: Build catalog.sqlite.zst and manifest.json
         id: build
         run: |
           VER="$(date -u +%Y.%m.%d)-${{ github.run_number }}"
-          python3 scripts/build_catalog.py --version "$VER" --out-dir dist
+          python3 scripts/build_catalog.py --version "$VER" --out-dir dist --enrichment dist/winget_enrichment.json
           echo "version=$VER" >> "$GITHUB_OUTPUT"
 
       - name: Publish catalog release feed
