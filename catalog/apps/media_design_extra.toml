@@ -1,0 +1,396 @@
+[[apps]]
+slug = "shotcut"
+name = "Shotcut"
+publisher = "Meltytech"
+summary = "Free open-source cross-platform nonlinear video editor powered by MLT and FFmpeg."
+categories = ["media", "foss-gems"]
+tags = ["video-editor", "ffmpeg", "foss"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://shotcut.org/"
+repository = "https://github.com/mltframework/shotcut"
+version = "26.11.15"
+installer_type = "inno"
+popularity_score = 83
+
+[apps.sources]
+winget = "Meltytech.Shotcut"
+scoop = "shotcut"
+github_repo = "mltframework/shotcut"
+
+[[apps]]
+slug = "openshot"
+name = "OpenShot Video Editor"
+publisher = "OpenShot Studios, LLC"
+summary = "Accessible open-source video editor with keyframes, transitions, and 3D title animations."
+categories = ["media"]
+tags = ["video-editor", "foss"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://www.openshot.org/download/"
+repository = "https://github.com/OpenShot/openshot-qt"
+version = "4.1.1"
+installer_type = "inno"
+popularity_score = 79
+
+[apps.sources]
+winget = "OpenShot.OpenShot"
+github_repo = "OpenShot/openshot-qt"
+
+[[apps]]
+slug = "potplayer"
+name = "PotPlayer"
+publisher = "Kakao Corp."
+summary = "Hardware-accelerated Windows multimedia player with broad codec and HDR support."
+categories = ["media"]
+tags = ["player", "video", "hdr"]
+badges = ["verified"]
+license = "Freeware"
+homepage = "https://potplayer.tv/"
+version = "26.10.21.0"
+installer_type = "nullsoft"
+popularity_score = 84
+
+[apps.sources]
+winget = "Daum.PotPlayer"
+
+[[apps]]
+slug = "mpc-hc"
+name = "MPC-HC (clsid2)"
+publisher = "MPC-HC Team"
+summary = "Classic ultra-lightweight open-source Windows media player actively maintained with LAV Filters."
+categories = ["media", "foss-gems"]
+tags = ["video", "player", "lightweight"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://github.com/clsid2/mpc-hc"
+repository = "https://github.com/clsid2/mpc-hc"
+version = "2.8.5"
+installer_type = "inno"
+popularity_score = 86
+
+[apps.sources]
+winget = "clsid2.mpc-hc"
+scoop = "mpc-hc"
+github_repo = "clsid2/mpc-hc"
+
+[[apps]]
+slug = "kodi"
+name = "Kodi"
+publisher = "XBMC Foundation"
+summary = "Open-source home theater media center supporting TV libraries, plugins, and game frontends."
+categories = ["media"]
+tags = ["htpc", "media-center", "foss"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0-or-later"
+homepage = "https://kodi.tv/download/windows/"
+repository = "https://github.com/xbmc/xbmc"
+version = "21.3.0.0"
+installer_type = "nullsoft"
+popularity_score = 82
+
+[apps.sources]
+winget = "XBMCFoundation.Kodi"
+scoop = "kodi"
+github_repo = "xbmc/xbmc"
+
+[[apps]]
+slug = "plex"
+name = "Plex Desktop"
+publisher = "Plex, Inc."
+summary = "Rich desktop client for streaming your Plex Media Server movies, TV, and live channels."
+categories = ["media"]
+tags = ["streaming", "media-server", "movies"]
+badges = ["verified", "self-updating"]
+license = "Freemium AND GPL-2.0"
+homepage = "https://www.plex.tv/"
+version = "1.115.0"
+installer_type = "nullsoft"
+self_updating = true
+popularity_score = 83
+
+[apps.sources]
+winget = "Plex.Plex"
+
+[[apps]]
+slug = "plexamp"
+name = "Plexamp"
+publisher = "Plex, Inc."
+summary = "Gapless audiophile music player crafted by Plex with sweet fades and smart mixes."
+categories = ["media"]
+tags = ["music", "audio", "plex"]
+badges = ["verified", "self-updating", "no-admin"]
+license = "Proprietary"
+homepage = "https://www.plex.tv/plexamp/"
+version = "4.50.20"
+installer_type = "nullsoft"
+self_updating = true
+no_admin_required = true
+popularity_score = 79
+
+[apps.sources]
+winget = "Plex.Plexamp"
+
+[[apps]]
+slug = "aimp"
+name = "AIMP"
+publisher = "Artem Izmaylov"
+summary = "Polished Windows music player with 18-band equalizer, internet radio, and audio converter."
+categories = ["media"]
+tags = ["music", "audio", "equalizer"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://www.aimp.ru"
+version = "5.10.2418"
+installer_type = "exe"
+popularity_score = 81
+
+[apps.sources]
+winget = "AIMP.AIMP"
+scoop = "aimp"
+
+[[apps]]
+slug = "tenacity"
+name = "Tenacity"
+publisher = "Tenacity Team"
+summary = "Community-forked open-source multitrack audio editor and recorder free of telemetry."
+categories = ["media", "foss-gems"]
+tags = ["audio", "recorder", "foss"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://codeberg.org/tenacityteam/tenacity"
+version = "1.3.5"
+installer_type = "inno"
+popularity_score = 78
+
+[apps.sources]
+winget = "TenacityTeam.Tenacity"
+
+[[apps]]
+slug = "lmms"
+name = "LMMS"
+publisher = "LMMS Developers"
+summary = "Free open-source digital audio workstation for beats, synths, and MIDI composition."
+categories = ["media"]
+tags = ["daw", "music-production", "midi"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0-or-later"
+homepage = "https://lmms.io/download"
+repository = "https://github.com/LMMS/lmms"
+version = "1.2.2"
+installer_type = "nullsoft"
+popularity_score = 81
+
+[apps.sources]
+winget = "LMMS.LMMS"
+scoop = "lmms"
+github_repo = "LMMS/lmms"
+
+[[apps]]
+slug = "musescore"
+name = "MuseScore Studio"
+publisher = "MuseScore BVBA and Others"
+summary = "Free open-source music notation software with realistic Muse Sounds playback."
+categories = ["media", "productivity"]
+tags = ["sheet-music", "notation", "midi"]
+badges = ["foss", "verified", "self-updating"]
+license = "GPL-3.0 License"
+homepage = "https://musescore.org/en"
+repository = "https://github.com/musescore/MuseScore"
+version = "4.7.8.261202124"
+installer_type = "wix"
+self_updating = true
+popularity_score = 83
+
+[apps.sources]
+winget = "Musescore.Musescore"
+github_repo = "musescore/MuseScore"
+
+[[apps]]
+slug = "reaper"
+name = "REAPER"
+publisher = "Cockos Incorporated"
+summary = "Compact, ultra-stable digital audio workstation and multitrack MIDI/audio studio."
+categories = ["media"]
+tags = ["daw", "audio", "recording"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://www.reaper.fm/"
+version = "7.86"
+installer_type = "exe"
+popularity_score = 85
+
+[apps.sources]
+winget = "Cockos.REAPER"
+
+[[apps]]
+slug = "upscayl"
+name = "Upscayl"
+publisher = "Nayam Amarshe"
+summary = "Free open-source AI image upscaler powered by Real-ESRGAN on local GPUs."
+categories = ["media", "ai", "design"]
+tags = ["upscale", "ai", "image"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://upscayl.org/download"
+repository = "https://github.com/upscayl/upscayl"
+version = "2.15.0"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "Upscayl.Upscayl"
+github_repo = "upscayl/upscayl"
+
+[[apps]]
+slug = "digikam"
+name = "digiKam"
+publisher = "The digiKam team"
+summary = "Professional open-source photo management and tagging suite for massive RAW/JPEG libraries."
+categories = ["media", "design"]
+tags = ["photos", "raw", "catalog"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0-or-later"
+homepage = "https://www.digikam.org/"
+repository = "https://github.com/KDE/digikam"
+version = "9.2.0"
+installer_type = "nullsoft"
+popularity_score = 79
+
+[apps.sources]
+winget = "KDE.digiKam"
+github_repo = "KDE/digikam"
+
+[[apps]]
+slug = "rawtherapee"
+name = "RawTherapee"
+publisher = "rawtherapee.com"
+summary = "Powerful non-destructive open-source RAW photo processor with advanced color science."
+categories = ["design", "media"]
+tags = ["raw", "photography", "editing"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://www.rawtherapee.com/downloads/"
+repository = "https://github.com/Beep6581/RawTherapee"
+version = "5.13"
+installer_type = "inno"
+popularity_score = 80
+
+[apps.sources]
+winget = "RawTherapee.RawTherapee"
+scoop = "rawtherapee"
+github_repo = "Beep6581/RawTherapee"
+
+[[apps]]
+slug = "imageglass"
+name = "ImageGlass"
+publisher = "Duong Dieu Phap"
+summary = "Modern fast Windows image viewer supporting WebP, AVIF, SVG, HEIC, and custom themes."
+categories = ["media", "utilities"]
+tags = ["image-viewer", "svg", "webp"]
+badges = ["foss", "verified", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://imageglass.org/"
+repository = "https://github.com/d2phap/ImageGlass"
+version = "10.0.906.0"
+installer_type = "msix"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "DuongDieuPhap.ImageGlass"
+scoop = "imageglass"
+github_repo = "d2phap/ImageGlass"
+
+[[apps]]
+slug = "irfanview"
+name = "IrfanView"
+publisher = "Irfan Skiljan"
+summary = "Tiny, blazing-fast Windows image viewer and batch converter free for personal use."
+categories = ["media", "utilities"]
+tags = ["image-viewer", "batch", "lightweight"]
+badges = ["verified"]
+license = "Proprietary, free for private and non-commercial use"
+homepage = "https://www.irfanview.com/"
+version = "4.76"
+installer_type = "exe"
+popularity_score = 84
+
+[apps.sources]
+winget = "IrfanSkiljan.IrfanView"
+scoop = "irfanview"
+
+[[apps]]
+slug = "xnviewmp"
+name = "XnView MP"
+publisher = "Pierre-e Gougelet"
+summary = "Versatile cross-platform image browser, viewer, and batch processor for 500+ formats."
+categories = ["media", "design"]
+tags = ["image-viewer", "batch", "metadata"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://www.xnview.com/en/xnviewmp/"
+version = "1.12.3.0"
+installer_type = "inno"
+popularity_score = 81
+
+[apps.sources]
+winget = "XnSoft.XnViewMP"
+scoop = "xnviewmp"
+
+[[apps]]
+slug = "screentogif"
+name = "ScreenToGif"
+publisher = "Nicke Manarin"
+summary = "Compact screen, webcam, and sketchboard recorder with built-in frame editor for GIF/MP4."
+categories = ["design", "utilities"]
+tags = ["gif", "screen-recorder", "foss"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MS-PL"
+homepage = "https://www.screentogif.com/"
+repository = "https://github.com/NickeManarin/ScreenToGif"
+version = "2.43.2"
+installer_type = "msix"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "NickeManarin.ScreenToGif"
+scoop = "screentogif"
+github_repo = "NickeManarin/ScreenToGif"
+
+[[apps]]
+slug = "lunacy"
+name = "Lunacy by Icons8"
+publisher = "Icons8"
+summary = "Free vector UI/UX graphic design editor compatible with Sketch files and offline AI tools."
+categories = ["design"]
+tags = ["ui", "ux", "vector"]
+badges = ["verified", "no-admin"]
+license = "Proprietary"
+homepage = "https://icons8.com/lunacy"
+version = "15.0.0.0"
+installer_type = "inno"
+no_admin_required = true
+popularity_score = 79
+
+[apps.sources]
+winget = "Icons8.Lunacy"
+
+[[apps]]
+slug = "scribus"
+name = "Scribus"
+publisher = "The Scribus Team"
+summary = "Open-source desktop publishing application for print layout, brochures, and CMYK PDFs."
+categories = ["design", "productivity"]
+tags = ["publishing", "layout", "pdf"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0-or-later"
+homepage = "https://www.scribus.net/"
+version = "1.6.6"
+installer_type = "nullsoft"
+popularity_score = 77
+
+[apps.sources]
+winget = "Scribus.Scribus"

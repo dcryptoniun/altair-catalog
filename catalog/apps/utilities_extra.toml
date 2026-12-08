@@ -1,0 +1,491 @@
+[[apps]]
+slug = "bleachbit"
+name = "BleachBit"
+publisher = "BleachBit"
+summary = "Open-source system cleaner that wipes caches, logs, and temporary files to reclaim disk space."
+categories = ["utilities", "security"]
+tags = ["cleaner", "disk", "privacy"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://www.bleachbit.org/"
+repository = "https://github.com/bleachbit/bleachbit"
+version = "6.0.6.633"
+installer_type = "nullsoft"
+popularity_score = 80
+
+[apps.sources]
+winget = "BleachBit.BleachBit"
+scoop = "bleachbit"
+github_repo = "bleachbit/bleachbit"
+
+[[apps]]
+slug = "bcuninstaller"
+name = "Bulk Crap Uninstaller"
+publisher = "Marcin Szeniak"
+summary = "Automated bulk uninstaller with leftover cleanup, quiet uninstallers, and store app support."
+categories = ["utilities"]
+tags = ["uninstaller", "cleanup", "windows"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "Apache-2.0"
+homepage = "https://www.bcuninstaller.com/"
+repository = "https://github.com/Klocman/Bulk-Crap-Uninstaller"
+version = "6.3.0.0"
+installer_type = "inno"
+popularity_score = 85
+
+[apps.sources]
+winget = "Klocman.BulkCrapUninstaller"
+scoop = "bcuninstaller"
+github_repo = "Klocman/Bulk-Crap-Uninstaller"
+
+[[apps]]
+slug = "ventoy"
+name = "Ventoy"
+publisher = "Ventoy"
+summary = "Create multi-boot USB drives by copying ISO, WIM, IMG, and VHD files directly."
+categories = ["utilities"]
+tags = ["usb", "bootable", "iso"]
+badges = ["foss", "portable", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://www.ventoy.net/"
+repository = "https://github.com/ventoy/Ventoy"
+version = "1.1.18"
+installer_type = "portable (zip)"
+popularity_score = 88
+
+[apps.sources]
+winget = "Ventoy.Ventoy"
+scoop = "ventoy"
+github_repo = "ventoy/Ventoy"
+portable_available = true
+
+[[apps]]
+slug = "etcher"
+name = "balenaEtcher"
+publisher = "Balena Ltd. <hello@balena.io>"
+summary = "Simple, validated OS image flasher for USB drives and SD cards."
+categories = ["utilities"]
+tags = ["usb", "flasher", "iso"]
+badges = ["foss", "verified", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://etcher.balena.io/"
+repository = "https://github.com/balena-io/etcher"
+version = "2.1.12"
+installer_type = "exe"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "Balena.Etcher"
+github_repo = "balena-io/etcher"
+
+[[apps]]
+slug = "treesize-free"
+name = "TreeSize Free"
+publisher = "JAM Software"
+summary = "Fast folder size analyzer with NTFS compression info and clean visual breakdowns."
+categories = ["utilities"]
+tags = ["disk", "storage", "analyzer"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://www.jam-software.com/treesize_free"
+version = "4.8.1.610"
+installer_type = "inno"
+popularity_score = 82
+
+[apps.sources]
+winget = "JAMSoftware.TreeSize.Free"
+
+[[apps]]
+slug = "windirstat"
+name = "WinDirStat"
+publisher = "The WinDirStat Team"
+summary = "Open-source disk usage treemap viewer and cleanup utility for Windows drives."
+categories = ["utilities", "foss-gems"]
+tags = ["disk", "treemap", "storage"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://github.com/windirstat/windirstat/releases/"
+repository = "https://github.com/windirstat/windirstat"
+version = "2.9.3"
+installer_type = "wix"
+popularity_score = 86
+
+[apps.sources]
+winget = "WinDirStat.WinDirStat"
+scoop = "windirstat"
+github_repo = "windirstat/windirstat"
+
+[[apps]]
+slug = "spacesniffer"
+name = "SpaceSniffer"
+publisher = "UderzoSoftware"
+summary = "Portable interactive disk treemap visualizer showing real-time NTFS size changes."
+categories = ["utilities"]
+tags = ["disk", "portable", "storage"]
+badges = ["portable", "verified", "no-telemetry", "no-admin"]
+license = "Freeware"
+homepage = "https://www.uderzo.it/main_products/space_sniffer/"
+version = "2.2.0.27"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 80
+
+[apps.sources]
+winget = "UderzoSoftware.SpaceSniffer"
+portable_available = true
+
+[[apps]]
+slug = "peazip"
+name = "PeaZip"
+publisher = "Giorgio Tani"
+summary = "Cross-platform open-source file archiver supporting 200+ formats including 7Z, ZST, and TAR."
+categories = ["utilities"]
+tags = ["archive", "zip", "compression"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "LGPL-3.0"
+homepage = "https://peazip.github.io/"
+repository = "https://github.com/peazip/PeaZip"
+version = "11.4.0"
+installer_type = "inno"
+popularity_score = 81
+
+[apps.sources]
+winget = "Giorgiotani.Peazip"
+scoop = "peazip"
+github_repo = "peazip/PeaZip"
+
+[[apps]]
+slug = "copyq"
+name = "CopyQ"
+publisher = "Lukas Holecek"
+summary = "Advanced open-source clipboard manager with searchable history, scripting, and tabs."
+categories = ["utilities", "productivity"]
+tags = ["clipboard", "history", "productivity"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://github.com/hluk/CopyQ"
+repository = "https://github.com/hluk/CopyQ"
+version = "17.0.0"
+installer_type = "inno"
+popularity_score = 82
+
+[apps.sources]
+winget = "hluk.CopyQ"
+scoop = "copyq"
+github_repo = "hluk/CopyQ"
+
+[[apps]]
+slug = "ditto"
+name = "Ditto Clipboard"
+publisher = "Scott Brogden"
+summary = "Lightweight Windows clipboard history extension with search, sync, and hotkeys."
+categories = ["utilities", "productivity"]
+tags = ["clipboard", "windows", "hotkeys"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://sabrogden.github.io/Ditto/"
+repository = "https://github.com/sabrogden/Ditto"
+version = "3.25.113.0"
+installer_type = "inno"
+popularity_score = 83
+
+[apps.sources]
+winget = "Ditto.Ditto"
+scoop = "ditto"
+github_repo = "sabrogden/Ditto"
+
+[[apps]]
+slug = "autohotkey"
+name = "AutoHotkey v2"
+publisher = "AutoHotkey Foundation LLC"
+summary = "Powerful Windows scripting engine for custom hotkeys, text expansion, and macro automation."
+categories = ["utilities", "productivity"]
+tags = ["automation", "macros", "hotkeys"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://www.autohotkey.com/"
+repository = "https://github.com/AutoHotkey/AutoHotkey"
+version = "2.0.33"
+installer_type = "exe"
+popularity_score = 89
+
+[apps.sources]
+winget = "AutoHotkey.AutoHotkey"
+scoop = "autohotkey"
+github_repo = "AutoHotkey/AutoHotkey"
+
+[[apps]]
+slug = "espanso"
+name = "Espanso"
+publisher = "Federico Terzi"
+summary = "Privacy-first cross-platform text expander written in Rust."
+categories = ["utilities", "productivity"]
+tags = ["text-expander", "rust", "snippets"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://espanso.org/"
+repository = "https://github.com/espanso/espanso"
+version = "2.4.1"
+installer_type = "inno"
+popularity_score = 81
+
+[apps.sources]
+winget = "Espanso.Espanso"
+github_repo = "espanso/espanso"
+
+[[apps]]
+slug = "altsnap"
+name = "AltSnap"
+publisher = "Raymond Gillibert"
+summary = "Move and resize any Windows window cleanly using Alt + drag shortcuts."
+categories = ["utilities"]
+tags = ["window-manager", "windows", "shortcuts"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/RamonUnch/AltSnap"
+repository = "https://github.com/RamonUnch/AltSnap"
+version = "1.68"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 77
+
+[apps.sources]
+winget = "AltSnap.AltSnap"
+github_repo = "RamonUnch/AltSnap"
+
+[[apps]]
+slug = "open-shell"
+name = "Open-Shell Menu"
+publisher = "The Open-Shell Team"
+summary = "Classic customizable Start Menu, Explorer toolbar, and taskbar tweaks for Windows."
+categories = ["utilities"]
+tags = ["start-menu", "customization", "windows"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://open-shell.github.io/Open-Shell-Menu/"
+repository = "https://github.com/Open-Shell/Open-Shell-Menu"
+version = "4.4.198"
+installer_type = "exe"
+popularity_score = 82
+
+[apps.sources]
+winget = "Open-Shell.Open-Shell-Menu"
+github_repo = "Open-Shell/Open-Shell-Menu"
+
+[[apps]]
+slug = "nilesoft-shell"
+name = "Nilesoft Shell"
+publisher = "Nilesoft"
+summary = "Sleek customizable Windows File Explorer context menu enhancer."
+categories = ["utilities"]
+tags = ["context-menu", "explorer", "customization"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT License"
+homepage = "https://nilesoft.org/"
+repository = "https://github.com/moudey/Shell"
+version = "1.9.18"
+installer_type = "wix"
+popularity_score = 83
+
+[apps.sources]
+winget = "Nilesoft.Shell"
+scoop = "nilesoft-shell"
+github_repo = "moudey/Shell"
+
+[[apps]]
+slug = "komorebi"
+name = "komorebi"
+publisher = "LGUG2Z"
+summary = "Tiling window manager for Windows with workspace rules, hotkeys, and multi-monitor support."
+categories = ["utilities", "developer"]
+tags = ["tiling", "wm", "rust"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "Komorebi"
+homepage = "https://github.com/LGUG2Z/komorebi"
+repository = "https://github.com/LGUG2Z/komorebi"
+version = "0.1.41"
+installer_type = "wix"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "LGUG2Z.komorebi"
+scoop = "komorebi"
+github_repo = "LGUG2Z/komorebi"
+
+[[apps]]
+slug = "whkd"
+name = "whkd"
+publisher = "LGUG2Z"
+summary = "Lightweight keyboard hotkey daemon designed to pair with komorebi on Windows."
+categories = ["utilities"]
+tags = ["hotkeys", "tiling", "rust"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "Komorebi"
+homepage = "https://github.com/LGUG2Z/whkd"
+repository = "https://github.com/LGUG2Z/whkd"
+version = "0.2.10"
+installer_type = "wix"
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+winget = "LGUG2Z.whkd"
+scoop = "whkd"
+github_repo = "LGUG2Z/whkd"
+
+[[apps]]
+slug = "yasb"
+name = "YASB Reborn"
+publisher = "AmN"
+summary = "Highly configurable Python status bar for Windows with workspace, media, and system widgets."
+categories = ["utilities"]
+tags = ["status-bar", "customization", "windows"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT License"
+homepage = "https://github.com/amnweb/yasb"
+repository = "https://github.com/amnweb/yasb"
+version = "2.0.9"
+installer_type = "msi"
+popularity_score = 78
+
+[apps.sources]
+winget = "AmN.yasb"
+github_repo = "amnweb/yasb"
+
+[[apps]]
+slug = "monitorian"
+name = "Monitorian"
+publisher = "emoacht"
+summary = "Adjust external and internal monitor brightness cleanly from the Windows tray."
+categories = ["utilities"]
+tags = ["monitor", "brightness", "ddc-ci"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/emoacht/Monitorian"
+repository = "https://github.com/emoacht/Monitorian"
+version = "4.16.16"
+installer_type = "wix (zip)"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "emoacht.Monitorian"
+github_repo = "emoacht/Monitorian"
+
+[[apps]]
+slug = "greenshot"
+name = "Greenshot"
+publisher = "Greenshot"
+summary = "Lightweight open-source screenshot capture and quick annotation tool."
+categories = ["utilities", "design"]
+tags = ["screenshot", "annotation", "foss"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://getgreenshot.org/"
+repository = "https://github.com/greenshot/greenshot"
+version = "1.3.328"
+installer_type = "inno"
+popularity_score = 83
+
+[apps.sources]
+winget = "Greenshot.Greenshot"
+scoop = "greenshot"
+github_repo = "greenshot/greenshot"
+
+[[apps]]
+slug = "imagemagick"
+name = "ImageMagick"
+publisher = "ImageMagick Studio LLC"
+summary = "Powerful command-line image conversion, resizing, compositing, and processing suite."
+categories = ["utilities", "media", "developer"]
+tags = ["image", "cli", "conversion"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "ImageMagick"
+homepage = "https://imagemagick.org/"
+repository = "https://github.com/ImageMagick/ImageMagick"
+version = "7.1.2.36"
+installer_type = "inno"
+popularity_score = 85
+
+[apps.sources]
+winget = "ImageMagick.ImageMagick"
+scoop = "imagemagick"
+github_repo = "ImageMagick/ImageMagick"
+
+[[apps]]
+slug = "teracopy"
+name = "TeraCopy"
+publisher = "Code Sector"
+summary = "Accelerated Windows file copier with CRC verification, pause/resume, and error recovery."
+categories = ["utilities"]
+tags = ["file-transfer", "hash", "windows"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://codesector.com/teracopy"
+version = "4.0.5"
+installer_type = "exe"
+popularity_score = 84
+
+[apps.sources]
+winget = "CodeSector.TeraCopy"
+
+[[apps]]
+slug = "files-app"
+name = "Files"
+publisher = "Files Community"
+summary = "Modern open-source Windows file manager featuring tabs, dual pane, tags, and cloud integration."
+categories = ["utilities", "foss-gems"]
+tags = ["file-manager", "explorer", "tabs"]
+badges = ["foss", "verified", "no-admin", "self-updating"]
+license = "MPL"
+homepage = "https://github.com/files-community/Files"
+repository = "https://github.com/files-community/Files"
+version = "4.4.0"
+installer_type = "msix"
+self_updating = true
+no_admin_required = true
+popularity_score = 88
+
+[apps.sources]
+winget = "FilesCommunity.Files"
+github_repo = "files-community/Files"
+
+[[apps]]
+slug = "onecommander"
+name = "OneCommander"
+publisher = "Milos Paripovic"
+summary = "Multi-pane column file manager for Windows with themes, built-in preview, and batch tools."
+categories = ["utilities"]
+tags = ["file-manager", "dual-pane", "windows"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://onecommander.com/"
+version = "3.108.0"
+installer_type = "msi"
+popularity_score = 80
+
+[apps.sources]
+winget = "MilosParipovic.OneCommander"
+
+[[apps]]
+slug = "ghelper"
+name = "G-Helper"
+publisher = "seerge"
+summary = "Lightweight open-source ASUS laptop fan, GPU mode, and power control alternative."
+categories = ["utilities", "gaming"]
+tags = ["laptop", "fan", "asus"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/seerge/g-helper"
+repository = "https://github.com/seerge/g-helper"
+version = "0.291"
+installer_type = "portable"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "seerge.g-helper"
+github_repo = "seerge/g-helper"
+portable_available = true

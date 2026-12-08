@@ -1,0 +1,543 @@
+[[apps]]
+slug = "pwsh"
+name = "PowerShell 7"
+publisher = "Microsoft Corporation"
+summary = "Cross-platform task automation shell and scripting language from Microsoft."
+categories = ["developer", "utilities"]
+tags = ["shell", "cli", "microsoft"]
+badges = ["foss", "verified", "self-updating"]
+license = "MIT"
+homepage = "https://microsoft.com/PowerShell"
+repository = "https://github.com/PowerShell/PowerShell"
+version = "7.7.0.0"
+installer_type = "msix"
+popularity_score = 92
+
+[apps.sources]
+winget = "Microsoft.PowerShell"
+scoop = "pwsh"
+github_repo = "PowerShell/PowerShell"
+
+[[apps]]
+slug = "github-desktop"
+name = "GitHub Desktop"
+publisher = "GitHub, Inc."
+summary = "Official desktop GUI for managing Git repositories and GitHub pull requests."
+categories = ["developer"]
+tags = ["git", "github", "gui"]
+badges = ["foss", "verified", "no-admin", "self-updating"]
+license = "MIT"
+homepage = "https://github.com/apps/desktop"
+repository = "https://github.com/desktop/desktop"
+version = "3.7.2"
+installer_type = "exe"
+self_updating = true
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "GitHub.GitHubDesktop"
+github_repo = "desktop/desktop"
+
+[[apps]]
+slug = "fork"
+name = "Fork Git Client"
+publisher = "Fork"
+summary = "Fast, friendly native Git GUI client with interactive rebase and merge conflict solver."
+categories = ["developer"]
+tags = ["git", "vcs", "gui"]
+badges = ["verified", "no-admin", "self-updating"]
+license = "Proprietary"
+homepage = "https://fork.dev/"
+version = "2.25.0"
+installer_type = "exe"
+self_updating = true
+no_admin_required = true
+popularity_score = 80
+
+[apps.sources]
+winget = "Fork.Fork"
+
+[[apps]]
+slug = "gitkraken"
+name = "GitKraken Client"
+publisher = "GitKraken"
+summary = "Visual Git client with commit graph, Jira/GitHub integrations, and workspace tools."
+categories = ["developer"]
+tags = ["git", "gui", "workflow"]
+badges = ["verified", "no-admin", "self-updating"]
+license = "Proprietary"
+homepage = "https://www.gitkraken.com/git-client"
+version = "12.6.1"
+installer_type = "exe"
+self_updating = true
+no_admin_required = true
+popularity_score = 79
+
+[apps.sources]
+winget = "Axosoft.GitKraken"
+
+[[apps]]
+slug = "postman"
+name = "Postman"
+publisher = "Postman"
+summary = "Industry-standard API platform for designing, testing, and documenting REST/GraphQL APIs."
+categories = ["developer"]
+tags = ["api", "rest", "testing"]
+badges = ["verified", "no-admin", "self-updating"]
+license = "Proprietary"
+homepage = "https://www.postman.com/downloads/"
+version = "12.40.0"
+installer_type = "exe"
+self_updating = true
+no_admin_required = true
+popularity_score = 89
+
+[apps.sources]
+winget = "Postman.Postman"
+
+[[apps]]
+slug = "bun"
+name = "Bun"
+publisher = "Oven-sh"
+summary = "All-in-one ultra-fast JavaScript/TypeScript runtime, bundler, test runner, and package manager."
+categories = ["developer"]
+tags = ["javascript", "typescript", "runtime"]
+badges = ["foss", "portable", "verified", "no-admin"]
+license = "MIT"
+homepage = "https://bun.sh/"
+repository = "https://github.com/oven-sh/bun"
+version = "1.4.5"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 87
+
+[apps.sources]
+winget = "Oven-sh.Bun"
+scoop = "bun"
+github_repo = "oven-sh/bun"
+portable_available = true
+
+[[apps]]
+slug = "deno"
+name = "Deno"
+publisher = "Deno Land Inc."
+summary = "Secure-by-default modern JavaScript and TypeScript runtime with Web standard APIs."
+categories = ["developer"]
+tags = ["javascript", "typescript", "runtime"]
+badges = ["foss", "portable", "verified", "no-admin"]
+license = "MIT"
+homepage = "https://deno.com/"
+repository = "https://github.com/denoland/deno"
+version = "2.9.8"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "DenoLand.Deno"
+scoop = "deno"
+github_repo = "denoland/deno"
+portable_available = true
+
+[[apps]]
+slug = "zig"
+name = "Zig"
+publisher = "Zig Programming Language"
+summary = "General-purpose systems programming language and drop-in C/C++ cross-compiler toolchain."
+categories = ["developer"]
+tags = ["compiler", "systems", "c"]
+badges = ["foss", "portable", "verified", "no-admin"]
+license = "MIT"
+homepage = "https://ziglang.org/"
+repository = "https://github.com/ziglang/zig"
+version = "0.17.1"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "zig.zig"
+scoop = "zig"
+github_repo = "ziglang/zig"
+portable_available = true
+
+[[apps]]
+slug = "mise"
+name = "mise-en-place"
+publisher = "jdx"
+summary = "Polyglot dev tool version manager, environment loader, and task runner replacement for asdf."
+categories = ["developer"]
+tags = ["toolchain", "env", "cli"]
+badges = ["foss", "portable", "verified", "no-admin"]
+license = "MIT"
+homepage = "https://mise.en.dev/"
+repository = "https://github.com/jdx/mise"
+version = "2026.12.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 80
+
+[apps.sources]
+winget = "jdx.mise"
+scoop = "mise"
+github_repo = "jdx/mise"
+portable_available = true
+
+[[apps]]
+slug = "just"
+name = "just"
+publisher = "Casey Rodarmor"
+summary = "Handy project command runner inspired by Make without Makefile quirks."
+categories = ["developer"]
+tags = ["cli", "automation", "tasks"]
+badges = ["foss", "portable", "verified", "no-admin"]
+license = "CC0-1.0"
+homepage = "https://github.com/casey/just"
+repository = "https://github.com/casey/just"
+version = "1.59.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 81
+
+[apps.sources]
+winget = "Casey.Just"
+scoop = "just"
+github_repo = "casey/just"
+portable_available = true
+
+[[apps]]
+slug = "jq"
+name = "jq"
+publisher = "jqlang"
+summary = "Lightweight and flexible command-line JSON processor."
+categories = ["developer", "utilities"]
+tags = ["json", "cli", "parser"]
+badges = ["foss", "portable", "verified", "no-admin"]
+license = "MIT License"
+homepage = "https://github.com/jqlang/jq"
+repository = "https://github.com/jqlang/jq"
+version = "1.8.2"
+installer_type = "portable"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "jqlang.jq"
+scoop = "jq"
+github_repo = "jqlang/jq"
+portable_available = true
+
+[[apps]]
+slug = "yq"
+name = "yq"
+publisher = "Mike Farah"
+summary = "Portable command-line YAML, JSON, XML, and TOML processor."
+categories = ["developer", "utilities"]
+tags = ["yaml", "toml", "cli"]
+badges = ["foss", "portable", "verified", "no-admin"]
+license = "MIT"
+homepage = "https://mikefarah.gitbook.io/yq"
+repository = "https://github.com/mikefarah/yq"
+version = "4.54.3"
+installer_type = "portable"
+no_admin_required = true
+popularity_score = 79
+
+[apps.sources]
+winget = "MikeFarah.yq"
+scoop = "yq"
+github_repo = "mikefarah/yq"
+portable_available = true
+
+[[apps]]
+slug = "neovide"
+name = "Neovide"
+publisher = "Neovide"
+summary = "No-nonsense GPU-accelerated GUI client for Neovim with smooth cursor animations."
+categories = ["developer"]
+tags = ["neovim", "editor", "rust"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://github.com/neovide/neovide"
+repository = "https://github.com/neovide/neovide"
+version = "0.17.7"
+installer_type = "wix"
+popularity_score = 78
+
+[apps.sources]
+winget = "Neovide.Neovide"
+scoop = "neovide"
+github_repo = "neovide/neovide"
+
+[[apps]]
+slug = "lapce"
+name = "Lapce"
+publisher = "Lapce"
+summary = "Lightning-fast pure-Rust code editor powered by Floem UI and remote development support."
+categories = ["developer"]
+tags = ["editor", "rust", "ide"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "Apache-2.0"
+homepage = "https://lapce.dev"
+repository = "https://github.com/lapce/lapce"
+version = "0.4.6"
+installer_type = "wix"
+popularity_score = 79
+
+[apps.sources]
+winget = "Lapce.Lapce"
+scoop = "lapce"
+github_repo = "lapce/lapce"
+
+[[apps]]
+slug = "pulsar"
+name = "Pulsar Edit"
+publisher = "Pulsar Edit"
+summary = "Community-led hyper-hackable text editor continuing the Atom legacy."
+categories = ["developer"]
+tags = ["editor", "ide", "markdown"]
+badges = ["foss", "verified", "no-admin"]
+license = "MIT License"
+homepage = "https://github.com/pulsar-edit/pulsar"
+repository = "https://github.com/pulsar-edit/pulsar"
+version = "1.133.1"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+winget = "Pulsar-Edit.Pulsar"
+github_repo = "pulsar-edit/pulsar"
+
+[[apps]]
+slug = "vscodium"
+name = "VSCodium"
+publisher = "VSCodium"
+summary = "Community-driven MIT-licensed builds of VS Code free of Microsoft telemetry."
+categories = ["developer", "foss-gems"]
+tags = ["editor", "vscode", "privacy"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://vscodium.com/"
+repository = "https://github.com/VSCodium/vscodium"
+version = "1.143.17232"
+installer_type = "inno"
+popularity_score = 88
+
+[apps.sources]
+winget = "VSCodium.VSCodium"
+scoop = "vscodium"
+github_repo = "VSCodium/vscodium"
+
+[[apps]]
+slug = "cursor"
+name = "Cursor"
+publisher = "Anysphere"
+summary = "AI-first code editor built for pair programming and codebase-wide edits."
+categories = ["developer", "ai"]
+tags = ["editor", "ai", "coding"]
+badges = ["verified", "no-admin", "self-updating"]
+license = "Proprietary"
+homepage = "https://www.cursor.com/"
+version = "3.33.23"
+installer_type = "inno"
+self_updating = true
+no_admin_required = true
+popularity_score = 88
+
+[apps.sources]
+winget = "Anysphere.Cursor"
+
+[[apps]]
+slug = "intellij-idea-ce"
+name = "IntelliJ IDEA Community"
+publisher = "JetBrains s.r.o."
+summary = "Free open-source JVM IDE for Java, Kotlin, Scala, Maven, and Gradle development."
+categories = ["developer"]
+tags = ["java", "kotlin", "ide"]
+badges = ["foss", "verified"]
+license = "Apache-2.0"
+homepage = "https://www.jetbrains.com/idea"
+repository = "https://github.com/JetBrains/intellij-community"
+version = "2025.3"
+installer_type = "nullsoft"
+popularity_score = 85
+
+[apps.sources]
+winget = "JetBrains.IntelliJIDEA.Community"
+github_repo = "JetBrains/intellij-community"
+
+[[apps]]
+slug = "pycharm-ce"
+name = "PyCharm Community"
+publisher = "JetBrains s.r.o."
+summary = "Free Python IDE with intelligent debugger, refactoring tools, and virtual environment support."
+categories = ["developer"]
+tags = ["python", "ide", "jetbrains"]
+badges = ["foss", "verified"]
+license = "Apache-2.0"
+homepage = "https://www.jetbrains.com/pycharm/"
+version = "2025.2.6.1"
+installer_type = "nullsoft"
+popularity_score = 84
+
+[apps.sources]
+winget = "JetBrains.PyCharm.Community"
+
+[[apps]]
+slug = "android-studio"
+name = "Android Studio"
+publisher = "Google LLC"
+summary = "Official Google IDE for Android, Jetpack Compose, and Android XR app development."
+categories = ["developer"]
+tags = ["android", "kotlin", "mobile"]
+badges = ["verified", "self-updating"]
+license = "Android Software Development Kit License Agreement"
+homepage = "https://developer.android.com/studio"
+version = "2026.2.3.6"
+installer_type = "nullsoft"
+self_updating = true
+popularity_score = 87
+
+[apps.sources]
+winget = "Google.AndroidStudio"
+
+[[apps]]
+slug = "meld"
+name = "Meld"
+publisher = "Kai Willadsen"
+summary = "Visual two- and three-way file, folder, and version-control diff/merge tool."
+categories = ["developer", "utilities"]
+tags = ["diff", "merge", "git"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0-or-later"
+homepage = "https://meldmerge.org/"
+version = "3.24.1"
+installer_type = "nullsoft"
+popularity_score = 77
+
+[apps.sources]
+winget = "Meld.Meld"
+scoop = "meld"
+
+[[apps]]
+slug = "winmerge"
+name = "WinMerge"
+publisher = "Thingamahoochie Software"
+summary = "Classic open-source Windows differencing and merging tool for files and directories."
+categories = ["developer", "utilities"]
+tags = ["diff", "merge", "windows"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://winmerge.org/"
+repository = "https://github.com/WinMerge/winmerge"
+version = "2.16.60.2"
+installer_type = "inno"
+popularity_score = 83
+
+[apps.sources]
+winget = "WinMerge.WinMerge"
+scoop = "winmerge"
+github_repo = "WinMerge/winmerge"
+
+[[apps]]
+slug = "heidisql"
+name = "HeidiSQL"
+publisher = "Ansgar Becker"
+summary = "Lightweight database client for MariaDB, MySQL, PostgreSQL, SQL Server, and SQLite."
+categories = ["developer"]
+tags = ["database", "sql", "mysql"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://www.heidisql.com/"
+repository = "https://github.com/HeidiSQL/HeidiSQL"
+version = "12.23.0.7453"
+installer_type = "inno"
+popularity_score = 81
+
+[apps.sources]
+winget = "HeidiSQL.HeidiSQL"
+scoop = "heidisql"
+github_repo = "HeidiSQL/HeidiSQL"
+
+[[apps]]
+slug = "sqlitebrowser"
+name = "DB Browser for SQLite"
+publisher = "DB Browser for SQLite Team"
+summary = "High-quality visual open-source tool to inspect, edit, and query SQLite databases."
+categories = ["developer"]
+tags = ["sqlite", "database", "sql"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MPL-2.0 and GPL-3.0-or-later"
+homepage = "https://sqlitebrowser.org/dl/"
+repository = "https://github.com/sqlitebrowser/sqlitebrowser"
+version = "3.13.1"
+installer_type = "wix"
+popularity_score = 82
+
+[apps.sources]
+winget = "DBBrowserForSQLite.DBBrowserForSQLite"
+github_repo = "sqlitebrowser/sqlitebrowser"
+
+[[apps]]
+slug = "devtoys"
+name = "DevToys"
+publisher = "DevToys"
+summary = "Offline Swiss Army knife for developers: JSON/JWT formatters, encoders, regex, and diffs."
+categories = ["developer", "utilities"]
+tags = ["tools", "offline", "formatter"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://devtoys.app/"
+repository = "https://github.com/DevToys-app/DevToys"
+version = "2.0-preview.9"
+installer_type = "inno"
+popularity_score = 86
+
+[apps.sources]
+winget = "DevToys-app.DevToys"
+github_repo = "DevToys-app/DevToys"
+
+[[apps]]
+slug = "oh-my-posh"
+name = "Oh My Posh"
+publisher = "Jan De Dobbeleer"
+summary = "Fast, customizable prompt theme engine for PowerShell, Windows Terminal, and shells."
+categories = ["developer", "utilities"]
+tags = ["prompt", "terminal", "shell"]
+badges = ["foss", "verified", "no-admin"]
+license = "MIT"
+homepage = "https://ohmyposh.dev/"
+repository = "https://github.com/JanDeDobbeleer/oh-my-posh"
+version = "33.4.2"
+installer_type = "msix"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "JanDeDobbeleer.OhMyPosh"
+scoop = "oh-my-posh"
+github_repo = "JanDeDobbeleer/oh-my-posh"
+
+[[apps]]
+slug = "fastfetch"
+name = "Fastfetch"
+publisher = "fastfetch-cli"
+summary = "C-based ultra-fast neofetch-style system information tool for Windows terminals."
+categories = ["developer", "utilities"]
+tags = ["sysinfo", "cli", "terminal"]
+badges = ["foss", "portable", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://github.com/fastfetch-cli/fastfetch"
+repository = "https://github.com/fastfetch-cli/fastfetch"
+version = "2.72.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "Fastfetch-cli.Fastfetch"
+scoop = "fastfetch"
+github_repo = "fastfetch-cli/fastfetch"
+portable_available = true

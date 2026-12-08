@@ -1,0 +1,447 @@
+[[apps]]
+slug = "1password"
+name = "1Password"
+publisher = "AgileBits Inc."
+summary = "Polished password manager and passkey vault with SSH agent and Windows Hello unlock."
+categories = ["security"]
+tags = ["passwords", "passkeys", "ssh"]
+badges = ["verified", "no-admin", "self-updating"]
+license = "Proprietary"
+homepage = "https://1password.com/downloads/windows"
+version = "8.12.48.25"
+installer_type = "msix"
+self_updating = true
+no_admin_required = true
+popularity_score = 88
+
+[apps.sources]
+winget = "AgileBits.1Password"
+
+[[apps]]
+slug = "proton-pass"
+name = "Proton Pass"
+publisher = "Proton AG"
+summary = "Open-source end-to-end encrypted password, passkey, and email alias manager by Proton."
+categories = ["security", "foss-gems"]
+tags = ["passwords", "encryption", "proton"]
+badges = ["foss", "verified", "no-telemetry", "no-admin", "self-updating"]
+license = "GPL-3.0"
+homepage = "https://proton.me/pass"
+repository = "https://github.com/ProtonMail/WebClients"
+version = "1.45.0"
+installer_type = "msix"
+self_updating = true
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "Proton.ProtonPass"
+github_repo = "ProtonMail/WebClients"
+
+[[apps]]
+slug = "proton-drive"
+name = "Proton Drive"
+publisher = "Proton AG"
+summary = "End-to-end encrypted cloud storage client syncing Windows folders privately."
+categories = ["cloud", "security"]
+tags = ["cloud-sync", "encryption", "proton"]
+badges = ["verified", "self-updating"]
+license = "Proprietary"
+homepage = "https://proton.me/drive"
+version = "3.1.0"
+installer_type = "burn"
+self_updating = true
+popularity_score = 83
+
+[apps.sources]
+winget = "Proton.ProtonDrive"
+
+[[apps]]
+slug = "proton-mail"
+name = "Proton Mail"
+publisher = "Proton"
+summary = "Native desktop app for end-to-end encrypted Proton Mail and Calendar."
+categories = ["communication", "security"]
+tags = ["email", "encryption", "proton"]
+badges = ["verified", "self-updating", "no-admin"]
+license = "Proprietary"
+homepage = "https://proton.me/mail"
+version = "1.16.1"
+installer_type = "exe"
+self_updating = true
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "Proton.ProtonMail"
+
+[[apps]]
+slug = "gpg4win"
+name = "Gpg4win"
+publisher = "The Gpg4win Project"
+summary = "Official Windows OpenPGP encryption suite featuring Kleopatra certificate manager."
+categories = ["security"]
+tags = ["pgp", "gpg", "encryption"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://www.gpg4win.org/"
+version = "5.1.2"
+installer_type = "nullsoft"
+popularity_score = 81
+
+[apps.sources]
+winget = "GnuPG.Gpg4win"
+
+[[apps]]
+slug = "yubico-authenticator"
+name = "Yubico Authenticator"
+publisher = "Yubico AB"
+summary = "Desktop companion app generating OATH TOTP/HOTP codes backed by YubiKey hardware keys."
+categories = ["security"]
+tags = ["2fa", "totp", "yubikey"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "Apache-2.0"
+homepage = "https://www.yubico.com/products/yubico-authenticator/"
+repository = "https://github.com/Yubico/yubioath-flutter"
+version = "7.5.1"
+installer_type = "wix"
+popularity_score = 80
+
+[apps.sources]
+winget = "Yubico.Authenticator"
+github_repo = "Yubico/yubioath-flutter"
+
+[[apps]]
+slug = "ente-auth"
+name = "Ente Auth"
+publisher = "ente.io"
+summary = "Open-source cross-platform two-factor authenticator with E2EE backup and offline export."
+categories = ["security", "foss-gems"]
+tags = ["2fa", "totp", "encryption"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "AGPL-3.0"
+homepage = "https://github.com/ente-io/ente"
+repository = "https://github.com/ente-io/ente"
+version = "4.4.27"
+installer_type = "inno"
+popularity_score = 84
+
+[apps.sources]
+winget = "ente-io.auth-desktop"
+github_repo = "ente-io/ente"
+
+[[apps]]
+slug = "openvpn-connect"
+name = "OpenVPN Connect"
+publisher = "OpenVPN Inc."
+summary = "Official VPN client for OpenVPN Access Server and .ovpn profiles."
+categories = ["security"]
+tags = ["vpn", "networking", "ovpn"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://openvpn.net/client/"
+version = "3.9.0"
+installer_type = "wix"
+popularity_score = 80
+
+[apps.sources]
+winget = "OpenVPNTechnologies.OpenVPNConnect"
+
+[[apps]]
+slug = "zerotier"
+name = "ZeroTier One"
+publisher = "ZeroTier, Inc."
+summary = "Create peer-to-peer software-defined encrypted LANs across devices effortlessly."
+categories = ["security", "cloud"]
+tags = ["vpn", "mesh", "p2p"]
+badges = ["verified"]
+license = "BUSL-1.1"
+homepage = "https://www.zerotier.com/download"
+repository = "https://github.com/zerotier/ZeroTierOne"
+version = "1.16.2"
+installer_type = "msi"
+popularity_score = 82
+
+[apps.sources]
+winget = "ZeroTier.ZeroTierOne"
+github_repo = "zerotier/ZeroTierOne"
+
+[[apps]]
+slug = "cloudflare-warp"
+name = "Cloudflare WARP"
+publisher = "Cloudflare, Inc."
+summary = "Fast WireGuard-based DNS and encrypted tunnel protecting public Wi-Fi traffic."
+categories = ["security", "browsers"]
+tags = ["vpn", "dns", "cloudflare"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://one.one.one.one/"
+version = "26.9.4083.0"
+installer_type = "wix"
+popularity_score = 85
+
+[apps.sources]
+winget = "Cloudflare.Warp"
+
+[[apps]]
+slug = "nextdns"
+name = "NextDNS"
+publisher = "NextDNS"
+summary = "Encrypted DNS client blocking ads, trackers, and malware with custom blocklists."
+categories = ["security"]
+tags = ["dns", "privacy", "doh"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://nextdns.io/"
+repository = "https://github.com/nextdns/nextdns"
+version = "3.0.13"
+installer_type = "msi"
+popularity_score = 79
+
+[apps.sources]
+winget = "NextDNS.NextDNS"
+github_repo = "nextdns/nextdns"
+
+[[apps]]
+slug = "putty"
+name = "PuTTY"
+publisher = "Simon Tatham"
+summary = "Lightweight classic Windows SSH, Telnet, SCP, and serial console client."
+categories = ["developer", "utilities"]
+tags = ["ssh", "serial", "terminal"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://www.chiark.greenend.org.uk/~sgtatham/putty/"
+version = "0.85.0.0"
+installer_type = "wix"
+popularity_score = 85
+
+[apps.sources]
+winget = "PuTTY.PuTTY"
+scoop = "putty"
+
+[[apps]]
+slug = "termius"
+name = "Termius"
+publisher = "Termius Corporation"
+summary = "Modern SSH and SFTP client with encrypted snippet/host sync across devices."
+categories = ["developer", "utilities"]
+tags = ["ssh", "sftp", "terminal"]
+badges = ["verified", "no-admin", "self-updating"]
+license = "Proprietary"
+homepage = "https://termius.com/free-ssh-client-for-windows"
+version = "10.4.1"
+installer_type = "nullsoft"
+self_updating = true
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "Termius.Termius"
+
+[[apps]]
+slug = "tabby"
+name = "Tabby Terminal"
+publisher = "Tabby Developers"
+summary = "Infinitely customizable modern terminal emulator with integrated SSH, SFTP, and serial tabs."
+categories = ["developer", "foss-gems"]
+tags = ["terminal", "ssh", "sftp"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://tabby.sh/"
+repository = "https://github.com/Eugeny/tabby"
+version = "1.0.238"
+installer_type = "nullsoft"
+popularity_score = 86
+
+[apps.sources]
+winget = "Eugeny.Tabby"
+scoop = "tabby"
+github_repo = "Eugeny/tabby"
+
+[[apps]]
+slug = "mobaxterm"
+name = "MobaXterm"
+publisher = "Mobatek"
+summary = "Enhanced Windows terminal with built-in X11 server, tabbed SSH, SFTP, and Unix utilities."
+categories = ["developer", "utilities"]
+tags = ["ssh", "x11", "terminal"]
+badges = ["verified"]
+license = "Freeware"
+homepage = "https://mobaxterm.mobatek.net/"
+version = "26.6.0.5560"
+installer_type = "wix (zip)"
+popularity_score = 83
+
+[apps.sources]
+winget = "Mobatek.MobaXterm"
+
+[[apps]]
+slug = "cyberduck"
+name = "Cyberduck"
+publisher = "iterate GmbH"
+summary = "Libre cloud storage and FTP/SFTP/S3/WebDAV file transfer browser with Cryptomator support."
+categories = ["cloud", "utilities"]
+tags = ["s3", "sftp", "cloud"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://cyberduck.io/"
+repository = "https://github.com/iterate-ch/cyberduck"
+version = "9.6.0.46406"
+installer_type = "wix"
+popularity_score = 81
+
+[apps.sources]
+winget = "Iterate.Cyberduck"
+scoop = "cyberduck"
+github_repo = "iterate-ch/cyberduck"
+
+[[apps]]
+slug = "winfsp"
+name = "WinFsp"
+publisher = "Navimatics LLC"
+summary = "FUSE-like Windows File System Proxy required by rclone mount, Cryptomator, and SSHFS-Win."
+categories = ["utilities", "developer"]
+tags = ["filesystem", "fuse", "rclone"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPLv3"
+homepage = "https://winfsp.dev/"
+repository = "https://github.com/winfsp/winfsp"
+version = "2.2.26323"
+installer_type = "wix"
+popularity_score = 84
+
+[apps.sources]
+winget = "WinFsp.WinFsp"
+github_repo = "winfsp/winfsp"
+
+[[apps]]
+slug = "restic"
+name = "restic"
+publisher = "restic"
+summary = "Fast, secure, deduplicating backup program supporting local, SFTP, S3, and Rclone targets."
+categories = ["security", "cloud"]
+tags = ["backup", "encryption", "cli"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://github.com/restic/restic"
+repository = "https://github.com/restic/restic"
+version = "0.20.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "restic.restic"
+github_repo = "restic/restic"
+portable_available = true
+
+[[apps]]
+slug = "kopia-ui"
+name = "Kopia UI"
+publisher = "Kopia Authors"
+summary = "Cross-platform desktop app for fast, encrypted, deduplicated snapshot backups."
+categories = ["security", "cloud", "foss-gems"]
+tags = ["backup", "encryption", "snapshots"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "Apache-2.0"
+homepage = "https://github.com/kopia/kopia"
+repository = "https://github.com/kopia/kopia"
+version = "0.23.1"
+installer_type = "nullsoft"
+popularity_score = 83
+
+[apps.sources]
+winget = "Kopia.KopiaUI"
+github_repo = "kopia/kopia"
+
+[[apps]]
+slug = "duplicati"
+name = "Duplicati"
+publisher = "Duplicati Team"
+summary = "Free AES-256 encrypted backup client with Web UI and dozens of cloud storage backends."
+categories = ["security", "cloud"]
+tags = ["backup", "encryption", "cloud"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://www.duplicati.com/"
+repository = "https://github.com/duplicati/duplicati"
+version = "2.4.1.2"
+installer_type = "wix"
+popularity_score = 80
+
+[apps.sources]
+winget = "Duplicati.Duplicati"
+github_repo = "duplicati/duplicati"
+
+[[apps]]
+slug = "megasync"
+name = "MEGA Desktop"
+publisher = "Mega Limited"
+summary = "Encrypted cloud drive sync client for MEGA with streaming and automatic backup."
+categories = ["cloud"]
+tags = ["cloud-sync", "storage", "mega"]
+badges = ["verified", "self-updating"]
+license = "Proprietary"
+homepage = "https://mega.nz/sync"
+version = "6.7.1.0"
+installer_type = "nullsoft"
+self_updating = true
+popularity_score = 79
+
+[apps.sources]
+winget = "Mega.MEGASync"
+
+[[apps]]
+slug = "dropbox"
+name = "Dropbox"
+publisher = "Dropbox, Inc."
+summary = "Cloud file synchronization and team workspace folder sync client."
+categories = ["cloud", "productivity"]
+tags = ["cloud-sync", "storage"]
+badges = ["verified", "self-updating"]
+license = "Combined GPLv2 and proprietary software"
+homepage = "https://www.dropbox.com/"
+version = "281.4.5455"
+installer_type = "wix"
+self_updating = true
+popularity_score = 84
+
+[apps.sources]
+winget = "Dropbox.Dropbox"
+
+[[apps]]
+slug = "google-drive"
+name = "Google Drive"
+publisher = "Google LLC"
+summary = "Official Drive for Desktop streaming Google Drive folders onto Windows Explorer."
+categories = ["cloud", "productivity"]
+tags = ["cloud-sync", "google"]
+badges = ["verified", "self-updating"]
+license = "Proprietary"
+homepage = "https://workspace.google.com/products/drive/"
+version = "134.0.1.0"
+installer_type = "exe"
+self_updating = true
+popularity_score = 88
+
+[apps.sources]
+winget = "Google.GoogleDrive"
+
+[[apps]]
+slug = "parsec"
+name = "Parsec"
+publisher = "Parsec Cloud Inc."
+summary = "Ultra-low-latency remote desktop and game streaming client at 60+ FPS."
+categories = ["utilities", "gaming"]
+tags = ["remote-desktop", "streaming", "low-latency"]
+badges = ["verified", "self-updating"]
+license = "Proprietary"
+homepage = "https://parsec.app/"
+version = "150.104.1.0"
+installer_type = "nullsoft"
+self_updating = true
+popularity_score = 86
+
+[apps.sources]
+winget = "Parsec.Parsec"

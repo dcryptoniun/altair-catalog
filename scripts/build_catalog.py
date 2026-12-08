@@ -122,6 +122,20 @@ def load_catalog(catalog_dir: Path) -> tuple[list[dict], list[dict]]:
     return apps, packs
 
 
+def load_enrichment(path: str | None) -> dict[str, dict]:
+    if not path:
+        return {}
+    p = Path(path)
+    if not p.is_file():
+        return {}
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+        pkgs = data.get("packages", {})
+        return pkgs if isinstance(pkgs, dict) else {}
+    except Exception:
+        return {}
+
+
 def validate_catalog(apps: list[dict], packs: list[dict]) -> list[str]:
     errors: list[str] = []
     seen_slugs: set[str] = set()
@@ -173,7 +187,13 @@ def validate_catalog(apps: list[dict], packs: list[dict]) -> list[str]:
     return errors
 
 
-def build_sqlite(apps: list[dict], packs: list[dict], sqlite_path: Path, version: str) -> None:
+def build_sqlite(
+    apps: list[dict],
+    packs: list[dict],
+    sqlite_path: Path,
+    version: str,
+    enrichment: dict[str, dict] | None = None,
+) -> None:
     if sqlite_path.exists():
         sqlite_path.unlink()
     conn = sqlite3.connect(sqlite_path)
@@ -184,6 +204,11 @@ def build_sqlite(apps: list[dict], packs: list[dict], sqlite_path: Path, version
                 sources = app.get("sources", {})
                 media = app.get("media", {})
                 tags = app.get("tags", [])
+                winget_id = sources.get("winget")
+                enriched = (enrichment or {}).get(winget_id, {}) if winget_id else {}
+                eff_version = enriched.get("version") or app.get("version", "")
+                eff_installer_type = app.get("installer_type", "") or enriched.get("installer_type", "")
+                eff_updated_at = app.get("updated_at") or enriched.get("updated_at")
                 conn.execute(
                     """
                     INSERT INTO apps (
@@ -207,12 +232,12 @@ def build_sqlite(apps: list[dict], packs: list[dict], sqlite_path: Path, version
                         app.get("license", ""),
                         app.get("homepage", ""),
                         app.get("repository"),
-                        app.get("version", ""),
+                        eff_version,
                         app.get("size_mb"),
-                        app.get("installer_type", ""),
+                        eff_installer_type,
                         1 if app.get("self_updating", False) else 0,
                         1 if app.get("no_admin_required", False) else 0,
-                        sources.get("winget"),
+                        winget_id,
                         sources.get("scoop"),
                         sources.get("choco"),
                         sources.get("github_repo"),
@@ -221,7 +246,7 @@ def build_sqlite(apps: list[dict], packs: list[dict], sqlite_path: Path, version
                         json.dumps(media.get("screenshots", [])),
                         1 if app.get("is_curated", True) else 0,
                         int(app.get("popularity_score", 0)),
-                        app.get("updated_at"),
+                        eff_updated_at,
                     ),
                 )
                 conn.execute(
@@ -232,7 +257,7 @@ def build_sqlite(apps: list[dict], packs: list[dict], sqlite_path: Path, version
                         app["publisher"],
                         app["summary"],
                         " ".join(str(t) for t in tags),
-                        sources.get("winget") or "",
+                        winget_id or "",
                     ),
                 )
 
@@ -278,6 +303,7 @@ def main() -> int:
         "--catalog-url",
         default="https://github.com/dcryptoniun/altair-catalog/releases/latest/download/catalog.sqlite.zst",
     )
+    parser.add_argument("--enrichment", default="", help="Optional winget_enrichment.json path")
     parser.add_argument("--check", action="store_true", help="Validate TOML schemas and build test SQLite without zstd")
     args = parser.parse_args()
 
@@ -288,10 +314,11 @@ def main() -> int:
             print(f"ERROR: {err}", file=sys.stderr)
         return 1
 
+    enrichment = load_enrichment(args.enrichment)
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     sqlite_path = out_dir / "catalog.sqlite"
-    build_sqlite(apps, packs, sqlite_path, args.version)
+    build_sqlite(apps, packs, sqlite_path, args.version, enrichment=enrichment)
 
     if args.check:
         print(f"OK: Validated {len(apps)} apps and {len(packs)} starter packs.")
