@@ -1,0 +1,16 @@
+[[apps]]
+slug = "klakk"
+name = "Klakk"
+publisher = "Klakk"
+summary = "Play mechanical keyboard sounds as you type in Windows apps."
+description = "Choose a sound pack and adjust its volume in the app. Klakk 1.4.4 uses one unsigned installer for native x64 and ARM64 on supported Windows 10 and 11 releases outside S mode. The trial lasts three days from first launch. Continued use costs US$6.99 once plus applicable tax and covers up to three compatible Windows PCs you own."
+categories = ["utilities"]
+tags = ["keyboard", "audio", "typing"]
+license = "Proprietary"
+homepage = "https://tryklakk.com/en/windows/#website-windows"
+repository = "https://github.com/levindong2026/klakk-downloads"
+version = "1.4.4"
+installer_type = "inno"
+
+[apps.sources]
+winget = "Klakk.Klakk"
