@@ -1,0 +1,16 @@
+[[apps]]
+slug = "orkas"
+name = "Orkas"
+publisher = "Orkas-AI"
+summary = "Open-source desktop workspace that coordinates specialist AI agents for project work."
+description = "A Commander turns a goal into tasks and delegates to built-in specialists and supported local coding CLIs. The current x64 Windows installer is listed in WinGet."
+categories = ["ai", "productivity"]
+tags = ["local-first", "ai-agents", "desktop"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://orkas.ai/?source=gh_altair_catalog"
+repository = "https://github.com/Orkas-AI/Orkas"
+
+[apps.sources]
+winget = "Orkas-AI.Orkas"
+portable_available = false
