@@ -35,7 +35,7 @@ portable_available = true
 - **`slug`:** Globally unique, lowercase `a-z`, `0-9`, and `-`.
 - **Identifiers (`winget`, `scoop`, `choco`):** Must match the upstream WinGet (`winget show <Id>`), Scoop bucket/package, or Chocolatey package ID cleanly without spaces or leading `-` / `/`.
 - **URLs (`homepage`, `repository`):** Must be valid `https://` URLs.
-- **Categories (at least 1):** `browsers`, `developer`, `media`, `design`, `productivity`, `utilities`, `gaming`, `security`, `communication`, `ai`, `cloud`, `foss-gems`.
+- **Categories (at least 1):** `browsers`, `developer`, `media`, `design`, `productivity`, `utilities`, `customization`, `hardware`, `gaming`, `security`, `communication`, `ai`, `cloud`, `education`, `finance`, `foss-gems`.
 - **Trust Badges:** Apply only verified attributes: `foss`, `portable`, `verified`, `no-telemetry`, `self-updating`, `no-admin`.
 - **Starter Packs (`catalog/starter_packs.toml`):** Every slug inside `app_slugs` must exist in `catalog/curated.toml` or `catalog/apps/*.toml`.
 

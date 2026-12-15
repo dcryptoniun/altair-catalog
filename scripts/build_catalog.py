@@ -23,11 +23,15 @@ VALID_CATEGORIES = {
     "design",
     "productivity",
     "utilities",
+    "customization",
+    "hardware",
     "gaming",
     "security",
     "communication",
     "ai",
     "cloud",
+    "education",
+    "finance",
     "foss-gems",
 }
 
