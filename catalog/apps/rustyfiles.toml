@@ -1,0 +1,31 @@
+[[apps]]
+slug = "rustyfiles"
+name = "RustyFiles"
+publisher = "Gelen Medya"
+summary = "GPU-accelerated Rust file manager with tabs, dual panes, archive browsing, and Quick Look previews."
+description = "Fast, non-blocking File Explorer alternative built in Rust and GPUI featuring dual-pane tabs, browsing archives as folders, instant Quick Look previews, Mica styling, and background file operations."
+categories = ["utilities", "productivity", "foss-gems"]
+tags = ["file-manager", "explorer", "dual-pane", "gpui", "rust"]
+badges = ["foss", "portable", "no-telemetry", "self-updating", "no-admin"]
+license = "MIT"
+homepage = "https://rustyfiles.com"
+repository = "https://github.com/gelenmedya/rustyfiles"
+version = "1.2.2"
+size_mb = 62.7
+installer_type = "exe"
+self_updating = true
+no_admin_required = true
+popularity_score = 89
+
+[apps.sources]
+github_repo = "gelenmedya/rustyfiles"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/crates/rf-app/assets/rustyfiles.png"
+screenshots = [
+  "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png",
+  "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/projects-dark.png",
+  "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/grid.png",
+  "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/shell.png",
+]

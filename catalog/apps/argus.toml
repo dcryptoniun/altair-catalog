@@ -1,0 +1,32 @@
+[[apps]]
+slug = "argus"
+name = "Argus"
+publisher = "Argus contributors"
+summary = "Modern Rust Windows task manager with per-process metrics, GPU/network monitoring, and 7-day history."
+description = "Native Windows task manager built in Rust and GPUI Kit featuring process trees, per-core CPU/GPU/temperature telemetry, service and startup management, file-lock detection, network connections, and optional read-only MCP access."
+categories = ["utilities", "developer", "foss-gems"]
+tags = ["task-manager", "system-monitor", "process-manager", "gpui", "rust"]
+badges = ["foss", "verified", "no-telemetry", "self-updating", "no-admin", "portable"]
+license = "AGPL-3.0"
+homepage = "https://argustask.com"
+repository = "https://github.com/Ray-lea/Argus"
+version = "0.8.0"
+size_mb = 10.6
+installer_type = "nullsoft"
+self_updating = true
+no_admin_required = true
+popularity_score = 92
+
+[apps.sources]
+winget = "Ray-lea.Argus"
+github_repo = "Ray-lea/Argus"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/Ray-lea/Argus/main/resources/icons/32x32.png"
+screenshots = [
+  "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-en-dark.png",
+  "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/guide/processes-en-dark.png",
+  "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/guide/performance-en-dark.png",
+  "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/guide/connections-en-dark.png",
+]

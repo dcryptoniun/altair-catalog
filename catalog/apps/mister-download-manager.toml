@@ -1,0 +1,32 @@
+[[apps]]
+slug = "mister-download-manager"
+name = "Mister Download Manager"
+publisher = "Ahmed Nefzaoui"
+summary = "Open-source multi-connection download accelerator, torrent client, and video grabber written in Rust."
+description = "Clean-room download manager written in pure Rust supporting 32-way segmented downloads, BitTorrent and magnet links, yt-dlp/gallery-dl media extraction, browser integration, debrid unlocking, and scheduler queues."
+categories = ["utilities", "productivity", "foss-gems"]
+tags = ["download-manager", "torrent", "accelerator", "video-downloader", "rust"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://misterdownloadmanager.com/"
+repository = "https://github.com/anefzaoui/misterdownloadmanager"
+version = "0.6.0"
+size_mb = 32.0
+installer_type = "inno"
+self_updating = false
+no_admin_required = true
+popularity_score = 92
+
+[apps.sources]
+winget = "AhmedNefzaoui.MisterDownloadManager"
+github_repo = "anefzaoui/misterdownloadmanager"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/crates/app/assets/icons/app/mdm-256.png"
+screenshots = [
+  "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/docs/images/main-dark.webp",
+  "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/docs/images/main-light.webp",
+  "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/docs/images/progress.webp",
+  "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/docs/images/grabber.webp",
+]

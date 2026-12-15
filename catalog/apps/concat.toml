@@ -1,0 +1,29 @@
+[[apps]]
+slug = "concat"
+name = "Concat"
+publisher = "Concat Contributors"
+summary = "Open-source, offline-first non-linear video editor with timeline effects and MCP automation."
+description = "Cross-platform open-source video editor built with Rust and FFmpeg featuring multi-track editing, captions, keyframe animation, local voice/AI workflows, and Model Context Protocol (MCP) automation."
+categories = ["media", "design", "foss-gems"]
+tags = ["video-editor", "nle", "ffmpeg", "mcp", "rust"]
+badges = ["foss", "no-telemetry"]
+license = "AGPL-3.0"
+homepage = "https://concatapp.com"
+repository = "https://github.com/jub0t/Concat"
+version = "0.2.14"
+size_mb = 102.7
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 93
+
+[apps.sources]
+github_repo = "jub0t/Concat"
+portable_available = false
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/jub0t/Concat/main/assets/icons/concat_logo_256.png"
+screenshots = [
+  "https://raw.githubusercontent.com/jub0t/Concat/main/assets/editor.png",
+  "https://raw.githubusercontent.com/jub0t/Concat/main/assets/editor-dark.png",
+]

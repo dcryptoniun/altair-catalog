@@ -1,0 +1,30 @@
+[[apps]]
+slug = "anything"
+name = "Anything"
+publisher = "prash-p"
+summary = "Blazingly fast Rust desktop search for file names and contents across text, PDF, and Office docs."
+description = "Cross-platform instant desktop search written in Rust that indexes both file names and document contents (plain text, PDF, Office files, OCR) with local and cloud search support."
+categories = ["utilities", "productivity", "foss-gems"]
+tags = ["search", "file-search", "full-text", "ocr", "rust"]
+badges = ["foss", "portable", "no-telemetry", "self-updating", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/prash-p/anything"
+repository = "https://github.com/prash-p/anything"
+version = "0.8.2"
+size_mb = 19.0
+installer_type = "exe"
+self_updating = true
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+github_repo = "prash-p/anything"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/prash-p/anything/main/assets/icons/anything-256.png"
+screenshots = [
+  "https://raw.githubusercontent.com/prash-p/anything/main/docs/screenshot-dark.png",
+  "https://raw.githubusercontent.com/prash-p/anything/main/docs/screenshot-light.png",
+  "https://raw.githubusercontent.com/prash-p/anything/main/docs/screenshot-cloud.png",
+]

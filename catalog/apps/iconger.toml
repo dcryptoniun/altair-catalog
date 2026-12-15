@@ -1,0 +1,31 @@
+[[apps]]
+slug = "iconger"
+name = "Iconger"
+publisher = "rs4t"
+summary = "Lightweight Windows 10/11 utility to customize and recolor pinned taskbar app icons."
+description = "Native C++ utility for customizing Windows 10/11 taskbar icons using 40,000+ bundled icons or custom images, with hue/tint/accent adjustments, original icon backups, and setup export/import."
+categories = ["utilities", "design", "foss-gems"]
+tags = ["taskbar", "icons", "customization", "windows-11", "cpp"]
+badges = ["foss", "portable", "no-telemetry", "self-updating", "no-admin"]
+license = "MIT"
+homepage = "https://iconger.egorz.com/"
+repository = "https://github.com/rs4t/iconger"
+version = "0.14.2"
+size_mb = 3.6
+installer_type = "portable"
+self_updating = true
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+github_repo = "rs4t/iconger"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/rs4t/iconger/master/assets/iconger-256.png"
+screenshots = [
+  "https://raw.githubusercontent.com/rs4t/iconger/master/assets/screenshot.png",
+  "https://raw.githubusercontent.com/rs4t/iconger/master/site/img/shots/home.webp",
+  "https://raw.githubusercontent.com/rs4t/iconger/master/site/img/shots/editor.webp",
+  "https://raw.githubusercontent.com/rs4t/iconger/master/site/img/shots/settings.webp",
+]

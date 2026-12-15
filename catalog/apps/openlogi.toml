@@ -1,0 +1,33 @@
+[[apps]]
+slug = "openlogi"
+name = "OpenLogi"
+publisher = "AprilNEA"
+summary = "Local-first open-source alternative to Logitech Options+ for HID++ mice and keyboards."
+description = "Native Rust and GPUI utility for configuring Logitech HID++ peripherals without accounts or telemetry—supporting button remapping, DPI, SmartShift, Actions Ring, per-app TOML profiles, and cross-computer Flow."
+categories = ["utilities", "foss-gems"]
+tags = ["logitech", "mouse", "keyboard", "hid", "dpi", "gpui", "rust"]
+badges = ["foss", "portable", "verified", "no-telemetry"]
+license = "Apache-2.0"
+homepage = "https://openlogi.org"
+repository = "https://github.com/AprilNEA/OpenLogi"
+version = "0.9.0"
+size_mb = 26.1
+installer_type = "wix"
+self_updating = false
+no_admin_required = false
+popularity_score = 93
+
+[apps.sources]
+winget = "AprilNEA.OpenLogi"
+scoop = "extras/openlogi"
+github_repo = "AprilNEA/OpenLogi"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/AprilNEA/OpenLogi/master/design/icon/openlogi-256.png"
+screenshots = [
+  "https://assets.openlogi.org/screenshots/macos/light/devices-grid.png",
+  "https://assets.openlogi.org/screenshots/macos/light/cards/buttons.png",
+  "https://assets.openlogi.org/screenshots/macos/light/cards/dpi.png",
+  "https://assets.openlogi.org/screenshots/macos/light/cards/smartshift.png",
+]

@@ -1,0 +1,31 @@
+[[apps]]
+slug = "orbit"
+name = "Orbit"
+publisher = "Yasine8710"
+summary = "Lightweight Rust AI assistant at your cursor for Windows with radial ring actions, OCR, and offline models."
+description = "Cursor-level AI helper built in Rust for Windows 10/11 featuring a quick radial command ring, screen OCR, instant rewriting and translation, voice input, and bring-your-own or local offline AI model support."
+categories = ["ai", "productivity", "utilities", "foss-gems"]
+tags = ["ai", "assistant", "ocr", "productivity", "rust", "windows"]
+badges = ["foss", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://orbit-sandy-two-36.vercel.app"
+repository = "https://github.com/Yasine8710/orbit"
+version = "1.0.1"
+size_mb = 4.7
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+github_repo = "Yasine8710/orbit"
+portable_available = false
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/Yasine8710/orbit/main/media/icon.png"
+screenshots = [
+  "https://raw.githubusercontent.com/Yasine8710/orbit/main/media/screenshots/step-ring.webp",
+  "https://raw.githubusercontent.com/Yasine8710/orbit/main/media/screenshots/chat.webp",
+  "https://raw.githubusercontent.com/Yasine8710/orbit/main/media/screenshots/ocr-drag.webp",
+  "https://raw.githubusercontent.com/Yasine8710/orbit/main/media/screenshots/settings-ai.webp",
+]

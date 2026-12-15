@@ -1,0 +1,27 @@
+[[apps]]
+slug = "disktree"
+name = "disktree"
+publisher = "Tobi Lutke"
+summary = "Fast GPU-accelerated treemap disk analyzer written in Rust and GPUI for finding and removing large files."
+description = "Visual treemap disk usage explorer built in Rust with GPUI that renders nested directories as a color-coded mosaic with keyboard navigation, free-space tracking, and safe staged deletion."
+categories = ["utilities", "foss-gems"]
+tags = ["disk", "storage", "treemap", "analyzer", "gpui", "rust"]
+badges = ["foss", "portable", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/tobi/disktree"
+repository = "https://github.com/tobi/disktree"
+version = "0.11.0"
+size_mb = 5.0
+installer_type = "portable (zip)"
+self_updating = false
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+github_repo = "tobi/disktree"
+portable_available = true
+
+[apps.media]
+screenshots = [
+  "https://raw.githubusercontent.com/tobi/disktree/main/assets/screenshot.png",
+]

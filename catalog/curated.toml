@@ -2809,9 +2809,9 @@ badges = ["foss", "verified", "no-telemetry", "self-updating"]
 license = "GPL-3.0"
 homepage = "https://windhawk.net"
 repository = "https://github.com/ramensoftware/windhawk"
-version = "1.5.1"
+version = "1.7.3"
 size_mb = 18.0
-installer_type = "exe"
+installer_type = "nullsoft"
 self_updating = true
 no_admin_required = false
 popularity_score = 88
@@ -2821,6 +2821,13 @@ winget = "RamenSoftware.Windhawk"
 scoop = "extras/windhawk"
 github_repo = "ramensoftware/windhawk"
 portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/ramensoftware/windhawk/main/src/windhawk-vscode/assets/main-icon.png"
+screenshots = [
+  "https://raw.githubusercontent.com/ramensoftware/windhawk/main/screenshot.png",
+  "https://raw.githubusercontent.com/ramensoftware/windhawk/main/src/windhawk-frontend/apps/windhawk-frontend/src/app/panel/assets/windhawk-screenshot-main.png",
+]
 
 [[apps]]
 slug = "flameshot"
