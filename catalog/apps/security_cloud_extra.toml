@@ -218,7 +218,7 @@ popularity_score = 85
 
 [apps.sources]
 winget = "PuTTY.PuTTY"
-scoop = "putty"
+scoop = "extras/putty"
 
 [[apps]]
 slug = "termius"
@@ -256,7 +256,7 @@ popularity_score = 86
 
 [apps.sources]
 winget = "Eugeny.Tabby"
-scoop = "tabby"
+scoop = "extras/tabby"
 github_repo = "Eugeny/tabby"
 
 [[apps]]
@@ -293,7 +293,7 @@ popularity_score = 81
 
 [apps.sources]
 winget = "Iterate.Cyberduck"
-scoop = "cyberduck"
+scoop = "extras/cyberduck"
 github_repo = "iterate-ch/cyberduck"
 
 [[apps]]

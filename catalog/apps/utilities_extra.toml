@@ -15,7 +15,7 @@ popularity_score = 80
 
 [apps.sources]
 winget = "BleachBit.BleachBit"
-scoop = "bleachbit"
+scoop = "extras/bleachbit"
 github_repo = "bleachbit/bleachbit"
 
 [[apps]]
@@ -35,7 +35,7 @@ popularity_score = 85
 
 [apps.sources]
 winget = "Klocman.BulkCrapUninstaller"
-scoop = "bcuninstaller"
+scoop = "extras/bulk-crap-uninstaller"
 github_repo = "Klocman/Bulk-Crap-Uninstaller"
 
 [[apps]]
@@ -55,7 +55,7 @@ popularity_score = 88
 
 [apps.sources]
 winget = "Ventoy.Ventoy"
-scoop = "ventoy"
+scoop = "extras/ventoy"
 github_repo = "ventoy/Ventoy"
 portable_available = true
 
@@ -113,7 +113,7 @@ popularity_score = 86
 
 [apps.sources]
 winget = "WinDirStat.WinDirStat"
-scoop = "windirstat"
+scoop = "extras/windirstat"
 github_repo = "windirstat/windirstat"
 
 [[apps]]
@@ -152,7 +152,7 @@ popularity_score = 81
 
 [apps.sources]
 winget = "Giorgiotani.Peazip"
-scoop = "peazip"
+scoop = "extras/peazip"
 github_repo = "peazip/PeaZip"
 
 [[apps]]
@@ -172,7 +172,7 @@ popularity_score = 82
 
 [apps.sources]
 winget = "hluk.CopyQ"
-scoop = "copyq"
+scoop = "extras/copyq"
 github_repo = "hluk/CopyQ"
 
 [[apps]]
@@ -192,7 +192,7 @@ popularity_score = 83
 
 [apps.sources]
 winget = "Ditto.Ditto"
-scoop = "ditto"
+scoop = "extras/ditto"
 github_repo = "sabrogden/Ditto"
 
 [[apps]]
@@ -212,7 +212,7 @@ popularity_score = 89
 
 [apps.sources]
 winget = "AutoHotkey.AutoHotkey"
-scoop = "autohotkey"
+scoop = "extras/autohotkey"
 github_repo = "AutoHotkey/AutoHotkey"
 
 [[apps]]
@@ -290,7 +290,7 @@ popularity_score = 83
 
 [apps.sources]
 winget = "Nilesoft.Shell"
-scoop = "nilesoft-shell"
+scoop = "extras/nilesoft-shell"
 github_repo = "moudey/Shell"
 
 [[apps]]
@@ -311,7 +311,7 @@ popularity_score = 82
 
 [apps.sources]
 winget = "LGUG2Z.komorebi"
-scoop = "komorebi"
+scoop = "extras/komorebi"
 github_repo = "LGUG2Z/komorebi"
 
 [[apps]]
@@ -332,7 +332,7 @@ popularity_score = 76
 
 [apps.sources]
 winget = "LGUG2Z.whkd"
-scoop = "whkd"
+scoop = "extras/whkd"
 github_repo = "LGUG2Z/whkd"
 
 [[apps]]
@@ -391,7 +391,7 @@ popularity_score = 83
 
 [apps.sources]
 winget = "Greenshot.Greenshot"
-scoop = "greenshot"
+scoop = "extras/greenshot"
 github_repo = "greenshot/greenshot"
 
 [[apps]]

@@ -267,7 +267,7 @@ popularity_score = 78
 
 [apps.sources]
 winget = "Neovide.Neovide"
-scoop = "neovide"
+scoop = "extras/neovide"
 github_repo = "neovide/neovide"
 
 [[apps]]
@@ -287,7 +287,7 @@ popularity_score = 79
 
 [apps.sources]
 winget = "Lapce.Lapce"
-scoop = "lapce"
+scoop = "extras/lapce"
 github_repo = "lapce/lapce"
 
 [[apps]]
@@ -327,7 +327,7 @@ popularity_score = 88
 
 [apps.sources]
 winget = "VSCodium.VSCodium"
-scoop = "vscodium"
+scoop = "extras/vscodium"
 github_repo = "VSCodium/vscodium"
 
 [[apps]]
@@ -419,7 +419,7 @@ popularity_score = 77
 
 [apps.sources]
 winget = "Meld.Meld"
-scoop = "meld"
+scoop = "extras/meld"
 
 [[apps]]
 slug = "winmerge"
@@ -438,7 +438,7 @@ popularity_score = 83
 
 [apps.sources]
 winget = "WinMerge.WinMerge"
-scoop = "winmerge"
+scoop = "extras/winmerge"
 github_repo = "WinMerge/winmerge"
 
 [[apps]]
@@ -458,7 +458,7 @@ popularity_score = 81
 
 [apps.sources]
 winget = "HeidiSQL.HeidiSQL"
-scoop = "heidisql"
+scoop = "extras/heidisql"
 github_repo = "HeidiSQL/HeidiSQL"
 
 [[apps]]

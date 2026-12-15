@@ -6,7 +6,7 @@ summary = "Modern Rust Windows task manager with per-process metrics, GPU/networ
 description = "Native Windows task manager built in Rust and GPUI Kit featuring process trees, per-core CPU/GPU/temperature telemetry, service and startup management, file-lock detection, network connections, and optional read-only MCP access."
 categories = ["utilities", "developer", "foss-gems"]
 tags = ["task-manager", "system-monitor", "process-manager", "gpui", "rust"]
-badges = ["foss", "verified", "no-telemetry", "self-updating", "no-admin", "portable"]
+badges = ["foss", "verified", "no-telemetry", "self-updating", "portable"]
 license = "AGPL-3.0"
 homepage = "https://argustask.com"
 repository = "https://github.com/Ray-lea/Argus"
@@ -14,7 +14,7 @@ version = "0.8.0"
 size_mb = 10.6
 installer_type = "nullsoft"
 self_updating = true
-no_admin_required = true
+no_admin_required = false
 popularity_score = 92
 
 [apps.sources]
