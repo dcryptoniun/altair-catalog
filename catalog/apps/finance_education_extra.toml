@@ -1,0 +1,157 @@
+# Curated Finance, Budgeting, Education & STEM Applications
+
+[[apps]]
+slug = "gnucash"
+name = "GnuCash"
+publisher = "GnuCash Development Team"
+summary = "Open-source double-entry accounting for personal budgets and small businesses."
+description = "Track bank accounts, stocks, income, and expenses with balanced accounting books and customizable financial reports."
+categories = ["finance", "productivity", "foss-gems"]
+tags = ["accounting", "finance", "budget", "ledger"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0-or-later"
+homepage = "https://www.gnucash.org/"
+repository = "https://github.com/Gnucash/gnucash"
+version = "5.17"
+installer_type = "inno"
+self_updating = false
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "GnuCash.GnuCash"
+scoop = "extras/gnucash"
+github_repo = "Gnucash/gnucash"
+portable_available = false
+
+[[apps]]
+slug = "actual-budget"
+name = "Actual Budget"
+publisher = "Actual Budget"
+summary = "Local-first open-source personal finance and envelope budgeting workspace."
+description = "Superfast privacy-respecting envelope budgeting app with custom reports, schedules, and optional self-hosted sync."
+categories = ["finance", "productivity", "foss-gems"]
+tags = ["budgeting", "finance", "local-first", "envelope"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://github.com/actualbudget/actual"
+repository = "https://github.com/actualbudget/actual"
+version = "26.12.0"
+installer_type = "nullsoft"
+self_updating = false
+no_admin_required = false
+popularity_score = 85
+
+[apps.sources]
+winget = "ActualBudget.ActualBudget"
+github_repo = "actualbudget/actual"
+portable_available = false
+
+[[apps]]
+slug = "homebank"
+name = "HomeBank"
+publisher = "Maxime DOYEN"
+summary = "Lightweight open-source personal money and expense manager with rich charts."
+description = "Analyze everyday transactions, budgets, recurring bills, and category reports across multiple accounts offline."
+categories = ["finance", "foss-gems"]
+tags = ["finance", "budget", "accounting", "money"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0-or-later"
+homepage = "https://www.gethomebank.org/"
+version = "5.10.4"
+installer_type = "inno"
+self_updating = false
+no_admin_required = false
+popularity_score = 81
+
+[apps.sources]
+winget = "HomeBank.HomeBank"
+portable_available = false
+
+[[apps]]
+slug = "portfolio-performance"
+name = "Portfolio Performance"
+publisher = "Andreas Buchen"
+summary = "Open-source investment portfolio tracker for stocks, ETFs, and crypto."
+description = "Calculate true time-weighted and internal rates of return across brokerages using offline local files."
+categories = ["finance", "foss-gems"]
+tags = ["investing", "stocks", "crypto", "portfolio"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "EPL-1.0"
+homepage = "https://github.com/buchen/portfolio"
+repository = "https://github.com/buchen/portfolio"
+version = "0.91.0"
+installer_type = "nullsoft"
+self_updating = true
+no_admin_required = false
+popularity_score = 83
+
+[apps.sources]
+winget = "buchen.portfolio"
+github_repo = "buchen/portfolio"
+portable_available = false
+
+[[apps]]
+slug = "stellarium"
+name = "Stellarium"
+publisher = "Stellarium team"
+summary = "Open-source 3D desktop planetarium rendering realistic night skies in real time."
+description = "Explore stars, constellations, planets, deep-sky nebulae, and telescope control with photorealistic sky simulation."
+categories = ["education", "foss-gems"]
+tags = ["astronomy", "planetarium", "science", "education"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://stellarium.org/"
+repository = "https://github.com/Stellarium/stellarium"
+version = "26.3"
+installer_type = "inno"
+self_updating = false
+no_admin_required = false
+popularity_score = 86
+
+[apps.sources]
+winget = "Stellarium.Stellarium"
+github_repo = "Stellarium/stellarium"
+portable_available = false
+
+[[apps]]
+slug = "geogebra-classic"
+name = "GeoGebra Classic"
+publisher = "International GeoGebra Institute"
+summary = "Interactive mathematics suite for geometry, graphing, calculus, and spreadsheets."
+description = "Dynamic STEM learning environment combining 2D/3D graphing, geometry constructions, algebra CAS, and probability tools."
+categories = ["education", "productivity"]
+tags = ["math", "geometry", "graphing", "education"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://www.geogebra.org/download"
+version = "6.0.938"
+installer_type = "wix"
+self_updating = false
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "GeoGebra.Classic"
+portable_available = false
+
+[[apps]]
+slug = "kicad"
+name = "KiCad"
+publisher = "KiCad"
+summary = "Open-source electronics schematic capture and PCB layout suite."
+description = "Complete electronic design automation toolkit with schematic editor, SPICE simulation, and 3D PCB viewer."
+categories = ["education", "developer", "design", "foss-gems"]
+tags = ["pcb", "eda", "electronics", "engineering"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://www.kicad.org/download/windows/"
+version = "10.0.8"
+installer_type = "nullsoft"
+self_updating = false
+no_admin_required = false
+popularity_score = 87
+
+[apps.sources]
+winget = "KiCad.KiCad"
+portable_available = false
