@@ -66,6 +66,9 @@ CREATE TABLE IF NOT EXISTS apps (
     scoop_id TEXT,
     choco_id TEXT,
     github_repo TEXT,
+    github_setup_asset TEXT,
+    github_portable_asset TEXT,
+    github_arm64_asset TEXT,
     portable_available INTEGER NOT NULL DEFAULT 0,
     icon_path TEXT,
     screenshots_json TEXT NOT NULL DEFAULT '[]',
@@ -207,6 +210,22 @@ def validate_catalog(apps: list[dict], packs: list[dict]) -> list[str]:
             if not gh_re.match(gh_s):
                 errors.append(f"App '{slug}' has invalid github_repo '{gh_repo}' (expected clean owner/repo)")
 
+        for asset_field in ("github_setup_asset", "github_portable_asset", "github_arm64_asset"):
+            asset_pat = sources.get(asset_field)
+            if asset_pat is not None:
+                pat_s = str(asset_pat).strip()
+                if (
+                    not pat_s
+                    or len(pat_s) > 160
+                    or any(ch.isspace() or ord(ch) < 32 for ch in pat_s)
+                    or "/" in pat_s
+                    or "\\" in pat_s
+                    or pat_s.startswith("-")
+                ):
+                    errors.append(
+                        f"App '{slug}' has invalid {asset_field} '{asset_pat}' (expected filename/pattern without spaces, slashes, URLs, or leading '-')"
+                    )
+
         scoop_id = sources.get("scoop")
         if scoop_id is not None:
             sc_s = str(scoop_id).strip()
@@ -258,9 +277,10 @@ def build_sqlite(
                         categories_json, tags_json, badges_json,
                         license, homepage, repository, version, size_mb, installer_type,
                         self_updating, no_admin_required,
-                        winget_id, scoop_id, choco_id, github_repo, portable_available,
+                        winget_id, scoop_id, choco_id, github_repo,
+                        github_setup_asset, github_portable_asset, github_arm64_asset, portable_available,
                         icon_path, screenshots_json, is_curated, popularity_score, updated_at
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                     """,
                     (
                         app["slug"],
@@ -283,6 +303,9 @@ def build_sqlite(
                         sources.get("scoop"),
                         sources.get("choco"),
                         sources.get("github_repo"),
+                        sources.get("github_setup_asset"),
+                        sources.get("github_portable_asset"),
+                        sources.get("github_arm64_asset"),
                         1 if sources.get("portable_available", False) else 0,
                         media.get("icon"),
                         json.dumps(media.get("screenshots", [])),

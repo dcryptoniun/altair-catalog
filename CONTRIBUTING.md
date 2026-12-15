@@ -27,6 +27,9 @@ scoop = "sharex"
 # Optional:
 # choco = "sharex"
 # github_repo = "ShareX/ShareX"
+# github_setup_asset = "ShareX-{version}-setup.exe"
+# github_portable_asset = "ShareX-*-portable.zip"
+# github_arm64_asset = "ShareX-*-arm64.exe"
 portable_available = true
 ```
 
@@ -34,6 +37,7 @@ portable_available = true
 
 - **`slug`:** Globally unique, lowercase `a-z`, `0-9`, and `-`.
 - **Identifiers (`winget`, `scoop`, `choco`):** Must match the upstream WinGet (`winget show <Id>`), Scoop bucket/package, or Chocolatey package ID cleanly without spaces or leading `-` / `/`.
+- **GitHub Asset Hints (`github_setup_asset`, `github_portable_asset`, `github_arm64_asset` — optional):** Exact filename or glob pattern (supports `{version}`, `{tag}`, and `*`, e.g., `"App-{version}-x64-setup.exe"` or `"*-portable-win64.zip"`; filename only, no slashes or URLs) so Altair picks setup/portable/ARM64 assets accurately.
 - **URLs (`homepage`, `repository`):** Must be valid `https://` URLs.
 - **Categories (at least 1):** `browsers`, `developer`, `media`, `design`, `productivity`, `utilities`, `customization`, `hardware`, `gaming`, `security`, `communication`, `ai`, `cloud`, `education`, `finance`, `foss-gems`.
 - **Trust Badges:** Apply only verified attributes: `foss`, `portable`, `verified`, `no-telemetry`, `self-updating`, `no-admin`.

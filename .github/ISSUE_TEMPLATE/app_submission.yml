@@ -48,6 +48,12 @@ body:
       description: Include bucket prefix for Scoop (`extras/sharex`, `main/git`, `games/steam`). For GitHub, specify `owner/repo` with native Windows `.exe`/`.msi`/`.zip` releases.
       placeholder: "scoop: extras/sharex | github_repo: ShareX/ShareX"
   - type: input
+    id: github-assets
+    attributes:
+      label: GitHub Release Asset Filenames / Patterns (Optional, for `github_repo` apps)
+      description: Exact filename or glob pattern (`{version}`, `{tag}`, `*`) for Setup vs Portable (and optional ARM64) Windows release assets so Altair selects the exact download without guessing.
+      placeholder: "setup: ShareX-{version}-setup.exe | portable: ShareX-*-portable.zip"
+  - type: input
     id: homepage
     attributes:
       label: Official Upstream Homepage (HTTPS)

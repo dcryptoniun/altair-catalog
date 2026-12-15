@@ -16,7 +16,7 @@ Follow these rules whenever adding, modifying, or reviewing application manifest
 3. **Scoop, Chocolatey & GitHub Release Sources:**
    - **Scoop (`sources.scoop`):** Prefix bucket packages accurately (`main/<pkg>`, `extras/<pkg>`, `games/<pkg>`). Verify GUI apps exist in `ScoopInstaller/Extras` (`extras/<pkg>`) rather than leaving unprefixed names.
    - **Chocolatey (`sources.choco`):** Verify exact Chocolatey community package IDs.
-   - **GitHub (`sources.github_repo`):** Use clean `owner/repo` format only (no `https://github.com/` prefix), verify the repository returns HTTP `200`, and confirm releases contain native Windows assets (`.msi`, `.msix`, `.exe`, or `.zip`).
+   - **GitHub (`sources.github_repo` + optional asset hints):** Use clean `owner/repo` format only (no `https://github.com/` prefix), verify the repository returns HTTP `200`, and confirm releases contain native Windows assets (`.msi`, `.msix`, `.exe`, or `.zip`). When a repo publishes ambiguous, multi-platform, or both setup and portable assets, add exact filenames or patterns (supporting `{version}` without leading `v`, `{tag}`, and `*` wildcards — no URLs or slashes) via `sources.github_setup_asset`, `sources.github_portable_asset`, and optionally `sources.github_arm64_asset` so Altair downloads the right asset without guesswork.
 
 ## Quality Gate & Rejecting Low-Quality Submissions
 
