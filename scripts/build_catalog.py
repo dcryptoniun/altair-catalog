@@ -8,6 +8,7 @@ import datetime as dt
 import hashlib
 import json
 import os
+import re
 import shutil
 import sqlite3
 import subprocess
@@ -139,6 +140,9 @@ def load_enrichment(path: str | None) -> dict[str, dict]:
 def validate_catalog(apps: list[dict], packs: list[dict]) -> list[str]:
     errors: list[str] = []
     seen_slugs: set[str] = set()
+    seen_winget_ids: dict[str, str] = {}
+    slug_re = re.compile(r"^[a-z0-9][a-z0-9-]{1,63}$")
+    gh_re = re.compile(r"^[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$")
 
     if not apps:
         errors.append("No applications found in catalog.")
@@ -148,6 +152,8 @@ def validate_catalog(apps: list[dict], packs: list[dict]) -> list[str]:
         if not slug:
             errors.append(f"App #{idx + 1} is missing required 'slug'")
             continue
+        if not slug_re.match(slug):
+            errors.append(f"App '{slug}' has invalid slug format (expected lowercase alphanumeric & hyphens, length 2-64)")
         if slug in seen_slugs:
             errors.append(f"Duplicate app slug: '{slug}'")
         seen_slugs.add(slug)
@@ -155,6 +161,12 @@ def validate_catalog(apps: list[dict], packs: list[dict]) -> list[str]:
         for req in ("name", "publisher", "summary"):
             if not str(app.get(req, "")).strip():
                 errors.append(f"App '{slug}' missing non-empty '{req}'")
+        if len(str(app.get("summary", "")).strip()) < 12:
+            errors.append(f"App '{slug}' summary is too short (minimum 12 characters for catalog quality)")
+
+        homepage = str(app.get("homepage", "")).strip()
+        if not (homepage.startswith("https://") or homepage.startswith("http://")):
+            errors.append(f"App '{slug}' missing valid http(s):// homepage URL")
 
         cats = app.get("categories", [])
         if not cats:
@@ -163,13 +175,39 @@ def validate_catalog(apps: list[dict], packs: list[dict]) -> list[str]:
             if cat not in VALID_CATEGORIES:
                 errors.append(f"App '{slug}' has invalid category '{cat}'")
 
-        for badge in app.get("badges", []):
+        badges = app.get("badges", [])
+        for badge in badges:
             if badge not in VALID_BADGES:
                 errors.append(f"App '{slug}' has invalid badge '{badge}'")
+        if "no-admin" in badges and not app.get("no_admin_required", False):
+            errors.append(f"App '{slug}' carries 'no-admin' badge while no_admin_required is false")
 
         sources = app.get("sources", {})
         if not any(sources.get(k) for k in ("winget", "scoop", "choco", "github_repo")):
             errors.append(f"App '{slug}' has no package source (winget/scoop/choco/github_repo)")
+
+        wg_id = sources.get("winget")
+        if wg_id is not None:
+            wg_s = str(wg_id).strip()
+            if not wg_s or "." not in wg_s or any(ch.isspace() for ch in wg_s) or wg_s.startswith("-"):
+                errors.append(f"App '{slug}' has malformed winget ID '{wg_id}'")
+            else:
+                prev = seen_winget_ids.get(wg_s.lower())
+                if prev and prev != slug:
+                    errors.append(f"App '{slug}' duplicates winget ID '{wg_s}' already claimed by '{prev}'")
+                seen_winget_ids[wg_s.lower()] = slug
+
+        gh_repo = sources.get("github_repo")
+        if gh_repo is not None:
+            gh_s = str(gh_repo).strip()
+            if not gh_re.match(gh_s):
+                errors.append(f"App '{slug}' has invalid github_repo '{gh_repo}' (expected clean owner/repo)")
+
+        scoop_id = sources.get("scoop")
+        if scoop_id is not None:
+            sc_s = str(scoop_id).strip()
+            if not sc_s or any(ch.isspace() for ch in sc_s) or sc_s.startswith("-"):
+                errors.append(f"App '{slug}' has invalid scoop ID '{scoop_id}'")
 
     seen_packs: set[str] = set()
     for pack in packs:
