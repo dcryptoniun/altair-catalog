@@ -16,7 +16,7 @@ import sys
 import tomllib
 from pathlib import Path
 
-VALID_CATEGORIES = {
+FALLBACK_CATEGORIES = {
     "browsers",
     "developer",
     "media",
@@ -34,6 +34,8 @@ VALID_CATEGORIES = {
     "finance",
     "foss-gems",
 }
+
+SUPPORTED_I18N_LOCALES = ("de-DE", "es-ES", "fr-FR", "hi-IN", "ja-JP", "pt-BR", "zh-CN")
 
 VALID_BADGES = {
     "foss",
@@ -106,9 +108,13 @@ CREATE TABLE IF NOT EXISTS meta (
 """
 
 
-def load_catalog(catalog_dir: Path) -> tuple[list[dict], list[dict]]:
+def load_catalog(
+    catalog_dir: Path,
+) -> tuple[list[dict], list[dict], list[dict], list[dict]]:
     curated_path = catalog_dir / "curated.toml"
     packs_path = catalog_dir / "starter_packs.toml"
+    categories_path = catalog_dir / "categories.toml"
+    collections_path = catalog_dir / "discover_collections.toml"
 
     apps: list[dict] = []
     if curated_path.exists():
@@ -127,7 +133,19 @@ def load_catalog(catalog_dir: Path) -> tuple[list[dict], list[dict]]:
     if packs_path.exists():
         packs.extend(tomllib.loads(packs_path.read_text(encoding="utf-8")).get("packs", []))
 
-    return apps, packs
+    categories: list[dict] = []
+    if categories_path.exists():
+        categories.extend(
+            tomllib.loads(categories_path.read_text(encoding="utf-8")).get("categories", [])
+        )
+
+    collections: list[dict] = []
+    if collections_path.exists():
+        collections.extend(
+            tomllib.loads(collections_path.read_text(encoding="utf-8")).get("collections", [])
+        )
+
+    return apps, packs, categories, collections
 
 
 def load_enrichment(path: str | None) -> dict[str, dict]:
@@ -144,12 +162,44 @@ def load_enrichment(path: str | None) -> dict[str, dict]:
         return {}
 
 
-def validate_catalog(apps: list[dict], packs: list[dict]) -> list[str]:
+def validate_catalog(
+    apps: list[dict],
+    packs: list[dict],
+    categories: list[dict],
+    collections: list[dict],
+) -> tuple[list[str], list[str]]:
     errors: list[str] = []
+    warnings: list[str] = []
     seen_slugs: set[str] = set()
     seen_winget_ids: dict[str, str] = {}
     slug_re = re.compile(r"^[a-z0-9][a-z0-9-]{1,63}$")
     gh_re = re.compile(r"^[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$")
+
+    valid_categories: set[str] = set()
+    if categories:
+        seen_cats: set[str] = set()
+        for idx, cat in enumerate(categories):
+            cslug = str(cat.get("slug", "")).strip()
+            if not cslug or not slug_re.match(cslug):
+                errors.append(f"Category #{idx + 1} has invalid or missing slug '{cslug}'")
+                continue
+            if cslug in seen_cats:
+                errors.append(f"Duplicate category slug '{cslug}'")
+            seen_cats.add(cslug)
+            valid_categories.add(cslug)
+            for field in ("display_name", "short_name"):
+                if not str(cat.get(field, "")).strip():
+                    errors.append(f"Category '{cslug}' missing required '{field}'")
+            i18n = cat.get("i18n", {})
+            if not isinstance(i18n, dict):
+                errors.append(f"Category '{cslug}' i18n must be a table")
+            else:
+                for loc in SUPPORTED_I18N_LOCALES:
+                    loc_tbl = i18n.get(loc)
+                    if not isinstance(loc_tbl, dict) or not str(loc_tbl.get("display_name", "")).strip():
+                        warnings.append(f"Category '{cslug}' missing '{loc}' translation (will fall back to en-US)")
+    else:
+        valid_categories = set(FALLBACK_CATEGORIES)
 
     if not apps:
         errors.append("No applications found in catalog.")
@@ -179,7 +229,7 @@ def validate_catalog(apps: list[dict], packs: list[dict]) -> list[str]:
         if not cats:
             errors.append(f"App '{slug}' must belong to at least one category")
         for cat in cats:
-            if cat not in VALID_CATEGORIES:
+            if cat not in valid_categories:
                 errors.append(f"App '{slug}' has invalid category '{cat}'")
 
         badges = app.get("badges", [])
@@ -244,13 +294,52 @@ def validate_catalog(apps: list[dict], packs: list[dict]) -> list[str]:
         for app_slug in pack.get("app_slugs", []):
             if app_slug not in seen_slugs:
                 errors.append(f"Starter pack '{pslug}' references unknown app slug '{app_slug}'")
+        i18n = pack.get("i18n", {})
+        if not isinstance(i18n, dict):
+            errors.append(f"Starter pack '{pslug}' i18n must be a table")
+        else:
+            for loc in SUPPORTED_I18N_LOCALES:
+                loc_tbl = i18n.get(loc)
+                if not isinstance(loc_tbl, dict) or not str(loc_tbl.get("name", "")).strip():
+                    warnings.append(f"Starter pack '{pslug}' missing '{loc}' translation (will fall back to en-US)")
 
-    return errors
+    seen_cols: set[str] = set()
+    for idx, col in enumerate(collections):
+        cid = str(col.get("id", "")).strip()
+        if not cid or not slug_re.match(cid):
+            errors.append(f"Discover collection #{idx + 1} has invalid or missing id '{cid}'")
+            continue
+        if cid in seen_cols:
+            errors.append(f"Duplicate discover collection id '{cid}'")
+        seen_cols.add(cid)
+        if not str(col.get("title", "")).strip():
+            errors.append(f"Discover collection '{cid}' missing required 'title'")
+        for app_slug in col.get("priority_slugs", []):
+            if app_slug not in seen_slugs:
+                errors.append(f"Discover collection '{cid}' references unknown app slug '{app_slug}'")
+        for cat in col.get("category_slugs", []):
+            if cat not in valid_categories:
+                errors.append(f"Discover collection '{cid}' references unknown category '{cat}'")
+        for badge in col.get("required_badges", []):
+            if badge not in VALID_BADGES:
+                errors.append(f"Discover collection '{cid}' references invalid badge '{badge}'")
+        i18n = col.get("i18n", {})
+        if not isinstance(i18n, dict):
+            errors.append(f"Discover collection '{cid}' i18n must be a table")
+        else:
+            for loc in SUPPORTED_I18N_LOCALES:
+                loc_tbl = i18n.get(loc)
+                if not isinstance(loc_tbl, dict) or not str(loc_tbl.get("title", "")).strip():
+                    warnings.append(f"Discover collection '{cid}' missing '{loc}' translation (will fall back to en-US)")
+
+    return errors, warnings
 
 
 def build_sqlite(
     apps: list[dict],
     packs: list[dict],
+    categories: list[dict],
+    collections: list[dict],
     sqlite_path: Path,
     version: str,
     enrichment: dict[str, dict] | None = None,
@@ -340,6 +429,57 @@ def build_sqlite(
                 )
 
             conn.execute("INSERT OR REPLACE INTO meta (key, value) VALUES ('catalog_version', ?)", (version,))
+            conn.execute("INSERT OR REPLACE INTO meta (key, value) VALUES ('taxonomy_schema_version', '1')")
+            if categories:
+                normalized_cats = [
+                    {
+                        "slug": cat["slug"],
+                        "aliases": cat.get("aliases", []),
+                        "icon": cat.get("icon", "folder"),
+                        "order": int(cat.get("order", (idx + 1) * 10)),
+                        "quick_discover": bool(cat.get("quick_discover", False)),
+                        "display_name": cat["display_name"],
+                        "short_name": cat["short_name"],
+                        "description": cat.get("description", ""),
+                        "i18n": cat.get("i18n", {}),
+                    }
+                    for idx, cat in enumerate(sorted(categories, key=lambda c: int(c.get("order", 999))))
+                ]
+                conn.execute(
+                    "INSERT OR REPLACE INTO meta (key, value) VALUES ('categories_json', ?)",
+                    (json.dumps(normalized_cats, ensure_ascii=False),),
+                )
+            if collections:
+                normalized_cols = [
+                    {
+                        "id": col["id"],
+                        "order": int(col.get("order", (idx + 1) * 10)),
+                        "max_items": int(col.get("max_items", 6)),
+                        "icon": col.get("icon", "sparkles"),
+                        "title": col["title"],
+                        "subtitle": col.get("subtitle", ""),
+                        "priority_slugs": col.get("priority_slugs", []),
+                        "category_slugs": col.get("category_slugs", []),
+                        "required_badges": col.get("required_badges", []),
+                        "backfill_from_curated": bool(col.get("backfill_from_curated", True)),
+                        "i18n": col.get("i18n", {}),
+                    }
+                    for idx, col in enumerate(sorted(collections, key=lambda c: int(c.get("order", 999))))
+                ]
+                conn.execute(
+                    "INSERT OR REPLACE INTO meta (key, value) VALUES ('discover_collections_json', ?)",
+                    (json.dumps(normalized_cols, ensure_ascii=False),),
+                )
+            packs_i18n = {
+                pack["slug"]: pack["i18n"]
+                for pack in packs
+                if isinstance(pack.get("i18n"), dict) and pack["i18n"]
+            }
+            if packs_i18n:
+                conn.execute(
+                    "INSERT OR REPLACE INTO meta (key, value) VALUES ('starter_packs_i18n_json', ?)",
+                    (json.dumps(packs_i18n, ensure_ascii=False),),
+                )
         conn.execute("PRAGMA journal_mode = DELETE")
         conn.execute("VACUUM")
     finally:
@@ -372,8 +512,10 @@ def main() -> int:
     parser.add_argument("--check", action="store_true", help="Validate TOML schemas and build test SQLite without zstd")
     args = parser.parse_args()
 
-    apps, packs = load_catalog(Path(args.catalog_dir))
-    errors = validate_catalog(apps, packs)
+    apps, packs, categories, collections = load_catalog(Path(args.catalog_dir))
+    errors, warnings = validate_catalog(apps, packs, categories, collections)
+    for warn in warnings:
+        print(f"WARNING: {warn}", file=sys.stderr)
     if errors:
         for err in errors:
             print(f"ERROR: {err}", file=sys.stderr)
@@ -383,10 +525,13 @@ def main() -> int:
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     sqlite_path = out_dir / "catalog.sqlite"
-    build_sqlite(apps, packs, sqlite_path, args.version, enrichment=enrichment)
+    build_sqlite(apps, packs, categories, collections, sqlite_path, args.version, enrichment=enrichment)
 
     if args.check:
-        print(f"OK: Validated {len(apps)} apps and {len(packs)} starter packs.")
+        print(
+            f"OK: Validated {len(apps)} apps, {len(packs)} starter packs, "
+            f"{len(categories)} categories, and {len(collections)} discover collections."
+        )
         return 0
 
     zst_path = out_dir / "catalog.sqlite.zst"
