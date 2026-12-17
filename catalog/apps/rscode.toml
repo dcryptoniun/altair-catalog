@@ -1,0 +1,32 @@
+[[apps]]
+slug = "rscode"
+name = "RSCode"
+publisher = "Artur Rok"
+summary = "Visual Studio Code, rebuilt natively in Rust with GPUI and Open VSX extension support."
+description = "Clean-room Rust reimplementation of Visual Studio Code designed for native performance, low memory overhead, zero telemetry, and compatibility with VS Code settings, keybindings, and Open VSX extensions."
+categories = ["developer", "foss-gems"]
+tags = ["editor", "ide", "vscode", "rust", "gpui", "open-vsx"]
+badges = ["foss", "portable", "no-telemetry", "self-updating", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://rscode.app"
+repository = "https://github.com/rokartur/rscode"
+version = "1.151.0.3"
+size_mb = 113.7
+installer_type = "inno"
+self_updating = true
+no_admin_required = true
+popularity_score = 88
+
+[apps.sources]
+scoop = "extras/rscode"
+github_repo = "rokartur/rscode"
+github_setup_asset = "RSCodeUserSetup-x64-{version}.exe"
+github_portable_asset = "RSCode-{version}-win32-x64.zip"
+github_arm64_asset = "RSCodeUserSetup-arm64-{version}.exe"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/rokartur/rscode/main/port/assets/icon.png"
+screenshots = [
+  "https://raw.githubusercontent.com/rokartur/rscode/main/port/assets/readme-editor.png",
+]

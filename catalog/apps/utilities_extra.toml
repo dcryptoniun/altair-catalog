@@ -411,7 +411,7 @@ popularity_score = 85
 
 [apps.sources]
 winget = "ImageMagick.ImageMagick"
-scoop = "imagemagick"
+scoop = "main/imagemagick"
 github_repo = "ImageMagick/ImageMagick"
 
 [[apps]]
@@ -489,3 +489,699 @@ popularity_score = 83
 winget = "seerge.g-helper"
 github_repo = "seerge/g-helper"
 portable_available = true
+
+[[apps]]
+slug = "unigetui"
+name = "UniGetUI"
+publisher = "Devolutions Inc."
+summary = "Open-source graphical frontend for managing WinGet, Scoop, Chocolatey, Pip, and npm packages."
+categories = ["utilities", "developer", "foss-gems"]
+tags = ["package-manager", "winget", "scoop"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://devolutions.net/unigetui/"
+version = "2027.1.0"
+installer_type = "inno"
+no_admin_required = true
+popularity_score = 87
+
+[apps.sources]
+winget = "Devolutions.UniGetUI"
+scoop = "extras/unigetui"
+
+[[apps]]
+slug = "czkawka"
+name = "Czkawka"
+publisher = "Rafał Mikrut"
+summary = "Blazing-fast open-source duplicate file, similar image, empty folder, and big-file cleaner in Rust."
+categories = ["utilities", "foss-gems"]
+tags = ["duplicates", "cleaner", "rust"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/qarmin/czkawka"
+repository = "https://github.com/qarmin/czkawka"
+version = "12.0.2"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 88
+
+[apps.sources]
+winget = "qarmin.czkawka.gui"
+scoop = "extras/czkawka-gui"
+github_repo = "qarmin/czkawka"
+portable_available = true
+
+[[apps]]
+slug = "revo-uninstaller"
+name = "Revo Uninstaller Free"
+publisher = "VS Revo Group, Ltd."
+summary = "Windows application uninstaller scanning leftover registry keys and orphaned folders."
+categories = ["utilities"]
+tags = ["uninstaller", "cleanup", "registry"]
+badges = ["verified"]
+license = "Freeware"
+homepage = "https://www.revouninstaller.com/products/revo-uninstaller-free/"
+version = "2.7.5"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 86
+
+[apps.sources]
+winget = "RevoUninstaller.RevoUninstaller"
+scoop = "extras/revouninstaller"
+
+[[apps]]
+slug = "geek-uninstaller"
+name = "Geek Uninstaller"
+publisher = "Geek Uninstaller"
+summary = "Single-executable portable uninstaller performing fast deep scans for leftover files and registry entries."
+categories = ["utilities"]
+tags = ["uninstaller", "portable", "cleanup"]
+badges = ["portable", "verified", "no-admin"]
+license = "Proprietary (Freeware)"
+homepage = "https://geekuninstaller.com/"
+version = "1.6.1.201"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "GeekUninstaller.GeekUninstaller"
+scoop = "extras/geekuninstaller"
+portable_available = true
+
+[[apps]]
+slug = "lockhunter"
+name = "LockHunter"
+publisher = "Crystal Rich Ltd"
+summary = "Free Windows utility to reveal which processes are locking a file or folder and safely unlock them."
+categories = ["utilities"]
+tags = ["file-lock", "explorer", "troubleshooting"]
+badges = ["verified"]
+license = "Freeware"
+homepage = "https://lockhunter.com/"
+version = "3.4.3.146"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "CrystalRich.LockHunter"
+scoop = "extras/lockhunter"
+
+[[apps]]
+slug = "bulk-rename-utility"
+name = "Bulk Rename Utility"
+publisher = "TGRMN Software"
+summary = "Comprehensive Windows batch file and folder renamer with regex, EXIF, and numbering rules."
+categories = ["utilities", "productivity"]
+tags = ["renamer", "regex", "batch"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://www.bulkrenameutility.co.uk/"
+version = "4.1.0.1"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "TGRMNSoftware.BulkRenameUtility"
+
+[[apps]]
+slug = "double-commander"
+name = "Double Commander"
+publisher = "Alexander Koblov"
+summary = "Open-source dual-panel file manager with multi-rename, archive browsing, and Total Commander plugins."
+categories = ["utilities", "productivity", "foss-gems"]
+tags = ["file-manager", "dual-pane"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://doublecmd.sourceforge.io/"
+repository = "https://github.com/doublecmd/doublecmd"
+version = "1.2.12"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 83
+
+[apps.sources]
+winget = "alexx2000.DoubleCommander"
+github_repo = "doublecmd/doublecmd"
+
+[[apps]]
+slug = "far-manager"
+name = "Far Manager"
+publisher = "Eugene Roshal & Far Group"
+summary = "Classic keyboard-centric dual-pane console file and archive manager for power users."
+categories = ["utilities", "developer", "foss-gems"]
+tags = ["file-manager", "console", "dual-pane"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "BSD-3-Clause"
+homepage = "https://www.farmanager.com/"
+version = "3.0.6699"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 81
+
+[apps.sources]
+winget = "FarManager.FarManager"
+
+[[apps]]
+slug = "sharpkeys"
+name = "SharpKeys"
+publisher = "RandyRants.com"
+summary = "Lightweight open-source utility using Windows Registry scancode maps to remap keyboard keys."
+categories = ["utilities", "customization", "foss-gems"]
+tags = ["keyboard", "remap", "registry"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "Microsoft Public License (MS-PL)"
+homepage = "https://www.randyrants.com/sharpkeys"
+repository = "https://github.com/randyrants/sharpkeys"
+version = "3.9.4000"
+installer_type = "msi"
+no_admin_required = true
+popularity_score = 81
+
+[apps.sources]
+winget = "RandyRants.SharpKeys"
+scoop = "extras/sharpkeys"
+github_repo = "randyrants/sharpkeys"
+
+[[apps]]
+slug = "x-mouse-button-control"
+name = "X-Mouse Button Control"
+publisher = "Highresolution Enterprises"
+summary = "Free Windows utility to remap extra mouse buttons and scroll actions per application."
+categories = ["utilities", "hardware"]
+tags = ["mouse", "remap", "macros"]
+badges = ["verified", "no-admin"]
+license = "Freeware"
+homepage = "https://highrez.co.uk/downloads/XMouseButtonControl.htm"
+version = "2.20.5"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "Highresolution.X-MouseButtonControl"
+
+[[apps]]
+slug = "deskflow"
+name = "Deskflow"
+publisher = "Deskflow"
+summary = "Open-source software KVM letting you share one mouse, keyboard, and clipboard across PCs."
+categories = ["utilities", "productivity", "foss-gems"]
+tags = ["kvm", "mouse-sharing", "clipboard"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://github.com/deskflow/deskflow"
+repository = "https://github.com/deskflow/deskflow"
+version = "1.27.0"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "Deskflow.Deskflow"
+scoop = "extras/deskflow"
+github_repo = "deskflow/deskflow"
+
+[[apps]]
+slug = "motrix"
+name = "Motrix"
+publisher = "AGALWOOD"
+summary = "Full-featured open-source download manager supporting HTTP, FTP, BitTorrent, and aria2."
+categories = ["cloud", "utilities", "foss-gems"]
+tags = ["downloader", "torrent", "aria2"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://motrix.app/"
+repository = "https://github.com/agalwood/Motrix"
+version = "2.6.1"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "agalwood.Motrix"
+scoop = "extras/motrix"
+github_repo = "agalwood/Motrix"
+
+[[apps]]
+slug = "gopeed"
+name = "Gopeed"
+publisher = "monkeyWie"
+summary = "Modern open-source high-speed download manager supporting HTTP, BitTorrent, and Magnet links."
+categories = ["cloud", "utilities", "foss-gems"]
+tags = ["downloader", "torrent", "golang"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://gopeed.com/"
+repository = "https://github.com/GopeedLab/gopeed"
+version = "2.0.0"
+installer_type = "inno (zip)"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "monkeyWie.Gopeed"
+scoop = "extras/gopeed"
+github_repo = "GopeedLab/gopeed"
+
+[[apps]]
+slug = "aria2"
+name = "aria2"
+publisher = "aria2"
+summary = "Ultra-lightweight multi-protocol CLI download utility supporting HTTP, Metalink, and BitTorrent."
+categories = ["cloud", "developer", "utilities", "foss-gems"]
+tags = ["downloader", "cli", "torrent"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://aria2.github.io/"
+repository = "https://github.com/aria2/aria2"
+version = "1.37.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "aria2.aria2"
+scoop = "main/aria2"
+github_repo = "aria2/aria2"
+portable_available = true
+
+[[apps]]
+slug = "kde-connect"
+name = "KDE Connect"
+publisher = "KDE e.V."
+summary = "Open-source bridge linking Android phones with Windows for notifications, clipboard, and file sharing."
+categories = ["utilities", "communication", "cloud", "foss-gems"]
+tags = ["android", "sync", "notifications"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://kdeconnect.kde.org/"
+version = "26.08.1"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 87
+
+[apps.sources]
+winget = "KDE.KDEConnect"
+scoop = "extras/kdeconnect"
+
+[[apps]]
+slug = "file-converter"
+name = "File Converter"
+publisher = "Adrien Allard"
+summary = "Open-source Windows Explorer context-menu tool for converting audio, video, images, and documents."
+categories = ["utilities", "media", "office-documents", "foss-gems"]
+tags = ["converter", "context-menu", "batch"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://file-converter.io/"
+repository = "https://github.com/Tichau/FileConverter"
+version = "2.2"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 86
+
+[apps.sources]
+winget = "AdrienAllard.FileConverter"
+github_repo = "Tichau/FileConverter"
+
+[[apps]]
+slug = "lively-wallpaper"
+name = "Lively Wallpaper"
+publisher = "rocksdanister"
+summary = "Open-source animated desktop wallpaper engine supporting videos, shaders, and interactive web pages."
+categories = ["customization", "foss-gems"]
+tags = ["wallpaper", "desktop", "shaders"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPLv3"
+homepage = "https://github.com/rocksdanister/lively"
+repository = "https://github.com/rocksdanister/lively"
+version = "2.2.1.0"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 88
+
+[apps.sources]
+winget = "rocksdanister.LivelyWallpaper"
+github_repo = "rocksdanister/lively"
+
+[[apps]]
+slug = "rainmeter"
+name = "Rainmeter"
+publisher = "Rainmeter"
+summary = "Iconic open-source Windows desktop customization engine for skins, meters, and system widgets."
+categories = ["customization", "foss-gems"]
+tags = ["widgets", "skins", "desktop"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://www.rainmeter.net/"
+repository = "https://github.com/rainmeter/rainmeter"
+version = "5.0.0.5385"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 87
+
+[apps.sources]
+winget = "Rainmeter.Rainmeter"
+scoop = "extras/rainmeter"
+github_repo = "rainmeter/rainmeter"
+
+[[apps]]
+slug = "mica-for-everyone"
+name = "Mica For Everyone"
+publisher = "Mica For Everyone"
+summary = "Open-source Windows 11 tool applying Mica, Acrylic, and custom titlebar backdrop effects to Win32 apps."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["mica", "acrylic", "windows-11"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/MicaForEveryone/MicaForEveryone"
+repository = "https://github.com/MicaForEveryone/MicaForEveryone"
+version = "2.0.5.0"
+installer_type = "msix"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "MicaForEveryone.MicaForEveryone"
+scoop = "extras/micaforeveryone"
+github_repo = "MicaForEveryone/MicaForEveryone"
+
+[[apps]]
+slug = "modernflyouts"
+name = "ModernFlyouts"
+publisher = "Sam G"
+summary = "Open-source Fluent Design replacement for Windows audio, brightness, and lock-key OSD flyouts."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["flyouts", "fluent", "osd"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT License"
+homepage = "https://github.com/ModernFlyouts-Community/ModernFlyouts"
+repository = "https://github.com/ModernFlyouts-Community/ModernFlyouts"
+version = "0.9.3.0"
+installer_type = "msix"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "ModernFlyouts.ModernFlyouts"
+scoop = "extras/modernflyouts"
+github_repo = "ModernFlyouts-Community/ModernFlyouts"
+
+[[apps]]
+slug = "littlebigmouse"
+name = "LittleBigMouse"
+publisher = "mgth"
+summary = "DPI-aware multi-monitor mouse cursor boundary aligner compensating for different screen sizes."
+categories = ["customization", "utilities", "hardware", "foss-gems"]
+tags = ["multi-monitor", "dpi", "mouse"]
+badges = ["verified"]
+license = "GNU General Public License v3.0"
+homepage = "https://github.com/mgth/LittleBigMouse"
+repository = "https://github.com/mgth/LittleBigMouse"
+version = "5.6.0"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 83
+
+[apps.sources]
+winget = "mgth.LittleBigMouse"
+github_repo = "mgth/LittleBigMouse"
+
+[[apps]]
+slug = "zebar"
+name = "Zebar"
+publisher = "Glzr Software Pte. Ltd."
+summary = "Customizable open-source desktop status bar built for GlazeWM and modern tiling Windows setups."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["status-bar", "tiling", "glazewm"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://github.com/glzr-io/zebar"
+repository = "https://github.com/glzr-io/zebar"
+version = "3.3.1"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "glzr-io.zebar"
+scoop = "extras/zebar"
+github_repo = "glzr-io/zebar"
+
+[[apps]]
+slug = "seelen-ui"
+name = "Seelen UI"
+publisher = "Seelen"
+summary = "Open-source customizable desktop environment shell with tiling window management and docks for Windows."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["shell", "tiling", "dock", "desktop"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/eythaann/Seelen-UI"
+repository = "https://github.com/eythaann/Seelen-UI"
+version = "2.8.12"
+installer_type = "msix"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "Seelen.SeelenUI"
+github_repo = "eythaann/Seelen-UI"
+
+[[apps]]
+slug = "crystaldiskmark"
+name = "CrystalDiskMark"
+publisher = "Crystal Dew World"
+summary = "Industry-standard open-source storage benchmark measuring sequential and random SSD/NVMe speeds."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["benchmark", "ssd", "nvme", "storage"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://crystalmark.info/en/software/crystaldiskmark/"
+version = "9.0.3"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 89
+
+[apps.sources]
+winget = "CrystalDewWorld.CrystalDiskMark"
+scoop = "extras/crystaldiskmark"
+
+[[apps]]
+slug = "occt"
+name = "OCCT"
+publisher = "OCCT"
+summary = "All-in-one CPU, RAM, VRAM, and PSU stability stress-testing and hardware sensor monitoring suite."
+categories = ["hardware", "utilities"]
+tags = ["stress-test", "benchmark", "sensors"]
+badges = ["portable", "verified", "no-admin"]
+license = "Proprietary"
+homepage = "https://www.ocbase.com/occt-personal-use"
+version = "18.0.2.0"
+installer_type = "portable"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "OCBase.OCCT.Personal"
+portable_available = true
+
+[[apps]]
+slug = "furmark-2"
+name = "FurMark 2"
+publisher = "Geeks3D"
+summary = "Cross-API OpenGL and Vulkan GPU stress test and thermal stability benchmark utility."
+categories = ["hardware", "gaming"]
+tags = ["gpu", "benchmark", "stress-test"]
+badges = ["verified", "no-admin"]
+license = "Proprietary"
+homepage = "https://geeks3d.com/furmark/downloads/"
+version = "2.10.2.0"
+installer_type = "inno"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "Geeks3D.FurMark.2"
+
+[[apps]]
+slug = "msi-afterburner"
+name = "MSI Afterburner"
+publisher = "MSI Co., LTD"
+summary = "Popular GPU overclocking, custom fan curve, voltage control, and in-game hardware monitoring utility."
+categories = ["hardware", "gaming"]
+tags = ["gpu", "overclock", "fan-curve"]
+badges = ["verified"]
+license = "Freeware"
+homepage = "https://www.msi.com/Landing/afterburner/graphics-cards"
+version = "4.6.6"
+installer_type = "nullsoft (zip)"
+no_admin_required = false
+popularity_score = 88
+
+[apps.sources]
+winget = "Guru3D.Afterburner"
+
+[[apps]]
+slug = "core-temp"
+name = "Core Temp"
+publisher = "ALCPU"
+summary = "Compact Windows utility reporting per-core CPU temperatures directly in the system tray."
+categories = ["hardware", "utilities"]
+tags = ["cpu", "temperature", "sensors"]
+badges = ["verified"]
+license = "Freeware"
+homepage = "https://www.alcpu.com/CoreTemp/"
+version = "1.21.0"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "ALCPU.CoreTemp"
+scoop = "extras/coretemp"
+
+[[apps]]
+slug = "librehardwaremonitor"
+name = "LibreHardwareMonitor"
+publisher = "LibreHardwareMonitor"
+summary = "Open-source hardware monitor tracking CPU/GPU temperatures, fan speeds, voltages, and clocks."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["sensors", "monitoring", "temperature"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor"
+repository = "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor"
+version = "0.9.6"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "LibreHardwareMonitor.LibreHardwareMonitor"
+scoop = "extras/librehardwaremonitor"
+github_repo = "LibreHardwareMonitor/LibreHardwareMonitor"
+portable_available = true
+
+[[apps]]
+slug = "openrgb"
+name = "OpenRGB"
+publisher = "OpenRGB"
+summary = "Open-source unified RGB lighting controller replacing bloated vendor software across brands."
+categories = ["hardware", "customization", "foss-gems"]
+tags = ["rgb", "lighting", "peripherals"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://openrgb.org/"
+repository = "https://github.com/CalcProgrammer1/OpenRGB"
+version = "1.1.0"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 88
+
+[apps.sources]
+winget = "OpenRGB.OpenRGB"
+scoop = "extras/openrgb"
+github_repo = "CalcProgrammer1/OpenRGB"
+
+[[apps]]
+slug = "lenovo-legion-toolkit"
+name = "Lenovo Legion Toolkit"
+publisher = "Bartosz Cichecki"
+summary = "Lightweight open-source replacement for Lenovo Vantage on Legion laptops with zero background bloat."
+categories = ["hardware", "utilities", "gaming", "foss-gems"]
+tags = ["lenovo", "laptop", "power", "rgb"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://github.com/BartoszCichecki/LenovoLegionToolkit"
+repository = "https://github.com/BartoszCichecki/LenovoLegionToolkit"
+version = "2.26.1"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 86
+
+[apps.sources]
+winget = "BartoszCichecki.LenovoLegionToolkit"
+scoop = "extras/lenovolegiontoolkit"
+github_repo = "BartoszCichecki/LenovoLegionToolkit"
+
+[[apps]]
+slug = "ddu"
+name = "Display Driver Uninstaller (DDU)"
+publisher = "Wagnardsoft"
+summary = "Essential GPU driver cleaner completely removing leftover NVIDIA, AMD, and Intel driver artifacts."
+categories = ["hardware", "utilities"]
+tags = ["gpu", "drivers", "cleanup"]
+badges = ["foss", "verified"]
+license = "MIT"
+homepage = "https://www.wagnardsoft.com/display-driver-uninstaller-ddu"
+version = "18.1.5.3"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 89
+
+[apps.sources]
+winget = "Wagnardsoft.DisplayDriverUninstaller"
+
+[[apps]]
+slug = "nvcleanstall"
+name = "NVCleanstall"
+publisher = "TechPowerUp"
+summary = "Lightweight installer builder to strip telemetry and unwanted components from NVIDIA GeForce drivers."
+categories = ["hardware", "utilities", "security"]
+tags = ["nvidia", "drivers", "debloat"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://www.techpowerup.com/download/techpowerup-nvcleanstall/"
+version = "1.19.0"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 87
+
+[apps.sources]
+winget = "TechPowerUp.NVCleanstall"
+scoop = "extras/nvcleanstall"
+
+[[apps]]
+slug = "raspberry-pi-imager"
+name = "Raspberry Pi Imager"
+publisher = "Raspberry Pi Ltd"
+summary = "Official open-source SD card and USB OS flasher for Raspberry Pi devices."
+categories = ["hardware", "utilities", "education"]
+tags = ["raspberry-pi", "flasher", "sd-card"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "Apache-2.0"
+homepage = "https://github.com/raspberrypi/rpi-imager/"
+repository = "https://github.com/raspberrypi/rpi-imager"
+version = "2.0.8"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 85
+
+[apps.sources]
+winget = "RaspberryPiFoundation.RaspberryPiImager"
+github_repo = "raspberrypi/rpi-imager"
+
+[[apps]]
+slug = "qmk-toolbox"
+name = "QMK Toolbox"
+publisher = "QMK"
+summary = "Open-source firmware flasher and HID console for QMK mechanical keyboards."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["keyboard", "qmk", "firmware"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://github.com/qmk/qmk_toolbox"
+repository = "https://github.com/qmk/qmk_toolbox"
+version = "0.3.4"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 81
+
+[apps.sources]
+winget = "QMK.QMKToolbox"
+github_repo = "qmk/qmk_toolbox"

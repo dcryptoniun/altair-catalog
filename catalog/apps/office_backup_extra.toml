@@ -1,0 +1,377 @@
+[[apps]]
+slug = "pdfgear"
+name = "PDFgear"
+publisher = "PDFgear"
+summary = "Free desktop PDF editor, converter, signer, and page organizer without watermarks."
+categories = ["office-documents", "productivity"]
+tags = ["pdf", "editor", "converter"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://www.pdfgear.com/"
+version = "3.0.2"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 89
+
+[apps.sources]
+winget = "PDFgear.PDFgear"
+scoop = "extras/pdfgear"
+
+[[apps]]
+slug = "naps2"
+name = "NAPS2"
+publisher = "NAPS2 Software"
+summary = "Open-source document scanner and PDF builder with OCR, batch profiles, and TWAIN/WIA support."
+categories = ["office-documents", "utilities", "productivity", "foss-gems"]
+tags = ["scanner", "ocr", "pdf"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://www.naps2.com/"
+repository = "https://github.com/cyanfish/naps2"
+version = "8.6.1"
+installer_type = "msix"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "Cyanfish.NAPS2"
+scoop = "extras/naps2"
+github_repo = "cyanfish/naps2"
+
+[[apps]]
+slug = "pdfarranger"
+name = "PDF Arranger"
+publisher = "The PDF Arranger team"
+summary = "Lightweight open-source GUI to merge, split, rotate, crop, and reorder PDF pages."
+categories = ["office-documents", "utilities", "foss-gems"]
+tags = ["pdf", "merge", "split"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/pdfarranger/pdfarranger"
+repository = "https://github.com/pdfarranger/pdfarranger"
+version = "1.14.0"
+installer_type = "msi"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "PDFArranger.PDFArranger"
+scoop = "extras/pdfarranger"
+github_repo = "pdfarranger/pdfarranger"
+
+[[apps]]
+slug = "pdfsam-basic"
+name = "PDFsam Basic"
+publisher = "Sober Lemur S.r.l."
+summary = "Open-source desktop utility to split, merge, rotate, mix, and extract pages from PDFs."
+categories = ["office-documents", "utilities"]
+tags = ["pdf", "merge", "split"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "AGPL-3.0"
+homepage = "https://pdfsam.org/pdfsam-basic/"
+repository = "https://github.com/torakiki/pdfsam"
+version = "6.0.11.0"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "PDFsam.PDFsam"
+scoop = "extras/pdfsam"
+github_repo = "torakiki/pdfsam"
+
+[[apps]]
+slug = "sioyek"
+name = "sioyek"
+publisher = "ahrm"
+summary = "Keyboard-driven open-source PDF viewer crafted for reading research papers and technical books."
+categories = ["office-documents", "education", "foss-gems"]
+tags = ["pdf", "research", "reader", "vim"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://sioyek.info/"
+repository = "https://github.com/ahrm/sioyek"
+version = "2.0.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "ahrm.sioyek"
+scoop = "extras/sioyek"
+github_repo = "ahrm/sioyek"
+portable_available = true
+
+[[apps]]
+slug = "texstudio"
+name = "TeXstudio"
+publisher = "Benito van der Zander"
+summary = "Full-featured open-source LaTeX IDE with integrated PDF viewer, syntax checking, and SyncTeX."
+categories = ["office-documents", "education", "foss-gems"]
+tags = ["latex", "tex", "academic", "editor"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://www.texstudio.org/"
+repository = "https://github.com/texstudio-org/texstudio"
+version = "4.9.10"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "TeXstudio.TeXstudio"
+scoop = "extras/texstudio"
+github_repo = "texstudio-org/texstudio"
+
+[[apps]]
+slug = "miktex"
+name = "MiKTeX"
+publisher = "MiKTeX.org"
+summary = "Modern TeX/LaTeX distribution for Windows featuring on-the-fly package installation."
+categories = ["office-documents", "education"]
+tags = ["latex", "tex", "typesetting"]
+badges = ["verified", "no-admin"]
+license = "Freeware"
+homepage = "https://miktex.org/download"
+version = "25.12"
+installer_type = "exe"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "MiKTeX.MiKTeX"
+scoop = "main/miktex"
+
+[[apps]]
+slug = "typst"
+name = "Typst"
+publisher = "Typst GmbH"
+summary = "Modern markup-based typesetting system written in Rust with instant compilation replacing LaTeX."
+categories = ["office-documents", "developer", "education", "foss-gems"]
+tags = ["typesetting", "pdf", "rust", "markup"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://typst.app/"
+repository = "https://github.com/typst/typst"
+version = "0.15.1"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 88
+
+[apps.sources]
+winget = "Typst.Typst"
+scoop = "main/typst"
+github_repo = "typst/typst"
+portable_available = true
+
+[[apps]]
+slug = "pandoc"
+name = "Pandoc"
+publisher = "John MacFarlane"
+summary = "Universal command-line document converter across Markdown, DOCX, HTML, LaTeX, EPUB, and PDF."
+categories = ["office-documents", "developer", "utilities", "foss-gems"]
+tags = ["converter", "markdown", "docx", "cli"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://pandoc.org/"
+repository = "https://github.com/jgm/pandoc"
+version = "3.14"
+installer_type = "wix"
+no_admin_required = true
+popularity_score = 89
+
+[apps.sources]
+winget = "JohnMacFarlane.Pandoc"
+scoop = "main/pandoc"
+github_repo = "jgm/pandoc"
+
+[[apps]]
+slug = "marktext"
+name = "MarkText"
+publisher = "Jocs"
+summary = "Clean real-time WYSIWYG Markdown editor with focus mode, math formulas, and diagram support."
+categories = ["office-documents", "productivity", "foss-gems"]
+tags = ["markdown", "editor", "writing"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/marktext"
+repository = "https://github.com/marktext/marktext"
+version = "0.24.0"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "MarkText.MarkText"
+scoop = "extras/marktext"
+github_repo = "marktext/marktext"
+
+[[apps]]
+slug = "zettlr"
+name = "Zettlr"
+publisher = "Hendrik Erz"
+summary = "Open-source Markdown editor tailored for researchers with citation integration and Pandoc export."
+categories = ["office-documents", "productivity", "education", "foss-gems"]
+tags = ["markdown", "zettelkasten", "academic"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.zettlr.com/"
+repository = "https://github.com/Zettlr/Zettlr"
+version = "4.11.1"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "Zettlr.Zettlr"
+scoop = "extras/zettlr"
+github_repo = "Zettlr/Zettlr"
+
+[[apps]]
+slug = "ghostwriter"
+name = "ghostwriter"
+publisher = "KDE"
+summary = "Distraction-free KDE Markdown editor with live HTML preview, Hemingway mode, and statistics."
+categories = ["office-documents", "productivity", "foss-gems"]
+tags = ["markdown", "writing", "kde"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0 license"
+homepage = "https://ghostwriter.kde.org/"
+repository = "https://github.com/KDE/ghostwriter"
+version = "2.1.6"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 80
+
+[apps.sources]
+winget = "KDE.ghostwriter"
+scoop = "extras/ghostwriter"
+github_repo = "KDE/ghostwriter"
+portable_available = true
+
+[[apps]]
+slug = "typora"
+name = "Typora"
+publisher = "typora.io"
+summary = "Minimalist seamless Markdown reader and writer with live inline rendering and PDF/DOCX export."
+categories = ["office-documents", "productivity"]
+tags = ["markdown", "editor", "writing"]
+badges = ["verified", "no-admin"]
+license = "Proprietary"
+homepage = "https://typora.io/"
+version = "1.14.18"
+installer_type = "inno"
+no_admin_required = true
+popularity_score = 87
+
+[apps.sources]
+winget = "appmakes.Typora"
+scoop = "extras/typora"
+
+[[apps]]
+slug = "koodo-reader"
+name = "Koodo Reader"
+publisher = "App by Troye"
+summary = "Open-source modern e-book reader supporting EPUB, PDF, MOBI, AZW3, notes, and sync."
+categories = ["office-documents", "education", "foss-gems"]
+tags = ["ebook", "epub", "reader"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://www.koodoreader.com/"
+version = "2.4.9"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "AppByTroye.KoodoReader"
+
+[[apps]]
+slug = "filen-sync"
+name = "Filen Sync"
+publisher = "Filen Cloud Dienste UG"
+summary = "Zero-knowledge end-to-end encrypted cloud storage and local folder sync client."
+categories = ["backup-sync", "cloud", "security"]
+tags = ["cloud-sync", "e2ee", "backup"]
+badges = ["verified", "no-admin"]
+license = "Modified Read Only License"
+homepage = "https://filen.io"
+version = "3.0.55"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "FilenCloud.FilenSync"
+
+[[apps]]
+slug = "hasleo-backup-suite"
+name = "Hasleo Backup Suite"
+publisher = "Hasleo Software"
+summary = "Free Windows disk imaging, system cloning, and incremental partition backup utility."
+categories = ["backup-sync", "utilities"]
+tags = ["backup", "disk-image", "clone"]
+badges = ["verified"]
+license = "Freeware"
+homepage = "https://www.easyuefi.com/backup-software/backup-suite-free.html"
+version = "6.0.2.0"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 83
+
+[apps.sources]
+winget = "Hasleo.BackupSuiteFree"
+
+[[apps]]
+slug = "veeam-agent"
+name = "Veeam Agent"
+publisher = "Veeam"
+summary = "Reliable bare-metal and volume-level Windows backup agent with recovery media creation."
+categories = ["backup-sync", "utilities"]
+tags = ["backup", "recovery", "windows"]
+badges = ["verified"]
+license = "Freeware"
+homepage = "https://www.veeam.com/products/free/microsoft-windows.html"
+version = "13.2.0.151"
+installer_type = "exe"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "Veeam.VeeamAgent"
+
+[[apps]]
+slug = "owncloud-desktop"
+name = "ownCloud Desktop"
+publisher = "ownCloud GmbH"
+summary = "Open-source desktop sync client connecting Windows folders to self-hosted ownCloud servers."
+categories = ["backup-sync", "cloud", "foss-gems"]
+tags = ["sync", "self-hosted", "cloud"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://owncloud.com/desktop-app/"
+version = "6.0.3.18040"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 79
+
+[apps.sources]
+winget = "ownCloud.ownCloudDesktop"
+
+[[apps]]
+slug = "onedrive"
+name = "Microsoft OneDrive"
+publisher = "Microsoft Corporation"
+summary = "Official Microsoft cloud file sync and Known Folder Backup client integrated into Windows."
+categories = ["backup-sync", "cloud", "productivity"]
+tags = ["cloud-sync", "microsoft", "backup"]
+badges = ["verified", "no-admin"]
+license = "Proprietary"
+homepage = "https://www.microsoft.com/microsoft-365/onedrive/download"
+version = "26.213.1101.0009"
+installer_type = "exe"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "Microsoft.OneDrive"

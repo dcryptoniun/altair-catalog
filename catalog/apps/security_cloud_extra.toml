@@ -43,7 +43,7 @@ slug = "proton-drive"
 name = "Proton Drive"
 publisher = "Proton AG"
 summary = "End-to-end encrypted cloud storage client syncing Windows folders privately."
-categories = ["cloud", "security"]
+categories = ["backup-sync", "cloud", "security"]
 tags = ["cloud-sync", "encryption", "proton"]
 badges = ["verified", "self-updating"]
 license = "Proprietary"
@@ -320,7 +320,7 @@ slug = "restic"
 name = "restic"
 publisher = "restic"
 summary = "Fast, secure, deduplicating backup program supporting local, SFTP, S3, and Rclone targets."
-categories = ["security", "cloud"]
+categories = ["backup-sync", "security", "cloud"]
 tags = ["backup", "encryption", "cli"]
 badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
 license = "BSD-2-Clause"
@@ -341,7 +341,7 @@ slug = "kopia-ui"
 name = "Kopia UI"
 publisher = "Kopia Authors"
 summary = "Cross-platform desktop app for fast, encrypted, deduplicated snapshot backups."
-categories = ["security", "cloud", "foss-gems"]
+categories = ["backup-sync", "security", "cloud", "foss-gems"]
 tags = ["backup", "encryption", "snapshots"]
 badges = ["foss", "verified", "no-telemetry"]
 license = "Apache-2.0"
@@ -360,7 +360,7 @@ slug = "duplicati"
 name = "Duplicati"
 publisher = "Duplicati Team"
 summary = "Free AES-256 encrypted backup client with Web UI and dozens of cloud storage backends."
-categories = ["security", "cloud"]
+categories = ["backup-sync", "security", "cloud"]
 tags = ["backup", "encryption", "cloud"]
 badges = ["foss", "verified", "no-telemetry"]
 license = "MIT"
@@ -379,7 +379,7 @@ slug = "megasync"
 name = "MEGA Desktop"
 publisher = "Mega Limited"
 summary = "Encrypted cloud drive sync client for MEGA with streaming and automatic backup."
-categories = ["cloud"]
+categories = ["backup-sync", "cloud"]
 tags = ["cloud-sync", "storage", "mega"]
 badges = ["verified", "self-updating"]
 license = "Proprietary"
@@ -397,7 +397,7 @@ slug = "dropbox"
 name = "Dropbox"
 publisher = "Dropbox, Inc."
 summary = "Cloud file synchronization and team workspace folder sync client."
-categories = ["cloud", "productivity"]
+categories = ["backup-sync", "cloud", "productivity"]
 tags = ["cloud-sync", "storage"]
 badges = ["verified", "self-updating"]
 license = "Combined GPLv2 and proprietary software"
@@ -415,7 +415,7 @@ slug = "google-drive"
 name = "Google Drive"
 publisher = "Google LLC"
 summary = "Official Drive for Desktop streaming Google Drive folders onto Windows Explorer."
-categories = ["cloud", "productivity"]
+categories = ["backup-sync", "cloud", "productivity"]
 tags = ["cloud-sync", "google"]
 badges = ["verified", "self-updating"]
 license = "Proprietary"
@@ -445,3 +445,245 @@ popularity_score = 86
 
 [apps.sources]
 winget = "Parsec.Parsec"
+
+[[apps]]
+slug = "keepass"
+name = "KeePass 2"
+publisher = "Dominik Reichl"
+summary = "Classic open-source local password safe with KDBX database encryption and rich plugin ecosystem."
+categories = ["security", "foss-gems"]
+tags = ["password-manager", "encryption", "offline"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://keepass.info/"
+version = "2.62.0"
+installer_type = "msi"
+no_admin_required = false
+popularity_score = 85
+
+[apps.sources]
+winget = "DominikReichl.KeePass"
+scoop = "extras/keepass"
+
+[[apps]]
+slug = "windscribe"
+name = "Windscribe"
+publisher = "Windscribe Limited"
+summary = "Open-source VPN client featuring R.O.B.E.R.T. ad/tracker blocking, split tunneling, and WireGuard."
+categories = ["security", "browsers"]
+tags = ["vpn", "wireguard", "privacy"]
+badges = ["foss", "verified"]
+license = "GPL-2.0"
+homepage = "https://windscribe.com/"
+repository = "https://github.com/Windscribe/Desktop-App"
+version = "2.25.8"
+installer_type = "exe"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "Windscribe.Windscribe"
+github_repo = "Windscribe/Desktop-App"
+
+[[apps]]
+slug = "ivpn"
+name = "IVPN"
+publisher = "IVPN Limited"
+summary = "Audited open-source privacy VPN client with WireGuard, multi-hop routing, and AntiTracker."
+categories = ["security", "foss-gems"]
+tags = ["vpn", "wireguard", "privacy"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL"
+homepage = "https://www.ivpn.net/apps-windows/"
+version = "3.15.15"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 82
+
+[apps.sources]
+winget = "IVPN.IVPN"
+
+[[apps]]
+slug = "netbird"
+name = "NetBird"
+publisher = "NetBird GmbH"
+summary = "Open-source WireGuard-based mesh VPN and zero-trust private network overlay."
+categories = ["security", "cloud", "foss-gems"]
+tags = ["vpn", "mesh", "wireguard", "zero-trust"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "BSD-3-Clause"
+homepage = "https://netbird.io/"
+repository = "https://github.com/netbirdio/netbird"
+version = "0.85.1"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "Netbird.Netbird"
+scoop = "extras/netbird"
+github_repo = "netbirdio/netbird"
+
+[[apps]]
+slug = "angry-ip-scanner"
+name = "Angry IP Scanner"
+publisher = "Angry IP Scanner"
+summary = "Fast open-source local network IP and port scanner for diagnosing LAN devices."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["network", "scanner", "lan"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://angryip.org/"
+repository = "https://github.com/angryip/ipscan"
+version = "3.12.2"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "angryziber.AngryIPScanner"
+github_repo = "angryip/ipscan"
+
+[[apps]]
+slug = "openssl-light"
+name = "OpenSSL Light"
+publisher = "Shining Light Productions"
+summary = "Standard Windows distribution of the OpenSSL TLS and cryptography toolkit."
+categories = ["security", "developer"]
+tags = ["tls", "crypto", "certificates"]
+badges = ["verified"]
+license = "Freeware"
+homepage = "https://slproweb.com/products/Win32OpenSSL.html"
+version = "4.1.1"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "ShiningLight.OpenSSL.Light"
+
+[[apps]]
+slug = "mkcert"
+name = "mkcert"
+publisher = "FiloSottile"
+summary = "Zero-config open-source tool to create locally trusted HTTPS development certificates."
+categories = ["security", "developer", "foss-gems"]
+tags = ["tls", "certificates", "localhost"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/FiloSottile/mkcert"
+repository = "https://github.com/FiloSottile/mkcert"
+version = "1.4.4"
+installer_type = "portable"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "FiloSottile.mkcert"
+scoop = "extras/mkcert"
+github_repo = "FiloSottile/mkcert"
+portable_available = true
+
+[[apps]]
+slug = "age"
+name = "age"
+publisher = "FiloSottile"
+summary = "Simple, modern, auditable open-source file encryption CLI with small explicit keys."
+categories = ["security", "developer", "utilities", "foss-gems"]
+tags = ["encryption", "cli", "crypto"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/FiloSottile/age"
+repository = "https://github.com/FiloSottile/age"
+version = "1.4.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "FiloSottile.age"
+scoop = "extras/age"
+github_repo = "FiloSottile/age"
+portable_available = true
+
+[[apps]]
+slug = "picocrypt"
+name = "Picocrypt"
+publisher = "Evan Su"
+summary = "Minimal open-source file encryption tool using XChaCha20-Poly1305 and Argon2id."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["encryption", "xchacha20", "privacy"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Picocrypt/Picocrypt"
+repository = "https://github.com/Picocrypt/Picocrypt"
+version = "1.49"
+installer_type = "portable"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "Picocrypt.Picocrypt"
+scoop = "extras/picocrypt"
+github_repo = "Picocrypt/Picocrypt"
+portable_available = true
+
+[[apps]]
+slug = "yubikey-manager"
+name = "YubiKey Manager"
+publisher = "Yubico AB"
+summary = "Desktop tool to configure FIDO2, OTP, and PIV applications on YubiKey hardware tokens."
+categories = ["security", "hardware"]
+tags = ["yubikey", "fido2", "2fa"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "BSD-2-Clause"
+homepage = "https://www.yubico.com/products/services-software/download/yubikey-manager/"
+version = "1.2.6"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 82
+
+[apps.sources]
+winget = "Yubico.YubikeyManager"
+
+[[apps]]
+slug = "mremoteng"
+name = "mRemoteNG"
+publisher = "Next Generation Software"
+summary = "Open-source tabbed multi-protocol remote connections manager for RDP, SSH, VNC, and Telnet."
+categories = ["security", "developer", "utilities", "foss-gems"]
+tags = ["rdp", "ssh", "vnc", "remote"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://mremoteng.org/"
+repository = "https://github.com/mRemoteNG/mRemoteNG"
+version = "1.76.20.24615"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "mRemoteNG.mRemoteNG"
+scoop = "extras/mremoteng"
+github_repo = "mRemoteNG/mRemoteNG"
+
+[[apps]]
+slug = "transmission"
+name = "Transmission"
+publisher = "Transmission Project"
+summary = "Fast, clean, lightweight open-source BitTorrent client without ads or bloat."
+categories = ["cloud", "foss-gems"]
+tags = ["torrent", "p2p", "lightweight"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPLv3"
+homepage = "https://transmissionbt.com/"
+repository = "https://github.com/transmission/transmission"
+version = "4.1.4"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 85
+
+[apps.sources]
+winget = "Transmission.Transmission"
+scoop = "extras/transmission"
+github_repo = "transmission/transmission"

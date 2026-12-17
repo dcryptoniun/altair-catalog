@@ -1,0 +1,56 @@
+[[apps]]
+slug = "ungoogled-chromium"
+name = "ungoogled-chromium"
+publisher = "ungoogled-chromium Authors"
+summary = "Chromium browser stripped of Google background services, telemetry, and tracking."
+categories = ["browsers", "security", "foss-gems"]
+tags = ["browser", "chromium", "privacy", "degoogled"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases"
+repository = "https://github.com/ungoogled-software/ungoogled-chromium-windows"
+version = "158.0.8127.36"
+installer_type = "exe"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "eloston.ungoogled-chromium"
+scoop = "extras/ungoogled-chromium"
+github_repo = "ungoogled-software/ungoogled-chromium-windows"
+
+[[apps]]
+slug = "duckduckgo-browser"
+name = "DuckDuckGo Browser"
+publisher = "DuckDuckGo"
+summary = "Privacy-first browser with built-in tracker blocking, Duck Player, and Fire Button."
+categories = ["browsers", "security"]
+tags = ["browser", "privacy", "tracker-blocking"]
+badges = ["verified", "no-admin"]
+license = "Freeware"
+homepage = "https://duckduckgo.com/windows"
+version = "0.184.3.0"
+installer_type = "msix"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "DuckDuckGo.DesktopBrowser"
+
+[[apps]]
+slug = "adguard"
+name = "AdGuard"
+publisher = "Adguard Software Ltd"
+summary = "System-wide ad blocker, DNS filter, and tracking protection suite for Windows."
+categories = ["security", "browsers"]
+tags = ["adblock", "dns", "privacy", "filter"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://adguard.com/adguard-windows/overview.html"
+version = "8.0.5604"
+installer_type = "burn"
+no_admin_required = false
+popularity_score = 85
+
+[apps.sources]
+winget = "AdGuard.AdGuard"

@@ -15,7 +15,7 @@ popularity_score = 92
 
 [apps.sources]
 winget = "Microsoft.PowerShell"
-scoop = "pwsh"
+scoop = "main/pwsh"
 github_repo = "PowerShell/PowerShell"
 
 [[apps]]
@@ -114,7 +114,7 @@ popularity_score = 87
 
 [apps.sources]
 winget = "Oven-sh.Bun"
-scoop = "bun"
+scoop = "main/bun"
 github_repo = "oven-sh/bun"
 portable_available = true
 
@@ -136,7 +136,7 @@ popularity_score = 84
 
 [apps.sources]
 winget = "DenoLand.Deno"
-scoop = "deno"
+scoop = "main/deno"
 github_repo = "denoland/deno"
 portable_available = true
 
@@ -158,7 +158,7 @@ popularity_score = 82
 
 [apps.sources]
 winget = "zig.zig"
-scoop = "zig"
+scoop = "main/zig"
 github_repo = "ziglang/zig"
 portable_available = true
 
@@ -180,7 +180,7 @@ popularity_score = 80
 
 [apps.sources]
 winget = "jdx.mise"
-scoop = "mise"
+scoop = "main/mise"
 github_repo = "jdx/mise"
 portable_available = true
 
@@ -202,7 +202,7 @@ popularity_score = 81
 
 [apps.sources]
 winget = "Casey.Just"
-scoop = "just"
+scoop = "main/just"
 github_repo = "casey/just"
 portable_available = true
 
@@ -224,7 +224,7 @@ popularity_score = 86
 
 [apps.sources]
 winget = "jqlang.jq"
-scoop = "jq"
+scoop = "main/jq"
 github_repo = "jqlang/jq"
 portable_available = true
 
@@ -246,7 +246,7 @@ popularity_score = 79
 
 [apps.sources]
 winget = "MikeFarah.yq"
-scoop = "yq"
+scoop = "main/yq"
 github_repo = "mikefarah/yq"
 portable_available = true
 
@@ -517,7 +517,7 @@ popularity_score = 85
 
 [apps.sources]
 winget = "JanDeDobbeleer.OhMyPosh"
-scoop = "oh-my-posh"
+scoop = "main/oh-my-posh"
 github_repo = "JanDeDobbeleer/oh-my-posh"
 
 [[apps]]
@@ -538,6 +538,890 @@ popularity_score = 84
 
 [apps.sources]
 winget = "Fastfetch-cli.Fastfetch"
-scoop = "fastfetch"
+scoop = "main/fastfetch"
 github_repo = "fastfetch-cli/fastfetch"
 portable_available = true
+
+[[apps]]
+slug = "rancher-desktop"
+name = "Rancher Desktop"
+publisher = "SUSE"
+summary = "Open-source desktop container management and local Kubernetes runtime powered by containerd or Docker."
+categories = ["developer", "foss-gems"]
+tags = ["containers", "kubernetes", "docker"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "Apache-2.0"
+homepage = "https://rancherdesktop.io/"
+repository = "https://github.com/rancher-sandbox/rancher-desktop"
+version = "1.25.0"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "SUSE.RancherDesktop"
+github_repo = "rancher-sandbox/rancher-desktop"
+
+[[apps]]
+slug = "gitbutler"
+name = "GitButler"
+publisher = "GitButler"
+summary = "Modern Git client enabling virtual branches, stacked diffs, and visual commit workflows."
+categories = ["developer"]
+tags = ["git", "branches", "gui"]
+badges = ["verified"]
+license = "Functional Source License, Version 1.1, MIT Future License"
+homepage = "https://gitbutler.com/"
+version = "0.23.5"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 83
+
+[apps.sources]
+winget = "GitButler.GitButler"
+scoop = "extras/gitbutler"
+
+[[apps]]
+slug = "sublime-merge"
+name = "Sublime Merge"
+publisher = "Sublime HQ Pty Ltd"
+summary = "Snappy native Git client with three-way merge tool, line-by-line staging, and syntax highlighting."
+categories = ["developer"]
+tags = ["git", "merge", "diff", "gui"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://www.sublimemerge.com/"
+version = "2136"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "SublimeHQ.SublimeMerge"
+
+[[apps]]
+slug = "positron"
+name = "Positron"
+publisher = "Posit Software, PBC"
+summary = "Next-generation data science IDE for Python and R with built-in notebook and variable explorer."
+categories = ["developer", "ai", "education"]
+tags = ["data-science", "python", "r", "ide"]
+badges = ["verified", "no-admin"]
+license = "Elastic-2.0"
+homepage = "https://positron.posit.co/"
+version = "2026.12.0"
+installer_type = "inno"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "Posit.Positron"
+scoop = "extras/positron"
+
+[[apps]]
+slug = "rstudio"
+name = "RStudio"
+publisher = "Posit Software"
+summary = "Integrated development environment for R statistical computing, Quarto, and data visualization."
+categories = ["developer", "education", "foss-gems"]
+tags = ["r", "statistics", "data-science", "ide"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://posit.co/products/open-source/rstudio/"
+version = "2026.11.1+204"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "Posit.RStudio"
+scoop = "extras/rstudio"
+
+[[apps]]
+slug = "httpie-desktop"
+name = "HTTPie Desktop"
+publisher = "HTTPie"
+summary = "Clean graphical API testing client for REST, GraphQL, and HTTP requests."
+categories = ["developer"]
+tags = ["api", "http", "rest", "graphql"]
+badges = ["verified", "no-admin"]
+license = "Freeware"
+homepage = "https://httpie.io/desktop"
+repository = "https://github.com/httpie/desktop"
+version = "2025.2.0"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "HTTPie.HTTPie"
+github_repo = "httpie/desktop"
+
+[[apps]]
+slug = "yaak"
+name = "Yaak"
+publisher = "Mountain Loop Labs"
+summary = "Fast local-first desktop API client for REST, GraphQL, gRPC, and WebSockets built in Rust and Tauri."
+categories = ["developer", "foss-gems"]
+tags = ["api", "rest", "grpc", "rust"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/mountain-loop/yaak"
+repository = "https://github.com/mountain-loop/yaak"
+version = "2026.9.1"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 88
+
+[apps.sources]
+winget = "Yaak.app"
+github_repo = "mountain-loop/yaak"
+
+[[apps]]
+slug = "mitmproxy"
+name = "mitmproxy"
+publisher = "mitmproxy"
+summary = "Interactive HTTPS intercepting proxy for inspecting, replaying, and scripting network traffic."
+categories = ["developer", "security", "foss-gems"]
+tags = ["proxy", "http", "debugging", "security"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT License"
+homepage = "https://mitmproxy.org/"
+version = "12.3.2"
+installer_type = "exe"
+no_admin_required = false
+popularity_score = 85
+
+[apps.sources]
+winget = "mitmproxy.mitmproxy"
+scoop = "extras/mitmproxy"
+
+[[apps]]
+slug = "tableplus"
+name = "TablePlus"
+publisher = "TablePlus, Inc"
+summary = "Native, fast GUI database client for PostgreSQL, MySQL, SQLite, Redis, and SQL Server."
+categories = ["developer"]
+tags = ["database", "sql", "postgres", "sqlite"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://tableplus.com/windows"
+version = "27.5.0"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 86
+
+[apps.sources]
+winget = "TablePlus.TablePlus"
+scoop = "extras/tableplus"
+
+[[apps]]
+slug = "pgadmin4"
+name = "pgAdmin 4"
+publisher = "The pgAdmin Development Team"
+summary = "Official open-source administration and query workspace for PostgreSQL databases."
+categories = ["developer", "foss-gems"]
+tags = ["postgres", "sql", "database"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "PostgreSQL"
+homepage = "https://www.pgadmin.org/download/pgadmin-4-windows/"
+version = "9.20"
+installer_type = "inno"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "PostgreSQL.pgAdmin"
+
+[[apps]]
+slug = "mongodb-compass"
+name = "MongoDB Compass"
+publisher = "MongoDB Inc"
+summary = "Official GUI for querying, indexing, aggregating, and visualizing MongoDB collections."
+categories = ["developer"]
+tags = ["mongodb", "nosql", "database"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://www.mongodb.com/products/compass"
+repository = "https://github.com/mongodb-js/compass"
+version = "1.54.1.0"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 83
+
+[apps.sources]
+winget = "MongoDB.Compass.Full"
+github_repo = "mongodb-js/compass"
+
+[[apps]]
+slug = "libredb-studio"
+name = "LibreDB Studio"
+publisher = "LibreDB"
+summary = "Open-source multi-engine database studio supporting PostgreSQL, MySQL, SQLite, and Redis."
+categories = ["developer", "foss-gems"]
+tags = ["database", "sql", "redis", "gui"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/libredb/libredb-studio"
+repository = "https://github.com/libredb/libredb-studio"
+version = "2.3.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 80
+
+[apps.sources]
+winget = "LibreDB.Studio"
+github_repo = "libredb/libredb-studio"
+portable_available = true
+
+[[apps]]
+slug = "warp-terminal"
+name = "Warp"
+publisher = "Denver Technologies, Inc."
+summary = "GPU-accelerated modern terminal with block-based output, workflows, and command palette."
+categories = ["developer", "utilities"]
+tags = ["terminal", "shell", "gpu"]
+badges = ["verified", "no-admin"]
+license = "Proprietary"
+homepage = "https://www.warp.dev/windows-terminal"
+version = "v0.2026.11.18.08.17.stable_04"
+installer_type = "inno"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "Warp.Warp"
+
+[[apps]]
+slug = "wave-terminal"
+name = "Wave Terminal"
+publisher = "Command Line Inc"
+summary = "Open-source extensible terminal combining shell panes, inline file previews, and markdown docs."
+categories = ["developer", "foss-gems"]
+tags = ["terminal", "shell", "workspace"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "Apache-2.0"
+homepage = "https://www.waveterm.dev/"
+version = "0.14.5"
+installer_type = "msi"
+no_admin_required = false
+popularity_score = 83
+
+[apps.sources]
+winget = "CommandLine.Wave"
+
+[[apps]]
+slug = "conemu"
+name = "ConEmu"
+publisher = "ConEmu-Maximus5"
+summary = "Classic customizable Windows console emulator supporting multiple tabs and split shells."
+categories = ["developer", "utilities"]
+tags = ["terminal", "console", "shell"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "BSD-3-Clause"
+homepage = "https://conemu.github.io/"
+repository = "https://github.com/ConEmu/ConEmu"
+version = "11.230.7240"
+installer_type = "exe"
+no_admin_required = false
+popularity_score = 79
+
+[apps.sources]
+winget = "Maximus5.ConEmu"
+scoop = "extras/conemu"
+github_repo = "ConEmu/ConEmu"
+
+[[apps]]
+slug = "rio-terminal"
+name = "Rio Terminal"
+publisher = "Raphael Amorim"
+summary = "Hardware-accelerated GPU terminal emulator written in Rust with splits and low latency."
+categories = ["developer", "foss-gems"]
+tags = ["terminal", "rust", "gpu"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://github.com/raphamorim/rio"
+repository = "https://github.com/raphamorim/rio"
+version = "0.5.32"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 82
+
+[apps.sources]
+winget = "raphamorim.rio"
+scoop = "extras/rio"
+github_repo = "raphamorim/rio"
+
+[[apps]]
+slug = "kubectl"
+name = "Kubernetes kubectl"
+publisher = "The Kubernetes Authors"
+summary = "Official command-line tool for deploying, inspecting, and managing Kubernetes clusters."
+categories = ["developer", "cloud"]
+tags = ["kubernetes", "cli", "devops"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://kubernetes.io/docs/reference/kubectl/"
+version = "1.38.0"
+installer_type = "portable"
+no_admin_required = true
+popularity_score = 87
+
+[apps.sources]
+winget = "Kubernetes.kubectl"
+scoop = "main/kubectl"
+portable_available = true
+
+[[apps]]
+slug = "k9s"
+name = "k9s"
+publisher = "Derailed"
+summary = "Interactive terminal UI for navigating, observing, and managing Kubernetes clusters in real time."
+categories = ["developer", "foss-gems"]
+tags = ["kubernetes", "tui", "devops"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/derailed/k9s"
+repository = "https://github.com/derailed/k9s"
+version = "0.60.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 88
+
+[apps.sources]
+winget = "Derailed.k9s"
+scoop = "main/k9s"
+github_repo = "derailed/k9s"
+portable_available = true
+
+[[apps]]
+slug = "helm"
+name = "Helm"
+publisher = "Helm"
+summary = "Kubernetes package manager for templating, installing, and upgrading Helm charts."
+categories = ["developer", "cloud"]
+tags = ["kubernetes", "helm", "devops"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://helm.sh/"
+version = "4.3.3"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "Helm.Helm"
+scoop = "main/helm"
+portable_available = true
+
+[[apps]]
+slug = "terraform"
+name = "Terraform"
+publisher = "HashiCorp"
+summary = "Infrastructure-as-code CLI for provisioning and managing cloud resources declaratively."
+categories = ["developer", "cloud"]
+tags = ["iac", "terraform", "devops"]
+badges = ["portable", "verified", "no-admin"]
+license = "BUSL-1.1"
+homepage = "https://github.com/hashicorp/terraform"
+repository = "https://github.com/hashicorp/terraform"
+version = "1.17.3"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 87
+
+[apps.sources]
+winget = "Hashicorp.Terraform"
+scoop = "main/terraform"
+github_repo = "hashicorp/terraform"
+portable_available = true
+
+[[apps]]
+slug = "opentofu"
+name = "OpenTofu"
+publisher = "The Linux Foundation"
+summary = "Open-source Linux Foundation fork of Terraform for declarative infrastructure as code."
+categories = ["developer", "cloud", "foss-gems"]
+tags = ["iac", "terraform", "devops"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/opentofu/opentofu"
+repository = "https://github.com/opentofu/opentofu"
+version = "1.13.11"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "OpenTofu.Tofu"
+github_repo = "opentofu/opentofu"
+portable_available = true
+
+[[apps]]
+slug = "temurin-jdk-21"
+name = "Eclipse Temurin JDK 21"
+publisher = "Eclipse Adoptium"
+summary = "Production-grade open-source OpenJDK 21 LTS Java development kit from Eclipse Adoptium."
+categories = ["developer"]
+tags = ["java", "jdk", "runtime"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0 with Classpath Exception"
+homepage = "https://adoptium.net/"
+repository = "https://github.com/adoptium/temurin21-binaries"
+version = "21.0.13.102"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 86
+
+[apps.sources]
+winget = "EclipseAdoptium.Temurin.21.JDK"
+github_repo = "adoptium/temurin21-binaries"
+
+[[apps]]
+slug = "msys2"
+name = "MSYS2"
+publisher = "The MSYS2 Developers"
+summary = "Unix-like shell, MinGW-w64 toolchain, and pacman package environment for native Windows builds."
+categories = ["developer", "utilities"]
+tags = ["mingw", "gcc", "toolchain", "bash"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/msys2/msys2-installer"
+repository = "https://github.com/msys2/msys2-installer"
+version = "20260927"
+installer_type = "exe"
+no_admin_required = false
+popularity_score = 87
+
+[apps.sources]
+winget = "MSYS2.MSYS2"
+scoop = "main/msys2"
+github_repo = "msys2/msys2-installer"
+
+[[apps]]
+slug = "arduino-cli"
+name = "Arduino CLI"
+publisher = "Arduino SA"
+summary = "Official command-line tool for compiling, flashing, and managing Arduino boards and libraries."
+categories = ["developer", "education"]
+tags = ["arduino", "embedded", "iot", "cli"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://github.com/arduino/arduino-cli"
+repository = "https://github.com/arduino/arduino-cli"
+version = "1.6.0"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 80
+
+[apps.sources]
+winget = "ArduinoSA.CLI"
+github_repo = "arduino/arduino-cli"
+
+[[apps]]
+slug = "lazydocker"
+name = "Lazydocker"
+publisher = "JesseDuffield"
+summary = "Terminal UI for managing Docker containers, images, volumes, logs, and Compose stacks."
+categories = ["developer", "foss-gems"]
+tags = ["docker", "tui", "containers"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jesseduffield/lazydocker"
+repository = "https://github.com/jesseduffield/lazydocker"
+version = "0.25.2"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "JesseDuffield.Lazydocker"
+scoop = "main/lazydocker"
+github_repo = "jesseduffield/lazydocker"
+portable_available = true
+
+[[apps]]
+slug = "btop4win"
+name = "btop4win"
+publisher = "aristocratos"
+summary = "Visual terminal resource monitor displaying CPU, memory, disk, network, and GPU graphs."
+categories = ["developer", "utilities", "hardware", "foss-gems"]
+tags = ["monitor", "tui", "system", "cpu"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/aristocratos/btop4win"
+repository = "https://github.com/aristocratos/btop4win"
+version = "1.0.5"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "aristocratos.btop4win"
+scoop = "main/btop"
+github_repo = "aristocratos/btop4win"
+portable_available = true
+
+[[apps]]
+slug = "bottom"
+name = "bottom (btm)"
+publisher = "Clement Tsang"
+summary = "Cross-platform graphical process and system monitor TUI written in Rust."
+categories = ["developer", "utilities", "hardware", "foss-gems"]
+tags = ["monitor", "tui", "rust"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://github.com/ClementTsang/bottom"
+repository = "https://github.com/ClementTsang/bottom"
+version = "0.15.0"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "Clement.bottom"
+scoop = "main/bottom"
+github_repo = "ClementTsang/bottom"
+
+[[apps]]
+slug = "dust"
+name = "dust"
+publisher = "andy.boot"
+summary = "Intuitive Rust-powered du replacement showing folder disk usage trees in the terminal."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["disk-usage", "cli", "rust"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/bootandy/dust"
+repository = "https://github.com/bootandy/dust"
+version = "1.2.8"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "bootandy.dust"
+scoop = "main/dust"
+github_repo = "bootandy/dust"
+portable_available = true
+
+[[apps]]
+slug = "duf"
+name = "duf"
+publisher = "Christian Muehlhaeuser"
+summary = "Clean colorized disk usage and free-space utility replacing df in the terminal."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["disk-usage", "cli", "storage"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/muesli/duf"
+repository = "https://github.com/muesli/duf"
+version = "0.9.1"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "muesli.duf"
+scoop = "main/duf"
+github_repo = "muesli/duf"
+portable_available = true
+
+[[apps]]
+slug = "procs"
+name = "procs"
+publisher = "dalance"
+summary = "Modern Rust replacement for ps with colorized process trees, TCP/UDP ports, and search."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["processes", "cli", "rust"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/dalance/procs"
+repository = "https://github.com/dalance/procs"
+version = "0.14.12"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "dalance.procs"
+scoop = "main/procs"
+github_repo = "dalance/procs"
+portable_available = true
+
+[[apps]]
+slug = "hyperfine"
+name = "hyperfine"
+publisher = "David Peter"
+summary = "Statistical command-line benchmarking tool written in Rust with warmup and export support."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["benchmark", "cli", "rust"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/sharkdp/hyperfine"
+repository = "https://github.com/sharkdp/hyperfine"
+version = "2.0.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "sharkdp.hyperfine"
+scoop = "main/hyperfine"
+github_repo = "sharkdp/hyperfine"
+portable_available = true
+
+[[apps]]
+slug = "tokei"
+name = "tokei"
+publisher = "XAMPPRocky"
+summary = "Blazing-fast Rust CLI for counting lines of code, comments, and blanks across 150+ languages."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["loc", "metrics", "cli", "rust"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/XAMPPRocky/tokei"
+repository = "https://github.com/XAMPPRocky/tokei"
+version = "12.1.2"
+installer_type = "portable"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "XAMPPRocky.Tokei"
+scoop = "main/tokei"
+github_repo = "XAMPPRocky/tokei"
+portable_available = true
+
+[[apps]]
+slug = "scc"
+name = "scc"
+publisher = "Ben Boyter"
+summary = "Ultra-fast code counter estimating lines of code, complexity, and COCOMO effort metrics."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["loc", "metrics", "cli"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/boyter/scc"
+repository = "https://github.com/boyter/scc"
+version = "4.1.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "BenBoyter.scc"
+scoop = "main/scc"
+github_repo = "boyter/scc"
+portable_available = true
+
+[[apps]]
+slug = "atuin"
+name = "Atuin"
+publisher = "Atuin"
+summary = "SQLite-backed shell history manager with fuzzy search, statistics, and optional encrypted sync."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["shell", "history", "rust", "cli"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/atuinsh/atuin"
+repository = "https://github.com/atuinsh/atuin"
+version = "18.28.0"
+installer_type = "wix"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "Atuinsh.Atuin"
+scoop = "main/atuin"
+github_repo = "atuinsh/atuin"
+
+[[apps]]
+slug = "nushell"
+name = "Nushell"
+publisher = "The Nushell Project Developers"
+summary = "Modern structured-data shell written in Rust treating command outputs as typed tables."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["shell", "rust", "cli"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://github.com/nushell/integrations"
+repository = "https://github.com/nushell/nushell"
+version = "0.117.0"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 85
+
+[apps.sources]
+winget = "Nushell.Nushell"
+github_repo = "nushell/nushell"
+
+[[apps]]
+slug = "yazi"
+name = "Yazi"
+publisher = "sxyazi"
+summary = "Blazing-fast asynchronous terminal file manager written in Rust with image previews."
+categories = ["utilities", "developer", "foss-gems"]
+tags = ["file-manager", "tui", "rust"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/sxyazi/yazi"
+repository = "https://github.com/sxyazi/yazi"
+version = "26.9.1"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 87
+
+[apps.sources]
+winget = "sxyazi.yazi"
+scoop = "main/yazi"
+github_repo = "sxyazi/yazi"
+portable_available = true
+
+[[apps]]
+slug = "glow"
+name = "glow"
+publisher = "charmbracelet"
+summary = "Terminal Markdown reader and renderer with styled headings, tables, and syntax highlighting."
+categories = ["developer", "office-documents", "foss-gems"]
+tags = ["markdown", "tui", "reader"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://charm.land/"
+repository = "https://github.com/charmbracelet/glow"
+version = "3.1.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "charmbracelet.glow"
+scoop = "main/glow"
+github_repo = "charmbracelet/glow"
+portable_available = true
+
+[[apps]]
+slug = "vhs"
+name = "VHS"
+publisher = "charmbracelet"
+summary = "Scriptable CLI recorder generating crisp GIF, MP4, and WebM terminal demos from tape files."
+categories = ["developer", "media", "foss-gems"]
+tags = ["terminal", "gif", "recording", "cli"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://charm.land/"
+repository = "https://github.com/charmbracelet/vhs"
+version = "2.0.1"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "charmbracelet.vhs"
+scoop = "main/vhs"
+github_repo = "charmbracelet/vhs"
+portable_available = true
+
+[[apps]]
+slug = "imhex"
+name = "ImHex"
+publisher = "WerWolv"
+summary = "Feature-rich open-source hex editor and binary pattern analyzer for reverse engineers."
+categories = ["developer", "security", "foss-gems"]
+tags = ["hex-editor", "reverse-engineering", "binary"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://github.com/WerWolv/ImHex"
+repository = "https://github.com/WerWolv/ImHex"
+version = "1.38.1"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 88
+
+[apps.sources]
+winget = "WerWolv.ImHex"
+scoop = "extras/imhex"
+github_repo = "WerWolv/ImHex"
+
+[[apps]]
+slug = "x64dbg"
+name = "x64dbg"
+publisher = "x64dbg"
+summary = "Open-source x64 and x32 binary debugger for Windows malware analysis and reverse engineering."
+categories = ["developer", "security", "foss-gems"]
+tags = ["debugger", "reverse-engineering", "x64"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0 (Modified)"
+homepage = "https://github.com/x64dbg/x64dbg"
+repository = "https://github.com/x64dbg/x64dbg"
+version = "2026.05.27"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "x64dbg.x64dbg"
+scoop = "extras/x64dbg"
+github_repo = "x64dbg/x64dbg"
+portable_available = true
+
+[[apps]]
+slug = "ilspy"
+name = "ILSpy"
+publisher = "ICSharpCode Team"
+summary = "Open-source .NET assembly browser, IL inspector, and C# decompiler."
+categories = ["developer", "foss-gems"]
+tags = ["dotnet", "decompiler", "csharp"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/icsharpcode/ILSpy"
+repository = "https://github.com/icsharpcode/ILSpy"
+version = "11.2.0.10050"
+installer_type = "wix"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "icsharpcode.ILSpy"
+scoop = "extras/ilspy"
+github_repo = "icsharpcode/ILSpy"
+
+[[apps]]
+slug = "dnspyex"
+name = "dnSpyEx"
+publisher = "dnSpyEx"
+summary = "Community-maintained .NET debugger and assembly editor for inspecting compiled binaries."
+categories = ["developer", "security", "foss-gems"]
+tags = ["dotnet", "debugger", "decompiler"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/dnSpyEx/dnSpy"
+repository = "https://github.com/dnSpyEx/dnSpy"
+version = "6.6.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "dnSpyEx.dnSpy"
+scoop = "extras/dnspyex"
+github_repo = "dnSpyEx/dnSpy"
+portable_available = true
+
+[[apps]]
+slug = "windbg"
+name = "WinDbg"
+publisher = "Microsoft"
+summary = "Modern Microsoft debugger for Windows crash dumps, user-mode binaries, and kernel debugging."
+categories = ["developer", "utilities"]
+tags = ["debugger", "crash-dump", "windows"]
+badges = ["verified", "no-admin"]
+license = "Proprietary"
+homepage = "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/"
+version = "1.2612.1001.0"
+installer_type = "msix"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "Microsoft.WinDbg"

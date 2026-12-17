@@ -155,3 +155,354 @@ popularity_score = 87
 [apps.sources]
 winget = "KiCad.KiCad"
 portable_available = false
+
+[[apps]]
+slug = "money-manager-ex"
+name = "Money Manager EX"
+publisher = "Money Manager EX Team"
+summary = "Open-source offline personal finance manager for budgets, bank accounts, and cash flow reports."
+categories = ["finance", "productivity", "foss-gems"]
+tags = ["budgeting", "finance", "offline"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/moneymanagerex/moneymanagerex"
+repository = "https://github.com/moneymanagerex/moneymanagerex"
+version = "1.9.5"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "moneymanagerex.moneymanagerex"
+scoop = "extras/moneymanagerex"
+github_repo = "moneymanagerex/moneymanagerex"
+
+[[apps]]
+slug = "kmymoney"
+name = "KMyMoney"
+publisher = "KDE"
+summary = "Open-source KDE personal finance manager modeled on double-entry accounting principles."
+categories = ["finance", "productivity", "foss-gems"]
+tags = ["accounting", "finance", "kde"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL"
+homepage = "https://kmymoney.org"
+version = "5.1.3"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 80
+
+[apps.sources]
+winget = "KDE.kmymoney"
+
+[[apps]]
+slug = "hledger"
+name = "hledger"
+publisher = "simonmichael"
+summary = "Fast, plain-text double-entry accounting CLI and web interface written in Haskell."
+categories = ["finance", "developer", "foss-gems"]
+tags = ["accounting", "plain-text", "cli"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/simonmichael/hledger"
+repository = "https://github.com/hledgerorg/hledger"
+version = "2.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "simonmichael.hledger"
+scoop = "main/hledger"
+github_repo = "hledgerorg/hledger"
+portable_available = true
+
+[[apps]]
+slug = "electrum"
+name = "Electrum"
+publisher = "Electrum Technologies GmbH"
+summary = "Long-standing open-source lightweight Bitcoin SPV wallet with hardware wallet and multisig support."
+categories = ["finance", "security", "foss-gems"]
+tags = ["bitcoin", "wallet", "crypto"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT License"
+homepage = "https://electrum.org/"
+version = "4.9.0"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "Electrum.Electrum"
+scoop = "extras/electrum"
+
+[[apps]]
+slug = "bitcoin-core"
+name = "Bitcoin Core"
+publisher = "Bitcoin Core project"
+summary = "Reference open-source full-node Bitcoin client validating transactions and blocks independently."
+categories = ["finance", "security", "foss-gems"]
+tags = ["bitcoin", "node", "crypto"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT License"
+homepage = "https://bitcoincore.org/en/download/"
+version = "32.1"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 83
+
+[apps.sources]
+winget = "BitcoinCoreProject.BitcoinCore"
+
+[[apps]]
+slug = "feather-wallet"
+name = "Feather Wallet"
+publisher = "Feather Wallet"
+summary = "Lightweight open-source desktop Monero wallet with Tor routing and hardware wallet support."
+categories = ["finance", "security", "foss-gems"]
+tags = ["monero", "wallet", "privacy"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "BSD 3-Clause"
+homepage = "https://featherwallet.org/"
+repository = "https://github.com/feather-wallet/feather"
+version = "2.9.1"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 81
+
+[apps.sources]
+winget = "FeatherWallet.Feather"
+github_repo = "feather-wallet/feather"
+
+[[apps]]
+slug = "trezor-suite"
+name = "Trezor Suite"
+publisher = "SatoshiLabs"
+summary = "Official desktop companion app for managing assets and firmware on Trezor hardware wallets."
+categories = ["finance", "security"]
+tags = ["hardware-wallet", "crypto", "trezor"]
+badges = ["verified", "no-admin"]
+license = "TREZOR REFERENCE SOURCE LICENSE (T-RSL)"
+homepage = "https://github.com/trezor/trezor-suite"
+repository = "https://github.com/trezor/trezor-suite"
+version = "26.12.1"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "SatoshiLabs.trezor-suite"
+github_repo = "trezor/trezor-suite"
+
+[[apps]]
+slug = "jabref"
+name = "JabRef"
+publisher = "JabRef"
+summary = "Open-source BibTeX and BibLaTeX reference manager integrating with Word, LibreOffice, and LaTeX."
+categories = ["education", "office-documents", "productivity", "foss-gems"]
+tags = ["bibtex", "citations", "research"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://www.jabref.org/"
+repository = "https://github.com/JabRef/jabref"
+version = "6.0.60000"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "JabRef.JabRef"
+scoop = "extras/jabref"
+github_repo = "JabRef/jabref"
+
+[[apps]]
+slug = "gnu-octave"
+name = "GNU Octave"
+publisher = "GNU Octave"
+summary = "Open-source high-level numerical computing environment largely compatible with MATLAB."
+categories = ["education", "developer", "foss-gems"]
+tags = ["math", "matlab", "numerical", "science"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://octave.org"
+version = "11.3.0"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "GNU.Octave"
+scoop = "main/octave"
+
+[[apps]]
+slug = "qgis"
+name = "QGIS (LTR)"
+publisher = "QGIS.org"
+summary = "Leading open-source Geographic Information System for creating, editing, and analyzing spatial maps."
+categories = ["education", "design", "foss-gems"]
+tags = ["gis", "maps", "geospatial"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://www.qgis.org/"
+version = "3.44.15"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 87
+
+[apps.sources]
+winget = "OSGeo.QGIS_LTR"
+
+[[apps]]
+slug = "paraview"
+name = "ParaView"
+publisher = "Kitware, Inc."
+summary = "Open-source scientific data analysis and 3D visualization platform for massive datasets."
+categories = ["education", "design", "foss-gems"]
+tags = ["visualization", "science", "3d"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "BSD-3-Clause"
+homepage = "https://www.paraview.org/"
+version = "6.2.0"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 82
+
+[apps.sources]
+winget = "Kitware.ParaView"
+scoop = "extras/paraview"
+
+[[apps]]
+slug = "gephi"
+name = "Gephi"
+publisher = "Gephi"
+summary = "Open-source interactive graph exploration and network visualization platform."
+categories = ["education", "design", "foss-gems"]
+tags = ["graphs", "networks", "visualization"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "CDDL-1.0, GPL-3.0"
+homepage = "https://gephi.org/"
+repository = "https://github.com/gephi/gephi"
+version = "0.11.4"
+installer_type = "inno"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "Gephi.Gephi"
+scoop = "extras/gephi"
+github_repo = "gephi/gephi"
+
+[[apps]]
+slug = "gcompris"
+name = "GCompris"
+publisher = "GCompris team"
+summary = "Ad-free open-source educational suite featuring 150+ activities for children aged 2 to 10."
+categories = ["education", "gaming", "foss-gems"]
+tags = ["kids", "learning", "kde"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "AGPL-3.0"
+homepage = "https://gcompris.net/"
+version = "26.2"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 82
+
+[apps.sources]
+winget = "KDE.GCompris"
+
+[[apps]]
+slug = "r-language"
+name = "R for Windows"
+publisher = "R Core Team"
+summary = "Official open-source statistical computing language and runtime environment."
+categories = ["education", "developer", "foss-gems"]
+tags = ["statistics", "r", "data-science"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0-or-later"
+homepage = "https://cloud.r-project.org"
+version = "4.6.2"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 86
+
+[apps.sources]
+winget = "RProject.R"
+scoop = "main/r"
+
+[[apps]]
+slug = "julia"
+name = "Julia"
+publisher = "Julia Language"
+summary = "High-performance open-source dynamic programming language built for scientific and numerical computing."
+categories = ["education", "developer", "ai", "foss-gems"]
+tags = ["julia", "science", "numerical"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://julialang.org/downloads/"
+version = "1.13.5"
+installer_type = "inno"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "Julialang.Julia"
+scoop = "main/julia"
+
+[[apps]]
+slug = "jasp"
+name = "JASP"
+publisher = "JASP"
+summary = "Open-source graphical statistics suite offering frequentist and Bayesian analysis workflows."
+categories = ["education", "foss-gems"]
+tags = ["statistics", "science", "bayesian"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/jasp-stats/jasp-desktop"
+repository = "https://github.com/jasp-stats/jasp-desktop"
+version = "0.99.0.0"
+installer_type = "msix"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "JASP.JASP"
+github_repo = "jasp-stats/jasp-desktop"
+
+[[apps]]
+slug = "jamovi"
+name = "jamovi"
+publisher = "The jamovi Project"
+summary = "Open-source intuitive statistical spreadsheet built on R for academic research and teaching."
+categories = ["education", "office-documents", "foss-gems"]
+tags = ["statistics", "spreadsheet", "r"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://www.jamovi.org/download.html"
+version = "28.21.0.0"
+installer_type = "msix"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "Jamovi.Desktop.Current"
+
+[[apps]]
+slug = "logisim-evolution"
+name = "Logisim-evolution"
+publisher = "logisim-evolution developers"
+summary = "Open-source digital logic circuit simulator for designing and testing CPUs and gates."
+categories = ["education", "developer", "foss-gems"]
+tags = ["circuits", "digital-logic", "simulation"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://github.com/logisim-evolution/logisim-evolution"
+repository = "https://github.com/logisim-evolution/logisim-evolution"
+version = "5.1.0"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "logisim-evolution.logisim-evolution"
+scoop = "extras/logisim-evolution"
+github_repo = "logisim-evolution/logisim-evolution"

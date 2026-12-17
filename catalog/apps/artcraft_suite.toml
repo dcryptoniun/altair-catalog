@@ -190,7 +190,7 @@ name = "WordCraft"
 publisher = "Learning Machines LLC"
 summary = "Open-source clean-room word processor written from scratch in pure Rust."
 description = "Fast local document editor supporting rich typography, DOCX round-tripping, styles, headers/footers, and print-ready PDF export."
-categories = ["productivity", "foss-gems"]
+categories = ["productivity", "office-documents", "foss-gems"]
 tags = ["word-processor", "documents", "docx", "writing", "rust", "artcraft"]
 badges = ["foss", "verified", "no-telemetry", "portable"]
 license = "MIT OR Apache-2.0"
@@ -213,7 +213,7 @@ name = "GridCraft"
 publisher = "Learning Machines LLC"
 summary = "Open-source clean-room spreadsheet application written in pure Rust."
 description = "XLSX/CSV compatible spreadsheet engine with 500+ worksheet functions, dynamic arrays, PivotTables, 17 chart types, and virtualized scrolling."
-categories = ["productivity", "foss-gems"]
+categories = ["productivity", "office-documents", "foss-gems"]
 tags = ["spreadsheet", "xlsx", "formulas", "charts", "rust", "artcraft"]
 badges = ["foss", "verified", "no-telemetry"]
 license = "MIT OR Apache-2.0"
@@ -236,7 +236,7 @@ name = "DeckCraft"
 publisher = "Learning Machines LLC"
 summary = "Open-source presentation & slide deck editor written from scratch in pure Rust."
 description = "Craft crisp slide decks with master layouts, vector shapes, presenter notes, transitions, and PPTX/PDF interoperability."
-categories = ["productivity", "design"]
+categories = ["productivity", "office-documents", "design"]
 tags = ["presentations", "slides", "pptx", "keynote", "rust", "artcraft"]
 badges = ["foss", "verified", "no-telemetry"]
 license = "MIT OR Apache-2.0"
@@ -259,7 +259,7 @@ name = "PdfCraft"
 publisher = "Learning Machines LLC"
 summary = "Open-source PDF reader and editor written from scratch in pure Rust."
 description = "Fast PDF viewer and editor with kerning/ligature fidelity, RTL & vertical CJK text rendering, annotations, blend modes, and clean export."
-categories = ["productivity", "utilities", "foss-gems"]
+categories = ["productivity", "office-documents", "utilities", "foss-gems"]
 tags = ["pdf", "reader", "editor", "annotations", "rust", "artcraft"]
 badges = ["foss", "verified", "no-telemetry"]
 license = "MIT OR Apache-2.0"
@@ -298,4 +298,198 @@ popularity_score = 87
 winget = "ArtCraft.CraftAnything"
 github_repo = "storytold/craft-anything"
 portable_available = false
+
+[[apps]]
+slug = "artcraft"
+name = "ArtCraft"
+publisher = "Learning Machines LLC"
+summary = "Open-source interactive AI image and video creation IDE with 2D compositing and 3D scene staging."
+description = "Compose in 2D, stage scenes in 3D, pose characters, and run image/video generation workflows with visual controls for repeatable creative results."
+categories = ["ai", "design", "media", "foss-gems"]
+tags = ["ai-art", "compositing", "3d", "video", "image-generation", "artcraft"]
+badges = ["foss", "verified", "no-admin"]
+license = "MIT OR Apache-2.0"
+homepage = "https://getartcraft.com/"
+repository = "https://github.com/storytold/artcraft"
+version = "0.41.1"
+installer_type = "nullsoft"
+self_updating = false
+no_admin_required = true
+popularity_score = 90
+
+[apps.sources]
+winget = "ArtCraft.ArtCraft"
+github_repo = "storytold/artcraft"
+github_setup_asset = "ArtCraft_{version}_x64-setup.exe"
+portable_available = false
+
+[[apps]]
+slug = "craft-launcher"
+name = "ArtCraft Launcher"
+publisher = "Learning Machines LLC"
+summary = "Unified launcher and installer manager for the open-source ArtCraft Crafting Apps suite."
+description = "Discover, install, launch, and manage updates for all ArtCraft Rust creative and productivity applications from one lightweight hub."
+categories = ["utilities", "design", "foss-gems"]
+tags = ["launcher", "suite", "updater", "rust", "artcraft"]
+badges = ["foss", "verified", "no-telemetry", "portable"]
+license = "MIT OR Apache-2.0"
+homepage = "https://github.com/storytold/craft-launcher"
+repository = "https://github.com/storytold/craft-launcher"
+version = "0.21.0"
+installer_type = "wix"
+self_updating = false
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "ArtCraft.CraftLauncher"
+github_repo = "storytold/craft-launcher"
+github_setup_asset = "artcraft-launcher-{version}-windows-x64.msi"
+github_portable_asset = "artcraft-launcher-{version}-windows-x64-portable.zip"
+github_arm64_asset = "artcraft-launcher-{version}-windows-arm64.msi"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/storytold/craft-launcher/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.artcraft-launcher.png"
+
+[[apps]]
+slug = "designcraft"
+name = "DesignCraft"
+publisher = "Learning Machines LLC"
+summary = "Open-source page layout and desktop publishing studio written from scratch in pure Rust."
+description = "Clean-room desktop publishing editor supporting multi-page layouts, master pages, advanced typography, CMYK/spot color workflows, and print-ready PDF export."
+categories = ["design", "office-documents", "foss-gems"]
+tags = ["publishing", "layout", "typography", "dtp", "rust", "artcraft"]
+badges = ["foss", "verified", "no-telemetry", "portable"]
+license = "MIT OR Apache-2.0"
+homepage = "https://getartcraft.com/apps/designcraft"
+repository = "https://github.com/storytold/designcraft"
+version = "0.22.0"
+installer_type = "wix"
+self_updating = false
+no_admin_required = false
+popularity_score = 83
+
+[apps.sources]
+winget = "ArtCraft.DesignCraft"
+github_repo = "storytold/designcraft"
+github_setup_asset = "designcraft-{version}-windows-x64.msi"
+github_portable_asset = "designcraft-{version}-windows-x64-portable.zip"
+github_arm64_asset = "designcraft-{version}-windows-arm64.msi"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.designcraft.png"
+
+[[apps]]
+slug = "figcraft"
+name = "FigCraft"
+publisher = "Learning Machines LLC"
+summary = "Open-source UI/UX interface design and prototyping tool written from scratch in pure Rust."
+description = "Clean-room collaborative interface design studio with auto-layout frames, component variants, vector editing, and interactive prototyping."
+categories = ["design", "developer", "foss-gems"]
+tags = ["ui-design", "prototyping", "figma-alternative", "vector", "rust", "artcraft"]
+badges = ["foss", "verified", "no-telemetry", "portable", "no-admin"]
+license = "MIT OR Apache-2.0"
+homepage = "https://getartcraft.com/apps/figcraft"
+repository = "https://github.com/storytold/figcraft"
+version = "0.21.0"
+installer_type = "wix"
+self_updating = false
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "ArtCraft.FigCraft"
+github_repo = "storytold/figcraft"
+github_setup_asset = "figcraft-{version}-windows-x64.msi"
+github_portable_asset = "figcraft-{version}-windows-x64-portable.zip"
+github_arm64_asset = "figcraft-{version}-windows-arm64.msi"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/storytold/figcraft/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.figcraft.png"
+
+[[apps]]
+slug = "soundcraft"
+name = "SoundCraft"
+publisher = "Learning Machines LLC"
+summary = "Open-source digital audio workstation (DAW) for multitrack recording and mixing in pure Rust."
+description = "Clean-room multitrack audio workstation with Shuffle/Slip/Spot/Grid edit modes, CLAP and VST3 plugin hosting, MIDI piano roll, surround buses, and LUFS metering."
+categories = ["media", "foss-gems"]
+tags = ["daw", "audio-editor", "mixing", "midi", "vst3", "rust", "artcraft"]
+badges = ["foss", "verified", "no-telemetry", "portable"]
+license = "MIT OR Apache-2.0"
+homepage = "https://getartcraft.com/apps/soundcraft"
+repository = "https://github.com/storytold/soundcraft"
+version = "0.21.0"
+installer_type = "wix"
+self_updating = false
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "ArtCraft.SoundCraft"
+github_repo = "storytold/soundcraft"
+github_setup_asset = "soundcraft-{version}-windows-x64.msi"
+github_portable_asset = "soundcraft-{version}-windows-x64-portable.zip"
+github_arm64_asset = "soundcraft-{version}-windows-arm64.msi"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/storytold/soundcraft/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.soundcraft.png"
+
+[[apps]]
+slug = "anicraft"
+name = "AniCraft"
+publisher = "Learning Machines LLC"
+summary = "Open-source 2D vector animation and timeline studio written from scratch in pure Rust."
+description = "Clean-room 2D character and motion animation studio with symbol timelines, bone rigging, onion skinning, and vector keyframing."
+categories = ["design", "media", "foss-gems"]
+tags = ["animation", "2d", "timeline", "keyframes", "rust", "artcraft"]
+badges = ["foss", "no-telemetry", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://getartcraft.com/apps/anicraft"
+repository = "https://github.com/storytold/anicraft"
+version = "0.3.0"
+installer_type = "wix"
+self_updating = false
+no_admin_required = true
+popularity_score = 81
+
+[apps.sources]
+github_repo = "storytold/anicraft"
+github_setup_asset = "anicraft-{version}-windows-x64.msi"
+github_portable_asset = "anicraft-{version}-windows-x64-portable.zip"
+github_arm64_asset = "anicraft-{version}-windows-arm64.msi"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/storytold/anicraft/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.anicraft.png"
+
+[[apps]]
+slug = "loopcraft"
+name = "LoopCraft"
+publisher = "Learning Machines LLC"
+summary = "Open-source pattern-based music production workstation and beat maker written in pure Rust."
+description = "Fast pattern sequencer, synth rack, sampler, and song arranger designed for beat-making and electronic music composition."
+categories = ["media", "foss-gems"]
+tags = ["music", "beat-maker", "sequencer", "daw", "rust", "artcraft"]
+badges = ["foss", "no-telemetry", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://getartcraft.com/apps/loopcraft"
+repository = "https://github.com/storytold/loopcraft"
+version = "0.1.1"
+installer_type = "portable (zip)"
+self_updating = false
+no_admin_required = true
+popularity_score = 78
+
+[apps.sources]
+github_repo = "storytold/loopcraft"
+github_portable_asset = "loopcraft-*-windows-x86_64-nightly.zip"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/storytold/loopcraft/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.loopcraft.png"
 

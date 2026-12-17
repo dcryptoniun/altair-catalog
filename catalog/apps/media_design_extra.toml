@@ -383,7 +383,7 @@ slug = "scribus"
 name = "Scribus"
 publisher = "The Scribus Team"
 summary = "Open-source desktop publishing application for print layout, brochures, and CMYK PDFs."
-categories = ["design", "productivity"]
+categories = ["design", "office-documents", "productivity"]
 tags = ["publishing", "layout", "pdf"]
 badges = ["foss", "verified", "no-telemetry"]
 license = "GPL-2.0-or-later"
@@ -394,3 +394,547 @@ popularity_score = 77
 
 [apps.sources]
 winget = "Scribus.Scribus"
+
+[[apps]]
+slug = "shutter-encoder"
+name = "Shutter Encoder"
+publisher = "Paul Pacifico"
+summary = "Open-source professional video, audio, and image converter powered by FFmpeg."
+categories = ["media", "design", "foss-gems"]
+tags = ["encoder", "ffmpeg", "converter"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://www.shutterencoder.com/"
+version = "20.6"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 89
+
+[apps.sources]
+winget = "PaulPacifico.ShutterEncoder"
+
+[[apps]]
+slug = "mkvtoolnix"
+name = "MKVToolNix"
+publisher = "Moritz Bunkus"
+summary = "Open-source toolkit for inspecting, muxing, splitting, and editing Matroska (MKV) video files."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["mkv", "muxer", "subtitles"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://mkvtoolnix.download/"
+version = "103.0.0"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "MoritzBunkus.MKVToolNix"
+scoop = "extras/mkvtoolnix"
+
+[[apps]]
+slug = "mediainfo"
+name = "MediaInfo"
+publisher = "MediaArea.net"
+summary = "Technical inspector displaying codecs, bitrates, HDR metadata, and audio tracks for media files."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["codecs", "metadata", "inspector"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "BSD-2-Clause"
+homepage = "https://mediaarea.net/MediaInfo"
+version = "26.10"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 85
+
+[apps.sources]
+winget = "MediaArea.MediaInfo.GUI"
+
+[[apps]]
+slug = "mp3tag"
+name = "Mp3tag"
+publisher = "Florian Heidenreich"
+summary = "Powerful metadata tag editor for MP3, FLAC, Opus, and M4A libraries with MusicBrainz lookup."
+categories = ["media", "utilities"]
+tags = ["audio", "tags", "id3", "flac"]
+badges = ["verified"]
+license = "Freeware"
+homepage = "https://www.mp3tag.de/en/"
+version = "3.37.1"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 87
+
+[apps.sources]
+winget = "FlorianHeidenreich.Mp3tag"
+scoop = "extras/mp3tag"
+
+[[apps]]
+slug = "musicbrainz-picard"
+name = "MusicBrainz Picard"
+publisher = "MusicBrainz"
+summary = "Open-source cross-platform music tagger using acoustic fingerprinting to organize albums."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["audio", "tags", "musicbrainz"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://picard.musicbrainz.org/"
+version = "3.0.6"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "MusicBrainz.Picard"
+scoop = "extras/picard"
+
+[[apps]]
+slug = "dopamine"
+name = "Dopamine"
+publisher = "Digimezzo"
+summary = "Clean, modern open-source local audio player with folder browsing, lyrics, and gapless playback."
+categories = ["media", "foss-gems"]
+tags = ["music-player", "audio", "flac"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://github.com/digimezzo/dopamine"
+repository = "https://github.com/digimezzo/dopamine"
+version = "3.0.12"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "Digimezzo.Dopamine.3"
+github_repo = "digimezzo/dopamine"
+
+[[apps]]
+slug = "spotube"
+name = "Spotube"
+publisher = "Team Spotube"
+summary = "Open-source lightweight Spotify-compatible music client using YouTube/Piped audio streams."
+categories = ["media", "foss-gems"]
+tags = ["music", "streaming", "spotify-client"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "AGPL-3.0-or-later"
+homepage = "https://spotube.org"
+repository = "https://github.com/team-spotube/spotube"
+version = "6.2.0"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "KRTirtho.Spotube"
+scoop = "extras/spotube"
+github_repo = "team-spotube/spotube"
+
+[[apps]]
+slug = "feishin"
+name = "Feishin"
+publisher = "jeffvli"
+summary = "Modern open-source desktop music player for Navidrome, Jellyfin, and Subsonic servers."
+categories = ["media", "foss-gems"]
+tags = ["music-player", "navidrome", "jellyfin", "subsonic"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/jeffvli/feishin"
+repository = "https://github.com/jeffvli/feishin"
+version = "1.17.0"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "jeffvli.Feishin"
+scoop = "extras/feishin"
+github_repo = "jeffvli/feishin"
+
+[[apps]]
+slug = "freetube"
+name = "FreeTube"
+publisher = "FreeTube Team"
+summary = "Privacy-friendly open-source YouTube desktop client with local subscriptions and SponsorBlock."
+categories = ["media", "security", "foss-gems"]
+tags = ["youtube", "privacy", "video"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "AGPL-3.0"
+homepage = "https://freetubeapp.io/"
+repository = "https://github.com/FreeTubeApp/FreeTube"
+version = "0.26.0"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 88
+
+[apps.sources]
+winget = "FreeTube.FreeTube"
+scoop = "extras/freetube"
+github_repo = "FreeTubeApp/FreeTube"
+
+[[apps]]
+slug = "fxsound"
+name = "FxSound"
+publisher = "FxSound LLC"
+summary = "Open-source Windows system-wide audio equalizer, clarity enhancer, and bass booster."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["equalizer", "audio", "dsp"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "AGPLv3"
+homepage = "https://www.fxsound.com/download"
+version = "1.2.18.0"
+installer_type = "exe"
+no_admin_required = false
+popularity_score = 85
+
+[apps.sources]
+winget = "FxSound.FxSound"
+
+[[apps]]
+slug = "spicetify"
+name = "Spicetify"
+publisher = "Spicetify"
+summary = "Command-line customization tool for theming and extending the Spotify desktop client."
+categories = ["media", "customization", "foss-gems"]
+tags = ["spotify", "themes", "cli"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "LGPL-2.1"
+homepage = "https://spicetify.app/"
+repository = "https://github.com/spicetify/cli"
+version = "2.46.7"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "Spicetify.Spicetify"
+github_repo = "spicetify/cli"
+portable_available = true
+
+[[apps]]
+slug = "freecad"
+name = "FreeCAD"
+publisher = "FreeCAD Team"
+summary = "Open-source parametric 3D CAD modeler for mechanical engineering, architecture, and 3D printing."
+categories = ["design", "education", "foss-gems"]
+tags = ["cad", "3d", "parametric"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "LGPL-2.0-or-later"
+homepage = "https://www.freecad.org/downloads.php"
+repository = "https://github.com/FreeCAD/FreeCAD"
+version = "26.3"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 88
+
+[apps.sources]
+winget = "FreeCAD.FreeCAD"
+scoop = "extras/freecad"
+github_repo = "FreeCAD/FreeCAD"
+
+[[apps]]
+slug = "librecad"
+name = "LibreCAD"
+publisher = "LibreCAD Team"
+summary = "Free open-source 2D CAD drafting application supporting DXF/DWG plans and technical drawings."
+categories = ["design", "education", "foss-gems"]
+tags = ["cad", "2d", "dxf", "drafting"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPLv2"
+homepage = "https://librecad.org/"
+repository = "https://github.com/LibreCAD/LibreCAD"
+version = "2.2.1.6"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 81
+
+[apps.sources]
+winget = "LibreCAD.LibreCAD"
+scoop = "extras/librecad"
+github_repo = "LibreCAD/LibreCAD"
+
+[[apps]]
+slug = "prusaslicer"
+name = "PrusaSlicer"
+publisher = "Prusa Research"
+summary = "Open-source 3D printing slicer generating high-quality G-code for FFF and SLA printers."
+categories = ["design", "utilities", "foss-gems"]
+tags = ["3d-printing", "slicer", "gcode"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "AGPL-3.0"
+homepage = "https://www.prusa3d.com/prusaslicer/"
+repository = "https://github.com/prusa3d/PrusaSlicer"
+version = "2.9.8"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 86
+
+[apps.sources]
+winget = "Prusa3D.PrusaSlicer"
+scoop = "extras/prusaslicer"
+github_repo = "prusa3d/PrusaSlicer"
+
+[[apps]]
+slug = "orcaslicer"
+name = "OrcaSlicer"
+publisher = "SoftFever"
+summary = "Feature-packed open-source 3D printing slicer with built-in calibration tests and printer profiles."
+categories = ["design", "utilities", "foss-gems"]
+tags = ["3d-printing", "slicer", "calibration"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "AGPL-3.0"
+homepage = "https://orcaslicer.com/"
+repository = "https://github.com/OrcaSlicer/OrcaSlicer"
+version = "2.5.4"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 88
+
+[apps.sources]
+winget = "SoftFever.OrcaSlicer"
+scoop = "extras/orcaslicer"
+github_repo = "OrcaSlicer/OrcaSlicer"
+
+[[apps]]
+slug = "bambu-studio"
+name = "Bambu Studio"
+publisher = "Bambulab"
+summary = "Open-source 3D printer slicing and remote monitoring studio for Bambu Lab printers."
+categories = ["design", "utilities", "foss-gems"]
+tags = ["3d-printing", "slicer", "bambu"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/bambulab/BambuStudio"
+repository = "https://github.com/bambulab/BambuStudio"
+version = "02.09.02.65"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "Bambulab.Bambustudio"
+scoop = "extras/bambu-studio"
+github_repo = "bambulab/BambuStudio"
+
+[[apps]]
+slug = "ultimaker-cura"
+name = "UltiMaker Cura"
+publisher = "UltiMaker"
+summary = "Widely used open-source 3D printing slicer supporting hundreds of third-party printer profiles."
+categories = ["design", "utilities", "foss-gems"]
+tags = ["3d-printing", "slicer", "stl"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "LGPL-3.0"
+homepage = "https://ultimaker.com/software/ultimaker-cura"
+repository = "https://github.com/Ultimaker/Cura"
+version = "5.14.1"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 85
+
+[apps.sources]
+winget = "Ultimaker.Cura"
+scoop = "extras/cura"
+github_repo = "Ultimaker/Cura"
+
+[[apps]]
+slug = "pixelorama"
+name = "Pixelorama"
+publisher = "Orama Interactive"
+summary = "Open-source pixel art editor and sprite animator built with Godot Engine."
+categories = ["design", "gaming", "foss-gems"]
+tags = ["pixel-art", "sprites", "animation"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://orama-interactive.itch.io/pixelorama"
+repository = "https://github.com/Orama-Interactive/Pixelorama"
+version = "1.2.4"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "OramaInteractive.Pixelorama"
+scoop = "extras/pixelorama"
+github_repo = "Orama-Interactive/Pixelorama"
+
+[[apps]]
+slug = "blockbench"
+name = "Blockbench"
+publisher = "JannisX11"
+summary = "Open-source low-poly 3D modeler and texture painter tailored for Minecraft and indie games."
+categories = ["design", "gaming", "foss-gems"]
+tags = ["3d", "low-poly", "minecraft", "modeling"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.blockbench.net/"
+repository = "https://github.com/JannisX11/blockbench"
+version = "5.2.4"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "JannisX11.Blockbench"
+github_repo = "JannisX11/blockbench"
+
+[[apps]]
+slug = "sweet-home-3d"
+name = "Sweet Home 3D"
+publisher = "Space Mushrooms"
+summary = "Open-source interior floor plan designer with instant 3D walkthrough previews."
+categories = ["design", "foss-gems"]
+tags = ["interior-design", "floor-plan", "3d"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0-or-later"
+homepage = "https://www.sweethome3d.com/"
+version = "7.5"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 80
+
+[apps.sources]
+winget = "eTeks.SweetHome3D"
+scoop = "extras/sweethome3d"
+
+[[apps]]
+slug = "fontforge"
+name = "FontForge"
+publisher = "FontForgeBuilds"
+summary = "Open-source outline font editor for creating, inspecting, and converting OTF, TTF, and WOFF fonts."
+categories = ["design", "developer", "foss-gems"]
+tags = ["fonts", "typography", "otf", "ttf"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/fontforge/fontforge"
+repository = "https://github.com/fontforge/fontforge"
+version = "20251009"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 81
+
+[apps.sources]
+winget = "FontForge.FontForge"
+scoop = "extras/fontforge"
+github_repo = "fontforge/fontforge"
+
+[[apps]]
+slug = "picpick"
+name = "PicPick"
+publisher = "NGWIN"
+summary = "All-in-one screen capture tool, image editor, color picker, pixel ruler, and protractor."
+categories = ["design", "utilities"]
+tags = ["screenshot", "color-picker", "editor"]
+badges = ["verified", "no-admin"]
+license = "Freeware"
+homepage = "https://picpick.app/"
+version = "7.7.1"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "NGWIN.PicPick"
+scoop = "extras/picpick"
+
+[[apps]]
+slug = "snipaste"
+name = "Snipaste"
+publisher = "Le Liu"
+summary = "Lightweight screenshot tool that lets you pin captures directly on top of your screen as floating notes."
+categories = ["utilities", "design", "productivity"]
+tags = ["screenshot", "pin", "annotation"]
+badges = ["portable", "verified", "no-admin"]
+license = "Freemium"
+homepage = "https://www.snipaste.com/"
+version = "2.11.3"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 87
+
+[apps.sources]
+winget = "liule.Snipaste"
+scoop = "extras/snipaste"
+portable_available = true
+
+[[apps]]
+slug = "caesium"
+name = "Caesium Image Compressor"
+publisher = "SaeraSoft"
+summary = "Open-source batch image optimizer compressing PNG, JPEG, and WebP files with minimal quality loss."
+categories = ["design", "utilities", "foss-gems"]
+tags = ["image-compression", "webp", "optimizer"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://saerasoft.com/caesium"
+repository = "https://github.com/Lymphatus/caesium-image-compressor"
+version = "2.8.5"
+installer_type = "inno"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "SaeraSoft.CaesiumImageCompressor"
+github_repo = "Lymphatus/caesium-image-compressor"
+
+[[apps]]
+slug = "nomacs"
+name = "nomacs"
+publisher = "TU Wien"
+summary = "Fast open-source image viewer supporting RAW, PSD, TIFF, side-by-side comparison, and basic edits."
+categories = ["media", "design", "foss-gems"]
+tags = ["image-viewer", "raw", "psd"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://nomacs.org/"
+repository = "https://github.com/nomacs/nomacs"
+version = "3.22.5"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 82
+
+[apps.sources]
+winget = "nomacs.nomacs"
+scoop = "extras/nomacs"
+github_repo = "nomacs/nomacs"
+
+[[apps]]
+slug = "qimgv"
+name = "qimgv"
+publisher = "easymodo"
+summary = "Fast, minimal open-source Qt image viewer with WebM/MP4 playback and quick crop/resize."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["image-viewer", "fast", "qt"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://github.com/easymodo/qimgv"
+repository = "https://github.com/easymodo/qimgv"
+version = "1.0.2"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 83
+
+[apps.sources]
+winget = "easymodo.qimgv"
+scoop = "extras/qimgv"
+github_repo = "easymodo/qimgv"
+
+[[apps]]
+slug = "jpegview"
+name = "JPEGView"
+publisher = "Kevin M (sylikc)"
+summary = "Ultra-lightweight open-source image viewer and real-time color/sharpness adjuster for Windows."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["image-viewer", "lightweight", "raw"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-2.0"
+homepage = "https://github.com/sylikc/jpegview"
+repository = "https://github.com/sylikc/jpegview"
+version = "1.3.46.0"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 81
+
+[apps.sources]
+winget = "sylikc.JPEGView"
+scoop = "extras/jpegview-fork"
+github_repo = "sylikc/jpegview"
