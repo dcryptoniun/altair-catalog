@@ -239,3 +239,361 @@ popularity_score = 83
 
 [apps.sources]
 winget = "VB-Audio.Voicemeeter.Banana"
+
+[[apps]]
+slug = "claude-desktop"
+name = "Claude"
+publisher = "Anthropic, PBC"
+summary = "Official desktop workspace for Anthropic Claude with MCP tool integrations and quick capture."
+categories = ["ai", "productivity"]
+tags = ["ai", "llm", "assistant", "mcp"]
+badges = ["verified", "no-admin"]
+license = "Proprietary"
+homepage = "https://claude.ai/download"
+version = "19.9903.1"
+installer_type = "exe"
+no_admin_required = true
+popularity_score = 92
+
+[apps.sources]
+winget = "Anthropic.Claude"
+scoop = "extras/claude"
+
+[[apps]]
+slug = "chatgpt-desktop"
+name = "ChatGPT"
+publisher = "OpenAI"
+summary = "Official Windows desktop client for OpenAI ChatGPT with companion window and voice mode."
+categories = ["ai", "productivity"]
+tags = ["ai", "llm", "assistant", "openai"]
+badges = ["verified", "no-admin"]
+license = "Proprietary"
+homepage = "https://chatgpt.com/download"
+version = "26.1212.4238.0"
+installer_type = "msix"
+no_admin_required = true
+popularity_score = 93
+
+[apps.sources]
+winget = "OpenAI.ChatGPT"
+scoop = "extras/chatgpt"
+
+[[apps]]
+slug = "chatbox"
+name = "Chatbox"
+publisher = "Benn Huang"
+summary = "Cross-platform AI desktop client supporting Ollama, OpenAI, Claude, and custom APIs."
+categories = ["ai", "productivity"]
+tags = ["ai", "llm", "client", "ollama"]
+badges = ["verified", "no-admin"]
+license = "Proprietary"
+homepage = "https://chatboxai.app/"
+version = "1.25.0"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "Bin-Huang.Chatbox"
+
+[[apps]]
+slug = "llama-cpp"
+name = "llama.cpp"
+publisher = "ggml"
+summary = "High-performance C/C++ LLM inference engine and local OpenAI-compatible server for GGUF models."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["llm", "gguf", "inference", "local-ai"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ggml-org/llama.cpp"
+repository = "https://github.com/ggml-org/llama.cpp"
+version = "b13408"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 90
+
+[apps.sources]
+winget = "ggml.llamacpp"
+github_repo = "ggml-org/llama.cpp"
+portable_available = true
+
+[[apps]]
+slug = "comfyui"
+name = "ComfyUI"
+publisher = "Comfy Org"
+summary = "Node-based visual workflow studio for local Stable Diffusion, Flux, and video generation models."
+categories = ["ai", "design", "foss-gems"]
+tags = ["stable-diffusion", "flux", "nodes", "local-ai"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Comfy-Org/desktop"
+repository = "https://github.com/Comfy-Org/desktop"
+version = "1.3.0"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 91
+
+[apps.sources]
+winget = "Comfy.ComfyUI-Desktop"
+github_repo = "Comfy-Org/desktop"
+
+[[apps]]
+slug = "vibe-transcribe"
+name = "vibe"
+publisher = "thewh1teagle"
+summary = "Offline Whisper-powered audio and video transcription app built in Rust with GPU acceleration."
+categories = ["ai", "media", "productivity", "foss-gems"]
+tags = ["whisper", "transcription", "rust", "offline-ai"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/thewh1teagle/vibe"
+repository = "https://github.com/thewh1teagle/vibe"
+version = "3.4.0"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "Thewh1teagle.vibe"
+github_repo = "thewh1teagle/vibe"
+
+[[apps]]
+slug = "gpt4all"
+name = "GPT4All"
+publisher = "Nomic"
+summary = "Privacy-first local LLM desktop runner with LocalDocs RAG over your personal files."
+categories = ["ai", "foss-gems"]
+tags = ["llm", "offline-ai", "rag", "local-models"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://github.com/nomic-ai/gpt4all"
+repository = "https://github.com/nomic-ai/gpt4all"
+version = "3.10.0"
+installer_type = "exe"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "nomic.gpt4all"
+github_repo = "nomic-ai/gpt4all"
+
+[[apps]]
+slug = "opencode"
+name = "OpenCode"
+publisher = "OpenCode"
+summary = "Open-source AI coding agent desktop app supporting local and cloud model providers."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai-coding", "agent", "developer", "llm"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://opencode.ai/"
+version = "2.5.1"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 87
+
+[apps.sources]
+winget = "Anomaly.OpenCode.Desktop"
+
+[[apps]]
+slug = "melonds"
+name = "melonDS"
+publisher = "melonDS"
+summary = "Accurate open-source Nintendo DS and DSi emulator with Wi-Fi and high-res rendering."
+categories = ["gaming", "foss-gems"]
+tags = ["emulator", "nds", "retro"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://melonds.kuribo64.net/"
+version = "1.1"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "melonDS.melonDS"
+portable_available = true
+
+[[apps]]
+slug = "xemu"
+name = "xemu"
+publisher = "xemu Project"
+summary = "Open-source original Xbox emulator with gamepad, networking, and render scaling support."
+categories = ["gaming", "foss-gems"]
+tags = ["emulator", "xbox", "retro"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/xemu-project/xemu"
+repository = "https://github.com/xemu-project/xemu"
+version = "0.8.140"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 81
+
+[apps.sources]
+winget = "xemu-project.xemu"
+github_repo = "xemu-project/xemu"
+portable_available = true
+
+[[apps]]
+slug = "vita3k"
+name = "Vita3K"
+publisher = "Vita3K"
+summary = "Experimental open-source PlayStation Vita emulator for Windows with Vulkan rendering."
+categories = ["gaming", "foss-gems"]
+tags = ["emulator", "psvita", "vulkan"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/Vita3K/Vita3K"
+repository = "https://github.com/Vita3K/Vita3K"
+version = "0.2.1.4669"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 80
+
+[apps.sources]
+winget = "Vita3K.Vita3K"
+github_repo = "Vita3K/Vita3K"
+portable_available = true
+
+[[apps]]
+slug = "shadps4"
+name = "shadPS4"
+publisher = "shadps4-emu"
+summary = "Fast-developing open-source PlayStation 4 emulator written in C++ for Windows."
+categories = ["gaming", "foss-gems"]
+tags = ["emulator", "ps4", "vulkan"]
+badges = ["foss", "portable", "verified", "no-telemetry", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://shadps4.net/downloads/"
+repository = "https://github.com/shadps4-emu/shadPS4"
+version = "0.21.0"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "shadps4-emu.shadPS4"
+github_repo = "shadps4-emu/shadPS4"
+portable_available = true
+
+[[apps]]
+slug = "duckstation"
+name = "DuckStation"
+publisher = "Stenzek"
+summary = "High-precision PlayStation 1 (PSX) emulator featuring PGXP geometry correction and upscaling."
+categories = ["gaming"]
+tags = ["emulator", "ps1", "retro"]
+badges = ["portable", "verified", "no-admin"]
+license = "CC BY-NC-ND 4.0"
+homepage = "https://github.com/stenzek/duckstation"
+repository = "https://github.com/stenzek/duckstation"
+version = "0.1.11894"
+installer_type = "portable (zip)"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "Stenzek.DuckStation"
+github_repo = "stenzek/duckstation"
+portable_available = true
+
+[[apps]]
+slug = "mgba"
+name = "mGBA"
+publisher = "Jeffrey Pfau"
+summary = "Fast, accurate open-source Game Boy Advance, Game Boy, and GB Color emulator."
+categories = ["gaming", "foss-gems"]
+tags = ["emulator", "gba", "retro"]
+badges = ["verified"]
+license = "Mozilla Public License 2.0"
+homepage = "https://mgba.io"
+repository = "https://github.com/mgba-emu/mgba"
+version = "0.10.5"
+installer_type = "inno"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "JeffreyPfau.mGBA"
+github_repo = "mgba-emu/mgba"
+
+[[apps]]
+slug = "dlss-swapper"
+name = "DLSS Swapper"
+publisher = "beeradmoore"
+summary = "Open-source utility to manage and upgrade DLSS, FSR, and XeSS DLL versions across installed games."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["dlss", "fsr", "xess", "nvidia"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "GPL-3.0"
+homepage = "https://github.com/beeradmoore/dlss-swapper"
+repository = "https://github.com/beeradmoore/dlss-swapper"
+version = "1.2.7.0"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 87
+
+[apps.sources]
+winget = "beeradmoore.dlss-swapper"
+github_repo = "beeradmoore/dlss-swapper"
+
+[[apps]]
+slug = "vortex-mod-manager"
+name = "Vortex"
+publisher = "Black Tree Gaming Ltd."
+summary = "Official Nexus Mods manager supporting Fallout, Skyrim, Cyberpunk 2077, and hundreds of PC games."
+categories = ["gaming", "utilities"]
+tags = ["mods", "nexusmods", "mod-manager"]
+badges = ["foss", "verified"]
+license = "GPL-3.0"
+homepage = "https://github.com/Nexus-Mods/Vortex"
+repository = "https://github.com/Nexus-Mods/Vortex"
+version = "2.12.0"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 86
+
+[apps.sources]
+winget = "NexusMods.Vortex"
+github_repo = "Nexus-Mods/Vortex"
+
+[[apps]]
+slug = "r2modman"
+name = "r2modman"
+publisher = "ebkr"
+summary = "Open-source Thunderstore mod manager for Risk of Rain 2, Lethal Company, Valheim, and more."
+categories = ["gaming", "foss-gems"]
+tags = ["mods", "thunderstore", "mod-manager"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ebkr/r2modmanPlus"
+repository = "https://github.com/ebkr/r2modmanPlus"
+version = "3.2.22"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "ebkr.r2modman"
+github_repo = "ebkr/r2modmanPlus"
+
+[[apps]]
+slug = "mumble"
+name = "Mumble"
+publisher = "Mumble VoIP"
+summary = "Low-latency open-source VoIP voice chat with positional audio and strong encryption."
+categories = ["gaming", "communication", "foss-gems"]
+tags = ["voip", "voice-chat", "gaming"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "BSD 3 Clause"
+homepage = "https://www.mumble.info/"
+repository = "https://github.com/mumble-voip/mumble"
+version = "1.5.939"
+installer_type = "burn"
+no_admin_required = false
+popularity_score = 79
+
+[apps.sources]
+winget = "Mumble.Mumble.Client"
+github_repo = "mumble-voip/mumble"

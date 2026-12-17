@@ -282,7 +282,7 @@ slug = "xournalpp"
 name = "Xournal++"
 publisher = "The Xournal++ Team"
 summary = "Handwriting note-taking and PDF annotation journal with Wacom and Windows Ink support."
-categories = ["productivity", "education", "foss-gems"]
+categories = ["productivity", "office-documents", "education", "foss-gems"]
 tags = ["pdf", "stylus", "notes"]
 badges = ["foss", "verified", "no-telemetry"]
 license = "GPL-2.0"
@@ -371,3 +371,369 @@ popularity_score = 77
 [apps.sources]
 winget = "Freeplane.Freeplane"
 github_repo = "freeplane/freeplane"
+
+[[apps]]
+slug = "affine"
+name = "AFFiNE"
+publisher = "AFFiNE"
+summary = "Local-first open-source workspace combining docs, whiteboards, and databases."
+categories = ["productivity", "office-documents", "design"]
+tags = ["notes", "whiteboard", "local-first"]
+badges = ["verified", "no-admin"]
+license = "Proprietary"
+homepage = "https://github.com/toeverything/AFFiNE"
+repository = "https://github.com/toeverything/AFFiNE"
+version = "0.27.4"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "ToEverything.AFFiNE"
+scoop = "extras/affine"
+github_repo = "toeverything/AFFiNE"
+
+[[apps]]
+slug = "anytype"
+name = "Anytype"
+publisher = "Any Association"
+summary = "Local-first encrypted knowledge base and object-based workspace with P2P sync."
+categories = ["productivity", "security"]
+tags = ["notes", "knowledge-base", "e2ee", "local-first"]
+badges = ["verified"]
+license = "Proprietary"
+homepage = "https://download.anytype.io/"
+version = "0.57.7"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 87
+
+[apps.sources]
+winget = "AnyAssociation.Anytype"
+scoop = "extras/anytype"
+
+[[apps]]
+slug = "siyuan"
+name = "SiYuan"
+publisher = "Yunnan Liandi Technology Co., Ltd."
+summary = "Privacy-first open-source block-based note-taking and personal knowledge management system."
+categories = ["productivity", "office-documents", "foss-gems"]
+tags = ["notes", "markdown", "knowledge-base"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://b3log.org/siyuan/en"
+repository = "https://github.com/siyuan-note/siyuan"
+version = "3.9.0"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "B3log.SiYuan"
+github_repo = "siyuan-note/siyuan"
+
+[[apps]]
+slug = "notesnook"
+name = "Notesnook"
+publisher = "Streetwriters"
+summary = "Zero-knowledge open-source end-to-end encrypted notebook and rich note-taking app."
+categories = ["productivity", "security", "foss-gems"]
+tags = ["notes", "e2ee", "privacy"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://notesnook.com/"
+repository = "https://github.com/streetwriters/notesnook"
+version = "3.4.14"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "Streetwriters.Notesnook"
+scoop = "extras/notesnook"
+github_repo = "streetwriters/notesnook"
+
+[[apps]]
+slug = "triliumnext-notes"
+name = "TriliumNext Notes"
+publisher = "TriliumNext Notes Team"
+summary = "Hierarchical open-source personal knowledge base with scripting, canvas notes, and self-hosting."
+categories = ["productivity", "foss-gems"]
+tags = ["notes", "knowledge-base", "hierarchical"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/TriliumNext/Notes"
+repository = "https://github.com/TriliumNext/Trilium"
+version = "0.108.1"
+installer_type = "exe"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "TriliumNext.Notes"
+scoop = "extras/trilium"
+github_repo = "TriliumNext/Trilium"
+
+[[apps]]
+slug = "qownnotes"
+name = "QOwnNotes"
+publisher = "pbek"
+summary = "Fast native C++ plain-text Markdown note manager with Nextcloud/ownCloud sync support."
+categories = ["productivity", "office-documents", "foss-gems"]
+tags = ["markdown", "notes", "nextcloud"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/pbek/QOwnNotes"
+repository = "https://github.com/pbek/QOwnNotes"
+version = "26.12.9"
+installer_type = "wix"
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+winget = "pbek.QOwnNotes"
+scoop = "extras/qownnotes"
+github_repo = "pbek/QOwnNotes"
+
+[[apps]]
+slug = "activitywatch"
+name = "ActivityWatch"
+publisher = "ActivityWatch Contributors"
+summary = "Open-source privacy-first local automatic time tracker recording app and window usage."
+categories = ["productivity", "utilities", "foss-gems"]
+tags = ["time-tracking", "local-first", "analytics"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://activitywatch.net/"
+repository = "https://github.com/ActivityWatch/activitywatch"
+version = "0.14.3"
+installer_type = "inno"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "ActivityWatch.ActivityWatch"
+scoop = "extras/activitywatch"
+github_repo = "ActivityWatch/activitywatch"
+
+[[apps]]
+slug = "super-productivity"
+name = "Super Productivity"
+publisher = "Johannes Millan"
+summary = "Open-source to-do list, timebox planner, and Jira/GitHub task tracker with Pomodoro timer."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["tasks", "pomodoro", "time-tracking"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "MIT"
+homepage = "https://super-productivity.com/"
+repository = "https://github.com/super-productivity/super-productivity"
+version = "20.3.2"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 84
+
+[apps.sources]
+winget = "JohannesMillan.superProductivity"
+github_repo = "super-productivity/super-productivity"
+
+[[apps]]
+slug = "stretchly"
+name = "Stretchly"
+publisher = "Jan Hovancik"
+summary = "Gentle open-source break reminder app encouraging microbreaks and eye rest."
+categories = ["productivity", "utilities", "foss-gems"]
+tags = ["health", "breaks", "ergonomics"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://hovancik.net/stretchly"
+repository = "https://github.com/hovancik/stretchly"
+version = "1.22.1"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "Stretchly.Stretchly"
+scoop = "extras/stretchly"
+github_repo = "hovancik/stretchly"
+
+[[apps]]
+slug = "notion-calendar"
+name = "Notion Calendar"
+publisher = "Notion Labs, Inc."
+summary = "Integrated desktop calendar connecting Google Calendar events with Notion pages and timeblocking."
+categories = ["productivity"]
+tags = ["calendar", "scheduling", "notion"]
+badges = ["verified", "no-admin"]
+license = "Proprietary"
+homepage = "https://www.notion.com/product/calendar"
+version = "1.133.0"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 85
+
+[apps.sources]
+winget = "Notion.NotionCalendar"
+
+[[apps]]
+slug = "ueli"
+name = "ueli"
+publisher = "Oliver Schwendener"
+summary = "Open-source cross-platform keystroke launcher for apps, files, web search, and calculations."
+categories = ["utilities", "productivity", "foss-gems"]
+tags = ["launcher", "spotlight", "keyboard"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://www.ueli.app/"
+repository = "https://github.com/oliverschwendener/ueli"
+version = "9.29.2"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 83
+
+[apps.sources]
+winget = "OliverSchwendener.ueli"
+scoop = "extras/ueli"
+github_repo = "oliverschwendener/ueli"
+
+[[apps]]
+slug = "fluent-search"
+name = "Fluent Search"
+publisher = "BlastApps"
+summary = "Fast Fluent Design Windows launcher searching apps, files, browser tabs, and in-app UI controls."
+categories = ["utilities", "productivity"]
+tags = ["launcher", "search", "windows"]
+badges = ["verified", "no-admin"]
+license = "© Copyright Fluent Search"
+homepage = "https://fluentsearch.net"
+repository = "https://github.com/adirh3/Fluent-Search"
+version = "1.0.1.4"
+installer_type = "inno"
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "BlastApps.FluentSearch"
+github_repo = "adirh3/Fluent-Search"
+
+[[apps]]
+slug = "vicinae"
+name = "Vicinae"
+publisher = "Vicinae"
+summary = "High-speed native C++ desktop launcher with Raycast-compatible extensions and clipboard history."
+categories = ["utilities", "productivity", "foss-gems"]
+tags = ["launcher", "extensions", "clipboard"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://vicinae.com/"
+repository = "https://github.com/vicinaehq/vicinae"
+version = "0.31.2"
+installer_type = "inno"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "Vicinae.Vicinae"
+scoop = "extras/vicinae"
+github_repo = "vicinaehq/vicinae"
+
+[[apps]]
+slug = "simplex-chat"
+name = "SimpleX Chat"
+publisher = "SimpleX"
+summary = "Decentralized open-source messenger operating without user IDs or central identity servers."
+categories = ["communication", "security", "foss-gems"]
+tags = ["messaging", "privacy", "e2ee"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "AGPL-3.0"
+homepage = "https://simplex.chat/"
+repository = "https://github.com/simplex-chat/simplex-chat"
+version = "7.1.7"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 85
+
+[apps.sources]
+winget = "SimpleX.SimpleX-Chat"
+scoop = "main/simplex-chat"
+github_repo = "simplex-chat/simplex-chat"
+
+[[apps]]
+slug = "beeper"
+name = "Beeper"
+publisher = "Beeper Inc."
+summary = "Unified desktop inbox bridging WhatsApp, Signal, Telegram, Slack, Discord, and Instagram."
+categories = ["communication", "productivity"]
+tags = ["chat", "unified-inbox", "messaging"]
+badges = ["verified", "no-admin"]
+license = "Proprietary"
+homepage = "https://www.beeper.com/download"
+version = "4.3.418"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+winget = "Beeper.Beeper"
+scoop = "extras/beeper"
+
+[[apps]]
+slug = "ferdium"
+name = "Ferdium"
+publisher = "Ferdium Contributors"
+summary = "Open-source multi-service desktop workspace uniting messaging, email, and web apps in one window."
+categories = ["communication", "productivity", "foss-gems"]
+tags = ["messaging", "workspace", "multi-service"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "Apache-2.0"
+homepage = "https://github.com/ferdium/ferdium-app"
+repository = "https://github.com/ferdium/ferdium-app"
+version = "7.2.3"
+installer_type = "nullsoft"
+no_admin_required = false
+popularity_score = 82
+
+[apps.sources]
+winget = "Ferdium.Ferdium"
+scoop = "extras/ferdium"
+github_repo = "ferdium/ferdium-app"
+
+[[apps]]
+slug = "mattermost"
+name = "Mattermost"
+publisher = "Mattermost, Inc."
+summary = "Open-source self-hosted team messaging and developer collaboration desktop client."
+categories = ["communication", "developer"]
+tags = ["chat", "team", "self-hosted"]
+badges = ["foss", "verified", "no-telemetry"]
+license = "Apache-2.0"
+homepage = "https://mattermost.com/apps/"
+repository = "https://github.com/mattermost/desktop"
+version = "6.4.3"
+installer_type = "wix"
+no_admin_required = false
+popularity_score = 80
+
+[apps.sources]
+winget = "Mattermost.MattermostDesktop"
+github_repo = "mattermost/desktop"
+
+[[apps]]
+slug = "rocketchat"
+name = "Rocket.Chat"
+publisher = "Rocket.Chat Support"
+summary = "Open-source team communication desktop client for secure self-hosted Rocket.Chat servers."
+categories = ["communication"]
+tags = ["chat", "team", "self-hosted"]
+badges = ["foss", "verified", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://rocket.chat/"
+repository = "https://github.com/RocketChat/Rocket.Chat.Electron"
+version = "4.20.0"
+installer_type = "nullsoft"
+no_admin_required = true
+popularity_score = 78
+
+[apps.sources]
+winget = "RocketChat.RocketChat"
+github_repo = "RocketChat/Rocket.Chat.Electron"
