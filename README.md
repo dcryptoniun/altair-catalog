@@ -38,7 +38,26 @@ python3 -m unittest discover -s tests
 
 ## Developer Badges (Listed on Altair / Install with Altair)
 
-Once your app is merged into this catalog, embed an official badge in your README or docs using the interactive generator at **[altair.gerstudio.com/docs#badges](https://altair.gerstudio.com/docs#badges)** (Markdown, HTML, reStructuredText, AsciiDoc, and BBCode):
+Once your app is merged into this catalog, embed an official badge in your README, website, or docs using the interactive generator at **[altair.gerstudio.com/docs#badges](https://altair.gerstudio.com/docs#badges)** (Markdown, HTML, reStructuredText, AsciiDoc, and BBCode). Linking with `?launch=1` opens your app directly in Altair (`altair://app/<slug>` on v0.6.3+) and falls back cleanly to the app's web page if Altair isn't installed.
+
+<p>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/listed-sky.svg" alt="Listed on Altair (sky)" height="20" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/listed-indigo.svg" alt="Listed on Altair (indigo)" height="20" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/listed-emerald.svg" alt="Listed on Altair (emerald)" height="20" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/listed-slate.svg" alt="Listed on Altair (slate)" height="20" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/listed-violet.svg" alt="Listed on Altair (violet)" height="20" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/listed-amber.svg" alt="Listed on Altair (amber)" height="20" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/listed-rose.svg" alt="Listed on Altair (rose)" height="20" /></a>
+</p>
+<p>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-sky.svg" alt="Install with Altair (sky)" height="20" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-indigo.svg" alt="Install with Altair (indigo)" height="20" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-emerald.svg" alt="Install with Altair (emerald)" height="20" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-slate.svg" alt="Install with Altair (slate)" height="20" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-violet.svg" alt="Install with Altair (violet)" height="20" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-amber.svg" alt="Install with Altair (amber)" height="20" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-rose.svg" alt="Install with Altair (rose)" height="20" /></a>
+</p>
 
 ```markdown
 <!-- Listed on Altair (default sky blue) -->
@@ -54,3 +73,5 @@ Available static SVG URLs:
 - `https://altair.gerstudio.com/badges/install-<color>.svg` (`114×20`)
 
 Colors: `sky` (`#0284c7`) · `indigo` (`#4f46e5`) · `emerald` (`#059669`) · `slate` (`#334155`) · `violet` (`#7c3aed`) · `amber` (`#b45309`) · `rose` (`#e11d48`).
+
+Not listed yet? [Submit a 1-PR manifest](CONTRIBUTING.md) or [suggest an app via GitHub Issues](https://github.com/dcryptoniun/altair-catalog/issues/new/choose).
