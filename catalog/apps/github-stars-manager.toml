@@ -1,0 +1,22 @@
+[[apps]]
+slug = "github-stars-manager"
+name = "GithubStarsManager"
+publisher = "AmintaCCCP"
+summary = "AI-powered GitHub starred repositories management tool."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://gsm.aminta.top"
+repository = "https://github.com/AmintaCCCP/GithubStarsManager"
+version = "0.9.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/github-stars-manager"
+github_repo = "AmintaCCCP/GithubStarsManager"
+github_setup_asset = "GitHub.Stars.Manager.Setup.{version}.exe"
+portable_available = false

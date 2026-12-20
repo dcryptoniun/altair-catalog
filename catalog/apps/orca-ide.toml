@@ -1,0 +1,22 @@
+[[apps]]
+slug = "orca-ide"
+name = "Orca"
+publisher = "stablyai"
+summary = "The next-gen IDE for working with a fleet of parallel agents."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://onorca.dev"
+repository = "https://github.com/stablyai/orca"
+version = "1.4.315"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/orca-ide"
+github_repo = "stablyai/orca"
+github_setup_asset = "orca-windows-setup.exe"
+portable_available = false

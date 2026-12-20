@@ -1,0 +1,22 @@
+[[apps]]
+slug = "altbacktick"
+name = "AltBacktick"
+publisher = "akiver"
+summary = "Switch between windows using ALT+backtick."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/akiver/AltBacktick"
+repository = "https://github.com/akiver/AltBacktick"
+version = "1.5.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/altbacktick"
+github_repo = "akiver/AltBacktick"
+github_portable_asset = "AltBacktick.exe"
+portable_available = false

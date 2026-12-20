@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fbide"
+name = "Fbide"
+publisher = "albeva"
+summary = "#1 editor for FreeBASIC."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://fbide.freebasic.net"
+repository = "https://github.com/albeva/fbide"
+version = "0.5.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/fbide"
+github_repo = "albeva/fbide"
+github_portable_asset = "fbide-{version}-win64.zip"
+portable_available = true

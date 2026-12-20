@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cate"
+name = "Cate"
+publisher = "0-AI-UG"
+summary = "An infinite zoomable canvas IDE with editor, terminal, and browser panels."
+categories = ["browsers", "developer", "foss-gems"]
+tags = ["browsers", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://cate.cero-ai.com"
+repository = "https://github.com/0-AI-UG/cate"
+version = "2.1.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/cate"
+github_repo = "0-AI-UG/cate"
+github_portable_asset = "Cate-{version}-win.zip"
+portable_available = true

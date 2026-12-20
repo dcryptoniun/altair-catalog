@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tageditor"
+name = "Tageditor"
+publisher = "Martchus"
+summary = "A tag editor utility supporting MP4/M4A/AAC (iTunes), ID3, Vorbis, Opus, FLAC and Matroska."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://github.com/Martchus/tageditor"
+repository = "https://github.com/Martchus/tageditor"
+version = "3.9.12"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/tageditor"
+github_repo = "Martchus/tageditor"
+github_portable_asset = "tageditor-{version}-x86_64-w64-mingw32.exe.zip"
+portable_available = true

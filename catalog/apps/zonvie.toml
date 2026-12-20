@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zonvie"
+name = "Zonvie"
+publisher = "akiyosi"
+summary = "A fast, feature-rich Neovim GUI built with Zig."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/akiyosi/zonvie"
+repository = "https://github.com/akiyosi/zonvie"
+version = "0.4.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/zonvie"
+github_repo = "akiyosi/zonvie"
+github_portable_asset = "zonvie-v{version}-windows-x64.zip"
+portable_available = true

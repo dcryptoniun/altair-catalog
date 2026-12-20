@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ipe"
+name = "ipe"
+publisher = "otfried"
+summary = "A drawing editor for creating figures in PDF format."
+categories = ["office-documents", "design", "foss-gems"]
+tags = ["office-documents", "design", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://ipe.otfried.org/"
+repository = "https://github.com/otfried/ipe"
+version = "7.3.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/ipe"
+github_repo = "otfried/ipe"
+github_portable_asset = "ipe-{version}-win64.zip"
+portable_available = true

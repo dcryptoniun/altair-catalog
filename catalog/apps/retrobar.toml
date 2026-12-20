@@ -1,0 +1,22 @@
+[[apps]]
+slug = "retrobar"
+name = "RetroBar"
+publisher = "dremin"
+summary = "Classic Windows 95, 98, Me, 2000, XP, Vista taskbar for modern versions of Windows."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/dremin/RetroBar"
+repository = "https://github.com/dremin/RetroBar"
+version = "1.21.32"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/retrobar"
+github_repo = "dremin/RetroBar"
+github_portable_asset = "RetroBar.Portable.64-bit.zip"
+portable_available = true

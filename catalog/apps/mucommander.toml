@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mucommander"
+name = "Mucommander"
+publisher = "mucommander"
+summary = "Dual-pane file manager."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://www.mucommander.com"
+repository = "https://github.com/mucommander/mucommander"
+version = "1.6.2-1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/mucommander"
+github_repo = "mucommander/mucommander"
+github_portable_asset = "mucommander-{version}-portable-x86_64.zip"
+portable_available = true

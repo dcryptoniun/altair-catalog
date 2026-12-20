@@ -1,0 +1,22 @@
+[[apps]]
+slug = "markeron"
+name = "Markeron"
+publisher = "ifer47"
+summary = "Lightweight open-source screen annotation tool with click-through mode."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://markeron.cn"
+repository = "https://github.com/ifer47/markeron"
+version = "2.59.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/markeron"
+github_repo = "ifer47/markeron"
+github_setup_asset = "MarkerOn_{version}_x64-setup.exe"
+portable_available = false

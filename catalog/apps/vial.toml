@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vial"
+name = "Vial Gui"
+publisher = "vial-kb"
+summary = "A graphical keyboard configuration tool for QMK powered keyboards."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://get.vial.today/"
+repository = "https://github.com/vial-kb/vial-gui"
+version = "0.7.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/vial"
+github_repo = "vial-kb/vial-gui"
+github_portable_asset = "Vial-v{version}-portable.zip"
+portable_available = true

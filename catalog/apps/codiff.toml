@@ -1,0 +1,22 @@
+[[apps]]
+slug = "codiff"
+name = "Codiff"
+publisher = "nkzw-tech"
+summary = "A fast local diff viewer."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/nkzw-tech/codiff"
+repository = "https://github.com/nkzw-tech/codiff"
+version = "1.25.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/codiff"
+github_repo = "nkzw-tech/codiff"
+github_portable_asset = "Codiff-win32-x64-{version}.zip"
+portable_available = true

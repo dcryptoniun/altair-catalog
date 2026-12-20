@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gossip"
+name = "Gossip"
+publisher = "mikedilger"
+summary = "Desktop client for Nostr written in Rust."
+categories = ["customization", "developer", "foss-gems"]
+tags = ["customization", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/mikedilger/gossip"
+repository = "https://github.com/mikedilger/gossip"
+version = "0.14.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/gossip"
+github_repo = "mikedilger/gossip"
+github_setup_asset = "gossip.{version}.msi"
+portable_available = false

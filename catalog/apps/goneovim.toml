@@ -1,0 +1,22 @@
+[[apps]]
+slug = "goneovim"
+name = "Goneovim"
+publisher = "akiyosi"
+summary = "Neovim GUI which uses a Golang Qt backend."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/akiyosi/goneovim"
+repository = "https://github.com/akiyosi/goneovim"
+version = "0.6.17"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/goneovim"
+github_repo = "akiyosi/goneovim"
+github_portable_asset = "goneovim-v{version}-windows-x86_64.zip"
+portable_available = true

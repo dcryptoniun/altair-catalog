@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mupdf"
+name = "Mupdf Downloads"
+publisher = "ArtifexSoftware"
+summary = "A lightweight PDF, XPS, and E-book viewer."
+categories = ["office-documents", "utilities", "foss-gems"]
+tags = ["office-documents", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://mupdf.com"
+repository = "https://github.com/ArtifexSoftware/mupdf-downloads"
+version = "1.28.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/mupdf"
+github_repo = "ArtifexSoftware/mupdf-downloads"
+github_portable_asset = "mupdf-{version}-windows.zip"
+portable_available = true

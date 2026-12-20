@@ -1,0 +1,22 @@
+[[apps]]
+slug = "equilotl"
+name = "Equilotl"
+publisher = "Equicord"
+summary = "A GUI app for installing Equicord, a Discord client mod forked from Vencord."
+categories = ["gaming", "communication", "foss-gems"]
+tags = ["gaming", "communication", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://equicord.org/"
+repository = "https://github.com/Equicord/Equilotl"
+version = "2.4.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/equilotl"
+github_repo = "Equicord/Equilotl"
+github_portable_asset = "Equilotl.exe"
+portable_available = false

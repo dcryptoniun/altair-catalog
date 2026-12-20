@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jarkviewer"
+name = "JarkViewer"
+publisher = "jark006"
+summary = "Simple, fast image viewer supporting static, animated, live, and RAW formats."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jark006/JarkViewer"
+repository = "https://github.com/jark006/JarkViewer"
+version = "2.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/jarkviewer"
+github_repo = "jark006/JarkViewer"
+github_portable_asset = "JarkViewer.exe"
+portable_available = false

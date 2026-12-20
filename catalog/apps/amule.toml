@@ -1,0 +1,22 @@
+[[apps]]
+slug = "amule"
+name = "Amule"
+publisher = "amule-org"
+summary = "A peer-to-peer file-sharing client for the eD2k and Kademlia networks, compatible with eMule."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://github.com/amule-org/amule"
+repository = "https://github.com/amule-org/amule"
+version = "3.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/amule"
+github_repo = "amule-org/amule"
+github_portable_asset = "aMule-{version}-Windows-x64.zip"
+portable_available = true

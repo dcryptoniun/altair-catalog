@@ -1,0 +1,22 @@
+[[apps]]
+slug = "angr-management"
+name = "Angr Management"
+publisher = "angr"
+summary = "The official GUI for angr, an open-source binary analysis platform for Python."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://angr.io/"
+repository = "https://github.com/angr/angr-management"
+version = "10.0.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/angr-management"
+github_repo = "angr/angr-management"
+github_portable_asset = "angr-management-v{version}-win64-x86_64.zip"
+portable_available = true

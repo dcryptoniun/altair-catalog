@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nightingale"
+name = "Nightingale"
+publisher = "rzru"
+summary = "Machine learning powered Karaoke app (with scores!)."
+categories = ["ai", "education", "foss-gems"]
+tags = ["ai", "education", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://nightingale.cafe"
+repository = "https://github.com/rzru/nightingale"
+version = "1.5.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/nightingale"
+github_repo = "rzru/nightingale"
+github_setup_asset = "Nightingale_{version}_x64_en-US.msi"
+portable_available = false

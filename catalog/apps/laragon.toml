@@ -1,0 +1,22 @@
+[[apps]]
+slug = "laragon"
+name = "Laragon"
+publisher = "leokhoa"
+summary = "Universal development environment for PHP, Node.js, Python, Java, Go, Ruby."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://laragon.org/"
+repository = "https://github.com/leokhoa/laragon"
+version = "8.11.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/laragon"
+github_repo = "leokhoa/laragon"
+github_portable_asset = "laragon-wamp.exe"
+portable_available = false

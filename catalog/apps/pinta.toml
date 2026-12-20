@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pinta"
+name = "Pinta"
+publisher = "PintaProject"
+summary = "Open source program for drawing and image editing."
+categories = ["hardware", "design", "foss-gems"]
+tags = ["hardware", "design", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://www.pinta-project.com/"
+repository = "https://github.com/PintaProject/Pinta"
+version = "3.1.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/pinta"
+github_repo = "PintaProject/Pinta"
+github_portable_asset = "Pinta-x86_64.exe"
+portable_available = false

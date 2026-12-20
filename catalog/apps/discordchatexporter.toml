@@ -1,0 +1,22 @@
+[[apps]]
+slug = "discordchatexporter"
+name = "DiscordChatExporter"
+publisher = "Tyrrrz"
+summary = "An application that can be used to export message history from any Discord channel to a file."
+categories = ["gaming", "communication", "foss-gems"]
+tags = ["gaming", "communication", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Tyrrrz/DiscordChatExporter"
+repository = "https://github.com/Tyrrrz/DiscordChatExporter"
+version = "2.48"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/discordchatexporter"
+github_repo = "Tyrrrz/DiscordChatExporter"
+github_portable_asset = "DiscordChatExporter.win-x64.zip"
+portable_available = true

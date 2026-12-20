@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dangerzone"
+name = "Dangerzone"
+publisher = "freedomofpress"
+summary = "Take potentially dangerous PDFs, office documents, or images and convert them to a safe PDF."
+categories = ["office-documents", "utilities", "foss-gems"]
+tags = ["office-documents", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://dangerzone.rocks/"
+repository = "https://github.com/freedomofpress/dangerzone"
+version = "0.11.2"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/dangerzone"
+github_repo = "freedomofpress/dangerzone"
+github_setup_asset = "Dangerzone-{version}.msi"
+portable_available = false

@@ -1,0 +1,21 @@
+[[apps]]
+slug = "cherrytree"
+name = "Cherrytree"
+publisher = "giuspen"
+summary = "Hierarchical note taking application, featuring rich text and syntax highlighting."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://www.giuspen.com/cherrytree/"
+repository = "https://github.com/giuspen/cherrytree"
+version = "1.7.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/cherrytree"
+github_repo = "giuspen/cherrytree"
+portable_available = true

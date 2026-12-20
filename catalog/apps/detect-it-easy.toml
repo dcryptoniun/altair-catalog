@@ -1,0 +1,22 @@
+[[apps]]
+slug = "detect-it-easy"
+name = "DIE-engine"
+publisher = "horsicq"
+summary = "Program for determining types of files."
+categories = ["hardware", "foss-gems"]
+tags = ["hardware", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://ntinfo.biz/"
+repository = "https://github.com/horsicq/DIE-engine"
+version = "4.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/detect-it-easy"
+github_repo = "horsicq/DIE-engine"
+github_portable_asset = "die_win64_{version}.zip"
+portable_available = true

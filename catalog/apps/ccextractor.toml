@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ccextractor"
+name = "Ccextractor"
+publisher = "CCExtractor"
+summary = "Extracts closed captions and teletext subtitles from video streams."
+categories = ["gaming", "media", "foss-gems"]
+tags = ["gaming", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://www.ccextractor.org"
+repository = "https://github.com/CCExtractor/ccextractor"
+version = "0.96.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/ccextractor"
+github_repo = "CCExtractor/ccextractor"
+github_portable_asset = "CCExtractor.{version}_win_portable.zip"
+portable_available = true

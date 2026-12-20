@@ -1,0 +1,22 @@
+[[apps]]
+slug = "azuredatastudio"
+name = "Azuredatastudio"
+publisher = "microsoft"
+summary = "A data management tool for working with SQL Server, Azure SQL Database, and Azure Synapse Analytics (Retired/Unsupported)."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://docs.microsoft.com/en-us/sql/azure-data-studio"
+repository = "https://github.com/microsoft/azuredatastudio"
+version = "1.52.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/azuredatastudio"
+github_repo = "microsoft/azuredatastudio"
+github_portable_asset = "azuredatastudio-windows-{version}.zip"
+portable_available = true

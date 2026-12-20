@@ -1,0 +1,22 @@
+[[apps]]
+slug = "v2rayn"
+name = "v2rayN"
+publisher = "2dust"
+summary = "v2rayN (WPF-based version) is a GUI client for V2Ray, with support for Xray, sing-box, and other compatible cores."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/2dust/v2rayN"
+repository = "https://github.com/2dust/v2rayN"
+version = "7.25.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/v2rayn"
+github_repo = "2dust/v2rayN"
+github_portable_asset = "v2rayN-windows-64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "choeazycopy"
+name = "ChoEazyCopy"
+publisher = "Cinchoo"
+summary = "Simple and powerful GUI to Microsoft's RoboCopy tool."
+categories = ["backup-sync", "foss-gems"]
+tags = ["backup-sync", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Cinchoo/ChoEazyCopy"
+repository = "https://github.com/Cinchoo/ChoEazyCopy"
+version = "2.0.0.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/choeazycopy"
+github_repo = "Cinchoo/ChoEazyCopy"
+github_portable_asset = "ChoEazyCopy.zip"
+portable_available = true

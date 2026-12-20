@@ -1,0 +1,22 @@
+[[apps]]
+slug = "praat"
+name = "Praat.Github.Io"
+publisher = "praat"
+summary = "The scientific analysis of speech in phonetics."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://praat.org/"
+repository = "https://github.com/praat/praat.github.io"
+version = "7.0.03"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/praat"
+github_repo = "praat/praat.github.io"
+github_portable_asset = "praat7003_win-x64v3.zip"
+portable_available = true

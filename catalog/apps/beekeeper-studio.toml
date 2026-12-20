@@ -1,0 +1,22 @@
+[[apps]]
+slug = "beekeeper-studio"
+name = "Beekeeper Studio"
+publisher = "beekeeper-studio"
+summary = "SQL editor and database management."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://www.beekeeperstudio.io"
+repository = "https://github.com/beekeeper-studio/beekeeper-studio"
+version = "6.3.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/beekeeper-studio"
+github_repo = "beekeeper-studio/beekeeper-studio"
+github_setup_asset = "Beekeeper-Studio-Setup-{version}.exe"
+portable_available = false

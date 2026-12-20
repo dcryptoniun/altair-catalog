@@ -1,0 +1,22 @@
+[[apps]]
+slug = "i2pd"
+name = "I2Pd"
+publisher = "PurpleI2P"
+summary = "End-to-End encrypted and anonymous Internet."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://i2pd.website"
+repository = "https://github.com/PurpleI2P/i2pd"
+version = "3.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/i2pd"
+github_repo = "PurpleI2P/i2pd"
+github_portable_asset = "i2pd_{version}_win64_mingw.zip"
+portable_available = true

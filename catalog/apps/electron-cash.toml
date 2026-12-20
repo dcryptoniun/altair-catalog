@@ -1,0 +1,22 @@
+[[apps]]
+slug = "electron-cash"
+name = "Electron-Cash"
+publisher = "Electron-Cash"
+summary = "A Bitcoin Cash SPV Wallet."
+categories = ["finance", "foss-gems"]
+tags = ["finance", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://electroncash.org"
+repository = "https://github.com/Electron-Cash/Electron-Cash"
+version = "4.4.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/electron-cash"
+github_repo = "Electron-Cash/Electron-Cash"
+github_portable_asset = "Electron-Cash-{version}-x86_64-portable.exe"
+portable_available = true

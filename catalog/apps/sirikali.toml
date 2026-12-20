@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sirikali"
+name = "Sirikali"
+publisher = "mhogomchungu"
+summary = "A Qt/C++ GUI front end to sshfs, ecryptfs-simple, cryfs, gocryptfs, securefs, fscrypt and encfs."
+categories = ["security", "office-documents", "foss-gems"]
+tags = ["security", "office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://mhogomchungu.github.io/sirikali/"
+repository = "https://github.com/mhogomchungu/sirikali"
+version = "1.8.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/sirikali"
+github_repo = "mhogomchungu/sirikali"
+github_portable_asset = "SiriKaliQt6-{version}.zip"
+portable_available = true

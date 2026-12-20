@@ -1,0 +1,22 @@
+[[apps]]
+slug = "windterm"
+name = "WindTerm"
+publisher = "kingToolbox"
+summary = "SSH/Sftp/Shell/Telnet/Serial client."
+categories = ["security", "backup-sync", "foss-gems"]
+tags = ["security", "backup-sync", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://kingtoolbox.github.io/"
+repository = "https://github.com/kingToolbox/WindTerm"
+version = "2.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/windterm"
+github_repo = "kingToolbox/WindTerm"
+github_portable_asset = "WindTerm_{version}_Windows_Portable_x86_64.zip"
+portable_available = true

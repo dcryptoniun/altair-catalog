@@ -1,0 +1,22 @@
+[[apps]]
+slug = "syncplay"
+name = "Syncplay"
+publisher = "Syncplay"
+summary = "Solution to synchronize video playback across multiple instances of mpv, VLC, MPC-HC, MPC-BE and mplayer2 over the Internet."
+categories = ["backup-sync", "media", "foss-gems"]
+tags = ["backup-sync", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://syncplay.pl/"
+repository = "https://github.com/Syncplay/syncplay"
+version = "1.7.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/syncplay"
+github_repo = "Syncplay/syncplay"
+github_portable_asset = "Syncplay_{version}_Portable.zip"
+portable_available = true

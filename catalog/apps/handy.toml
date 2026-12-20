@@ -1,0 +1,22 @@
+[[apps]]
+slug = "handy"
+name = "Handy"
+publisher = "cjpais"
+summary = "A free, open source, and extensible speech-to-text application that works completely offline."
+categories = ["ai", "foss-gems"]
+tags = ["ai", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://handy.computer/"
+repository = "https://github.com/cjpais/Handy"
+version = "0.10.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/handy"
+github_repo = "cjpais/Handy"
+github_setup_asset = "Handy_{version}_x64-setup.exe"
+portable_available = false

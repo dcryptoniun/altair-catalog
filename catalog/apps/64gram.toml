@@ -1,0 +1,22 @@
+[[apps]]
+slug = "64gram"
+name = "Tdesktop"
+publisher = "TDesktop-x64"
+summary = "Unofficial Telegram Desktop with some enhancements."
+categories = ["communication", "hardware", "foss-gems"]
+tags = ["communication", "hardware", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-openssl-exception"
+homepage = "https://64gr.am"
+repository = "https://github.com/TDesktop-x64/tdesktop"
+version = "1.2.16"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/64gram"
+github_repo = "TDesktop-x64/tdesktop"
+github_portable_asset = "64Gram_{version}_x64.zip"
+portable_available = true

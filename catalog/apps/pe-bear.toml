@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pe-bear"
+name = "Pe Bear"
+publisher = "hasherezade"
+summary = "Reversing tool for PE files."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://hshrzd.wordpress.com/pe-bear/"
+repository = "https://github.com/hasherezade/pe-bear"
+version = "0.7.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/pe-bear"
+github_repo = "hasherezade/pe-bear"
+github_portable_asset = "PE-bear_{version}_qt6_x64_win_vs22.zip"
+portable_available = true

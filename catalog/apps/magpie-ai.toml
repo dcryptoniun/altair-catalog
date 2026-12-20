@@ -1,0 +1,22 @@
+[[apps]]
+slug = "magpie-ai"
+name = "Magpie Releases"
+publisher = "yetone"
+summary = "Unified model, provider, and gateway manager for AI coding agents."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://usemagpie.ai"
+repository = "https://github.com/yetone/magpie-releases"
+version = "0.1.6157"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/magpie-ai"
+github_repo = "yetone/magpie-releases"
+github_portable_asset = "magpie-windows-amd64.exe"
+portable_available = false

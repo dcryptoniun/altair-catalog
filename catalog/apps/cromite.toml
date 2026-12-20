@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cromite"
+name = "Cromite"
+publisher = "uazo"
+summary = "A Chromium fork based on Bromite with built-in support for ad blocking and an eye for privacy."
+categories = ["browsers", "security", "foss-gems"]
+tags = ["browsers", "security", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://www.cromite.org/"
+repository = "https://github.com/uazo/cromite"
+version = "153.0.8010.37"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/cromite"
+github_repo = "uazo/cromite"
+github_portable_asset = "chrome-win.zip"
+portable_available = true

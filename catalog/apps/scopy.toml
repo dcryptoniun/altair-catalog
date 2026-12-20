@@ -1,0 +1,22 @@
+[[apps]]
+slug = "scopy"
+name = "Scopy"
+publisher = "analogdevicesinc"
+summary = "A software oscilloscope and signal analysis toolset."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://wiki.analog.com/university/tools/m2k/scopy"
+repository = "https://github.com/analogdevicesinc/scopy"
+version = "2.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/scopy"
+github_repo = "analogdevicesinc/scopy"
+github_portable_asset = "Scopy-v{version}-Windows-x86_64-portable.zip"
+portable_available = true

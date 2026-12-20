@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dashbeam"
+name = "Dashbeam"
+publisher = "tonyantony300"
+summary = "A peer-to-peer file transfer tool that sends files directly without using cloud storage (Formerly known as Altsendme)."
+categories = ["backup-sync", "cloud", "foss-gems"]
+tags = ["backup-sync", "cloud", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://dashbeam.net"
+repository = "https://github.com/tonyantony300/dashbeam"
+version = "0.7.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/dashbeam"
+github_repo = "tonyantony300/dashbeam"
+github_portable_asset = "DashBeam_{version}_x64-portable.zip"
+portable_available = true

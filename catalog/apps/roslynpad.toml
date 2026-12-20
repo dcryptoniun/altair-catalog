@@ -1,0 +1,22 @@
+[[apps]]
+slug = "roslynpad"
+name = "Roslynpad"
+publisher = "roslynpad"
+summary = "A cross-platform C# editor based on Roslyn and AvalonEdit."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://roslynpad.net"
+repository = "https://github.com/roslynpad/roslynpad"
+version = "22.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/roslynpad"
+github_repo = "roslynpad/roslynpad"
+github_portable_asset = "RoslynPad-windows-x64.zip"
+portable_available = true

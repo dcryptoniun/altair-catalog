@@ -1,0 +1,22 @@
+[[apps]]
+slug = "godothub"
+name = "GodotHub"
+publisher = "Rykode"
+summary = "The Ultimate Project Manager for Godot Engine."
+categories = ["productivity", "foss-gems"]
+tags = ["productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://ryko.is-a.dev/godothub"
+repository = "https://github.com/Rykode/GodotHub"
+version = "1.6.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/godothub"
+github_repo = "Rykode/GodotHub"
+github_portable_asset = "GodotHub-{version}-windows-x64-portable.zip"
+portable_available = true

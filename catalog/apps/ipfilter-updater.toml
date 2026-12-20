@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ipfilter-updater"
+name = "Ipfilter"
+publisher = "DavidMoore"
+summary = "Protects privacy and security when using Bit Torrent by blocking a list of potentially malicious peers."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://www.ipfilter.app/"
+repository = "https://github.com/DavidMoore/ipfilter"
+version = "3.0.5-beta"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/ipfilter-updater"
+github_repo = "DavidMoore/ipfilter"
+github_setup_asset = "IPFilter.msi"
+portable_available = false

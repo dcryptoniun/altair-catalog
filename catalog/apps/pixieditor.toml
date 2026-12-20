@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pixieditor"
+name = "PixiEditor"
+publisher = "PixiEditor"
+summary = "An universal 2D editor."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-3.0"
+homepage = "https://pixieditor.net/"
+repository = "https://github.com/PixiEditor/PixiEditor"
+version = "2.1.2.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/pixieditor"
+github_repo = "PixiEditor/PixiEditor"
+github_portable_asset = "PixiEditor.{version}.x64-win.zip"
+portable_available = true

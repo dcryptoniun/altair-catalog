@@ -1,0 +1,21 @@
+[[apps]]
+slug = "garbro"
+name = "GARbro"
+publisher = "morkt"
+summary = "Browsing a wide range of Visual Novel resources through a GUI interface."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/morkt/GARbro"
+repository = "https://github.com/morkt/GARbro"
+version = "1.5.44.2904"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/garbro"
+github_repo = "morkt/GARbro"
+portable_available = false

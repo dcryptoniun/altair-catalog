@@ -1,0 +1,22 @@
+[[apps]]
+slug = "butterfly"
+name = "Butterfly"
+publisher = "LinwoodCloud"
+summary = "Powerful, minimalistic, cross-platform, opensource note-taking app."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-or-later"
+homepage = "https://butterfly.linwood.dev/"
+repository = "https://github.com/LinwoodCloud/Butterfly"
+version = "2.6.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/butterfly"
+github_repo = "LinwoodCloud/Butterfly"
+github_portable_asset = "linwood-butterfly-windows-x86_64.zip"
+portable_available = true

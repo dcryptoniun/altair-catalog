@@ -1,0 +1,22 @@
+[[apps]]
+slug = "torrent-file-editor"
+name = "Torrent File Editor"
+publisher = "torrent-file-editor"
+summary = ".torrent files editor."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://torrent-file-editor.github.io"
+repository = "https://github.com/torrent-file-editor/torrent-file-editor"
+version = "1.0.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/torrent-file-editor"
+github_repo = "torrent-file-editor/torrent-file-editor"
+github_portable_asset = "torrent-file-editor-{version}-x64.exe"
+portable_available = false

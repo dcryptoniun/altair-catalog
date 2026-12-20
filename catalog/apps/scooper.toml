@@ -1,0 +1,22 @@
+[[apps]]
+slug = "scooper"
+name = "Scooper"
+publisher = "windedge"
+summary = "A Graphical User Interface to manage Scoop apps."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/windedge/Scooper"
+repository = "https://github.com/windedge/Scooper"
+version = "1.3.2"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/scooper"
+github_repo = "windedge/Scooper"
+github_setup_asset = "Scooper-{version}.msi"
+portable_available = false

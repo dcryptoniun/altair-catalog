@@ -1,0 +1,22 @@
+[[apps]]
+slug = "qview"
+name = "qView"
+publisher = "jurplel"
+summary = "Practical and minimal image viewer."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://interversehq.com/qview/"
+repository = "https://github.com/jurplel/qView"
+version = "7.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/qview"
+github_repo = "jurplel/qView"
+github_portable_asset = "qView-{version}-win64.zip"
+portable_available = true

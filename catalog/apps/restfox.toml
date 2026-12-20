@@ -1,0 +1,21 @@
+[[apps]]
+slug = "restfox"
+name = "Restfox"
+publisher = "flawiddsouza"
+summary = "An offline-first minimalistic HTTP client for API development and testing."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://restfox.dev/"
+repository = "https://github.com/flawiddsouza/Restfox"
+version = "0.42.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/restfox"
+github_repo = "flawiddsouza/Restfox"
+portable_available = false

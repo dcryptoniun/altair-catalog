@@ -1,0 +1,22 @@
+[[apps]]
+slug = "delapp"
+name = "Delapp"
+publisher = "differentrain"
+summary = "A simple tool to delete files or folders in Windows."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/differentrain/Delapp"
+repository = "https://github.com/differentrain/Delapp"
+version = "1.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/delapp"
+github_repo = "differentrain/Delapp"
+github_portable_asset = "Delapp.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "magpie"
+name = "Magpie"
+publisher = "Blinue"
+summary = "A utility app that can magnify any window to full screen and has a large number of built-in scaling algorithms/filters."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Blinue/Magpie"
+repository = "https://github.com/Blinue/Magpie"
+version = "0.13.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/magpie"
+github_repo = "Blinue/Magpie"
+github_portable_asset = "Magpie-v{version}-x64.zip"
+portable_available = true

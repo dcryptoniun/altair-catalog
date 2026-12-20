@@ -1,0 +1,22 @@
+[[apps]]
+slug = "http-downloader"
+name = "Httpdownloader"
+publisher = "erickutcher"
+summary = "A download manager for the HTTP(S) and FTP(S) protocols."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://erickutcher.github.io/#HTTP_Downloader"
+repository = "https://github.com/erickutcher/httpdownloader"
+version = "1.0.6.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/http-downloader"
+github_repo = "erickutcher/httpdownloader"
+github_portable_asset = "HTTP_Downloader_64.zip"
+portable_available = true

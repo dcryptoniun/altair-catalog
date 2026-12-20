@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mc"
+name = "Mcwin32"
+publisher = "adamyg"
+summary = "Native GNU Midnight Commander for Win32."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://midnight-commander.org/"
+repository = "https://github.com/adamyg/mcwin32"
+version = "4.8.33.236"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/mc"
+github_repo = "adamyg/mcwin32"
+github_setup_asset = "mcwin32-build236-x64-setup.exe"
+portable_available = false

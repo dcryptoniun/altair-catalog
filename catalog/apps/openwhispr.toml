@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openwhispr"
+name = "Openwhispr"
+publisher = "OpenWhispr"
+summary = "Voice-to-text dictation app with local and cloud models."
+categories = ["cloud", "foss-gems"]
+tags = ["cloud", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://openwhispr.com"
+repository = "https://github.com/OpenWhispr/openwhispr"
+version = "1.12.7"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/openwhispr"
+github_repo = "OpenWhispr/openwhispr"
+github_setup_asset = "OpenWhispr-Setup-{version}.exe"
+portable_available = false

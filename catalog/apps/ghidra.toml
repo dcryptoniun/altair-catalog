@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ghidra"
+name = "Ghidra"
+publisher = "NationalSecurityAgency"
+summary = "a software reverse engineering (SRE) framework."
+categories = ["hardware", "foss-gems"]
+tags = ["hardware", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://ghidra-sre.org"
+repository = "https://github.com/NationalSecurityAgency/ghidra"
+version = "12.2-20261016"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/ghidra"
+github_repo = "NationalSecurityAgency/ghidra"
+github_portable_asset = "ghidra_12.2_PUBLIC_20261016.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "materialgram"
+name = "Materialgram"
+publisher = "kukuruzka165"
+summary = "Telegram Desktop fork with material icons and some improvements."
+categories = ["communication", "hardware", "foss-gems"]
+tags = ["communication", "hardware", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/kukuruzka165/materialgram"
+repository = "https://github.com/kukuruzka165/materialgram"
+version = "7.3.1.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/materialgram"
+github_repo = "kukuruzka165/materialgram"
+github_portable_asset = "win64_materialgram_v{version}.zip"
+portable_available = true

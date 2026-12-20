@@ -1,0 +1,22 @@
+[[apps]]
+slug = "webcord"
+name = "WebCord"
+publisher = "SpacingBat3"
+summary = "A Discord and Fosscord web-based client."
+categories = ["communication", "developer", "foss-gems"]
+tags = ["communication", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/SpacingBat3/WebCord"
+repository = "https://github.com/SpacingBat3/WebCord"
+version = "4.14.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/webcord"
+github_repo = "SpacingBat3/WebCord"
+github_portable_asset = "WebCord-win32-x64-{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "compactgui"
+name = "CompactGUI"
+publisher = "ImminentFate"
+summary = "CompactGUI is a standalone user interface that makes the Windows 10 compact.exe function easier to use."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/ImminentFate/CompactGUI"
+repository = "https://github.com/ImminentFate/CompactGUI"
+version = "3.8.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/compactgui"
+github_repo = "ImminentFate/CompactGUI"
+github_portable_asset = "CompactGUI.exe"
+portable_available = false

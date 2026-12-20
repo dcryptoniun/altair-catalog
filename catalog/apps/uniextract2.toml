@@ -1,0 +1,22 @@
+[[apps]]
+slug = "uniextract2"
+name = "UniExtract2"
+publisher = "Bioruebe"
+summary = "Decompress and extract files from any type of archive or installer."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://github.com/Bioruebe/UniExtract2"
+repository = "https://github.com/Bioruebe/UniExtract2"
+version = "2.0.0-rc.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/uniextract2"
+github_repo = "Bioruebe/UniExtract2"
+github_portable_asset = "UniExtractRC3.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lite-xl"
+name = "Lite Xl"
+publisher = "lite-xl"
+summary = "A lightweight text editor written in Lua, adapted from lite."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://lite-xl.github.io"
+repository = "https://github.com/lite-xl/lite-xl"
+version = "2.1.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/lite-xl"
+github_repo = "lite-xl/lite-xl"
+github_portable_asset = "lite-xl-v{version}-windows-x86_64.zip"
+portable_available = true

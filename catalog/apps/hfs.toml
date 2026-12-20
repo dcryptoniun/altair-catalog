@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hfs"
+name = "hfs"
+publisher = "rejetto"
+summary = "A web file server to run on your computer."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://rejetto.com/hfs"
+repository = "https://github.com/rejetto/hfs"
+version = "3.4.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/hfs"
+github_repo = "rejetto/hfs"
+github_portable_asset = "hfs-windows-x64-{version}.zip"
+portable_available = true

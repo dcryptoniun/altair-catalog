@@ -1,0 +1,21 @@
+[[apps]]
+slug = "tsukimi"
+name = "Tsukimi"
+publisher = "tsukinaha"
+summary = "A simple third-party Jellyfin client."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/tsukinaha/tsukimi"
+repository = "https://github.com/tsukinaha/tsukimi"
+version = "26.6.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/tsukimi"
+github_repo = "tsukinaha/tsukimi"
+portable_available = true

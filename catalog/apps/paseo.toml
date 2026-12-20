@@ -1,0 +1,22 @@
+[[apps]]
+slug = "paseo"
+name = "Paseo"
+publisher = "getpaseo"
+summary = "Orchestrate multiple coding agents from desktop and mobile."
+categories = ["gaming", "customization", "foss-gems"]
+tags = ["gaming", "customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://paseo.sh"
+repository = "https://github.com/getpaseo/paseo"
+version = "0.22.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/paseo"
+github_repo = "getpaseo/paseo"
+github_setup_asset = "Paseo-Setup-{version}-x64.exe"
+portable_available = false

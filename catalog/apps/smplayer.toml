@@ -1,0 +1,21 @@
+[[apps]]
+slug = "smplayer"
+name = "Smplayer"
+publisher = "smplayer-dev"
+summary = "A video player forked from MPV. It can also play Youtube videos, search and download subtitles, and includes other features like a thumbnail generator and audio and video filters."
+categories = ["gaming", "media", "foss-gems"]
+tags = ["gaming", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://www.smplayer.info"
+repository = "https://github.com/smplayer-dev/smplayer"
+version = "26.8.29.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/smplayer"
+github_repo = "smplayer-dev/smplayer"
+portable_available = true

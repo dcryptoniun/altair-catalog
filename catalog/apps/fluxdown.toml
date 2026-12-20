@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fluxdown"
+name = "FluxDown"
+publisher = "zerx-lab"
+summary = "A Rust-powered download manager with HTTP, FTP, BitTorrent and HLS/DASH streaming support."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://fluxdown.zerx.dev"
+repository = "https://github.com/zerx-lab/FluxDown"
+version = "0.6.14"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/fluxdown"
+github_repo = "zerx-lab/FluxDown"
+github_portable_asset = "FluxDown-{version}-windows-x64-portable.zip"
+portable_available = true

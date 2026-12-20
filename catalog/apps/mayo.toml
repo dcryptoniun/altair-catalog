@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mayo"
+name = "Mayo"
+publisher = "fougue"
+summary = "The opensource 3D CAD viewer and converter."
+categories = ["design", "utilities", "foss-gems"]
+tags = ["design", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://github.com/fougue/mayo"
+repository = "https://github.com/fougue/mayo"
+version = "0.10.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/mayo"
+github_repo = "fougue/mayo"
+github_portable_asset = "Mayo-{version}-win64-binaries.zip"
+portable_available = true

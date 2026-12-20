@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nyaterm"
+name = "Nyaterm"
+publisher = "nyakang"
+summary = "A modern remote terminal workspace."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://nyaterm.app"
+repository = "https://github.com/nyakang/nyaterm"
+version = "2.1.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/nyaterm"
+github_repo = "nyakang/nyaterm"
+github_portable_asset = "NyaTerm_{version}_windows_x64_portable.zip"
+portable_available = true

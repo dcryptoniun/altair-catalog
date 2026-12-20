@@ -1,0 +1,22 @@
+[[apps]]
+slug = "helium"
+name = "Helium Windows"
+publisher = "imputnet"
+summary = "The Chromium-based web browser made for people, with love. Best privacy by default, unbiased ad-blocking, no bloat and no noise."
+categories = ["browsers", "security", "foss-gems"]
+tags = ["browsers", "security", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause, GPL-3.0-or-later"
+homepage = "https://helium.computer"
+repository = "https://github.com/imputnet/helium-windows"
+version = "0.23.4.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/helium"
+github_repo = "imputnet/helium-windows"
+github_portable_asset = "helium_{version}_x64-windows.zip"
+portable_available = true

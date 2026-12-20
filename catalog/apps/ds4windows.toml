@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ds4windows"
+name = "DS4Windows"
+publisher = "schmaldeo"
+summary = "Allows to get the best experience while using a DualShock 4 on PC."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPLv3"
+homepage = "https://github.com/schmaldeo/DS4Windows"
+repository = "https://github.com/schmaldeo/DS4Windows"
+version = "3.9.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/ds4windows"
+github_repo = "schmaldeo/DS4Windows"
+github_portable_asset = "DS4Windows_{version}_x64.zip"
+portable_available = true

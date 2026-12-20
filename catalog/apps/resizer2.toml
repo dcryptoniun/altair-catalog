@@ -1,0 +1,22 @@
+[[apps]]
+slug = "resizer2"
+name = "Resizer2"
+publisher = "alvesvaren"
+summary = "Resize and move windows like in KDE on Windows with Win+Mouse!."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/alvesvaren/resizer2"
+repository = "https://github.com/alvesvaren/resizer2"
+version = "2.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/resizer2"
+github_repo = "alvesvaren/resizer2"
+github_portable_asset = "resizer2-portable.exe"
+portable_available = true

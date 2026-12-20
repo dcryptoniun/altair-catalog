@@ -1,0 +1,22 @@
+[[apps]]
+slug = "exaile"
+name = "Exaile"
+publisher = "exaile"
+summary = "A music player with a simple interface and powerful music management capabilities."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://www.exaile.org/"
+repository = "https://github.com/exaile/exaile"
+version = "4.2.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/exaile"
+github_repo = "exaile/exaile"
+github_portable_asset = "exaile-{version}.exe"
+portable_available = false

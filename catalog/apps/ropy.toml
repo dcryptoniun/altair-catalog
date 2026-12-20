@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ropy"
+name = "Ropy"
+publisher = "StudentWeis"
+summary = "A clipboard manager built with Rust and GPUI."
+categories = ["hardware", "productivity", "foss-gems"]
+tags = ["hardware", "productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/StudentWeis/ropy"
+repository = "https://github.com/StudentWeis/ropy"
+version = "0.7.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/ropy"
+github_repo = "StudentWeis/ropy"
+github_portable_asset = "ropy-x86_64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kanri"
+name = "Kanri"
+publisher = "trobonox"
+summary = "Modern offline Kanban board app built with simplicity and user experience in mind."
+categories = ["productivity", "foss-gems"]
+tags = ["productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.kanriapp.com"
+repository = "https://github.com/trobonox/kanri"
+version = "0.8.2"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/kanri"
+github_repo = "trobonox/kanri"
+github_setup_asset = "kanri_{version}_x64_en-US.msi"
+portable_available = false

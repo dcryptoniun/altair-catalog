@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rclone-manager"
+name = "Rclone Manager"
+publisher = "Zarestia-Dev"
+summary = "A powerful, cross-platform GUI for managing Rclone remotes with style and ease."
+categories = ["backup-sync", "foss-gems"]
+tags = ["backup-sync", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://hakanismail.info/zarestia/rclone-manager/"
+repository = "https://github.com/Zarestia-Dev/rclone-manager"
+version = "0.3.8"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/rclone-manager"
+github_repo = "Zarestia-Dev/rclone-manager"
+github_setup_asset = "rclone-manager-{version}-windows-x64-setup.exe"
+portable_available = false

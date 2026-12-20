@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ratiomaster"
+name = "RatioMaster.NET"
+publisher = "NikolayIT"
+summary = "Standalone application which fakes upload and download stats of a torrent."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://ratiomaster.net/"
+repository = "https://github.com/NikolayIT/RatioMaster.NET"
+version = "1.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/ratiomaster"
+github_repo = "NikolayIT/RatioMaster.NET"
+github_portable_asset = "RatioMaster.NET-win-x64.zip"
+portable_available = true

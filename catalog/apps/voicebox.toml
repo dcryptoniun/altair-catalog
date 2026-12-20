@@ -1,0 +1,22 @@
+[[apps]]
+slug = "voicebox"
+name = "Voicebox"
+publisher = "jamiepine"
+summary = "A free and local alternative to ElevenLabs and WisprFlow, running entirely on your machine."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://voicebox.sh"
+repository = "https://github.com/jamiepine/voicebox"
+version = "0.7.3"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/voicebox"
+github_repo = "jamiepine/voicebox"
+github_setup_asset = "Voicebox_{version}_x64_en-US.msi"
+portable_available = false

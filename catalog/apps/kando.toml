@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kando"
+name = "Kando"
+publisher = "kando-menu"
+summary = "The Cross-Platform Pie Menu."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/kando-menu/kando"
+repository = "https://github.com/kando-menu/kando"
+version = "3.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/kando"
+github_repo = "kando-menu/kando"
+github_portable_asset = "Kando-win32-x64-{version}.zip"
+portable_available = true

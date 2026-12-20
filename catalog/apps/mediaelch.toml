@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mediaelch"
+name = "MediaElch"
+publisher = "Komet"
+summary = "Media Manager for Kodi."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-3.0"
+homepage = "https://mediaelch.github.io/mediaelch-doc/about.html"
+repository = "https://github.com/Komet/MediaElch"
+version = "2.12.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/mediaelch"
+github_repo = "Komet/MediaElch"
+github_portable_asset = "MediaElch_win_10_or_later_Qt6_{version}_2024-10-13_git-80324653.zip"
+portable_available = true

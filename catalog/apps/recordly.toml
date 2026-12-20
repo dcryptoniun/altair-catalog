@@ -1,0 +1,22 @@
+[[apps]]
+slug = "recordly"
+name = "Recordly"
+publisher = "webadderallorg"
+summary = "Open-source screen recorder and editor for walkthroughs, demos, product videos, and more."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://recordly.dev"
+repository = "https://github.com/webadderallorg/Recordly"
+version = "2.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/recordly"
+github_repo = "webadderallorg/Recordly"
+github_portable_asset = "Recordly-windows-x64.exe"
+portable_available = false

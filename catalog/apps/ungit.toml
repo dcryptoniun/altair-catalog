@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ungit"
+name = "Ungit"
+publisher = "FredrikNoren"
+summary = "The easiest way to use git. On any platform. Anywhere."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/FredrikNoren/ungit"
+repository = "https://github.com/FredrikNoren/ungit"
+version = "1.5.30"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/ungit"
+github_repo = "FredrikNoren/ungit"
+github_portable_asset = "ungit-{version}-win32-x64.zip"
+portable_available = true

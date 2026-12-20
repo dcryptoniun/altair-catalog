@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tiddlydesktop"
+name = "TiddlyDesktop"
+publisher = "TiddlyWiki"
+summary = "A custom desktop browser for TiddlyWiki 5 and TiddlyWiki Classic, based on nw.js."
+categories = ["browsers", "office-documents", "foss-gems"]
+tags = ["browsers", "office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD"
+homepage = "https://tiddlywiki.com/#TiddlyDesktop"
+repository = "https://github.com/TiddlyWiki/TiddlyDesktop"
+version = "0.0.22"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/tiddlydesktop"
+github_repo = "TiddlyWiki/TiddlyDesktop"
+github_portable_asset = "tiddlydesktop-win64-v{version}.zip"
+portable_available = true

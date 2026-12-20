@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fricas"
+name = "Fricas"
+publisher = "fricas"
+summary = "FriCAS is a general purpose computer algebra system (CAS)."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause-Modification"
+homepage = "https://fricas.github.io/"
+repository = "https://github.com/fricas/fricas"
+version = "1.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/fricas"
+github_repo = "fricas/fricas"
+github_portable_asset = "fricas-{version}-windows-x86-64.zip"
+portable_available = true

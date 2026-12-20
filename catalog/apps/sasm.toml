@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sasm"
+name = "SASM"
+publisher = "Dman95"
+summary = "Simple crossplatform IDE for NASM, MASM, GAS and FASM assembly languages."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://dman95.github.io/SASM/english.html"
+repository = "https://github.com/Dman95/SASM"
+version = "3.16.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/sasm"
+github_repo = "Dman95/SASM"
+github_portable_asset = "SASM3160.zip"
+portable_available = true

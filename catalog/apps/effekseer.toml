@@ -1,0 +1,22 @@
+[[apps]]
+slug = "effekseer"
+name = "Effekseer"
+publisher = "effekseer"
+summary = "An open source tool that allows easy creation of beautiful particle effects for games and movies."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://effekseer.github.io/en/index.html"
+repository = "https://github.com/effekseer/Effekseer"
+version = "1.80.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/effekseer"
+github_repo = "effekseer/Effekseer"
+github_portable_asset = "Effekseer{version}Win.zip"
+portable_available = true

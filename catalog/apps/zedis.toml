@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zedis"
+name = "Zedis"
+publisher = "vicanso"
+summary = "A blazing-fast, native Redis GUI built with Rust and GPUI."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/vicanso/zedis"
+repository = "https://github.com/vicanso/zedis"
+version = "0.19.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/zedis"
+github_repo = "vicanso/zedis"
+github_portable_asset = "zedis-windows-x86_64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "look"
+name = "Look"
+publisher = "kunkka19xx"
+summary = "Keyboard-first local-first desktop launcher."
+categories = ["gaming", "customization", "foss-gems"]
+tags = ["gaming", "customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://noah-code.com/docs/look"
+repository = "https://github.com/kunkka19xx/look"
+version = "0.7.6"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/look"
+github_repo = "kunkka19xx/look"
+github_setup_asset = "Look_{version}_x64-setup.exe"
+portable_available = false

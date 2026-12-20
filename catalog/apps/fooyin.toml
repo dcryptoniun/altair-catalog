@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fooyin"
+name = "Fooyin"
+publisher = "fooyin"
+summary = "A customisable desktop music player."
+categories = ["customization", "media", "foss-gems"]
+tags = ["customization", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://fooyin.org/"
+repository = "https://github.com/fooyin/fooyin"
+version = "0.16.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/fooyin"
+github_repo = "fooyin/fooyin"
+github_portable_asset = "fooyin-{version}-windows-x64-portable.zip"
+portable_available = true

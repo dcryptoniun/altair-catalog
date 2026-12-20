@@ -1,0 +1,22 @@
+[[apps]]
+slug = "drawpile"
+name = "Drawpile"
+publisher = "drawpile"
+summary = "A drawing program that lets you draw, paint and animate together with others on the same canvas."
+categories = ["hardware", "design", "foss-gems"]
+tags = ["hardware", "design", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://drawpile.net/"
+repository = "https://github.com/drawpile/Drawpile"
+version = "2.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/drawpile"
+github_repo = "drawpile/Drawpile"
+github_portable_asset = "Drawpile-{version}-x86_64.zip"
+portable_available = true

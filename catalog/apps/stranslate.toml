@@ -1,0 +1,22 @@
+[[apps]]
+slug = "stranslate"
+name = "STranslate"
+publisher = "STranslate"
+summary = "A ready-to-use, ready-to-go translation and OCR tool developed by WPF."
+categories = ["office-documents", "education", "foss-gems"]
+tags = ["office-documents", "education", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://stranslate.zggsong.com"
+repository = "https://github.com/STranslate/STranslate"
+version = "2.0.12"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/stranslate"
+github_repo = "STranslate/STranslate"
+github_portable_asset = "STranslate-win-Portable.zip"
+portable_available = true

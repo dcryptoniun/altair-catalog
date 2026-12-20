@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pot"
+name = "Pot Desktop"
+publisher = "pot-app"
+summary = "A powerful text selection translation and OCR software."
+categories = ["office-documents", "education", "foss-gems"]
+tags = ["office-documents", "education", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://pot-app.com"
+repository = "https://github.com/pot-app/pot-desktop"
+version = "3.0.7"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/pot"
+github_repo = "pot-app/pot-desktop"
+github_setup_asset = "pot_{version}_x64-setup.exe"
+portable_available = false

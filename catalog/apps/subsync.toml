@@ -1,0 +1,22 @@
+[[apps]]
+slug = "subsync"
+name = "Subsync"
+publisher = "sc0ty"
+summary = "An automatic movie subtitle synchronization tool."
+categories = ["backup-sync", "media", "foss-gems"]
+tags = ["backup-sync", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://subsync.online/"
+repository = "https://github.com/sc0ty/subsync"
+version = "0.17.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/subsync"
+github_repo = "sc0ty/subsync"
+github_setup_asset = "subsync-{version}-amd64.msi"
+portable_available = false

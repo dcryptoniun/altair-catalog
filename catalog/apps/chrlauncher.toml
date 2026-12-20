@@ -1,0 +1,21 @@
+[[apps]]
+slug = "chrlauncher"
+name = "Chrlauncher"
+publisher = "henrypp"
+summary = "Small and very fast portable launcher and updater for Chromium."
+categories = ["browsers", "gaming", "foss-gems"]
+tags = ["browsers", "gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/henrypp/chrlauncher"
+repository = "https://github.com/henrypp/chrlauncher"
+version = "2.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/chrlauncher"
+github_repo = "henrypp/chrlauncher"
+portable_available = true

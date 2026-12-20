@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tura"
+name = "Tura"
+publisher = "Tura-AI"
+summary = "A local, open-source coding agent designed to reduce token waste and model round trips."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-or-later"
+homepage = "https://turaai.net"
+repository = "https://github.com/Tura-AI/tura"
+version = "0.1.37"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/tura"
+github_repo = "Tura-AI/tura"
+github_portable_asset = "tura-v{version}-windows-x64.zip"
+portable_available = true

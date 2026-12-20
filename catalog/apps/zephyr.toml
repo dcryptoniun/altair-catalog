@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zephyr"
+name = "Zephyr"
+publisher = "Juwan-Hwang"
+summary = "A modern, lightweight Mihomo GUI client built with Rust and Tauri v2."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Juwan-Hwang/Zephyr"
+repository = "https://github.com/Juwan-Hwang/Zephyr"
+version = "2.6.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/zephyr"
+github_repo = "Juwan-Hwang/Zephyr"
+github_portable_asset = "Zephyr_x64-portable.zip"
+portable_available = true

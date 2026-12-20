@@ -1,0 +1,21 @@
+[[apps]]
+slug = "catalyst"
+name = "Catalyst"
+publisher = "CatalystDevOrg"
+summary = "A minimal, functional, and customizable user-focused FOSS web browser."
+categories = ["browsers", "productivity", "foss-gems"]
+tags = ["browsers", "productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://getcatalyst.eu.org/"
+repository = "https://github.com/CatalystDevOrg/Catalyst"
+version = "3.9.8"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/catalyst"
+github_repo = "CatalystDevOrg/Catalyst"
+portable_available = false

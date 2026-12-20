@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gramps"
+name = "Gramps"
+publisher = "gramps-project"
+summary = "A genealogy program that is both intuitive for hobbyists and feature-complete for professional genealogists."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://www.gramps-project.org/"
+repository = "https://github.com/gramps-project/gramps"
+version = "6.0.8"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/gramps"
+github_repo = "gramps-project/gramps"
+github_portable_asset = "GrampsAIO-{version}--1_win64.exe"
+portable_available = false

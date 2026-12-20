@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nswagstudio"
+name = "NSwag"
+publisher = "RicoSuter"
+summary = "The OpenAPI/Swagger API toolchain for .NET and TypeScript."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/RicoSuter/NSwag"
+repository = "https://github.com/RicoSuter/NSwag"
+version = "14.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/nswagstudio"
+github_repo = "RicoSuter/NSwag"
+github_portable_asset = "NSwag.zip"
+portable_available = true

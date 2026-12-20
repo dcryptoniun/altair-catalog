@@ -1,0 +1,22 @@
+[[apps]]
+slug = "translucenttb"
+name = "TranslucentTB"
+publisher = "TranslucentTB"
+summary = "Makes the Windows taskbar translucent/transparent."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/TranslucentTB/TranslucentTB"
+repository = "https://github.com/TranslucentTB/TranslucentTB"
+version = "2026.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/translucenttb"
+github_repo = "TranslucentTB/TranslucentTB"
+github_portable_asset = "TranslucentTB-portable-x64.zip"
+portable_available = true

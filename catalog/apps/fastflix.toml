@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fastflix"
+name = "FastFlix"
+publisher = "cdgriffith"
+summary = "A free GUI for HEVC and AV1 encoding, GIF/WebP/AVIF creation, and more!."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/cdgriffith/FastFlix"
+repository = "https://github.com/cdgriffith/FastFlix"
+version = "6.3.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/fastflix"
+github_repo = "cdgriffith/FastFlix"
+github_portable_asset = "FastFlix_{version}_win64.zip"
+portable_available = true

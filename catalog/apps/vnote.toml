@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vnote"
+name = "Vnote"
+publisher = "vnotex"
+summary = "A pleasant note-taking platform."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-3.0-only"
+homepage = "https://docs.vnote.fun"
+repository = "https://github.com/vnotex/vnote"
+version = "4.19.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/vnote"
+github_repo = "vnotex/vnote"
+github_portable_asset = "VNote-{version}-win64.zip"
+portable_available = true

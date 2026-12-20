@@ -1,0 +1,22 @@
+[[apps]]
+slug = "masscode"
+name = "massCode"
+publisher = "massCodeIO"
+summary = "A free and open source code snippets manager for developers."
+categories = ["productivity", "foss-gems"]
+tags = ["productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/massCodeIO/massCode"
+repository = "https://github.com/massCodeIO/massCode"
+version = "6.5.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/masscode"
+github_repo = "massCodeIO/massCode"
+github_portable_asset = "massCode-{version}-x64.exe"
+portable_available = false

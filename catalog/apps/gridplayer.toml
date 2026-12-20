@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gridplayer"
+name = "Gridplayer"
+publisher = "vzhd1701"
+summary = "Play videos side-by-side."
+categories = ["developer", "media", "foss-gems"]
+tags = ["developer", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/vzhd1701/gridplayer"
+repository = "https://github.com/vzhd1701/gridplayer"
+version = "0.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/gridplayer"
+github_repo = "vzhd1701/gridplayer"
+github_portable_asset = "GridPlayer-{version}-win64-portable.zip"
+portable_available = true

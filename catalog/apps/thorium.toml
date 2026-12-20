@@ -1,0 +1,22 @@
+[[apps]]
+slug = "thorium"
+name = "Thorium-Win"
+publisher = "Alex313031"
+summary = "Chromium fork for Linux, Windows, MacOS, Android, and Raspberry Pi named after radioactive element No. 90."
+categories = ["browsers", "utilities", "foss-gems"]
+tags = ["browsers", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD 3-Clause"
+homepage = "https://thorium.rocks/"
+repository = "https://github.com/Alex313031/Thorium-Win"
+version = "138.0.7204.303"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/thorium"
+github_repo = "Alex313031/Thorium-Win"
+github_portable_asset = "Thorium_SSE3_{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ludusavi"
+name = "Ludusavi"
+publisher = "mtkennerly"
+summary = "PC video game save data backup tool."
+categories = ["gaming", "backup-sync", "foss-gems"]
+tags = ["gaming", "backup-sync", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/mtkennerly/ludusavi"
+repository = "https://github.com/mtkennerly/ludusavi"
+version = "0.31.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/ludusavi"
+github_repo = "mtkennerly/ludusavi"
+github_portable_asset = "ludusavi-v{version}-win64.zip"
+portable_available = true

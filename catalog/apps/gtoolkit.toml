@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gtoolkit"
+name = "Gtoolkit"
+publisher = "feenkcom"
+summary = "A moldable development environment."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://gtoolkit.com"
+repository = "https://github.com/feenkcom/gtoolkit"
+version = "1.1.768"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/gtoolkit"
+github_repo = "feenkcom/gtoolkit"
+github_portable_asset = "GlamorousToolkit-Windows-x86_64-v{version}.zip"
+portable_available = true

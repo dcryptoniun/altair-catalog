@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cactusviewer"
+name = "CactusViewer"
+publisher = "Wassimulator"
+summary = "A small single file image viewer written in C/C++."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "BSD 2-Clause"
+homepage = "https://github.com/Wassimulator/CactusViewer"
+repository = "https://github.com/Wassimulator/CactusViewer"
+version = "2.3.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/cactusviewer"
+github_repo = "Wassimulator/CactusViewer"
+github_portable_asset = "CactusViewer.exe"
+portable_available = false

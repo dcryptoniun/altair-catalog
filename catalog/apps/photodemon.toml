@@ -1,0 +1,22 @@
+[[apps]]
+slug = "photodemon"
+name = "PhotoDemon"
+publisher = "tannerhelland"
+summary = "Photo editor focused on pro-grade features, high performance, and maximum usability."
+categories = ["design", "media", "foss-gems"]
+tags = ["design", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause,..."
+homepage = "https://photodemon.org"
+repository = "https://github.com/tannerhelland/PhotoDemon"
+version = "2025.12"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/photodemon"
+github_repo = "tannerhelland/PhotoDemon"
+github_portable_asset = "PhotoDemon-{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "executor"
+name = "Executor Community"
+publisher = "executordk"
+summary = "Multipurpose launcher and more advanced and customizable freeware Windows run replacement and more."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://executor.dk/"
+repository = "https://github.com/executordk/executor-community"
+version = "2.5.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/executor"
+github_repo = "executordk/executor-community"
+github_portable_asset = "Executor_v{version}_64bit.zip"
+portable_available = true

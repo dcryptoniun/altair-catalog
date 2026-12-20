@@ -1,0 +1,22 @@
+[[apps]]
+slug = "greenlight"
+name = "Greenlight"
+publisher = "unknownskl"
+summary = "Greenlight is an open-source client for xCloud and Xbox home streaming made in Typescript."
+categories = ["gaming", "cloud", "foss-gems"]
+tags = ["gaming", "cloud", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/unknownskl/greenlight"
+repository = "https://github.com/unknownskl/greenlight"
+version = "2.4.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/greenlight"
+github_repo = "unknownskl/greenlight"
+github_portable_asset = "Greenlight-{version}-win.zip"
+portable_available = true

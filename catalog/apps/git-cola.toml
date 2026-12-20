@@ -1,0 +1,22 @@
+[[apps]]
+slug = "git-cola"
+name = "Git Cola"
+publisher = "git-cola"
+summary = "A highly-caffeinated, powerful, and intuitive graphical user interface for Git."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://git-cola.github.io/"
+repository = "https://github.com/git-cola/git-cola"
+version = "4.20.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/git-cola"
+github_repo = "git-cola/git-cola"
+github_portable_asset = "git-cola-{version}.windows.zip"
+portable_available = true

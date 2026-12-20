@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rehex"
+name = "Rehex"
+publisher = "solemnwarning"
+summary = "Hex editor for reverse engineering."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://github.com/solemnwarning/rehex"
+repository = "https://github.com/solemnwarning/rehex"
+version = "0.65.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/rehex"
+github_repo = "solemnwarning/rehex"
+github_portable_asset = "rehex-{version}-win-x64.zip"
+portable_available = true

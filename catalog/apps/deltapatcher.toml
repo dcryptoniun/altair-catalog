@@ -1,0 +1,22 @@
+[[apps]]
+slug = "deltapatcher"
+name = "DeltaPatcher"
+publisher = "marco-calautti"
+summary = "GUI software for creating and applying xdelta patches."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://github.com/marco-calautti/DeltaPatcher"
+repository = "https://github.com/marco-calautti/DeltaPatcher"
+version = "3.1.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/deltapatcher"
+github_repo = "marco-calautti/DeltaPatcher"
+github_portable_asset = "windows_bin_x86_64.zip"
+portable_available = true

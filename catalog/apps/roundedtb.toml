@@ -1,0 +1,22 @@
+[[apps]]
+slug = "roundedtb"
+name = "RoundedTB"
+publisher = "RoundedTB"
+summary = "A tool to add margins, rounded corners and segments to the taskbar."
+categories = ["customization", "foss-gems"]
+tags = ["customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/RoundedTB/RoundedTB"
+repository = "https://github.com/RoundedTB/RoundedTB"
+version = "3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/roundedtb"
+github_repo = "RoundedTB/RoundedTB"
+github_portable_asset = "RoundedTB_R{version}.zip"
+portable_available = true

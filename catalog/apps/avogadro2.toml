@@ -1,0 +1,22 @@
+[[apps]]
+slug = "avogadro2"
+name = "Avogadrolibs"
+publisher = "OpenChemistry"
+summary = "The official continuation of the advanced molecule editor and visualizer designed for use in computational chemistry, molecular modeling, bioinformatics, materials science, and related areas."
+categories = ["education", "foss-gems"]
+tags = ["education", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://two.avogadro.cc/index.html"
+repository = "https://github.com/OpenChemistry/avogadrolibs"
+version = "2.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/avogadro2"
+github_repo = "OpenChemistry/avogadrolibs"
+github_portable_asset = "Avogadro2-{version}-win64.exe"
+portable_available = false

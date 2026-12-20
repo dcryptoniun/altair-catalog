@@ -1,0 +1,22 @@
+[[apps]]
+slug = "httptoolkit"
+name = "Httptoolkit Desktop"
+publisher = "httptoolkit"
+summary = "HTTP(S) debugging proxy, analyzer and client."
+categories = ["customization", "developer", "foss-gems"]
+tags = ["customization", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-or-later"
+homepage = "https://httptoolkit.com"
+repository = "https://github.com/httptoolkit/httptoolkit-desktop"
+version = "1.27.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/httptoolkit"
+github_repo = "httptoolkit/httptoolkit-desktop"
+github_portable_asset = "HttpToolkit-{version}-win-x64.zip"
+portable_available = true

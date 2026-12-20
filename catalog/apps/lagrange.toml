@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lagrange"
+name = "Lagrange"
+publisher = "skyjake"
+summary = "A Beautiful Gemini Client."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://gmi.skyjake.fi/lagrange"
+repository = "https://github.com/skyjake/lagrange"
+version = "2.0.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/lagrange"
+github_repo = "skyjake/lagrange"
+github_portable_asset = "lagrange_v{version}_windows-x64_portable.zip"
+portable_available = true

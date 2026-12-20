@@ -1,0 +1,21 @@
+[[apps]]
+slug = "trayweather"
+name = "TrayWeather"
+publisher = "FelixdelasPozas"
+summary = "Retrieve and show weather information for a given geographic location in a small dialog and in the system tray."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/FelixdelasPozas/TrayWeather"
+repository = "https://github.com/FelixdelasPozas/TrayWeather"
+version = "1.37.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/trayweather"
+github_repo = "FelixdelasPozas/TrayWeather"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ezunlock"
+name = "EzUnlock"
+publisher = "demberto"
+summary = "A simple GUI application for deleting stuck/stale/undeletable files."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/demberto/EzUnlock"
+repository = "https://github.com/demberto/EzUnlock"
+version = "0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/ezunlock"
+github_repo = "demberto/EzUnlock"
+github_portable_asset = "EzUnlock_x64_v{version}.zip"
+portable_available = true

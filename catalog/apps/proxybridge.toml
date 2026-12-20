@@ -1,0 +1,22 @@
+[[apps]]
+slug = "proxybridge"
+name = "ProxyBridge"
+publisher = "InterceptSuite"
+summary = "A Proxifier alternative to redirect any TCP and UDP traffic to HTTP/SOCKS5 proxy."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://interceptsuite.com"
+repository = "https://github.com/InterceptSuite/ProxyBridge"
+version = "4.4.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/proxybridge"
+github_repo = "InterceptSuite/ProxyBridge"
+github_setup_asset = "ProxyBridge-Setup-{version}.exe"
+portable_available = false

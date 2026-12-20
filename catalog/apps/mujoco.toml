@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mujoco"
+name = "Mujoco"
+publisher = "google-deepmind"
+summary = "Multi-Joint dynamics with Contact. A general purpose physics simulator."
+categories = ["education", "foss-gems"]
+tags = ["education", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://mujoco.org/"
+repository = "https://github.com/google-deepmind/mujoco"
+version = "4.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/mujoco"
+github_repo = "google-deepmind/mujoco"
+github_portable_asset = "mujoco-{version}-windows-x86_64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "apps2samsung"
+name = "Apps2Samsung"
+publisher = "Apps2Samsung"
+summary = "A small cross-platform tool that side-loads any app onto Samsung devices running Tizen OS."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://apps2samsung.com"
+repository = "https://github.com/Apps2Samsung/Apps2Samsung"
+version = "3.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/apps2samsung"
+github_repo = "Apps2Samsung/Apps2Samsung"
+github_portable_asset = "Apps2Samsung-v{version}-win-x64.zip"
+portable_available = true

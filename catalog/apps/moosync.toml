@@ -1,0 +1,22 @@
+[[apps]]
+slug = "moosync"
+name = "Moosync"
+publisher = "Moosync"
+summary = "A customizable desktop music player with a clean interface."
+categories = ["backup-sync", "customization", "foss-gems"]
+tags = ["backup-sync", "customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://moosync.app"
+repository = "https://github.com/Moosync/Moosync"
+version = "11.0.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/moosync"
+github_repo = "Moosync/Moosync"
+github_setup_asset = "Moosync_{version}_x64-setup.exe"
+portable_available = false

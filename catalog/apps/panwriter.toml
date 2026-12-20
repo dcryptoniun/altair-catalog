@@ -1,0 +1,22 @@
+[[apps]]
+slug = "panwriter"
+name = "Panwriter"
+publisher = "mb21"
+summary = "Markdown editor with pandoc integration and paginated preview."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://panwriter.com"
+repository = "https://github.com/mb21/panwriter"
+version = "0.8.10"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/panwriter"
+github_repo = "mb21/panwriter"
+github_setup_asset = "PanWriter-Setup-{version}.exe"
+portable_available = false

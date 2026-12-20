@@ -1,0 +1,22 @@
+[[apps]]
+slug = "stone-soup-tiles"
+name = "Crawl"
+publisher = "crawl"
+summary = "A roguelike adventure through dungeons filled with dangerous monsters in a quest to find the mystifyingly fabulous Orb of Zot."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://crawl.develz.org"
+repository = "https://github.com/crawl/crawl"
+version = "0.35.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/stone-soup-tiles"
+github_repo = "crawl/crawl"
+github_portable_asset = "dcss-{version}-win32-tiles.zip"
+portable_available = true

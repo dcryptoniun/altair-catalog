@@ -1,0 +1,22 @@
+[[apps]]
+slug = "inky"
+name = "Inky"
+publisher = "inkle"
+summary = "An editor for ink: inkle's narrative scripting language."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.inklestudios.com/ink/"
+repository = "https://github.com/inkle/inky"
+version = "0.15.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/inky"
+github_repo = "inkle/inky"
+github_portable_asset = "Inky_windows_64.zip"
+portable_available = true

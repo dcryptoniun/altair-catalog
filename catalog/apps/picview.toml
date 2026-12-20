@@ -1,0 +1,22 @@
+[[apps]]
+slug = "picview"
+name = "PicView"
+publisher = "Ruben2776"
+summary = "A fast, free and fully customizable image viewer for Windows 10 and 11."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://picview.org"
+repository = "https://github.com/Ruben2776/PicView"
+version = "5.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/picview"
+github_repo = "Ruben2776/PicView"
+github_portable_asset = "PicView-v{version}-win-x64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "xpipe"
+name = "Xpipe"
+publisher = "xpipe-io"
+summary = "A connection hub and remote file manager to access your entire server infrastructure from your local desktop."
+categories = ["gaming", "customization", "foss-gems"]
+tags = ["gaming", "customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://xpipe.io/"
+repository = "https://github.com/xpipe-io/xpipe"
+version = "25.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/xpipe"
+github_repo = "xpipe-io/xpipe"
+github_portable_asset = "xpipe-portable-windows-x86_64.zip"
+portable_available = true

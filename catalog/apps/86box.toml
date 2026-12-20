@@ -1,0 +1,22 @@
+[[apps]]
+slug = "86box"
+name = "86Box"
+publisher = "86Box"
+summary = "Emulator of x86-based machines based on PCem."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://86box.net/"
+repository = "https://github.com/86Box/86Box"
+version = "6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/86box"
+github_repo = "86Box/86Box"
+github_portable_asset = "86Box-Windows-64-b9001.zip"
+portable_available = true

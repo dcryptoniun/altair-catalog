@@ -1,0 +1,22 @@
+[[apps]]
+slug = "qtscrcpy"
+name = "QtScrcpy"
+publisher = "barry-ran"
+summary = "Display and control Android device via TCP/IP or USB."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/barry-ran/QtScrcpy"
+repository = "https://github.com/barry-ran/QtScrcpy"
+version = "4.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/qtscrcpy"
+github_repo = "barry-ran/QtScrcpy"
+github_portable_asset = "QtScrcpy-win-x64-v{version}.zip"
+portable_available = true

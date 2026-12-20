@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ntsc-rs"
+name = "Ntsc Rs"
+publisher = "valadaptive"
+summary = "Video effect tool which emulates NTSC and VHS video artifacts."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT,ISC,Apache-2.0,GPL-3.0-only"
+homepage = "https://ntsc.rs/"
+repository = "https://github.com/valadaptive/ntsc-rs"
+version = "0.9.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/ntsc-rs"
+github_repo = "valadaptive/ntsc-rs"
+github_portable_asset = "ntsc-rs-windows-standalone.zip"
+portable_available = true

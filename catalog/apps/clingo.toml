@@ -1,0 +1,22 @@
+[[apps]]
+slug = "clingo"
+name = "Clingo"
+publisher = "potassco"
+summary = "A grounder and solver for logic programs."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://potassco.org/clingo/"
+repository = "https://github.com/potassco/clingo"
+version = "5.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/clingo"
+github_repo = "potassco/clingo"
+github_portable_asset = "clingo-{version}-win64.zip"
+portable_available = true

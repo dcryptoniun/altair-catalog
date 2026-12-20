@@ -1,0 +1,22 @@
+[[apps]]
+slug = "escrcpy"
+name = "Escrcpy"
+publisher = "viarotel-org"
+summary = "Graphical Scrcpy to display and control Android devices, powered by Electron."
+categories = ["hardware", "foss-gems"]
+tags = ["hardware", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/viarotel-org/escrcpy"
+repository = "https://github.com/viarotel-org/escrcpy"
+version = "3.3.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/escrcpy"
+github_repo = "viarotel-org/escrcpy"
+github_setup_asset = "Escrcpy-{version}-win-setup-x64.exe"
+portable_available = false

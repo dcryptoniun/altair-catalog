@@ -1,0 +1,22 @@
+[[apps]]
+slug = "installerclean"
+name = "InstallerClean"
+publisher = "no-faff"
+summary = "Open source tool to safely clean orphaned Windows Installer files and reclaim disk space."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/no-faff/InstallerClean"
+repository = "https://github.com/no-faff/InstallerClean"
+version = "3.9.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/installerclean"
+github_repo = "no-faff/InstallerClean"
+github_setup_asset = "InstallerClean-portable.exe"
+portable_available = true

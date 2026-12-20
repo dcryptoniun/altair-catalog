@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lightbulb"
+name = "LightBulb"
+publisher = "Tyrrrz"
+summary = "Computer screen gamma adjuster based on the current time."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Tyrrrz/LightBulb"
+repository = "https://github.com/Tyrrrz/LightBulb"
+version = "2.7.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/lightbulb"
+github_repo = "Tyrrrz/LightBulb"
+github_portable_asset = "LightBulb.win-x64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "neoray"
+name = "Neoray"
+publisher = "hismailbulut"
+summary = "Simple and lightweight GUI client for Neovim."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/hismailbulut/Neoray"
+repository = "https://github.com/hismailbulut/Neoray"
+version = "0.2.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/neoray"
+github_repo = "hismailbulut/Neoray"
+github_portable_asset = "neoray-windows.zip"
+portable_available = true

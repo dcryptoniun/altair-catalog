@@ -1,0 +1,22 @@
+[[apps]]
+slug = "chatterino7"
+name = "Chatterino7"
+publisher = "SevenTV"
+summary = "A fork of Chatterino 2 with 7TV subscriber features."
+categories = ["communication", "foss-gems"]
+tags = ["communication", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/SevenTV/chatterino7"
+repository = "https://github.com/SevenTV/chatterino7"
+version = "7.5.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/chatterino7"
+github_repo = "SevenTV/chatterino7"
+github_portable_asset = "Chatterino7.Portable.zip"
+portable_available = true

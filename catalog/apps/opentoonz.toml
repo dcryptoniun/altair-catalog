@@ -1,0 +1,22 @@
+[[apps]]
+slug = "opentoonz"
+name = "Opentoonz"
+publisher = "opentoonz"
+summary = "An open-source full-featured 2D animation creation software."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/opentoonz/opentoonz"
+repository = "https://github.com/opentoonz/opentoonz"
+version = "1.8.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/opentoonz"
+github_repo = "opentoonz/opentoonz"
+github_setup_asset = "OpenToonzSetup.exe"
+portable_available = false

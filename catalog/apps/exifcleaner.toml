@@ -1,0 +1,22 @@
+[[apps]]
+slug = "exifcleaner"
+name = "Exifcleaner"
+publisher = "szTheory"
+summary = "Image metadata cleaner."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://exifcleaner.com"
+repository = "https://github.com/szTheory/exifcleaner"
+version = "4.8.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/exifcleaner"
+github_repo = "szTheory/exifcleaner"
+github_setup_asset = "ExifCleaner.Setup.{version}.exe"
+portable_available = false

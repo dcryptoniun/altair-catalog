@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rednotebook"
+name = "Rednotebook"
+publisher = "jendrikseipp"
+summary = "Graphical diary and journal."
+categories = ["office-documents", "productivity", "foss-gems"]
+tags = ["office-documents", "productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://rednotebook.sourceforge.io/"
+repository = "https://github.com/jendrikseipp/rednotebook"
+version = "2.43"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/rednotebook"
+github_repo = "jendrikseipp/rednotebook"
+github_portable_asset = "rednotebook-{version}.exe"
+portable_available = false

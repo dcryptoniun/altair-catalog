@@ -1,0 +1,22 @@
+[[apps]]
+slug = "boilr"
+name = "BoilR"
+publisher = "PhilipK"
+summary = "Synchronize games from other platforms into your Steam library."
+categories = ["gaming", "backup-sync", "foss-gems"]
+tags = ["gaming", "backup-sync", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT|Apache-2.0"
+homepage = "https://github.com/PhilipK/BoilR"
+repository = "https://github.com/PhilipK/BoilR"
+version = "1.11.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/boilr"
+github_repo = "PhilipK/BoilR"
+github_portable_asset = "windows_BoilR.exe"
+portable_available = false

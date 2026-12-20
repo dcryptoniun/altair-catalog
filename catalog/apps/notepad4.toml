@@ -1,0 +1,22 @@
+[[apps]]
+slug = "notepad4"
+name = "Notepad4"
+publisher = "zufuliu"
+summary = "Light-weight Scintilla based text editor for Windows."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/zufuliu/notepad4"
+repository = "https://github.com/zufuliu/notepad4"
+version = "26.12r6496"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/notepad4"
+github_repo = "zufuliu/notepad4"
+github_portable_asset = "Notepad4_HD_i18n_x64_v{version}.zip"
+portable_available = true

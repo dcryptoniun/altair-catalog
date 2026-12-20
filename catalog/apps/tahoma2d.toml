@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tahoma2d"
+name = "Tahoma2D"
+publisher = "tahoma2d"
+summary = "Tahoma2D is a 2D and stop motion animation software."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://tahoma2d.org/"
+repository = "https://github.com/tahoma2d/tahoma2d"
+version = "1.6.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/tahoma2d"
+github_repo = "tahoma2d/tahoma2d"
+github_portable_asset = "Tahoma2D-portable-win.zip"
+portable_available = true

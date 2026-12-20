@@ -1,0 +1,22 @@
+[[apps]]
+slug = "proxypin"
+name = "Proxypin"
+publisher = "wanghongenpin"
+summary = "Open-source, free HTTP(S) traffic capture tool."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/wanghongenpin/proxypin"
+repository = "https://github.com/wanghongenpin/proxypin"
+version = "1.4.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/proxypin"
+github_repo = "wanghongenpin/proxypin"
+github_portable_asset = "proxypin-windows-{version}.zip"
+portable_available = true

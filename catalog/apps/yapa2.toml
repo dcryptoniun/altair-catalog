@@ -1,0 +1,22 @@
+[[apps]]
+slug = "yapa2"
+name = "YAPA-2"
+publisher = "YetAnotherPomodoroApp"
+summary = "A continuation of the original YAPA, the minimalistic desktop timer app for Pomodoro Technique users."
+categories = ["customization", "productivity", "foss-gems"]
+tags = ["customization", "productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://yapa2.app/"
+repository = "https://github.com/YetAnotherPomodoroApp/YAPA-2"
+version = "2.0.194"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/yapa2"
+github_repo = "YetAnotherPomodoroApp/YAPA-2"
+github_portable_asset = "YAPA2.{version}.exe"
+portable_available = false

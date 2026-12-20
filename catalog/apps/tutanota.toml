@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tutanota"
+name = "Tutanota"
+publisher = "tutao"
+summary = "The official desktop client for Tuta Mail (formerly Tutanota), the email service with a strong focus on security and privacy."
+categories = ["security", "communication", "foss-gems"]
+tags = ["security", "communication", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://tuta.com/"
+repository = "https://github.com/tutao/tutanota"
+version = "377.261215.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/tutanota"
+github_repo = "tutao/tutanota"
+github_portable_asset = "tutanota-desktop-win.exe"
+portable_available = false

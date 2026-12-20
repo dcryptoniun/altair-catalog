@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vifm"
+name = "Vifm"
+publisher = "vifm"
+summary = "A file manager with curses interface, which provides Vi[m]-like environment for managing objects within file systems."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://vifm.info/"
+repository = "https://github.com/vifm/vifm"
+version = "0.14.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/vifm"
+github_repo = "vifm/vifm"
+github_portable_asset = "vifm-w64-se-{version}-binary.zip"
+portable_available = true

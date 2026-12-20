@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mqttx"
+name = "MQTTX"
+publisher = "emqx"
+summary = "MQTT 5.0 Desktop Client."
+categories = ["customization", "developer", "foss-gems"]
+tags = ["customization", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://mqttx.app"
+repository = "https://github.com/emqx/MQTTX"
+version = "1.13.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/mqttx"
+github_repo = "emqx/MQTTX"
+github_setup_asset = "MQTTX-Setup-{version}-x64.exe"
+portable_available = false

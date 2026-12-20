@@ -1,0 +1,21 @@
+[[apps]]
+slug = "insomnium"
+name = "Insomnium"
+publisher = "ArchGPT"
+summary = "The Insomnia HTTP and GraphQL client with online functionality removed."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ArchGPT/insomnium"
+repository = "https://github.com/ArchGPT/insomnium"
+version = "0.2.3-a"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/insomnium"
+github_repo = "ArchGPT/insomnium"
+portable_available = false

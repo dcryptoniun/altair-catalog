@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sleek"
+name = "Sleek"
+publisher = "ransome1"
+summary = "Open-source (FOSS) todo manager based on the todo.txt syntax."
+categories = ["finance", "productivity", "foss-gems"]
+tags = ["finance", "productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ransome1/sleek"
+repository = "https://github.com/ransome1/sleek"
+version = "2.3.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/sleek"
+github_repo = "ransome1/sleek"
+github_setup_asset = "sleek-{version}-win-x64-Setup.exe"
+portable_available = false

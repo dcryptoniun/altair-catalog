@@ -1,0 +1,22 @@
+[[apps]]
+slug = "moderndeck"
+name = "ModernDeck"
+publisher = "dangeredwolf"
+summary = "A beautiful, powerful Twitter client for desktop that takes TweetDeck to the next level with a Material-inspired theme, customization, performance enhancements, and more."
+categories = ["customization", "developer", "foss-gems"]
+tags = ["customization", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://moderndeck.app/"
+repository = "https://github.com/dangeredwolf/ModernDeck"
+version = "10.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/moderndeck"
+github_repo = "dangeredwolf/ModernDeck"
+github_portable_asset = "ModernDeck-x64.exe"
+portable_available = false

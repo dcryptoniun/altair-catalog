@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cyberchef"
+name = "CyberChef"
+publisher = "gchq"
+summary = "A web app for encryption, encoding, compression and data analysis."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://gchq.github.io/CyberChef/"
+repository = "https://github.com/gchq/CyberChef"
+version = "11.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/cyberchef"
+github_repo = "gchq/CyberChef"
+github_portable_asset = "CyberChef_2380912b8dc8bff57db7bee5826f03ce1ea9cbba.zip"
+portable_available = true

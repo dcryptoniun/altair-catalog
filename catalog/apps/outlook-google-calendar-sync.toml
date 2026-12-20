@@ -1,0 +1,21 @@
+[[apps]]
+slug = "outlook-google-calendar-sync"
+name = "OutlookGoogleCalendarSync"
+publisher = "phw198"
+summary = "Sync your Outlook and Google calendars."
+categories = ["backup-sync", "productivity", "foss-gems"]
+tags = ["backup-sync", "productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://phw198.github.io/OutlookGoogleCalendarSync/"
+repository = "https://github.com/phw198/OutlookGoogleCalendarSync"
+version = "2.12.0-beta"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/outlook-google-calendar-sync"
+github_repo = "phw198/OutlookGoogleCalendarSync"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pencil2d"
+name = "Pencil"
+publisher = "pencil2d"
+summary = "An easy, intuitive tool to make 2D hand-drawn animations."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://www.pencil2d.org"
+repository = "https://github.com/pencil2d/pencil"
+version = "0.7.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/pencil2d"
+github_repo = "pencil2d/pencil"
+github_portable_asset = "pencil2d-win64-v{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "skills-manager"
+name = "Skills Manager"
+publisher = "xingkongliang"
+summary = "Manage, sync, and organize AI agent skills across coding tools."
+categories = ["ai", "backup-sync", "foss-gems"]
+tags = ["ai", "backup-sync", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://skillsmanager.dev"
+repository = "https://github.com/xingkongliang/skills-manager"
+version = "1.46.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/skills-manager"
+github_repo = "xingkongliang/skills-manager"
+github_setup_asset = "skills-manager_{version}_x64-setup.exe"
+portable_available = false

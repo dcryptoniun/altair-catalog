@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zeronet"
+name = "ZeroNet-win"
+publisher = "HelloZeroNet"
+summary = "Decentralized websites using Bitcoin crypto and BitTorrent network."
+categories = ["finance", "utilities", "foss-gems"]
+tags = ["finance", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://zeronet.io/"
+repository = "https://github.com/HelloZeroNet/ZeroNet-win"
+version = "670a9cf2e737f6b11187129515b2d4b73c78c962"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/zeronet"
+github_repo = "HelloZeroNet/ZeroNet-win"
+github_portable_asset = "{version}.zip"
+portable_available = true

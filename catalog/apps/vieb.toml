@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vieb"
+name = "Vieb"
+publisher = "Jelmerro"
+summary = "Vim Inspired Electron Browser."
+categories = ["browsers", "foss-gems"]
+tags = ["browsers", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://vieb.dev"
+repository = "https://github.com/Jelmerro/Vieb"
+version = "12.12.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/vieb"
+github_repo = "Jelmerro/Vieb"
+github_portable_asset = "Vieb-{version}-win.zip"
+portable_available = true

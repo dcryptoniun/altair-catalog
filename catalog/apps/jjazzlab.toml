@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jjazzlab"
+name = "JJazzLab"
+publisher = "jjazzboss"
+summary = "Make your own dynamic backing tracks in just a few minutes."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "LGPL-2.1-or-later"
+homepage = "https://www.jjazzlab.org/en/"
+repository = "https://github.com/jjazzboss/JJazzLab"
+version = "5.2.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/jjazzlab"
+github_repo = "jjazzboss/JJazzLab"
+github_setup_asset = "JJazzLab-{version}-Win64-Setup.exe"
+portable_available = false

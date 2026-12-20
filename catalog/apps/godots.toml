@@ -1,0 +1,22 @@
+[[apps]]
+slug = "godots"
+name = "Godots"
+publisher = "MakovWait"
+summary = "Ultimate go-to hub for managing your Godot versions and projects!."
+categories = ["productivity", "foss-gems"]
+tags = ["productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/MakovWait/godots"
+repository = "https://github.com/MakovWait/godots"
+version = "1.4.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/godots"
+github_repo = "MakovWait/godots"
+github_portable_asset = "Windows.Desktop.zip"
+portable_available = true

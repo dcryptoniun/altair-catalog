@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openboard"
+name = "OpenBoard"
+publisher = "OpenBoard-org"
+summary = "Interactive whiteboard for schools and universities."
+categories = ["productivity", "foss-gems"]
+tags = ["productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://www.openboard.ch/index.en.html"
+repository = "https://github.com/OpenBoard-org/OpenBoard"
+version = "1.7.7"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/openboard"
+github_repo = "OpenBoard-org/OpenBoard"
+github_setup_asset = "OpenBoard_Installer_{version}.exe"
+portable_available = false

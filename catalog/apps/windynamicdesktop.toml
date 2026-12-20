@@ -1,0 +1,22 @@
+[[apps]]
+slug = "windynamicdesktop"
+name = "WinDynamicDesktop"
+publisher = "t1m0thyj"
+summary = "Cycle through multiple wallpapers based on the times of sunrise and sunset."
+categories = ["customization", "foss-gems"]
+tags = ["customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/t1m0thyj/WinDynamicDesktop"
+repository = "https://github.com/t1m0thyj/WinDynamicDesktop"
+version = "5.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/windynamicdesktop"
+github_repo = "t1m0thyj/WinDynamicDesktop"
+github_portable_asset = "WinDynamicDesktop_{version}_x64_Portable.exe"
+portable_available = true

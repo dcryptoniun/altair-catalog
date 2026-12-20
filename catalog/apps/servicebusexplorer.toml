@@ -1,0 +1,22 @@
+[[apps]]
+slug = "servicebusexplorer"
+name = "ServiceBusExplorer"
+publisher = "paolosalvatori"
+summary = "Connect to a Service Bus namespace and efficiently administer messaging entities."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/paolosalvatori/ServiceBusExplorer"
+repository = "https://github.com/paolosalvatori/ServiceBusExplorer"
+version = "6.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/servicebusexplorer"
+github_repo = "paolosalvatori/ServiceBusExplorer"
+github_portable_asset = "ServiceBusExplorer-{version}.zip"
+portable_available = true

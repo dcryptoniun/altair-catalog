@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jackett"
+name = "Jackett"
+publisher = "Jackett"
+summary = "API Support for your favorite torrent trackers."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://github.com/Jackett/Jackett"
+repository = "https://github.com/Jackett/Jackett"
+version = "0.25.221"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/jackett"
+github_repo = "Jackett/Jackett"
+github_portable_asset = "Jackett.Binaries.Windows.zip"
+portable_available = true

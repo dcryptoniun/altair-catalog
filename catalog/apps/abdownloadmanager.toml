@@ -1,0 +1,22 @@
+[[apps]]
+slug = "abdownloadmanager"
+name = "Ab Download Manager"
+publisher = "amir1376"
+summary = "A download manager that speeds up your downloads."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://abdownloadmanager.com/"
+repository = "https://github.com/amir1376/ab-download-manager"
+version = "1.12.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/abdownloadmanager"
+github_repo = "amir1376/ab-download-manager"
+github_portable_asset = "ABDownloadManager_{version}_windows_x64.zip"
+portable_available = true

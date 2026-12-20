@@ -1,0 +1,22 @@
+[[apps]]
+slug = "whynotwin11"
+name = "WhyNotWin11"
+publisher = "rcmaehl"
+summary = "Help identify why your PC isn't Windows 11 Ready."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "LGPL-3.0-only"
+homepage = "https://github.com/rcmaehl/WhyNotWin11"
+repository = "https://github.com/rcmaehl/WhyNotWin11"
+version = "2.7.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/whynotwin11"
+github_repo = "rcmaehl/WhyNotWin11"
+github_portable_asset = "WhyNotWin11.exe"
+portable_available = false

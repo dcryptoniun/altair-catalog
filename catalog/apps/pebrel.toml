@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pebrel"
+name = "Pebrel"
+publisher = "Kuddev"
+summary = "AI-native, GPU-accelerated terminal emulator for Windows."
+categories = ["gaming", "hardware", "foss-gems"]
+tags = ["gaming", "hardware", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/Kuddev/pebrel"
+repository = "https://github.com/Kuddev/pebrel"
+version = "2.6.81"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/pebrel"
+github_repo = "Kuddev/pebrel"
+github_portable_asset = "Pebrel-v{version}-windows-x64.zip"
+portable_available = true

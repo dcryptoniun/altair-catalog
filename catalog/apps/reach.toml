@@ -1,0 +1,22 @@
+[[apps]]
+slug = "reach"
+name = "Reach"
+publisher = "alexandrosnt"
+summary = "A modern, cross-platform SSH client and remote server management tool."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://reachssh.com"
+repository = "https://github.com/alexandrosnt/Reach"
+version = "0.9.3"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/reach"
+github_repo = "alexandrosnt/Reach"
+github_setup_asset = "Reach_{version}_x64_en-US.msi"
+portable_available = false

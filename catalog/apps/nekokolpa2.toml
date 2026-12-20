@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nekokolpa2"
+name = "NekokoLPA2"
+publisher = "iebb"
+summary = "A cross-platform eSIM management app for working with local eUICCs, external readers, and remote reader endpoints."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://lpa.nekoko.ee"
+repository = "https://github.com/iebb/NekokoLPA2"
+version = "2.8.2+611"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/nekokolpa2"
+github_repo = "iebb/NekokoLPA2"
+github_setup_asset = "ee.nekoko.nlpa2.windows-2.8.2-611-setup.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wtq"
+name = "Windows Terminal Quake"
+publisher = "flyingpie"
+summary = "Turn any app into a Quake-style toggleable app."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/flyingpie/windows-terminal-quake"
+repository = "https://github.com/flyingpie/windows-terminal-quake"
+version = "2.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/wtq"
+github_repo = "flyingpie/windows-terminal-quake"
+github_portable_asset = "win-x64_self-contained.zip"
+portable_available = true

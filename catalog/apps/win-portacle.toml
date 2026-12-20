@@ -1,0 +1,22 @@
+[[apps]]
+slug = "win-portacle"
+name = "Portacle"
+publisher = "portacle"
+summary = "A Multi-platform Portable CLE (Common Lisp Environment), made up of Emacs, SBCL, QuickLisp, Git and more."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later,GPL-2.0-or-later,GPL-3.0-only,GPL-2.0-only,Apac"
+homepage = "https://portacle.github.io/"
+repository = "https://github.com/portacle/portacle"
+version = "1.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/win-portacle"
+github_repo = "portacle/portacle"
+github_portable_asset = "win-portacle.exe"
+portable_available = false

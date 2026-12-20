@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kelivo"
+name = "Kelivo"
+publisher = "Chevey339"
+summary = "A Flutter LLM Chat Client."
+categories = ["ai", "communication", "foss-gems"]
+tags = ["ai", "communication", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://kelivo.psycheas.top/"
+repository = "https://github.com/Chevey339/kelivo"
+version = "1.3.10"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/kelivo"
+github_repo = "Chevey339/kelivo"
+github_portable_asset = "Kelivo_windows_{version}%2B95.zip"
+portable_available = true

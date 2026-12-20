@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pragtical"
+name = "Pragtical"
+publisher = "pragtical"
+summary = "The practical and pragmatic code editor."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://pragtical.dev/"
+repository = "https://github.com/pragtical/pragtical"
+version = "3.16.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/pragtical"
+github_repo = "pragtical/pragtical"
+github_portable_asset = "pragtical-v{version}-windows-x86_64.zip"
+portable_available = true

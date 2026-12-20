@@ -1,0 +1,22 @@
+[[apps]]
+slug = "t3code"
+name = "T3Code"
+publisher = "pingdotgg"
+summary = "Desktop app for orchestrating AI coding agents like Claude Code, Codex, Cursor CLI and OpenCode."
+categories = ["ai", "customization", "foss-gems"]
+tags = ["ai", "customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://t3.codes"
+repository = "https://github.com/pingdotgg/t3code"
+version = "0.1.17"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/t3code"
+github_repo = "pingdotgg/t3code"
+github_portable_asset = "T3-Code-{version}-x64.exe"
+portable_available = false

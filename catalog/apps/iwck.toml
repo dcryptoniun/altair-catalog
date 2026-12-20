@@ -1,0 +1,22 @@
+[[apps]]
+slug = "iwck"
+name = "I-wanna-clean-keyboard"
+publisher = "Nigh"
+summary = "Block the keyboard input while you were eating instant noodles on your laptop keyboard."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Nigh/I-wanna-clean-keyboard"
+repository = "https://github.com/Nigh/I-wanna-clean-keyboard"
+version = "3.12"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/iwck"
+github_repo = "Nigh/I-wanna-clean-keyboard"
+github_portable_asset = "iwck.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mpc-qt"
+name = "Mpc Qt"
+publisher = "mpc-qt"
+summary = "A clone of Media Player Classic reimplemented in Qt."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://mpc-qt.github.io"
+repository = "https://github.com/mpc-qt/mpc-qt"
+version = "26.07"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/mpc-qt"
+github_repo = "mpc-qt/mpc-qt"
+github_portable_asset = "mpc-qt-win-x64-{version}.zip"
+portable_available = true

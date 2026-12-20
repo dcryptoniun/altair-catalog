@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vipsdisp"
+name = "Vipsdisp"
+publisher = "libvips"
+summary = "Tiny libvips / gtk+4 image viewer."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/libvips/vipsdisp"
+repository = "https://github.com/libvips/vipsdisp"
+version = "4.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/vipsdisp"
+github_repo = "libvips/vipsdisp"
+github_portable_asset = "vipsdisp-x64-{version}.zip"
+portable_available = true

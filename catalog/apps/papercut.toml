@@ -1,0 +1,22 @@
+[[apps]]
+slug = "papercut"
+name = "Papercut-SMTP"
+publisher = "ChangemakerStudios"
+summary = "The Simple SMTP Desktop Email Receiver."
+categories = ["communication", "customization", "foss-gems"]
+tags = ["communication", "customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/ChangemakerStudios/Papercut-SMTP"
+repository = "https://github.com/ChangemakerStudios/Papercut-SMTP"
+version = "8.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/papercut"
+github_repo = "ChangemakerStudios/Papercut-SMTP"
+github_portable_asset = "PapercutSMTP-win-x64-stable-Portable.zip"
+portable_available = true

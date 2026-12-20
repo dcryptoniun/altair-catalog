@@ -1,0 +1,21 @@
+[[apps]]
+slug = "zeal"
+name = "Zeal"
+publisher = "zealdocs"
+summary = "An offline documentation browser for software developers."
+categories = ["browsers", "office-documents", "foss-gems"]
+tags = ["browsers", "office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://zealdocs.org/"
+repository = "https://github.com/zealdocs/zeal"
+version = "0.9.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/zeal"
+github_repo = "zealdocs/zeal"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "protege"
+name = "Protege Distribution"
+publisher = "protegeproject"
+summary = "Protege is a free, open-source ontology editor that supports the latest OWL 2.0 standard. Protege has a pluggable architecture, and many plugins for different functionalities are available."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause-Views"
+homepage = "https://protege.stanford.edu/"
+repository = "https://github.com/protegeproject/protege-distribution"
+version = "5.6.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/protege"
+github_repo = "protegeproject/protege-distribution"
+github_portable_asset = "Protege-{version}-win.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "session"
+name = "Session Desktop"
+publisher = "session-foundation"
+summary = "End-to-end encrypted messenger."
+categories = ["security", "communication", "foss-gems"]
+tags = ["security", "communication", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://getsession.org"
+repository = "https://github.com/session-foundation/session-desktop"
+version = "1.19.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/session"
+github_repo = "session-foundation/session-desktop"
+github_portable_asset = "session-desktop-win-x64-{version}.exe"
+portable_available = false

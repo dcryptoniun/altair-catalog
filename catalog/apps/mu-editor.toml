@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mu-editor"
+name = "mu"
+publisher = "mu-editor"
+summary = "A small, simple editor for beginner Python programmers."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://codewith.mu"
+repository = "https://github.com/mu-editor/mu"
+version = "1.2.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/mu-editor"
+github_repo = "mu-editor/mu"
+github_setup_asset = "MuEditor-win64-{version}.msi"
+portable_available = false

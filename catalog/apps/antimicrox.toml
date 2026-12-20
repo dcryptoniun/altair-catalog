@@ -1,0 +1,22 @@
+[[apps]]
+slug = "antimicrox"
+name = "Antimicrox"
+publisher = "AntiMicroX"
+summary = "Mapping keyboard buttons and mouse controls to a gamepad."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/AntiMicroX/antimicrox"
+repository = "https://github.com/AntiMicroX/antimicrox"
+version = "3.6.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/antimicrox"
+github_repo = "AntiMicroX/antimicrox"
+github_portable_asset = "antimicrox-{version}-PortableWindows-AMD64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "picgo"
+name = "PicGo"
+publisher = "Molunerfinn"
+summary = "Image uploader/manager."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://picgo.app"
+repository = "https://github.com/Molunerfinn/PicGo"
+version = "3.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/picgo"
+github_repo = "Molunerfinn/PicGo"
+github_portable_asset = "PicGo-{version}-x64.exe"
+portable_available = false

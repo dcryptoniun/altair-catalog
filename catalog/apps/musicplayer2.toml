@@ -1,0 +1,22 @@
+[[apps]]
+slug = "musicplayer2"
+name = "MusicPlayer2"
+publisher = "zhongyang219"
+summary = "Audio player which supports music collection playback, lyrics display, format conversion and many other functions."
+categories = ["hardware", "media", "foss-gems"]
+tags = ["hardware", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/zhongyang219/MusicPlayer2"
+repository = "https://github.com/zhongyang219/MusicPlayer2"
+version = "2.78"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/musicplayer2"
+github_repo = "zhongyang219/MusicPlayer2"
+github_portable_asset = "MusicPlayer2_V{version}_x64.zip"
+portable_available = true

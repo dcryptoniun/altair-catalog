@@ -1,0 +1,22 @@
+[[apps]]
+slug = "backrest"
+name = "Backrest"
+publisher = "garethgeorge"
+summary = "Web UI and orchestrator for restic backup."
+categories = ["backup-sync", "developer", "foss-gems"]
+tags = ["backup-sync", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/garethgeorge/backrest"
+repository = "https://github.com/garethgeorge/backrest"
+version = "1.15.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/backrest"
+github_repo = "garethgeorge/backrest"
+github_portable_asset = "backrest_Windows_x86_64.zip"
+portable_available = true

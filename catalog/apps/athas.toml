@@ -1,0 +1,22 @@
+[[apps]]
+slug = "athas"
+name = "Athas"
+publisher = "athasdev"
+summary = "A lightweight, cross-platform code editor built with Tauri, with Git support, AI agents and vim keybindings."
+categories = ["ai", "customization", "foss-gems"]
+tags = ["ai", "customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://athas.dev"
+repository = "https://github.com/athasdev/athas"
+version = "0.21.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/athas"
+github_repo = "athasdev/athas"
+github_setup_asset = "Athas_{version}_x64-setup.exe"
+portable_available = false

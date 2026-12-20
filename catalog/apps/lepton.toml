@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lepton"
+name = "Lepton"
+publisher = "hackjutsu"
+summary = "A lean code snippet manager based on GitHub Gist."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://hackjutsu.com/Lepton/"
+repository = "https://github.com/hackjutsu/Lepton"
+version = "2.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/lepton"
+github_repo = "hackjutsu/Lepton"
+github_portable_asset = "Lepton-{version}-win.exe"
+portable_available = false

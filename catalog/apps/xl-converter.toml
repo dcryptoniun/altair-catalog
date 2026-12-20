@@ -1,0 +1,21 @@
+[[apps]]
+slug = "xl-converter"
+name = "Xl Converter"
+publisher = "JacobDev1"
+summary = "Easy-to-use image converter for modern formats. Supports fast parallel encoding, lossless JPEG transcoding, JPEG XL, AVIF, JPEGLI, ExifTool, and more."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://codepoems.eu/xl-converter"
+repository = "https://github.com/JacobDev1/xl-converter"
+version = "1.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/xl-converter"
+github_repo = "JacobDev1/xl-converter"
+portable_available = true

@@ -1,0 +1,21 @@
+[[apps]]
+slug = "tauon"
+name = "Tauon"
+publisher = "Taiko2k"
+summary = "Tauon Music Box is a free, open-source, lightweight music player for Windows built with Electron."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/Taiko2k/Tauon"
+repository = "https://github.com/Taiko2k/Tauon"
+version = "15.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/tauon"
+github_repo = "Taiko2k/Tauon"
+portable_available = true

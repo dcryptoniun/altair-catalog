@@ -1,0 +1,22 @@
+[[apps]]
+slug = "exifglass"
+name = "ExifGlass"
+publisher = "d2phap"
+summary = "EXIF metadata viewing tool."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/d2phap/ExifGlass"
+repository = "https://github.com/d2phap/ExifGlass"
+version = "3.1.0.1219"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/exifglass"
+github_repo = "d2phap/ExifGlass"
+github_portable_asset = "ExifGlass_{version}_win-x64.zip"
+portable_available = true

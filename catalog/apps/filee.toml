@@ -1,0 +1,22 @@
+[[apps]]
+slug = "filee"
+name = "Filee"
+publisher = "KnifeLemon"
+summary = "A free, open-source file converter you use by dragging."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://filee.sh"
+repository = "https://github.com/KnifeLemon/Filee"
+version = "2.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/filee"
+github_repo = "KnifeLemon/Filee"
+github_portable_asset = "Filee-{version}-win-Portable.zip"
+portable_available = true

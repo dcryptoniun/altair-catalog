@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cinny"
+name = "Cinny Desktop"
+publisher = "cinnyapp"
+summary = "A simple, elegant and secure Matrix client protected by e2ee with the power of open source."
+categories = ["communication", "customization", "foss-gems"]
+tags = ["communication", "customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://cinny.in/"
+repository = "https://github.com/cinnyapp/cinny-desktop"
+version = "5.0.3"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/cinny"
+github_repo = "cinnyapp/cinny-desktop"
+github_setup_asset = "Cinny_desktop-x86_64-no_updater.msi"
+portable_available = false

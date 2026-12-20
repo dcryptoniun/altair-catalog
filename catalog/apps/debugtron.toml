@@ -1,0 +1,22 @@
+[[apps]]
+slug = "debugtron"
+name = "Debugtron"
+publisher = "pd4d10"
+summary = "An app to debug in-production Electron-based apps."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/pd4d10/debugtron"
+repository = "https://github.com/pd4d10/debugtron"
+version = "0.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/debugtron"
+github_repo = "pd4d10/debugtron"
+github_portable_asset = "Debugtron-win32-x64-{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dz6"
+name = "dz6"
+publisher = "mentebinaria"
+summary = "Fast Vim-inspired TUI hex editor."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://dz6.dev.br"
+repository = "https://github.com/mentebinaria/dz6"
+version = "0.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/dz6"
+github_repo = "mentebinaria/dz6"
+github_portable_asset = "dz6-x86_64-pc-windows-msvc.zip"
+portable_available = true

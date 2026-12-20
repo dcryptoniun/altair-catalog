@@ -1,0 +1,22 @@
+[[apps]]
+slug = "solomd"
+name = "Solomd"
+publisher = "zhitongblog"
+summary = "Free, open-source Markdown editor with live preview, math, diagrams and export."
+categories = ["office-documents", "education", "foss-gems"]
+tags = ["office-documents", "education", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://solomd.app"
+repository = "https://github.com/zhitongblog/solomd"
+version = "5.6.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/solomd"
+github_repo = "zhitongblog/solomd"
+github_portable_asset = "SoloMD_{version}_x64-portable.zip"
+portable_available = true

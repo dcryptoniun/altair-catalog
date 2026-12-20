@@ -1,0 +1,22 @@
+[[apps]]
+slug = "oras"
+name = "Oras"
+publisher = "oras-project"
+summary = "OCI Registry As Storage (ORAS) is the de facto tool for working with OCI Artifacts that are stored in an OCI Registry."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://oras.land/cli/"
+repository = "https://github.com/oras-project/oras"
+version = "1.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/oras"
+github_repo = "oras-project/oras"
+github_portable_asset = "oras_{version}_windows_amd64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "quickclipboard"
+name = "QuickClipboard"
+publisher = "mosheng1"
+summary = "Efficient clipboard management tool with support for text, images, and file history."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://quickclipboard.cn/en"
+repository = "https://github.com/mosheng1/QuickClipboard"
+version = "0.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/quickclipboard"
+github_repo = "mosheng1/QuickClipboard"
+github_portable_asset = "QuickClipboard_{version}_portable.exe"
+portable_available = true

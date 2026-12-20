@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vcxsrv"
+name = "Vcxsrv"
+publisher = "marchaesen"
+summary = "Windows X-server based on the xorg git sources (like xming or cygwin's xwin)."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/marchaesen/vcxsrv"
+repository = "https://github.com/marchaesen/vcxsrv"
+version = "21.1.16.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/vcxsrv"
+github_repo = "marchaesen/vcxsrv"
+github_setup_asset = "vcxsrv-64.{version}.installer.exe"
+portable_available = false

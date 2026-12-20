@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kotatogram"
+name = "Kotatogram Desktop"
+publisher = "kotatogram"
+summary = "Experimental Telegram Desktop fork."
+categories = ["communication", "hardware", "foss-gems"]
+tags = ["communication", "hardware", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-openssl-exception"
+homepage = "https://kotatogram.github.io/"
+repository = "https://github.com/kotatogram/kotatogram-desktop"
+version = "1.4.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/kotatogram"
+github_repo = "kotatogram/kotatogram-desktop"
+github_portable_asset = "{version}-win64-portable.zip"
+portable_available = true

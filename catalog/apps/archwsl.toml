@@ -1,0 +1,22 @@
+[[apps]]
+slug = "archwsl"
+name = "ArchWSL"
+publisher = "yuk7"
+summary = "Install ArchLinux as a WSL Instance."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/yuk7/ArchWSL"
+repository = "https://github.com/yuk7/ArchWSL"
+version = "26.10.14.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/archwsl"
+github_repo = "yuk7/ArchWSL"
+github_portable_asset = "Arch.zip"
+portable_available = true

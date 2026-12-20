@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dbx"
+name = "dbx"
+publisher = "t8y2"
+summary = "Lightweight, cross-platform database client."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://dbxio.com"
+repository = "https://github.com/t8y2/dbx"
+version = "0.6.83"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/dbx"
+github_repo = "t8y2/dbx"
+github_portable_asset = "DBX_{version}_x64-portable.zip"
+portable_available = true

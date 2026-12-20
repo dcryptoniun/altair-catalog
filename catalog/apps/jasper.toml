@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jasper"
+name = "Jasper"
+publisher = "jasperapp"
+summary = "A flexible and powerful issue reader for GitHub."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://jasperapp.io"
+repository = "https://github.com/jasperapp/jasper"
+version = "1.1.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/jasper"
+github_repo = "jasperapp/jasper"
+github_setup_asset = "jasper_v{version}_windows_setup.exe"
+portable_available = false
