@@ -23,7 +23,7 @@ popularity_score = 88
 
 [apps.sources]
 winget = "ShareX.ShareX"
-scoop = "sharex"
+scoop = "extras/sharex"
 # Optional:
 # choco = "sharex"
 # github_repo = "ShareX/ShareX"
@@ -47,6 +47,16 @@ portable_available = true
 
 ```bash
 python3 scripts/build_catalog.py --check
+python3 -m unittest discover -s tests
+```
+
+## Embed Your App Badge After Merging
+
+Once merged and published, grab your **Listed on Altair** or **Install with Altair** badge in any of 7 colors (`sky`, `indigo`, `emerald`, `slate`, `violet`, `amber`, `rose`) from **[altair.gerstudio.com/docs#badges](https://altair.gerstudio.com/docs#badges)**:
+
+```markdown
+[![Listed on Altair](https://altair.gerstudio.com/badge.svg)](https://altair.gerstudio.com/apps/<slug>?launch=1)
+[![Install with Altair](https://altair.gerstudio.com/badges/install-indigo.svg)](https://altair.gerstudio.com/apps/<slug>?launch=1)
 ```
 
 ## Review & Publish Policy

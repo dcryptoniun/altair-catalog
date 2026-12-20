@@ -12,10 +12,10 @@ Community-curated application manifests (**500 verified Windows apps**), Starter
   - **Database:** `https://github.com/dcryptoniun/altair-catalog/releases/latest/download/catalog.sqlite.zst`
 - **Schedule & Manual Sync:**
   - `.github/workflows/nightly-catalog.yml` runs a Windows `winget show` metadata enrichment pass (`scripts/enrich_winget.py`), validates all manifests, rebuilds SQLite + FTS5, compresses `.zst`, computes a 64-char SHA-256 checksum into `manifest.json`, and publishes a rolling nightly release.
-  - Altair App Store (`v0.5.0+`) auto-syncs at startup (`auto_sync_remote_catalog`) or on demand via **Settings → Packages & Dependencies → Sync Catalog Now** or headless CLI:
+  - Altair App Store (`v0.5.0+`) auto-syncs at startup (`auto_sync_remote_catalog`) or on demand via **Settings → Packages & Hooks → Sync Catalog Now** or headless CLI:
     ```powershell
-    altair.exe sync
-    altair.exe sync --url https://github.com/dcryptoniun/altair-catalog/releases/latest/download/manifest.json
+    altair sync
+    altair sync --url https://github.com/dcryptoniun/altair-catalog/releases/latest/download/manifest.json
     ```
 - **Security & Integrity (v0.5.1+):** Altair enforces `https://` feed URLs, bounded download & zstd decompression limits, mandatory SHA-256 verification against `manifest.json`, read-only SQLite `PRAGMA integrity_check`, schema validation, and automatic `.bak` rollback on swap failure.
 
@@ -33,4 +33,24 @@ Community-curated application manifests (**500 verified Windows apps**), Starter
 
 ```bash
 python3 scripts/build_catalog.py --check
+python3 -m unittest discover -s tests
 ```
+
+## Developer Badges (Listed on Altair / Install with Altair)
+
+Once your app is merged into this catalog, embed an official badge in your README or docs using the interactive generator at **[altair.gerstudio.com/docs#badges](https://altair.gerstudio.com/docs#badges)** (Markdown, HTML, reStructuredText, AsciiDoc, and BBCode):
+
+```markdown
+<!-- Listed on Altair (default sky blue) -->
+[![Listed on Altair](https://altair.gerstudio.com/badge.svg)](https://altair.gerstudio.com/apps/<slug>?launch=1)
+
+<!-- Install with Altair (color options: sky | indigo | emerald | slate | violet | amber | rose) -->
+[![Install with Altair](https://altair.gerstudio.com/badges/install-emerald.svg)](https://altair.gerstudio.com/apps/<slug>?launch=1)
+```
+
+Available static SVG URLs:
+- `https://altair.gerstudio.com/badge.svg` (default `listed on | Altair`, sky blue, `102×20`)
+- `https://altair.gerstudio.com/badges/listed-<color>.svg` (`102×20`)
+- `https://altair.gerstudio.com/badges/install-<color>.svg` (`114×20`)
+
+Colors: `sky` (`#0284c7`) · `indigo` (`#4f46e5`) · `emerald` (`#059669`) · `slate` (`#334155`) · `violet` (`#7c3aed`) · `amber` (`#b45309`) · `rose` (`#e11d48`).
