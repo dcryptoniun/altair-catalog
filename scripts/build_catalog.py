@@ -171,7 +171,10 @@ def validate_catalog(
     errors: list[str] = []
     warnings: list[str] = []
     seen_slugs: set[str] = set()
+    seen_aliases: dict[str, str] = {}
     seen_winget_ids: dict[str, str] = {}
+    seen_scoop_ids: dict[str, str] = {}
+    seen_choco_ids: dict[str, str] = {}
     slug_re = re.compile(r"^[a-z0-9][a-z0-9-]{1,63}$")
     gh_re = re.compile(r"^[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$")
 
@@ -214,6 +217,22 @@ def validate_catalog(
         if slug in seen_slugs:
             errors.append(f"Duplicate app slug: '{slug}'")
         seen_slugs.add(slug)
+
+        aliases = app.get("aliases", [])
+        if aliases:
+            if not isinstance(aliases, list):
+                errors.append(f"App '{slug}' field 'aliases' must be a list of slug strings")
+            else:
+                for alias in aliases:
+                    a_s = str(alias).strip()
+                    if not slug_re.match(a_s):
+                        errors.append(f"App '{slug}' has invalid alias '{alias}'")
+                    elif a_s == slug:
+                        warnings.append(f"App '{slug}' repeats its own slug in aliases")
+                    elif a_s in seen_aliases and seen_aliases[a_s] != slug:
+                        errors.append(f"App '{slug}' alias '{a_s}' conflicts with '{seen_aliases[a_s]}'")
+                    else:
+                        seen_aliases[a_s] = slug
 
         for req in ("name", "publisher", "summary"):
             if not str(app.get(req, "")).strip():
@@ -281,6 +300,29 @@ def validate_catalog(
             sc_s = str(scoop_id).strip()
             if not sc_s or any(ch.isspace() for ch in sc_s) or sc_s.startswith("-"):
                 errors.append(f"App '{slug}' has invalid scoop ID '{scoop_id}'")
+            else:
+                sc_short = sc_s.rsplit("/", 1)[-1].lower()
+                prev = seen_scoop_ids.get(sc_short)
+                if prev and prev != slug:
+                    warnings.append(f"App '{slug}' shares scoop package '{sc_s}' with '{prev}'")
+                seen_scoop_ids[sc_short] = slug
+
+        choco_id = sources.get("choco")
+        if choco_id is not None:
+            ch_s = str(choco_id).strip()
+            if not ch_s or any(ch.isspace() for ch in ch_s) or ch_s.startswith("-"):
+                errors.append(f"App '{slug}' has invalid choco ID '{choco_id}'")
+            else:
+                prev = seen_choco_ids.get(ch_s.lower())
+                if prev and prev != slug:
+                    warnings.append(f"App '{slug}' shares chocolatey ID '{ch_s}' with '{prev}'")
+                seen_choco_ids[ch_s.lower()] = slug
+
+    for idx, alias_slug in enumerate(sorted(seen_aliases)):
+        if alias_slug in seen_slugs:
+            errors.append(
+                f"Alias '{alias_slug}' (for '{seen_aliases[alias_slug]}') collides with an existing app slug"
+            )
 
     seen_packs: set[str] = set()
     for pack in packs:
@@ -350,7 +392,7 @@ def build_sqlite(
     try:
         conn.executescript(SCHEMA_SQL)
         with conn:
-            for app in apps:
+            for app in sorted(apps, key=lambda a: str(a.get("slug", ""))):
                 sources = app.get("sources", {})
                 media = app.get("media", {})
                 tags = app.get("tags", [])
@@ -415,7 +457,7 @@ def build_sqlite(
                     ),
                 )
 
-            for pack in packs:
+            for pack in sorted(packs, key=lambda p: str(p.get("slug", ""))):
                 conn.execute(
                     "INSERT INTO starter_packs (slug, name, tagline, description, app_slugs_json, accent_hex) VALUES (?, ?, ?, ?, ?, ?)",
                     (
@@ -539,12 +581,19 @@ def main() -> int:
     sha256 = hashlib.sha256(zst_path.read_bytes()).hexdigest()
 
     manifest = {
+        "schema_version": 2,
+        "min_altair_version": "0.5.1",
         "version": args.version,
         "sha256": sha256,
         "catalog_url": args.catalog_url,
         "app_count": len(apps),
+        "category_count": len(categories),
+        "pack_count": len(packs),
         "generated_at": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
     }
+    commit_sha = os.environ.get("GITHUB_SHA", "").strip()
+    if commit_sha:
+        manifest["commit_sha"] = commit_sha
     manifest_path = out_dir / "manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     sqlite_path.unlink(missing_ok=True)
