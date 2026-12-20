@@ -1,0 +1,23 @@
+[[apps]]
+slug = "bloatynosy"
+name = "Bloatynosy"
+publisher = "builtbybel"
+summary = "Open-source Windows debloater and privacy tuning utility."
+description = "Lightweight portable utility for auditing and removing unwanted Windows bloatware, tuning privacy settings, and customizing system defaults cleanly."
+categories = ["utilities", "customization", "foss-gems"]
+tags = ["debloater", "windows", "privacy", "tuning", "foss"]
+badges = ["foss", "portable", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/builtbybel/Bloatynosy"
+repository = "https://github.com/builtbybel/Bloatynosy"
+version = "1.12.10"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+scoop = "extras/bloatynosy"
+github_repo = "builtbybel/Bloatynosy"
+github_portable_asset = "Bloatynosy-{version}-net*.zip"
+portable_available = true

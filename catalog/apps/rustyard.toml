@@ -1,0 +1,24 @@
+[[apps]]
+slug = "rustyard"
+name = "Rustyard"
+publisher = "Rustyard"
+summary = "Open-source app store and package manager built specifically for Rust applications."
+description = "Discover, install, and manage Rust desktop and CLI tools with an open registry, REST API, and built-in MCP server for AI agents."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["rust", "package-manager", "app-store", "mcp", "foss"]
+badges = ["foss", "portable", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://rustyard.store/"
+repository = "https://github.com/rustyardorg/rustyard"
+version = "0.38.11"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+github_repo = "rustyardorg/rustyard"
+github_setup_asset = "rustyard-v{version}-x86_64-pc-windows-msvc-setup.exe"
+github_portable_asset = "rustyard-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "rustyard-v{version}-aarch64-pc-windows-msvc-setup.exe"
+portable_available = true

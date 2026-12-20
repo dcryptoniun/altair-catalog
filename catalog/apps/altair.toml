@@ -1,0 +1,31 @@
+[[apps]]
+slug = "altair"
+aliases = ["altair-app-store"]
+name = "Altair App Store"
+publisher = "Mayank Meena"
+summary = "Fast, native Windows app store and package manager built in pure Rust and GPUI."
+description = "Discover, install, update, organize, and back up desktop apps and global developer tools across WinGet, Microsoft Store, Scoop, Chocolatey, GitHub Releases, and dev toolchains with zero Electron or telemetry."
+categories = ["utilities", "developer", "foss-gems"]
+tags = ["app-store", "package-manager", "winget", "scoop", "rust", "gpui", "foss"]
+badges = ["foss", "portable", "verified", "no-telemetry", "self-updating", "no-admin"]
+license = "MIT OR Apache-2.0"
+homepage = "https://altair.gerstudio.com/"
+repository = "https://github.com/dcryptoniun/AltairAppStore"
+version = "0.6.3"
+installer_type = "inno"
+self_updating = true
+no_admin_required = true
+popularity_score = 90
+
+[apps.sources]
+github_repo = "dcryptoniun/AltairAppStore"
+github_setup_asset = "altair-v{version}-windows-x64-setup.exe"
+github_portable_asset = "altair-v{version}-windows-x64-portable.zip"
+portable_available = true
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/dcryptoniun/AltairAppStore/main/assets/icons/altair.png"
+screenshots = [
+  "https://raw.githubusercontent.com/dcryptoniun/AltairAppStore/main/screenshots/home.png",
+  "https://raw.githubusercontent.com/dcryptoniun/AltairAppStore/main/screenshots/browse.png",
+]

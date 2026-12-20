@@ -1,0 +1,23 @@
+[[apps]]
+slug = "oculante"
+name = "Oculante"
+publisher = "woelper"
+summary = "Fast, lightweight cross-platform image viewer and quick editor written in Rust."
+description = "Hardware-accelerated image viewer supporting many formats, basic editing, color inspection, annotations, and metadata viewing in a single portable binary."
+categories = ["media", "design", "foss-gems"]
+tags = ["image-viewer", "editor", "rust", "portable", "foss"]
+badges = ["foss", "portable", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/woelper/oculante"
+repository = "https://github.com/woelper/oculante"
+version = "0.9.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 75
+
+[apps.sources]
+scoop = "extras/oculante"
+github_repo = "woelper/oculante"
+github_portable_asset = "oculante.exe"
+portable_available = true

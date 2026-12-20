@@ -24,8 +24,22 @@ Follow these rules whenever adding, modifying, or reviewing application manifest
 - Require an authentic `https://` official `homepage`, a clear non-trivial `summary` (`12+` chars), accurate `license`, valid categories, and strictly verified `badges`.
 - Always sync matching category lists and schema updates with **`dcryptoniun/AltairAppStore`** (`crates/altair-core/src/models.rs` and `assets/catalog/curated.toml`).
 
+## Duplicate App Guard (Mandatory Before Adding Apps / Committing / Opening PRs)
+
+- **Always check for duplicates BEFORE creating a manifest, committing, or opening a PR:**
+  - Rebuild or query the fast local O(1) lookup index (`scripts/catalog_index.py`) by slug, alias, WinGet ID, Scoop/Choco ID, GitHub `owner/repo`, normalized name, and homepage URL.
+  - Never add duplicate `slug`, `aliases`, `winget`, `scoop`, `choco`, `github_repo`, or normalized `name` entries — `scripts/build_catalog.py --check` enforces all of these as hard errors in CI (`.github/workflows/validate-pr.yml`).
+  - If an app already exists under another slug or rebrands, update the existing manifest (and add the old slug to `aliases`) instead of adding a second file.
+
+```bash
+python scripts/catalog_index.py build
+python scripts/catalog_index.py check <slug> <winget-id> <owner/repo> "<App Name>"
+```
+
 ## Verification Before Committing
 
 ```bash
+python scripts/catalog_index.py build
+python -m unittest discover -s tests
 python scripts/build_catalog.py --check
 ```

@@ -3,7 +3,7 @@
 [![Validate Catalog PR](https://github.com/dcryptoniun/altair-catalog/actions/workflows/validate-pr.yml/badge.svg)](https://github.com/dcryptoniun/altair-catalog/actions/workflows/validate-pr.yml)
 [![Nightly Catalog Build & Publish](https://github.com/dcryptoniun/altair-catalog/actions/workflows/nightly-catalog.yml/badge.svg)](https://github.com/dcryptoniun/altair-catalog/actions/workflows/nightly-catalog.yml)
 
-Community-curated application manifests (**500 verified Windows apps**), Starter Packs, and nightly SHA-256 verified SQLite FTS5 feeds (`catalog.sqlite.zst` + `manifest.json`) for [**Altair App Store**](https://github.com/dcryptoniun/AltairAppStore).
+Community-curated application manifests (**522 verified Windows apps**), Starter Packs, and nightly SHA-256 verified SQLite FTS5 feeds (`catalog.sqlite.zst` + `manifest.json`) for [**Altair App Store**](https://github.com/dcryptoniun/AltairAppStore).
 
 ## How Altair Consumes This Catalog
 
@@ -29,7 +29,17 @@ Community-curated application manifests (**500 verified Windows apps**), Starter
 - `scripts/enrich_winget.py` — Live `winget show` version, installer type, and SHA-256 enrichment generator
 - `scripts/build_catalog.py` — Strict TOML schema validator, FTS5 SQLite builder, `.zst` compressor, and `manifest.json` generator
 
-## Local Validation
+## Local Validation & Fast Duplicate Lookup
+
+Check whether an app already exists in milliseconds (matches slugs, aliases, WinGet IDs, Scoop/Choco IDs, GitHub `owner/repo`, normalized names, and homepages) using the gitignored local index (`.cache/catalog_index.json`):
+
+```bash
+python3 scripts/catalog_index.py build
+python3 scripts/catalog_index.py check builtbybel/Bloatynosy ShareX.ShareX "Obsidian"
+python3 scripts/catalog_index.py stats
+```
+
+Run the full CI test suite and catalog validator (hard-fails on duplicate `slug`, `alias`, `winget`, `scoop`, `choco`, `github_repo`, or normalized `name`):
 
 ```bash
 python3 scripts/build_catalog.py --check

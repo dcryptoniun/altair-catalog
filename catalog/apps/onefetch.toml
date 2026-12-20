@@ -1,0 +1,23 @@
+[[apps]]
+slug = "onefetch"
+name = "onefetch"
+publisher = "o2sh"
+summary = "Command-line Git information tool displaying repository stats and language breakdown."
+description = "Displays project details, code statistics, contributors, license, and ASCII language logos directly inside your terminal without needing internet access."
+categories = ["developer", "foss-gems"]
+tags = ["git", "cli", "stats", "rust", "foss"]
+badges = ["foss", "no-telemetry"]
+license = "MIT"
+homepage = "https://onefetch.dev/"
+repository = "https://github.com/o2sh/onefetch"
+version = "3.5.0"
+installer_type = "inno"
+self_updating = false
+no_admin_required = false
+popularity_score = 80
+
+[apps.sources]
+winget = "o2sh.onefetch"
+github_repo = "o2sh/onefetch"
+github_setup_asset = "onefetch-setup.exe"
+portable_available = false

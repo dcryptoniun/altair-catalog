@@ -1,0 +1,23 @@
+[[apps]]
+slug = "kotora"
+name = "Kotora"
+publisher = "hanami117"
+summary = "Native anime tracker in Rust with MyAnimeList and AniList sync."
+description = "Lightweight cross-platform anime library tracker inspired by Taiga, written in Rust with MyAnimeList and AniList synchronization."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["anime", "tracker", "mal", "anilist", "rust", "foss"]
+badges = ["foss", "portable", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://kotora.moe/"
+repository = "https://github.com/hanami117/kotora"
+version = "0.6.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 61
+
+[apps.sources]
+github_repo = "hanami117/kotora"
+github_setup_asset = "Kotora-{version}-windows-x64-setup.exe"
+github_portable_asset = "Kotora-{version}-windows-x64.zip"
+portable_available = true

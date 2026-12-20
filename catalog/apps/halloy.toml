@@ -1,0 +1,24 @@
+[[apps]]
+slug = "halloy"
+name = "Halloy"
+publisher = "SquidOwl"
+summary = "Fast, clean open-source IRC client written in Rust with native theming."
+description = "Cross-platform IRC client supporting IRCv3, multiple servers, custom themes, SASL authentication, and responsive GPU-accelerated rendering."
+categories = ["communication", "foss-gems"]
+tags = ["irc", "chat", "rust", "ircv3", "foss"]
+badges = ["foss", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://halloy.chat/"
+repository = "https://github.com/squidowl/halloy"
+version = "2026.10.1"
+installer_type = "inno"
+self_updating = false
+no_admin_required = true
+popularity_score = 78
+
+[apps.sources]
+winget = "squidowl.halloy"
+scoop = "extras/halloy"
+github_repo = "squidowl/halloy"
+github_setup_asset = "halloy-installer.exe"
+portable_available = false

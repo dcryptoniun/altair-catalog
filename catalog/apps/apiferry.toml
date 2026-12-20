@@ -1,0 +1,22 @@
+[[apps]]
+slug = "apiferry"
+name = "Apiferry"
+publisher = "saikatnjm"
+summary = "Fast, lightweight REST API client rewritten natively in Rust."
+description = "Familiar Postman-style API testing workflow in a compact native Rust desktop application with optional self-hosted team sync."
+categories = ["developer", "foss-gems"]
+tags = ["api-client", "rest", "http", "postman", "rust", "foss"]
+badges = ["foss", "portable", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://saikatnjm.github.io/apiferry/"
+repository = "https://github.com/saikatnjm/apiferry"
+version = "0.2.14"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 63
+
+[apps.sources]
+github_repo = "saikatnjm/apiferry"
+github_portable_asset = "Apiferry-windows-x64.exe"
+portable_available = true

@@ -53,6 +53,65 @@ class BuildCatalogTests(unittest.TestCase):
         errors, _ = bc.validate_catalog(apps, [], [], [])
         self.assertTrue(any("no-admin" in e for e in errors))
 
+    def test_duplicate_github_repo_and_name_fail(self) -> None:
+        apps = [
+            make_app(
+                "app-one",
+                name="Cool Tool",
+                sources={"github_repo": "Owner/CoolTool"},
+            ),
+            make_app(
+                "app-two",
+                name="cool-tool",
+                sources={"github_repo": "owner/cooltool"},
+            ),
+        ]
+        errors, _ = bc.validate_catalog(apps, [], [], [])
+        self.assertTrue(any("duplicates github_repo" in e for e in errors))
+        self.assertTrue(any("duplicates normalized name" in e for e in errors))
+
+    def test_duplicate_scoop_and_choco_fail(self) -> None:
+        apps = [
+            make_app(
+                "app-a",
+                sources={"scoop": "main/demo", "choco": "demo-pkg"},
+            ),
+            make_app(
+                "app-b",
+                sources={"scoop": "extras/demo", "choco": "DEMO-PKG"},
+            ),
+        ]
+        errors, _ = bc.validate_catalog(apps, [], [], [])
+        self.assertTrue(any("duplicates scoop package" in e for e in errors))
+        self.assertTrue(any("duplicates chocolatey ID" in e for e in errors))
+
+    def test_catalog_index_lookup_matches_github_and_name(self) -> None:
+        import catalog_index as ci
+
+        with tempfile.TemporaryDirectory() as tmp:
+            cat_dir = Path(tmp)
+            (cat_dir / "curated.toml").write_text(
+                """
+[[apps]]
+slug = "sharex"
+name = "ShareX"
+publisher = "ShareX Team"
+summary = "Open-source screen capture utility for Windows."
+categories = ["utilities"]
+homepage = "https://getsharex.com/"
+[apps.sources]
+winget = "ShareX.ShareX"
+scoop = "extras/sharex"
+github_repo = "ShareX/ShareX"
+""",
+                encoding="utf-8",
+            )
+            idx = ci.build_index(cat_dir)
+            self.assertTrue(ci.lookup_matches(idx, "https://github.com/ShareX/ShareX"))
+            self.assertTrue(ci.lookup_matches(idx, "sharex.sharex"))
+            self.assertTrue(ci.lookup_matches(idx, "extras/sharex"))
+            self.assertFalse(ci.lookup_matches(idx, "completely-new-app"))
+
     def test_deterministic_sqlite_order(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             db_a = Path(tmp) / "a.sqlite"

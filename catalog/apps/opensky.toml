@@ -1,0 +1,23 @@
+[[apps]]
+slug = "opensky"
+name = "OpenSky"
+publisher = "Saad Kamal"
+summary = "Open-source voice and text AI assistant for desktop control with cloud or offline models."
+description = "Cross-platform desktop assistant supporting voice and text control via ChatGPT, Gemini Live, or completely offline local models with Ollama and Whisper."
+categories = ["ai", "productivity", "foss-gems"]
+tags = ["ai", "voice", "ollama", "whisper", "desktop-assistant", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://saadkamal.github.io/opensky/"
+repository = "https://github.com/saadkamal/opensky"
+version = "0.9.6"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 82
+
+[apps.sources]
+github_repo = "saadkamal/opensky"
+github_setup_asset = "Opensky-{version}-win-x64-Setup.exe"
+github_portable_asset = "Opensky-{version}-win-x64.zip"
+portable_available = true

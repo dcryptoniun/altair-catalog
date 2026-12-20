@@ -1,0 +1,24 @@
+[[apps]]
+slug = "ox-editor"
+aliases = ["ox"]
+name = "Ox Editor"
+publisher = "curlpipe"
+summary = "Lightweight independent text editor running in the terminal, written in Rust."
+description = "Clean, zero-dependency terminal text editor featuring syntax highlighting, tabs, undo/redo, search, and Lua-based configuration."
+categories = ["developer", "productivity", "foss-gems"]
+tags = ["editor", "terminal", "tui", "rust", "foss"]
+badges = ["foss", "portable", "no-telemetry", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/curlpipe/ox"
+repository = "https://github.com/curlpipe/ox"
+version = "0.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+winget = "curlpipe.ox"
+github_repo = "curlpipe/ox"
+github_portable_asset = "ox.exe"
+portable_available = true
