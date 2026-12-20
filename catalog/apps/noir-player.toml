@@ -1,0 +1,22 @@
+[[apps]]
+slug = "noir-player"
+name = "Noir Player"
+publisher = "Abdullah Masood"
+summary = "Lightweight desktop music player built in Rust and GPUI with equalizer and lyrics."
+description = "Fast native music player featuring local library management, playlists, a 5-band equalizer, synced lyrics, and music discovery powered by Rust and GPUI."
+categories = ["media", "foss-gems"]
+tags = ["music-player", "audio", "equalizer", "lyrics", "rust", "gpui", "foss"]
+badges = ["foss", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Abdullah-Masood-05/noir-music-player-desktop"
+repository = "https://github.com/Abdullah-Masood-05/noir-music-player-desktop"
+version = "2.6.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 62
+
+[apps.sources]
+github_repo = "Abdullah-Masood-05/noir-music-player-desktop"
+github_setup_asset = "noir-player-{version}-windows-x64-setup.exe"
+portable_available = false

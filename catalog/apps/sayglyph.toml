@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sayglyph"
+name = "Sayglyph"
+publisher = "DamienDrash"
+summary = "Local, zero-telemetry voice dictation using Whisper and an on-device LLM."
+description = "Hold a key, speak, and release to get clean dictated text in any Windows application using local Whisper speech recognition and an on-device LLM with no cloud or account."
+categories = ["ai", "productivity", "foss-gems"]
+tags = ["dictation", "whisper", "llm", "local-ai", "voice", "rust", "foss"]
+badges = ["foss", "no-telemetry", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/DamienDrash/sayglyph"
+repository = "https://github.com/DamienDrash/sayglyph"
+version = "1.1.0"
+installer_type = "nsis"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+github_repo = "DamienDrash/sayglyph"
+github_setup_asset = "Sayglyph_{version}_x64-setup.exe"
+portable_available = false

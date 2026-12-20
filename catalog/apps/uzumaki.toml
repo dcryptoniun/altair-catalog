@@ -1,0 +1,23 @@
+[[apps]]
+slug = "uzumaki"
+name = "Uzumaki"
+publisher = "hanami117"
+summary = "Native Apple Music desktop client written in Rust."
+description = "Cross-platform desktop client for Apple Music built natively in Rust with setup installer and portable ZIP releases."
+categories = ["media", "foss-gems"]
+tags = ["apple-music", "music", "streaming", "rust", "foss"]
+badges = ["foss", "portable", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://getuzumaki.app/"
+repository = "https://github.com/hanami117/uzumaki"
+version = "0.5.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 62
+
+[apps.sources]
+github_repo = "hanami117/uzumaki"
+github_setup_asset = "Uzumaki-{version}-windows-x64-setup.exe"
+github_portable_asset = "Uzumaki-{version}-windows-x64.zip"
+portable_available = true

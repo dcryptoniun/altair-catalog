@@ -1,0 +1,23 @@
+[[apps]]
+slug = "rustyremote"
+name = "rustyRemote"
+publisher = "norbertojr"
+summary = "Tabbed RDP and SSH remote connection manager for Windows built in Rust."
+description = "Native Windows connection manager written in Rust and egui for organizing RDP and SSH sessions in clean tabs with setup and portable builds."
+categories = ["utilities", "developer", "foss-gems"]
+tags = ["rdp", "ssh", "remote-desktop", "rust", "egui", "foss"]
+badges = ["foss", "portable", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/norbertojr/rustyremote"
+repository = "https://github.com/norbertojr/rustyremote"
+version = "0.1.15"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+github_repo = "norbertojr/rustyremote"
+github_setup_asset = "rustyRemote-win-Setup.exe"
+github_portable_asset = "rustyRemote-win-Portable.zip"
+portable_available = true
