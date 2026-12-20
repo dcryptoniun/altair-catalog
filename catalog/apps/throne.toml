@@ -1,0 +1,22 @@
+[[apps]]
+slug = "throne"
+name = "Throne"
+publisher = "throneproj"
+summary = "Cross-platform GUI proxy utility (Empowered by sing-box)."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/throneproj/throne"
+repository = "https://github.com/throneproj/throne"
+version = "1.4.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/throne"
+github_repo = "throneproj/throne"
+github_portable_asset = "Throne-{version}-windows64.zip"
+portable_available = true

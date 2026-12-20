@@ -1,0 +1,22 @@
+[[apps]]
+slug = "textadept"
+name = "Textadept"
+publisher = "orbitalquark"
+summary = "A fast, minimalist, and remarkably extensible cross-platform text editor."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://orbitalquark.github.io/textadept/"
+repository = "https://github.com/orbitalquark/textadept"
+version = "13.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/textadept"
+github_repo = "orbitalquark/textadept"
+github_portable_asset = "textadept_{version}.win.zip"
+portable_available = true

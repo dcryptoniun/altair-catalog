@@ -1,0 +1,22 @@
+[[apps]]
+slug = "altus"
+name = "Altus"
+publisher = "amanharwara"
+summary = "Desktop client for WhatsApp Web with themes, notifications and multiple account support."
+categories = ["customization", "developer", "foss-gems"]
+tags = ["customization", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/amanharwara/altus"
+repository = "https://github.com/amanharwara/altus"
+version = "5.11.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/altus"
+github_repo = "amanharwara/altus"
+github_setup_asset = "Altus-Setup-{version}.exe"
+portable_available = false

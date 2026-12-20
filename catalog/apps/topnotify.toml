@@ -1,0 +1,22 @@
+[[apps]]
+slug = "topnotify"
+name = "TopNotify"
+publisher = "SamsidParty"
+summary = "The Ultimate Notification Customization Tool For Windows."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://samsidparty.com/software/topnotify"
+repository = "https://github.com/SamsidParty/TopNotify"
+version = "3.1.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/topnotify"
+github_repo = "SamsidParty/TopNotify"
+github_setup_asset = "TopNotify.Msix"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mpf"
+name = "MPF"
+publisher = "SabreTools"
+summary = "GUI for redumper/Aaru/DiscImageCreator."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/SabreTools/MPF"
+repository = "https://github.com/SabreTools/MPF"
+version = "3.12.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/mpf"
+github_repo = "SabreTools/MPF"
+github_portable_asset = "MPF.UI_{version}_net11.0-windows_win-x64_release.zip"
+portable_available = true

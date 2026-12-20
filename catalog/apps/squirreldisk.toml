@@ -1,0 +1,22 @@
+[[apps]]
+slug = "squirreldisk"
+name = "Squirreldisk"
+publisher = "adileo"
+summary = "Free, open-source disk usage analyzer."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://www.squirreldisk.com/"
+repository = "https://github.com/adileo/squirreldisk"
+version = "2.7.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/squirreldisk"
+github_repo = "adileo/squirreldisk"
+github_portable_asset = "squirreldisk-x86_64-pc-windows-msvc.exe"
+portable_available = false

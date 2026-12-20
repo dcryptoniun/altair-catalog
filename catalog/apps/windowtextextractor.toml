@@ -1,0 +1,22 @@
+[[apps]]
+slug = "windowtextextractor"
+name = "WindowTextExtractor"
+publisher = "AlexanderPro"
+summary = "A tool allows you to get a text from any window of an operating system including asterisk passwords."
+categories = ["gaming", "security", "foss-gems"]
+tags = ["gaming", "security", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/AlexanderPro/WindowTextExtractor"
+repository = "https://github.com/AlexanderPro/WindowTextExtractor"
+version = "2.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/windowtextextractor"
+github_repo = "AlexanderPro/WindowTextExtractor"
+github_portable_asset = "WindowTextExtractor_v{version}.zip"
+portable_available = true

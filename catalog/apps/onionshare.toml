@@ -1,0 +1,22 @@
+[[apps]]
+slug = "onionshare"
+name = "Onionshare"
+publisher = "onionshare"
+summary = "Securely and anonymously send and receive files."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://onionshare.org/"
+repository = "https://github.com/onionshare/onionshare"
+version = "2.7.3"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/onionshare"
+github_repo = "onionshare/onionshare"
+github_setup_asset = "OnionShare-win64-{version}.msi"
+portable_available = false

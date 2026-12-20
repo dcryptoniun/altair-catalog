@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tad"
+name = "tad"
+publisher = "antonycourtney"
+summary = "A desktop application for viewing and analyzing tabular data."
+categories = ["customization", "foss-gems"]
+tags = ["customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://www.tadviewer.com/"
+repository = "https://github.com/antonycourtney/tad"
+version = "1.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/tad"
+github_repo = "antonycourtney/tad"
+github_setup_asset = "Tad-Setup-{version}.exe"
+portable_available = false

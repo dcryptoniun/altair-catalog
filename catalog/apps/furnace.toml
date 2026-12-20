@@ -1,0 +1,22 @@
+[[apps]]
+slug = "furnace"
+name = "Furnace"
+publisher = "tildearrow"
+summary = "A multi-system chiptune tracker compatible with DefleMask modules."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://github.com/tildearrow/furnace"
+repository = "https://github.com/tildearrow/furnace"
+version = "0.6.8.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/furnace"
+github_repo = "tildearrow/furnace"
+github_portable_asset = "furnace-{version}-win64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gg"
+name = "gg"
+publisher = "gulbanana"
+summary = "A GUI for Jujutsu, a Git-compatible DVCS."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/gulbanana/gg"
+repository = "https://github.com/gulbanana/gg"
+version = "0.48.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/gg"
+github_repo = "gulbanana/gg"
+github_setup_asset = "gg_{version}_x64_en-US.msi"
+portable_available = false

@@ -1,0 +1,21 @@
+[[apps]]
+slug = "bytecode-viewer"
+name = "Bytecode Viewer"
+publisher = "Konloch"
+summary = "A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://bytecodeviewer.com/"
+repository = "https://github.com/Konloch/bytecode-viewer"
+version = "2.13.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/bytecode-viewer"
+github_repo = "Konloch/bytecode-viewer"
+portable_available = false

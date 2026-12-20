@@ -1,0 +1,22 @@
+[[apps]]
+slug = "oxideterm"
+name = "Oxideterm"
+publisher = "AnalyseDeCircuit"
+summary = "AI-native workspace for local shells and remote machines."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://oxideterm.app"
+repository = "https://github.com/AnalyseDeCircuit/oxideterm"
+version = "2.5.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/oxideterm"
+github_repo = "AnalyseDeCircuit/oxideterm"
+github_portable_asset = "OxideTerm_{version}_windows_x64_portable.zip"
+portable_available = true

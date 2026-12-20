@@ -1,0 +1,22 @@
+[[apps]]
+slug = "clementine"
+name = "Clementine"
+publisher = "clementine-player"
+summary = "A modern music player and library organizer."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://www.clementine-player.org/"
+repository = "https://github.com/clementine-player/Clementine"
+version = "1.4.10"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/clementine"
+github_repo = "clementine-player/Clementine"
+github_setup_asset = "ClementineSetup-{version}.exe"
+portable_available = false

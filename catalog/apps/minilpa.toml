@@ -1,0 +1,22 @@
+[[apps]]
+slug = "minilpa"
+name = "MiniLPA"
+publisher = "EsimMoe"
+summary = "An elegant modern LPA (Licensed Profile Assistant) UI designed for managing eSIM profiles."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://github.com/EsimMoe/MiniLPA"
+repository = "https://github.com/EsimMoe/MiniLPA"
+version = "1.1.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/minilpa"
+github_repo = "EsimMoe/MiniLPA"
+github_portable_asset = "MiniLPA-Windows-x86_64.zip"
+portable_available = true

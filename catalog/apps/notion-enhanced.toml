@@ -1,0 +1,22 @@
+[[apps]]
+slug = "notion-enhanced"
+name = "Notion Repackaged"
+publisher = "notion-enhancer"
+summary = "Collaborative note taking. Notion with notion-enhancer embedded."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://notion-enhancer.github.io/"
+repository = "https://github.com/notion-enhancer/notion-repackaged"
+version = "2.0.18-1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/notion-enhanced"
+github_repo = "notion-enhancer/notion-repackaged"
+github_portable_asset = "Notion-Enhanced-{version}-win.zip"
+portable_available = true

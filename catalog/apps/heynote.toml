@@ -1,0 +1,22 @@
+[[apps]]
+slug = "heynote"
+name = "Heynote"
+publisher = "heyman"
+summary = "A dedicated scratchpad for developers."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://heynote.com/"
+repository = "https://github.com/heyman/heynote"
+version = "2.9.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/heynote"
+github_repo = "heyman/heynote"
+github_portable_asset = "Heynote_{version}.exe"
+portable_available = false

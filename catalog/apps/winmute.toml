@@ -1,0 +1,22 @@
+[[apps]]
+slug = "winmute"
+name = "WinMute"
+publisher = "lx-s"
+summary = "A small and simple tool, that automatically mutes (and unmutes) your workstation based on triggers."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/lx-s/WinMute"
+repository = "https://github.com/lx-s/WinMute"
+version = "2.6.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/winmute"
+github_repo = "lx-s/WinMute"
+github_portable_asset = "WinMute-{version}.zip"
+portable_available = true

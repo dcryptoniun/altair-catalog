@@ -1,0 +1,22 @@
+[[apps]]
+slug = "processing"
+name = "Processing"
+publisher = "processing"
+summary = "A flexible software sketchbook and a language for learning how to code within the context of the visual arts."
+categories = ["education", "utilities", "foss-gems"]
+tags = ["education", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later,LGPL-2.0-or-later,IPL-1.0"
+homepage = "https://processing.org/"
+repository = "https://github.com/processing/processing"
+version = "3.5.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/processing"
+github_repo = "processing/processing"
+github_portable_asset = "processing-{version}-windows64.zip"
+portable_available = true

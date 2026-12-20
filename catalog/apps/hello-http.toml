@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hello-http"
+name = "Hello Http"
+publisher = "sunny-chung"
+summary = "A cross-platform HTTP client desktop application for testing HTTP and REST APIs, WebSocket, GraphQL (including subscriptions) and gRPC endpoints."
+categories = ["customization", "developer", "foss-gems"]
+tags = ["customization", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://sunny-chung.github.io/hello-http/"
+repository = "https://github.com/sunny-chung/hello-http"
+version = "1.9.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/hello-http"
+github_repo = "sunny-chung/hello-http"
+github_portable_asset = "HelloHTTP-v{version}-windows-X64.zip"
+portable_available = true

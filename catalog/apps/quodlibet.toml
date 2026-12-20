@@ -1,0 +1,22 @@
+[[apps]]
+slug = "quodlibet"
+name = "Quodlibet"
+publisher = "quodlibet"
+summary = "Music player and music library manager."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://quodlibet.readthedocs.io"
+repository = "https://github.com/quodlibet/quodlibet"
+version = "4.7.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/quodlibet"
+github_repo = "quodlibet/quodlibet"
+github_portable_asset = "quodlibet-{version}-portable.exe"
+portable_available = true

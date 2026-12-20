@@ -1,0 +1,21 @@
+[[apps]]
+slug = "r3dfox"
+name = "R3Dfox"
+publisher = "Eclipse-Community"
+summary = "Firefox-based web browser for Windows 7."
+categories = ["browsers", "utilities", "foss-gems"]
+tags = ["browsers", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://eclipse.cx/projects/r3dfox"
+repository = "https://github.com/Eclipse-Community/r3dfox"
+version = "153.0.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/r3dfox"
+github_repo = "Eclipse-Community/r3dfox"
+portable_available = true

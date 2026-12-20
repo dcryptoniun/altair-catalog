@@ -1,0 +1,22 @@
+[[apps]]
+slug = "twine"
+name = "Twinejs"
+publisher = "klembot"
+summary = "Interactive, nonlinear story creator."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://twinery.org"
+repository = "https://github.com/klembot/twinejs"
+version = "2.12.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/twine"
+github_repo = "klembot/twinejs"
+github_portable_asset = "Twine-{version}-Windows.exe"
+portable_available = false

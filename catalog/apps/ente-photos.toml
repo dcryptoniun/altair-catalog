@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ente-photos"
+name = "Photos Desktop"
+publisher = "ente"
+summary = "Open source, end-to-end encrypted photo and video storage app."
+categories = ["security", "customization", "foss-gems"]
+tags = ["security", "customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://ente.io"
+repository = "https://github.com/ente/photos-desktop"
+version = "2.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/ente-photos"
+github_repo = "ente/photos-desktop"
+github_portable_asset = "ente-{version}-x64.exe"
+portable_available = false

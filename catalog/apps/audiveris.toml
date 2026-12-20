@@ -1,0 +1,22 @@
+[[apps]]
+slug = "audiveris"
+name = "Audiveris"
+publisher = "Audiveris"
+summary = "An open source tool for optical music recognition (OMR)."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0-or-later"
+homepage = "https://audiveris.github.io/audiveris/"
+repository = "https://github.com/Audiveris/audiveris"
+version = "5.11.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/audiveris"
+github_repo = "Audiveris/audiveris"
+github_setup_asset = "Audiveris-{version}-windowsConsole-x86_64.msi"
+portable_available = false

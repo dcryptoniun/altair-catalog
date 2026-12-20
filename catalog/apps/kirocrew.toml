@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kirocrew"
+name = "KiroCrew"
+publisher = "kirodotdev"
+summary = "Autonomous agent management layer for Kiro - persistent memory, scheduled jobs, background subagents, and multi-session orchestration."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://kiro.dev/crew/"
+repository = "https://github.com/kirodotdev/KiroCrew"
+version = "0.16.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/kirocrew"
+github_repo = "kirodotdev/KiroCrew"
+github_setup_asset = "KiroCrew-{version}-Setup-x64.exe"
+portable_available = false

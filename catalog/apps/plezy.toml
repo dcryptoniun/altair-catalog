@@ -1,0 +1,21 @@
+[[apps]]
+slug = "plezy"
+name = "Plezy"
+publisher = "edde746"
+summary = "Modern Plex client built with Flutter."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://plezy.app"
+repository = "https://github.com/edde746/plezy"
+version = "2.26.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/plezy"
+github_repo = "edde746/plezy"
+portable_available = true

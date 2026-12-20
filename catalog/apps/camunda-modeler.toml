@@ -1,0 +1,22 @@
+[[apps]]
+slug = "camunda-modeler"
+name = "Camunda Modeler"
+publisher = "camunda"
+summary = "Made for developers, edit your BPMN process diagrams and DMN decision tables."
+categories = ["hardware", "design", "foss-gems"]
+tags = ["hardware", "design", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://camunda.org/download/modeler/"
+repository = "https://github.com/camunda/camunda-modeler"
+version = "5.54.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/camunda-modeler"
+github_repo = "camunda/camunda-modeler"
+github_portable_asset = "camunda-modeler-{version}-win-x64.zip"
+portable_available = true

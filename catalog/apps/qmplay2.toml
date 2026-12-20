@@ -1,0 +1,22 @@
+[[apps]]
+slug = "qmplay2"
+name = "QMPlay2"
+publisher = "zaps166"
+summary = "A video and audio player which can play most formats and codecs."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "LGPL-3.0-only"
+homepage = "https://github.com/zaps166/QMPlay2"
+repository = "https://github.com/zaps166/QMPlay2"
+version = "26.08.02"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/qmplay2"
+github_repo = "zaps166/QMPlay2"
+github_portable_asset = "QMPlay2-Win64-{version}.exe"
+portable_available = false

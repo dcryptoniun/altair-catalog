@@ -1,0 +1,22 @@
+[[apps]]
+slug = "clamav"
+name = "Clamav"
+publisher = "Cisco-Talos"
+summary = "Open source (GPLv2) anti-virus toolkit."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://www.clamav.net"
+repository = "https://github.com/Cisco-Talos/clamav"
+version = "1.5.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/clamav"
+github_repo = "Cisco-Talos/clamav"
+github_portable_asset = "clamav-{version}.win.x64.zip"
+portable_available = true

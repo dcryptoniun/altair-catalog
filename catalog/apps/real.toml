@@ -1,0 +1,22 @@
+[[apps]]
+slug = "real"
+name = "REAL"
+publisher = "miniant-git"
+summary = "Reduce audio latency on Windows 10."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/miniant-git/REAL"
+repository = "https://github.com/miniant-git/REAL"
+version = "0.2.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/real"
+github_repo = "miniant-git/REAL"
+github_portable_asset = "REAL.exe"
+portable_available = false

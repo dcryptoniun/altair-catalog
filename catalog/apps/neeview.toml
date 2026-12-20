@@ -1,0 +1,22 @@
+[[apps]]
+slug = "neeview"
+name = "NeeView"
+publisher = "neelabo"
+summary = "An image viewer that allows you to browse images in folders and compressed files like a book. Powerful customization is available."
+categories = ["customization", "media", "foss-gems"]
+tags = ["customization", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://neelabo.github.io/NeeView"
+repository = "https://github.com/neelabo/NeeView"
+version = "46.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/neeview"
+github_repo = "neelabo/NeeView"
+github_portable_asset = "NeeView{version}.zip"
+portable_available = true

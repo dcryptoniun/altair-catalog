@@ -1,0 +1,22 @@
+[[apps]]
+slug = "subnetdesk"
+name = "SubnetDesk"
+publisher = "zibo-chen"
+summary = "An independently maintained RustDesk fork built for LANs, routed private networks, and VPNs."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://github.com/zibo-chen/SubnetDesk"
+repository = "https://github.com/zibo-chen/SubnetDesk"
+version = "2.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/subnetdesk"
+github_repo = "zibo-chen/SubnetDesk"
+github_portable_asset = "subnetdesk-{version}-x86_64.exe"
+portable_available = false

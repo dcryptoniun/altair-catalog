@@ -1,0 +1,22 @@
+[[apps]]
+slug = "emule-community"
+name = "eMule"
+publisher = "irwir"
+summary = "One of the biggest and most reliable peer-to-peer file sharing clients around the world."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://www.emule-project.net/"
+repository = "https://github.com/irwir/eMule"
+version = "0.72a"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/emule-community"
+github_repo = "irwir/eMule"
+github_portable_asset = "eMule{version}_x64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "headlamp"
+name = "Headlamp"
+publisher = "headlamp-k8s"
+summary = "A Kubernetes web UI that is fully-featured, user-friendly and extensible."
+categories = ["cloud", "foss-gems"]
+tags = ["cloud", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://headlamp.dev/"
+repository = "https://github.com/headlamp-k8s/headlamp"
+version = "0.46.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/headlamp"
+github_repo = "headlamp-k8s/headlamp"
+github_portable_asset = "Headlamp-{version}-win-x64.exe"
+portable_available = false

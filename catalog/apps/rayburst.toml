@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rayburst"
+name = "Rayburst"
+publisher = "AnInsomniacy"
+summary = "A full-featured download manager — rebuilt from the ground up (Formerly known as Motrix Next)."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://rayburst.pages.dev"
+repository = "https://github.com/AnInsomniacy/rayburst"
+version = "4.1.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/rayburst"
+github_repo = "AnInsomniacy/rayburst"
+github_setup_asset = "Rayburst_{version}_x64-setup.exe"
+portable_available = false

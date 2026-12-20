@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fpm"
+name = "fpm"
+publisher = "fortran-lang"
+summary = "Package manager and build system for Fortran."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://fpm.fortran-lang.org/"
+repository = "https://github.com/fortran-lang/fpm"
+version = "0.14.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/fpm"
+github_repo = "fortran-lang/fpm"
+github_portable_asset = "fpm-{version}-windows-x86_64-gcc-14.exe"
+portable_available = false

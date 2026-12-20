@@ -1,0 +1,22 @@
+[[apps]]
+slug = "xca"
+name = "xca"
+publisher = "chris2511"
+summary = "X - Certificate and Key management."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://www.hohnstaedt.de/xca/"
+repository = "https://github.com/chris2511/xca"
+version = "2.9.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/xca"
+github_repo = "chris2511/xca"
+github_portable_asset = "xca-portable-{version}.zip"
+portable_available = true

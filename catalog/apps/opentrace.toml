@@ -1,0 +1,22 @@
+[[apps]]
+slug = "opentrace"
+name = "Opentrace"
+publisher = "Archeb"
+summary = "A cross-platform GUI wrapper for NextTrace."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/Archeb/opentrace"
+repository = "https://github.com/Archeb/opentrace"
+version = "1.5.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/opentrace"
+github_repo = "Archeb/opentrace"
+github_portable_asset = "win-x64.zip"
+portable_available = true

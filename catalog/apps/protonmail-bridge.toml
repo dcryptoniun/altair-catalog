@@ -1,0 +1,22 @@
+[[apps]]
+slug = "protonmail-bridge"
+name = "Proton Bridge"
+publisher = "ProtonMail"
+summary = "Bridge app that allows to users to use their preferred desktop mail client (e.g. Microsoft Outlook, Apple Mail, Mozilla Thunderbird), while benefiting from Proton Mail’s end-to-end encryption."
+categories = ["gaming", "security", "foss-gems"]
+tags = ["gaming", "security", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://proton.me/mail/bridge"
+repository = "https://github.com/ProtonMail/proton-bridge"
+version = "3.27.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/protonmail-bridge"
+github_repo = "ProtonMail/proton-bridge"
+github_setup_asset = "Bridge-Installer.exe"
+portable_available = false

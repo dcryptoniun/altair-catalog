@@ -1,0 +1,22 @@
+[[apps]]
+slug = "celestia"
+name = "Celestia"
+publisher = "CelestiaProject"
+summary = "Real-time 3D visualization of space."
+categories = ["design", "foss-gems"]
+tags = ["design", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://celestiaproject.space"
+repository = "https://github.com/CelestiaProject/Celestia"
+version = "1.6.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/celestia"
+github_repo = "CelestiaProject/Celestia"
+github_portable_asset = "celestia-{version}.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "antares"
+name = "Antares"
+publisher = "antares-sql"
+summary = "A modern, fast and productivity driven SQL client with a focus in UX."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://antares-sql.app"
+repository = "https://github.com/antares-sql/antares"
+version = "1.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/antares"
+github_repo = "antares-sql/antares"
+github_portable_asset = "Antares-{version}-portable.exe"
+portable_available = true

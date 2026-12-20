@@ -1,0 +1,22 @@
+[[apps]]
+slug = "soundswitch"
+name = "SoundSwitch"
+publisher = "Belphemur"
+summary = "Switch your default playback devices and/or recording devices using simple hotkeys."
+categories = ["gaming", "customization", "foss-gems"]
+tags = ["gaming", "customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://soundswitch.aaflalo.me/"
+repository = "https://github.com/Belphemur/SoundSwitch"
+version = "7.5.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/soundswitch"
+github_repo = "Belphemur/SoundSwitch"
+github_setup_asset = "SoundSwitch_v{version}.0_Release_Installer.exe"
+portable_available = false

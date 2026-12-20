@@ -1,0 +1,21 @@
+[[apps]]
+slug = "goldendict"
+name = "Goldendict"
+publisher = "goldendict"
+summary = "A feature-rich dictionary lookup program."
+categories = ["education", "hardware", "foss-gems"]
+tags = ["education", "hardware", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/goldendict/goldendict"
+repository = "https://github.com/goldendict/goldendict"
+version = "1.5.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/goldendict"
+github_repo = "goldendict/goldendict"
+portable_available = true

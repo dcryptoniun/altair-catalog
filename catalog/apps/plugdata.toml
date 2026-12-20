@@ -1,0 +1,22 @@
+[[apps]]
+slug = "plugdata"
+name = "Plugdata"
+publisher = "plugdata-team"
+summary = "A visual programming environment for audio experimentation, prototyping and education."
+categories = ["education", "hardware", "foss-gems"]
+tags = ["education", "hardware", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://plugdata.org/"
+repository = "https://github.com/plugdata-team/plugdata"
+version = "0.9.3"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/plugdata"
+github_repo = "plugdata-team/plugdata"
+github_setup_asset = "plugdata-Win64.msi"
+portable_available = false

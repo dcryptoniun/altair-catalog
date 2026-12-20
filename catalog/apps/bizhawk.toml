@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bizhawk"
+name = "BizHawk"
+publisher = "TASVideos"
+summary = "Multi system emulator."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://tasvideos.org/BizHawk.html"
+repository = "https://github.com/TASVideos/BizHawk"
+version = "2.11.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/bizhawk"
+github_repo = "TASVideos/BizHawk"
+github_portable_asset = "BizHawk-{version}-win-x64.zip"
+portable_available = true

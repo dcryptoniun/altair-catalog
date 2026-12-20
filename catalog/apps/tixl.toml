@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tixl"
+name = "Tixl"
+publisher = "tixl3d"
+summary = "An open source software to create realtime motion graphics."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://tixl.app"
+repository = "https://github.com/tixl3d/tixl"
+version = "4.4.0.19"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/tixl"
+github_repo = "tixl3d/tixl"
+github_portable_asset = "Tixl-v{version}.exe"
+portable_available = false

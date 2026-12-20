@@ -1,0 +1,22 @@
+[[apps]]
+slug = "authpass"
+name = "Authpass"
+publisher = "authpass"
+summary = "Open-source password manager compatible with KeePass."
+categories = ["security", "office-documents", "foss-gems"]
+tags = ["security", "office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://authpass.app/"
+repository = "https://github.com/authpass/authpass"
+version = "1.9.11_2007"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/authpass"
+github_repo = "authpass/authpass"
+github_setup_asset = "AuthPass-setup-{version}.exe"
+portable_available = false

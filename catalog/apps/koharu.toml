@@ -1,0 +1,22 @@
+[[apps]]
+slug = "koharu"
+name = "Koharu"
+publisher = "mayocream"
+summary = "ML-powered manga translator, written in Rust."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only|Apache-2.0"
+homepage = "https://koharu.rs/"
+repository = "https://github.com/mayocream/koharu"
+version = "0.126.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/koharu"
+github_repo = "mayocream/koharu"
+github_setup_asset = "koharu_{version}_x64-setup.exe"
+portable_available = false

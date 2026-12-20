@@ -1,0 +1,22 @@
+[[apps]]
+slug = "noctis"
+name = "Noctis"
+publisher = "heartached"
+summary = "Lossless music player with library management, synced lyrics and streaming support."
+categories = ["backup-sync", "media", "foss-gems"]
+tags = ["backup-sync", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://noctisapp.cc"
+repository = "https://github.com/heartached/Noctis"
+version = "1.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/noctis"
+github_repo = "heartached/Noctis"
+github_portable_asset = "Noctis-windows-x64.zip"
+portable_available = true

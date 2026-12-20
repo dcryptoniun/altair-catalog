@@ -1,0 +1,21 @@
+[[apps]]
+slug = "chipmunk"
+name = "Chipmunk"
+publisher = "esrlabs"
+summary = "Fast logfile viewer with support for huge logfiles (>10 GB)."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/esrlabs/chipmunk"
+repository = "https://github.com/esrlabs/chipmunk"
+version = "4.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/chipmunk"
+github_repo = "esrlabs/chipmunk"
+portable_available = true

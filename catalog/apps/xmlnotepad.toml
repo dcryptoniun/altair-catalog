@@ -1,0 +1,21 @@
+[[apps]]
+slug = "xmlnotepad"
+name = "XmlNotepad"
+publisher = "microsoft"
+summary = "Provides a simple intuitive User Interface for browsing and editing XML documents."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://microsoft.github.io/XmlNotepad/"
+repository = "https://github.com/microsoft/XmlNotepad"
+version = "2.9.0.27"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/xmlnotepad"
+github_repo = "microsoft/XmlNotepad"
+portable_available = false

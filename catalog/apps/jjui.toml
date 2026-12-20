@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jjui"
+name = "Jjui"
+publisher = "idursun"
+summary = "Jujutsu UI (jjui) is a Text User Interface (TUI) designed for interacting with the Jujutsu version control system."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://idursun.github.io/jjui/"
+repository = "https://github.com/idursun/jjui"
+version = "0.10.14"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/jjui"
+github_repo = "idursun/jjui"
+github_portable_asset = "jjui-{version}-windows-amd64.zip"
+portable_available = true

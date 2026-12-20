@@ -1,0 +1,22 @@
+[[apps]]
+slug = "optimizer"
+name = "Optimizer"
+publisher = "hellzerg"
+summary = "An advanced configuration utility that helps you restore your privacy and increase your security."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/hellzerg/optimizer"
+repository = "https://github.com/hellzerg/optimizer"
+version = "18.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/optimizer"
+github_repo = "hellzerg/optimizer"
+github_portable_asset = "Optimizer.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "serverbox"
+name = "Flutter Server Box"
+publisher = "lollipopkit"
+summary = "ServerBox - server status & toolbox."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://serverbox.lpkt.cn/"
+repository = "https://github.com/lollipopkit/flutter_server_box"
+version = "1.0.2129"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/serverbox"
+github_repo = "lollipopkit/flutter_server_box"
+github_portable_asset = "ServerBox_v{version}_windows_amd64.zip"
+portable_available = true

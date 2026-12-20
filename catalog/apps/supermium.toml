@@ -1,0 +1,22 @@
+[[apps]]
+slug = "supermium"
+name = "Supermium"
+publisher = "win32ss"
+summary = "Chromium fork for Windows XP/2003 and up."
+categories = ["browsers", "utilities", "foss-gems"]
+tags = ["browsers", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://win32subsystem.live/supermium/"
+repository = "https://github.com/win32ss/supermium"
+version = "150.7871.289-r350"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/supermium"
+github_repo = "win32ss/supermium"
+github_setup_asset = "supermium_150_64_setup_win10_11.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "copytranslator"
+name = "CopyTranslator"
+publisher = "CopyTranslator"
+summary = "Foreign language reading and translation assistant based on copy and translate."
+categories = ["education", "foss-gems"]
+tags = ["education", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://copytranslator.github.io/"
+repository = "https://github.com/CopyTranslator/CopyTranslator"
+version = "12.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/copytranslator"
+github_repo = "CopyTranslator/CopyTranslator"
+github_portable_asset = "copytranslator-{version}-win.zip"
+portable_available = true

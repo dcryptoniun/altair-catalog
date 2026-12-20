@@ -1,0 +1,22 @@
+[[apps]]
+slug = "chiri"
+name = "Chiri"
+publisher = "chiriapp"
+summary = "Cross-platform CalDAV task management app."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Zlib"
+homepage = "https://github.com/chiriapp/chiri"
+repository = "https://github.com/chiriapp/chiri"
+version = "1.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/chiri"
+github_repo = "chiriapp/chiri"
+github_setup_asset = "Chiri_{version}_x64-setup.exe"
+portable_available = false

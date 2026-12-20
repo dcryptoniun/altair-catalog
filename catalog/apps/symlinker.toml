@@ -1,0 +1,22 @@
+[[apps]]
+slug = "symlinker"
+name = "Symlinker"
+publisher = "amd989"
+summary = "GUI for creating symbolic links, hard links, and directory junctions on Windows."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://amd989.github.io/Symlinker/"
+repository = "https://github.com/amd989/Symlinker"
+version = "4.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/symlinker"
+github_repo = "amd989/Symlinker"
+github_portable_asset = "symlinker-{version}-portable.zip"
+portable_available = true

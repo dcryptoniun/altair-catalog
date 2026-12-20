@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rebased"
+name = "Rebased"
+publisher = "DetachHead"
+summary = "An open-source remake of the short-lived JetBrains git client."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/DetachHead/rebased"
+repository = "https://github.com/DetachHead/rebased"
+version = "1.1.25"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/rebased"
+github_repo = "DetachHead/rebased"
+github_portable_asset = "rebased.win.zip"
+portable_available = true

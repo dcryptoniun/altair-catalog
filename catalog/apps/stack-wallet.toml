@@ -1,0 +1,22 @@
+[[apps]]
+slug = "stack-wallet"
+name = "Stack Wallet"
+publisher = "cypherstack"
+summary = "An open source, non-custodial, and private multi-currency crypto wallet."
+categories = ["finance", "foss-gems"]
+tags = ["finance", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://stackwallet.com/"
+repository = "https://github.com/cypherstack/stack_wallet"
+version = "2.7.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/stack-wallet"
+github_repo = "cypherstack/stack_wallet"
+github_portable_asset = "stack_wallet-v{version}-windows.zip"
+portable_available = true

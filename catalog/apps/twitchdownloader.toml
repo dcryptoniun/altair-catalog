@@ -1,0 +1,22 @@
+[[apps]]
+slug = "twitchdownloader"
+name = "TwitchDownloader"
+publisher = "lay295"
+summary = "A Twitch VOD/Clip/Chat Downloader and Chat Renderer."
+categories = ["communication", "developer", "foss-gems"]
+tags = ["communication", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/lay295/TwitchDownloader"
+repository = "https://github.com/lay295/TwitchDownloader"
+version = "1.56.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/twitchdownloader"
+github_repo = "lay295/TwitchDownloader"
+github_portable_asset = "TwitchDownloaderGUI-{version}-Windows-x64.zip"
+portable_available = true

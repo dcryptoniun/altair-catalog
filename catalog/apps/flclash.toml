@@ -1,0 +1,22 @@
+[[apps]]
+slug = "flclash"
+name = "FlClash"
+publisher = "chen08209"
+summary = "A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/chen08209/FlClash"
+repository = "https://github.com/chen08209/FlClash"
+version = "0.9.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/flclash"
+github_repo = "chen08209/FlClash"
+github_portable_asset = "FlClash-{version}-windows-amd64-portable.zip"
+portable_available = true

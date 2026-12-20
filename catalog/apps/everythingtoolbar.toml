@@ -1,0 +1,22 @@
+[[apps]]
+slug = "everythingtoolbar"
+name = "EverythingToolbar"
+publisher = "srwi"
+summary = "Everything integration for the Windows taskbar."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/srwi/EverythingToolbar"
+repository = "https://github.com/srwi/EverythingToolbar"
+version = "3.6.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/everythingtoolbar"
+github_repo = "srwi/EverythingToolbar"
+github_portable_asset = "EverythingToolbar-{version}-x64.exe"
+portable_available = false

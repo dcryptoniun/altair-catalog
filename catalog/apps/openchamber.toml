@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openchamber"
+name = "Openchamber"
+publisher = "openchamber"
+summary = "Agentic Development Environment based on OpenCode AI agent."
+categories = ["ai", "foss-gems"]
+tags = ["ai", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://openchamber.dev"
+repository = "https://github.com/openchamber/openchamber"
+version = "2.11.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/openchamber"
+github_repo = "openchamber/openchamber"
+github_portable_asset = "OpenChamber-{version}-win-x64.exe"
+portable_available = false

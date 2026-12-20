@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lrcget"
+name = "Lrcget"
+publisher = "tranxuanthang"
+summary = "Utility for mass-downloading LRC synced lyrics for your offline music library."
+categories = ["backup-sync", "media", "foss-gems"]
+tags = ["backup-sync", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/tranxuanthang/lrcget"
+repository = "https://github.com/tranxuanthang/lrcget"
+version = "2.2.2"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/lrcget"
+github_repo = "tranxuanthang/lrcget"
+github_setup_asset = "LRCGET_{version}_x64_en-US.msi"
+portable_available = false

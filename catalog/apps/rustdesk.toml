@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rustdesk"
+name = "Rustdesk"
+publisher = "rustdesk"
+summary = "An open-source remote desktop software, written in Rust."
+categories = ["customization", "developer", "foss-gems"]
+tags = ["customization", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://github.com/rustdesk/rustdesk"
+repository = "https://github.com/rustdesk/rustdesk"
+version = "1.5.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/rustdesk"
+github_repo = "rustdesk/rustdesk"
+github_portable_asset = "rustdesk-{version}-x86_64.exe"
+portable_available = false

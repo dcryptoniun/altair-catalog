@@ -1,0 +1,22 @@
+[[apps]]
+slug = "icechat"
+name = "IceChat"
+publisher = "icechat"
+summary = "A full-featured graphical IRC client."
+categories = ["communication", "developer", "foss-gems"]
+tags = ["communication", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://www.icechat.net"
+repository = "https://github.com/icechat/IceChat"
+version = "9.54"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/icechat"
+github_repo = "icechat/IceChat"
+github_setup_asset = "icechat-setup.exe"
+portable_available = false

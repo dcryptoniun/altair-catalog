@@ -1,0 +1,22 @@
+[[apps]]
+slug = "voicestudio"
+name = "VoiceStudio"
+publisher = "debpalash"
+summary = "Open-source voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+categories = ["ai", "media", "foss-gems"]
+tags = ["ai", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://voicestudio.sh"
+repository = "https://github.com/debpalash/VoiceStudio"
+version = "0.6.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/voicestudio"
+github_repo = "debpalash/VoiceStudio"
+github_portable_asset = "VoiceStudio-{version}-win-x64.exe"
+portable_available = false

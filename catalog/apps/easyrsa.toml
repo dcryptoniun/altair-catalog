@@ -1,0 +1,22 @@
+[[apps]]
+slug = "easyrsa"
+name = "Easy Rsa"
+publisher = "OpenVPN"
+summary = "A CLI utility to build and manage a PKI CA."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://openvpn.net/easyrsa.html"
+repository = "https://github.com/OpenVPN/easy-rsa"
+version = "3.2.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/easyrsa"
+github_repo = "OpenVPN/easy-rsa"
+github_portable_asset = "EasyRSA-{version}-win64.zip"
+portable_available = true

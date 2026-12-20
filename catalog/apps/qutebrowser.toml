@@ -1,0 +1,22 @@
+[[apps]]
+slug = "qutebrowser"
+name = "Qutebrowser"
+publisher = "qutebrowser"
+summary = "A keyboard-focused browser with a minimal GUI."
+categories = ["browsers", "productivity", "foss-gems"]
+tags = ["browsers", "productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://www.qutebrowser.org"
+repository = "https://github.com/qutebrowser/qutebrowser"
+version = "3.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/qutebrowser"
+github_repo = "qutebrowser/qutebrowser"
+github_portable_asset = "qutebrowser-{version}-windows-standalone.zip"
+portable_available = true

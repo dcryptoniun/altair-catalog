@@ -1,0 +1,21 @@
+[[apps]]
+slug = "duckdns"
+name = "DuckDNS"
+publisher = "XWolfOverride"
+summary = "A simple C# DuckDNS updater."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/XWolfOverride/DuckDNS"
+repository = "https://github.com/XWolfOverride/DuckDNS"
+version = "2.2b"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/duckdns"
+github_repo = "XWolfOverride/DuckDNS"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "navop"
+name = "Navop"
+publisher = "feigeCode"
+summary = "A native, all-in-one workspace for databases, SSH, SFTP, terminals, remote desktop, monitoring, and AI."
+categories = ["security", "backup-sync", "foss-gems"]
+tags = ["security", "backup-sync", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0,Navop"
+homepage = "https://navop.dev"
+repository = "https://github.com/feigeCode/navop"
+version = "0.28.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/navop"
+github_repo = "feigeCode/navop"
+github_portable_asset = "navop-{version}-windows-x64-portable.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nheko"
+name = "Nheko"
+publisher = "Nheko-Reborn"
+summary = "Desktop client for Matrix using Qt and C++17."
+categories = ["communication", "customization", "foss-gems"]
+tags = ["communication", "customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://nheko-reborn.github.io/"
+repository = "https://github.com/Nheko-Reborn/nheko"
+version = "0.12.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/nheko"
+github_repo = "Nheko-Reborn/nheko"
+github_setup_asset = "nheko-v{version}-windows-no-installer.zip"
+portable_available = true

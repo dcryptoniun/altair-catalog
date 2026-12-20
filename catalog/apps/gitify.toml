@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gitify"
+name = "Gitify"
+publisher = "gitify-app"
+summary = "GitHub notifications on menu bar."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://www.gitify.io"
+repository = "https://github.com/gitify-app/gitify"
+version = "8.4.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/gitify"
+github_repo = "gitify-app/gitify"
+github_setup_asset = "Gitify-Setup-{version}.exe"
+portable_available = false

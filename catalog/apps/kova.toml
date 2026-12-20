@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kova"
+name = "Kova"
+publisher = "KovaMD"
+summary = "Markdown presentation editor that turns plain Markdown into polished slides with live preview, multiple layouts, theming, and PPTX export."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://kova.md"
+repository = "https://github.com/KovaMD/Kova"
+version = "0.8.5"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/kova"
+github_repo = "KovaMD/Kova"
+github_setup_asset = "Kova_{version}_x64_en-US.msi"
+portable_available = false

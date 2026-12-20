@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cartero"
+name = "Cartero"
+publisher = "danirod"
+summary = "A native, lightweight, multiplatform and free HTTP client that you can use to test your APIs."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://cartero.danirod.es"
+repository = "https://github.com/danirod/cartero"
+version = "26.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/cartero"
+github_repo = "danirod/cartero"
+github_portable_asset = "cartero-{version}-windows-x64.zip"
+portable_available = true

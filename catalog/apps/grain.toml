@@ -1,0 +1,21 @@
+[[apps]]
+slug = "grain"
+name = "Grain"
+publisher = "grain-lang"
+summary = "A modern web staple. Grain is a new language that puts academic language features to work."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "foss"]
+badges = ["foss", "no-admin"]
+license = "LGPL-3.0-only"
+homepage = "https://grain-lang.org/"
+repository = "https://github.com/grain-lang/grain"
+version = "0.7.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/grain"
+github_repo = "grain-lang/grain"
+portable_available = false

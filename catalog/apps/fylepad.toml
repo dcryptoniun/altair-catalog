@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fylepad"
+name = "Fylepad"
+publisher = "imrofayel"
+summary = "Notepad for effortless note-taking — featuring rich text editing, multiple tabs, cloud sync, and built-in support for Mermaid/PlantUML diagrams, tables, code blocks, and more."
+categories = ["backup-sync", "cloud", "foss-gems"]
+tags = ["backup-sync", "cloud", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://fylepad.vercel.app"
+repository = "https://github.com/imrofayel/fylepad"
+version = "4.0.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/fylepad"
+github_repo = "imrofayel/fylepad"
+github_setup_asset = "fylepad-zen_{version}_x64_en-US.msi"
+portable_available = false

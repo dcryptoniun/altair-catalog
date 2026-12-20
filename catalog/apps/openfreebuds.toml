@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openfreebuds"
+name = "OpenFreebuds"
+publisher = "melianmiko"
+summary = "Manage wireless headphones from HUAWEI/Honor."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://mmk.pw/en/openfreebuds/"
+repository = "https://github.com/melianmiko/OpenFreebuds"
+version = "0.18.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/openfreebuds"
+github_repo = "melianmiko/OpenFreebuds"
+github_portable_asset = "openfreebuds_{version}_x86_64_windows_portable.exe"
+portable_available = true

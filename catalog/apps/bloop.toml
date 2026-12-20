@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bloop"
+name = "Bloop"
+publisher = "BloopAI"
+summary = "A code-search engine that uses GPT-4 to answer questions about your code. Search both your local and remote repositories with natural language, regex and filtered queries."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://bloop.ai"
+repository = "https://github.com/BloopAI/bloop"
+version = "0.6.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/bloop"
+github_repo = "BloopAI/bloop"
+github_setup_asset = "bloop_{version}_x64-setup.exe"
+portable_available = false

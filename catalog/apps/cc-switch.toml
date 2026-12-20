@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cc-switch"
+name = "Cc Switch"
+publisher = "farion1231"
+summary = "A desktop all-in-one assistant tool for AI coding agents."
+categories = ["ai", "gaming", "foss-gems"]
+tags = ["ai", "gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://ccswitch.io"
+repository = "https://github.com/farion1231/cc-switch"
+version = "4.0.59"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/cc-switch"
+github_repo = "farion1231/cc-switch"
+github_portable_asset = "CC-Switch-v{version}-Windows-Portable.zip"
+portable_available = true

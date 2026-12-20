@@ -1,0 +1,22 @@
+[[apps]]
+slug = "responsively"
+name = "Responsively App Releases"
+publisher = "responsively-org"
+summary = "Modified web browser for responsive web development."
+categories = ["browsers", "foss-gems"]
+tags = ["browsers", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://responsively.app"
+repository = "https://github.com/responsively-org/responsively-app-releases"
+version = "2.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/responsively"
+github_repo = "responsively-org/responsively-app-releases"
+github_setup_asset = "ResponsivelyApp-Setup-{version}.exe"
+portable_available = false

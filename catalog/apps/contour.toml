@@ -1,0 +1,22 @@
+[[apps]]
+slug = "contour"
+name = "Contour"
+publisher = "contour-terminal"
+summary = "Modern C++ Terminal Emulator."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/contour-terminal/contour"
+repository = "https://github.com/contour-terminal/contour"
+version = "0.8.0.9335"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/contour"
+github_repo = "contour-terminal/contour"
+github_portable_asset = "contour-{version}-win64.zip"
+portable_available = true

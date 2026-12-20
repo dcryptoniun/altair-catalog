@@ -1,0 +1,22 @@
+[[apps]]
+slug = "winmemorycleaner"
+name = "WinMemoryCleaner"
+publisher = "IgorMundstein"
+summary = "Portable RAM cleaner using native Windows APIs to release memory."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/IgorMundstein/WinMemoryCleaner"
+repository = "https://github.com/IgorMundstein/WinMemoryCleaner"
+version = "3.0.8"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/winmemorycleaner"
+github_repo = "IgorMundstein/WinMemoryCleaner"
+github_portable_asset = "WinMemoryCleaner.exe"
+portable_available = false

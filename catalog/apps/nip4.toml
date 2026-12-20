@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nip4"
+name = "Nip4"
+publisher = "libvips"
+summary = "A spreadsheet-like interface to the libvips image processing library."
+categories = ["office-documents", "utilities", "foss-gems"]
+tags = ["office-documents", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://github.com/libvips/nip4"
+repository = "https://github.com/libvips/nip4"
+version = "9.2.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/nip4"
+github_repo = "libvips/nip4"
+github_portable_asset = "nip4-x64-{version}.zip"
+portable_available = true

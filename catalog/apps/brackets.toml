@@ -1,0 +1,22 @@
+[[apps]]
+slug = "brackets"
+name = "Brackets"
+publisher = "brackets-cont"
+summary = "A modern, open source text editor that understands web design."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://brackets.io/"
+repository = "https://github.com/brackets-cont/brackets"
+version = "2.2.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/brackets"
+github_repo = "brackets-cont/brackets"
+github_portable_asset = "Brackets-{version}.exe"
+portable_available = false

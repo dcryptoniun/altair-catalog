@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vidcoder"
+name = "VidCoder"
+publisher = "RandomEngy"
+summary = "DVD/Blu-ray ripping and video transcoding tool that uses HandBrake as its encoding engine."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://vidcoder.net"
+repository = "https://github.com/RandomEngy/VidCoder"
+version = "12.23"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/vidcoder"
+github_repo = "RandomEngy/VidCoder"
+github_portable_asset = "VidCoder-{version}-Portable.exe"
+portable_available = true

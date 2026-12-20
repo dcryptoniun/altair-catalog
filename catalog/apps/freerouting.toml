@@ -1,0 +1,22 @@
+[[apps]]
+slug = "freerouting"
+name = "Freerouting"
+publisher = "freerouting"
+summary = "An advanced autorouter for all PCB programs that support the standard Specctra or Electra DSN interface."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://www.freerouting.app"
+repository = "https://github.com/freerouting/freerouting"
+version = "2.6.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/freerouting"
+github_repo = "freerouting/freerouting"
+github_setup_asset = "freerouting-{version}-windows-x64.msi"
+portable_available = false

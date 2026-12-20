@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fluentcleaner"
+name = "FluentCleaner"
+publisher = "builtbybel"
+summary = "Transparent, community-powered CCleaner alternative for Windows, featuring terminal control and multi-database support."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/builtbybel/FluentCleaner"
+repository = "https://github.com/builtbybel/FluentCleaner"
+version = "26.12.25"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/fluentcleaner"
+github_repo = "builtbybel/FluentCleaner"
+github_portable_asset = "FluentCleaner-win-x64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ytsubconverter"
+name = "YTSubConverter"
+publisher = "arcusmaximus"
+summary = "A tool for creating styled YouTube subtitles."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/arcusmaximus/YTSubConverter"
+repository = "https://github.com/arcusmaximus/YTSubConverter"
+version = "1.6.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/ytsubconverter"
+github_repo = "arcusmaximus/YTSubConverter"
+github_portable_asset = "YTSubConverter.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cfssl"
+name = "Cfssl"
+publisher = "cloudflare"
+summary = "Command line tool and an HTTP API server for signing, verifying, and bundling TLS certificates."
+categories = ["developer", "security", "foss-gems"]
+tags = ["developer", "security", "foss-gems", "foss"]
+badges = ["foss", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://cfssl.org"
+repository = "https://github.com/cloudflare/cfssl"
+version = "1.7.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/cfssl"
+github_repo = "cloudflare/cfssl"
+github_portable_asset = "cfssl_{version}_windows_amd64.exe"
+portable_available = false

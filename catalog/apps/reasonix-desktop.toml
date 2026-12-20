@@ -1,0 +1,22 @@
+[[apps]]
+slug = "reasonix-desktop"
+name = "DeepSeek-Reasonix"
+publisher = "esengine"
+summary = "Reasonix Desktop, official GUI for Reasonix, a DeepSeek-native AI coding agent built to reduce API costs through aggressive context caching."
+categories = ["ai", "customization", "foss-gems"]
+tags = ["ai", "customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://reasonix.io"
+repository = "https://github.com/esengine/DeepSeek-Reasonix"
+version = "1.39.11"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/reasonix-desktop"
+github_repo = "esengine/DeepSeek-Reasonix"
+github_portable_asset = "Reasonix-windows-amd64.zip"
+portable_available = true

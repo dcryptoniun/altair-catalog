@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gittyup"
+name = "Gittyup"
+publisher = "Murmele"
+summary = "A continuation of GitAhead client, a graphical Git client designed to help you understand and manage your source code history."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://murmele.github.io/Gittyup/"
+repository = "https://github.com/Murmele/Gittyup"
+version = "1.4.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/gittyup"
+github_repo = "Murmele/Gittyup"
+github_portable_asset = "Gittyup-win64-{version}.exe"
+portable_available = false

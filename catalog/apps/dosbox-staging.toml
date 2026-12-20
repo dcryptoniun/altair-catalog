@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dosbox-staging"
+name = "Dosbox Staging"
+publisher = "dosbox-staging"
+summary = "A DOS/x86 emulator based on DOSBox which focuses on ease of use."
+categories = ["gaming", "productivity", "foss-gems"]
+tags = ["gaming", "productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://dosbox-staging.github.io/"
+repository = "https://github.com/dosbox-staging/dosbox-staging"
+version = "0.83.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/dosbox-staging"
+github_repo = "dosbox-staging/dosbox-staging"
+github_portable_asset = "dosbox-staging-windows-x64-v{version}.zip"
+portable_available = true

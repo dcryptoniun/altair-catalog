@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kcc"
+name = "kcc"
+publisher = "ciromattia"
+summary = "Comic and manga converter for ebook readers."
+categories = ["office-documents", "media", "foss-gems"]
+tags = ["office-documents", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "ISC"
+homepage = "https://github.com/ciromattia/kcc"
+repository = "https://github.com/ciromattia/kcc"
+version = "13.0.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/kcc"
+github_repo = "ciromattia/kcc"
+github_portable_asset = "KCC_{version}.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "persepolis"
+name = "Persepolis"
+publisher = "persepolisdm"
+summary = "Download manager & GUI for aria2."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://persepolisdm.github.io"
+repository = "https://github.com/persepolisdm/persepolis"
+version = "5.2.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/persepolis"
+github_repo = "persepolisdm/persepolis"
+github_portable_asset = "persepolis_{version}_windows_64bit.exe"
+portable_available = false

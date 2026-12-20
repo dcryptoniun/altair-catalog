@@ -1,0 +1,22 @@
+[[apps]]
+slug = "peerbanhelper"
+name = "PeerBanHelper"
+publisher = "PBH-BTN"
+summary = "Automatically block unwanted, leeches and abnormal BT peers with support for customized and cloud rules."
+categories = ["cloud", "utilities", "foss-gems"]
+tags = ["cloud", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://docs.pbh-btn.com/en/"
+repository = "https://github.com/PBH-BTN/PeerBanHelper"
+version = "9.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/peerbanhelper"
+github_repo = "PBH-BTN/PeerBanHelper"
+github_portable_asset = "PeerBanHelper_Windows_{version}_Portable.zip"
+portable_available = true

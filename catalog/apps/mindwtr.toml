@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mindwtr"
+name = "Mindwtr"
+publisher = "dongdongbh"
+summary = "A free GTD to-do app."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://mindwtr.app"
+repository = "https://github.com/dongdongbh/Mindwtr"
+version = "1.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/mindwtr"
+github_repo = "dongdongbh/Mindwtr"
+github_portable_asset = "mindwtr_{version}_windows_x64_portable.zip"
+portable_available = true

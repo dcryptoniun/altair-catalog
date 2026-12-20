@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wiliwili"
+name = "Wiliwili"
+publisher = "xfangfang"
+summary = "A Controller-friendly Bilibili Client."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/xfangfang/wiliwili"
+repository = "https://github.com/xfangfang/wiliwili"
+version = "1.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/wiliwili"
+github_repo = "xfangfang/wiliwili"
+github_portable_asset = "wiliwili-Windows-x86_64.zip"
+portable_available = true

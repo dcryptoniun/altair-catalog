@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vuplayer"
+name = "VUPlayer"
+publisher = "jfchapman"
+summary = "An open-source multi-format audio player."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jfchapman/VUPlayer"
+repository = "https://github.com/jfchapman/VUPlayer"
+version = "4.25"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/vuplayer"
+github_repo = "jfchapman/VUPlayer"
+github_portable_asset = "VUPlayer4_64bit.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "diy-layout-creator"
+name = "Diy Layout Creator"
+publisher = "bancika"
+summary = "Multi platform circuit layout and schematic drawing tool."
+categories = ["communication", "design", "foss-gems"]
+tags = ["communication", "design", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://bancika.github.io/diy-layout-creator/"
+repository = "https://github.com/bancika/diy-layout-creator"
+version = "6.13.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/diy-layout-creator"
+github_repo = "bancika/diy-layout-creator"
+github_portable_asset = "diylc-{version}-win64.zip"
+portable_available = true

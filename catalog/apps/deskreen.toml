@@ -1,0 +1,22 @@
+[[apps]]
+slug = "deskreen"
+name = "Deskreen"
+publisher = "pavlobu"
+summary = "Turn any device into a secondary screen for your computer (Community edition)."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0-or-later"
+homepage = "https://deskreen.com/"
+repository = "https://github.com/pavlobu/deskreen"
+version = "3.2.16"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/deskreen"
+github_repo = "pavlobu/deskreen"
+github_portable_asset = "deskreen-ce-{version}-x64.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "material-maker"
+name = "Godot Procedural Textures"
+publisher = "RodZill4"
+summary = "Extensible procedural material generator."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://rodzilla.itch.io/material-maker"
+repository = "https://github.com/RodZill4/godot-procedural-textures"
+version = "1.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/material-maker"
+github_repo = "RodZill4/godot-procedural-textures"
+github_portable_asset = "material_maker_1_8_windows.zip"
+portable_available = true

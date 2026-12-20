@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gb-studio"
+name = "Gb Studio"
+publisher = "chrismaltby"
+summary = "Free and easy to use retro adventure game creator for Game Boy."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.gbstudio.dev"
+repository = "https://github.com/chrismaltby/gb-studio"
+version = "4.3.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/gb-studio"
+github_repo = "chrismaltby/gb-studio"
+github_portable_asset = "gb-studio-windows-64bit-standalone.zip"
+portable_available = true

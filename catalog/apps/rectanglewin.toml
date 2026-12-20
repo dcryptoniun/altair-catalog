@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rectanglewin"
+name = "RectangleWin"
+publisher = "ahmetb"
+summary = "Spectacle/Rectangle for Windows: Hotkey-driven window snapping for Windows 10/11."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/ahmetb/RectangleWin"
+repository = "https://github.com/ahmetb/RectangleWin"
+version = "0.2.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/rectanglewin"
+github_repo = "ahmetb/RectangleWin"
+github_portable_asset = "RectangleWin-x64-v{version}.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "redasm"
+name = "REDasm"
+publisher = "redasm-dev"
+summary = "Interactive, multiarchitecture disassembler."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://redasm.dev"
+repository = "https://github.com/redasm-dev/REDasm"
+version = "2.1.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/redasm"
+github_repo = "redasm-dev/REDasm"
+github_portable_asset = "REDasm_{version}_Windows_x86_64.zip"
+portable_available = true

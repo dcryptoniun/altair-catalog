@@ -1,0 +1,22 @@
+[[apps]]
+slug = "audiobookconverter"
+name = "AudioBookConverter"
+publisher = "yermak"
+summary = "Improved AudioBookConverter based on freeipodsoftware release (mp3 to m4b converter)."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://www.recoupler.com/products/audiobookconverter"
+repository = "https://github.com/yermak/AudioBookConverter"
+version = "6.6.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/audiobookconverter"
+github_repo = "yermak/AudioBookConverter"
+github_portable_asset = "AudioBookConverter-Portable-{version}.zip"
+portable_available = true

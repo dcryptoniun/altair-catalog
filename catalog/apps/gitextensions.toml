@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gitextensions"
+name = "Gitextensions"
+publisher = "gitextensions"
+summary = "A graphical user interface for Git that allows you to control Git without using the commandline."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://gitextensions.github.io/"
+repository = "https://github.com/gitextensions/gitextensions"
+version = "7.2.1.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/gitextensions"
+github_repo = "gitextensions/gitextensions"
+github_portable_asset = "GitExtensions-Portable-x64-{version}-0aea2d6df.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "qucs-s"
+name = "Qucs S"
+publisher = "ra3xdh"
+summary = "A circuit simulation program with Qt-based GUI."
+categories = ["communication", "hardware", "foss-gems"]
+tags = ["communication", "hardware", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://ra3xdh.github.io/"
+repository = "https://github.com/ra3xdh/qucs_s"
+version = "26.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/qucs-s"
+github_repo = "ra3xdh/qucs_s"
+github_portable_asset = "Qucs-S-{version}-win64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hatoba"
+name = "Hatoba"
+publisher = "scarletkc"
+summary = "Open-source desktop SSH client with an AI assistant and end-to-end encrypted sync."
+categories = ["ai", "security", "foss-gems"]
+tags = ["ai", "security", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://hatoba.fog.moe"
+repository = "https://github.com/scarletkc/Hatoba"
+version = "0.9.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/hatoba"
+github_repo = "scarletkc/Hatoba"
+github_setup_asset = "Hatoba_{version}_windows-x64-setup.exe"
+portable_available = false

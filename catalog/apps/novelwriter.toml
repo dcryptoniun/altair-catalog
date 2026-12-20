@@ -1,0 +1,22 @@
+[[apps]]
+slug = "novelwriter"
+name = "novelWriter"
+publisher = "vkbo"
+summary = "A markdown-like editor for novels."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://novelwriter.io/"
+repository = "https://github.com/vkbo/novelWriter"
+version = "26.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/novelwriter"
+github_repo = "vkbo/novelWriter"
+github_setup_asset = "novelwriter-{version}-amd64-setup.exe"
+portable_available = false

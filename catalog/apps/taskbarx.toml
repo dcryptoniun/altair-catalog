@@ -1,0 +1,22 @@
+[[apps]]
+slug = "taskbarx"
+name = "TaskbarX"
+publisher = "ChrisAnd1998"
+summary = "Center Windows taskbar icons with a variety of animations and options."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://chrisandriessen.nl/projects/taskbarx"
+repository = "https://github.com/ChrisAnd1998/TaskbarX"
+version = "1.7.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/taskbarx"
+github_repo = "ChrisAnd1998/TaskbarX"
+github_portable_asset = "TaskbarX_{version}_x64.zip"
+portable_available = true

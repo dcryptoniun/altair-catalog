@@ -1,0 +1,22 @@
+[[apps]]
+slug = "qalculate"
+name = "Libqalculate"
+publisher = "Qalculate"
+summary = "Multi-purpose calculator."
+categories = ["education", "foss-gems"]
+tags = ["education", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://qalculate.github.io/"
+repository = "https://github.com/Qalculate/libqalculate"
+version = "5.13.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/qalculate"
+github_repo = "Qalculate/libqalculate"
+github_portable_asset = "qalculate-{version}-x64.zip"
+portable_available = true

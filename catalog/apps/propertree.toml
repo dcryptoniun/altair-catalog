@@ -1,0 +1,22 @@
+[[apps]]
+slug = "propertree"
+name = "ProperTree"
+publisher = "corpnewt"
+summary = "Cross platform GUI plist editor written in python."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/corpnewt/ProperTree"
+repository = "https://github.com/corpnewt/ProperTree"
+version = "0.2026.06.20"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/propertree"
+github_repo = "corpnewt/ProperTree"
+github_portable_asset = "51ed53dbe3c96a81686ae1fc47f6d2a92f668159.zip"
+portable_available = true

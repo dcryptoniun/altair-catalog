@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jexiftoolgui"
+name = "jExifToolGUI"
+publisher = "hvdwolf"
+summary = "Graphical frontend for ExifTool."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://hvdwolf.github.io/jExifToolGUI/"
+repository = "https://github.com/hvdwolf/jExifToolGUI"
+version = "2.0.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/jexiftoolgui"
+github_repo = "hvdwolf/jExifToolGUI"
+github_portable_asset = "jExifToolGUI-{version}-win-x86_64_with-jre.zip"
+portable_available = true

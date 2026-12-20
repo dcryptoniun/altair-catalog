@@ -1,0 +1,22 @@
+[[apps]]
+slug = "aegisub-arch1t3cht"
+name = "Aegisub"
+publisher = "arch1t3cht"
+summary = "Cross-platform advanced subtitle editor, with new feature branches. Read the README on the feature branch."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause,MIT,BSDL,MPL-1.1"
+homepage = "https://github.com/arch1t3cht/Aegisub"
+repository = "https://github.com/arch1t3cht/Aegisub"
+version = "06-01"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/aegisub-arch1t3cht"
+github_repo = "arch1t3cht/Aegisub"
+github_portable_asset = "Windows.MSVC.Release.-.portable.zip"
+portable_available = true

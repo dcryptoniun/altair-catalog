@@ -1,0 +1,22 @@
+[[apps]]
+slug = "encryptpad"
+name = "EncryptPad"
+publisher = "evpo"
+summary = "Minimalist secure text editor and binary encryptor."
+categories = ["security", "finance", "foss-gems"]
+tags = ["security", "finance", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://evpo.net/encryptpad/"
+repository = "https://github.com/evpo/EncryptPad"
+version = "0.6.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/encryptpad"
+github_repo = "evpo/EncryptPad"
+github_portable_asset = "encryptpad0_6_0_0_win32.zip"
+portable_available = true

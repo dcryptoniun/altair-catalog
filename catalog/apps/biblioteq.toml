@@ -1,0 +1,22 @@
+[[apps]]
+slug = "biblioteq"
+name = "Biblioteq"
+publisher = "textbrowser"
+summary = "Professional archiving, cataloging, and library management suite providing connectivity to PostgreSQL and SQLite."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://textbrowser.github.io/biblioteq/"
+repository = "https://github.com/textbrowser/biblioteq"
+version = "2026.09.15"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/biblioteq"
+github_repo = "textbrowser/biblioteq"
+github_portable_asset = "BiblioteQ-{version}.zip"
+portable_available = true

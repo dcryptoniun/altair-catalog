@@ -1,0 +1,22 @@
+[[apps]]
+slug = "electron-fiddle"
+name = "Fiddle"
+publisher = "electron"
+summary = "Create and play with small Electron experiments."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://www.electronjs.org/fiddle"
+repository = "https://github.com/electron/fiddle"
+version = "0.39.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/electron-fiddle"
+github_repo = "electron/fiddle"
+github_setup_asset = "electron-fiddle-{version}-win32-x64-setup.exe"
+portable_available = false

@@ -1,0 +1,21 @@
+[[apps]]
+slug = "memreduct"
+name = "Memreduct"
+publisher = "henrypp"
+summary = "Lightweight, real-time memory management application to monitor and clean system memory."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/henrypp/memreduct"
+repository = "https://github.com/henrypp/memreduct"
+version = "3.5.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/memreduct"
+github_repo = "henrypp/memreduct"
+portable_available = true

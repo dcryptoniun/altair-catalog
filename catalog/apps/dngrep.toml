@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dngrep"
+name = "dnGrep"
+publisher = "dnGrep"
+summary = "Graphical GREP tool to search across text files, Word and Excel documents, PDFs and archives."
+categories = ["office-documents", "utilities", "foss-gems"]
+tags = ["office-documents", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://dngrep.github.io/"
+repository = "https://github.com/dnGrep/dnGrep"
+version = "5.1.15.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/dngrep"
+github_repo = "dnGrep/dnGrep"
+github_setup_asset = "dnGREP.5.1.15.x64.msi"
+portable_available = false

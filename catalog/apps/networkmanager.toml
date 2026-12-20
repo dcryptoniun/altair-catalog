@@ -1,0 +1,22 @@
+[[apps]]
+slug = "networkmanager"
+name = "NETworkManager"
+publisher = "BornToBeRoot"
+summary = "Tool for managing networks and network troubleshooting."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://borntoberoot.net/NETworkManager/"
+repository = "https://github.com/BornToBeRoot/NETworkManager"
+version = "2026.12.18.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/networkmanager"
+github_repo = "BornToBeRoot/NETworkManager"
+github_portable_asset = "NETworkManager_{version}_Portable_win-x64.zip"
+portable_available = true

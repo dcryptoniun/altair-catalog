@@ -1,0 +1,22 @@
+[[apps]]
+slug = "extraterm"
+name = "Extraterm"
+publisher = "sedwards2009"
+summary = "The swiss army chainsaw of terminal emulators."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://extraterm.org"
+repository = "https://github.com/sedwards2009/extraterm"
+version = "0.82.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/extraterm"
+github_repo = "sedwards2009/extraterm"
+github_portable_asset = "extratermqt-{version}-windows-x64.zip"
+portable_available = true

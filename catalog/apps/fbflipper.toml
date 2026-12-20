@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fbflipper"
+name = "Flipper"
+publisher = "facebook"
+summary = "A desktop debugging platform for mobile developers."
+categories = ["customization", "foss-gems"]
+tags = ["customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://fbflipper.com"
+repository = "https://github.com/facebook/flipper"
+version = "0.239.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/fbflipper"
+github_repo = "facebook/flipper"
+github_portable_asset = "Flipper-win.zip"
+portable_available = true

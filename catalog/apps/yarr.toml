@@ -1,0 +1,22 @@
+[[apps]]
+slug = "yarr"
+name = "Yarr"
+publisher = "nkanaev"
+summary = "Yet Another RSS Reader, a web-based feed aggregator."
+categories = ["communication", "foss-gems"]
+tags = ["communication", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/nkanaev/yarr"
+repository = "https://github.com/nkanaev/yarr"
+version = "2.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/yarr"
+github_repo = "nkanaev/yarr"
+github_portable_asset = "yarr_windows_amd64_gui.zip"
+portable_available = true

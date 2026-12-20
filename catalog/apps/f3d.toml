@@ -1,0 +1,22 @@
+[[apps]]
+slug = "f3d"
+name = "f3d"
+publisher = "f3d-app"
+summary = "A fast and minimalist 3D viewer."
+categories = ["design", "foss-gems"]
+tags = ["design", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://f3d.app"
+repository = "https://github.com/f3d-app/f3d"
+version = "4.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/f3d"
+github_repo = "f3d-app/f3d"
+github_portable_asset = "F3D-{version}-Windows-x86_64-raytracing.zip"
+portable_available = true

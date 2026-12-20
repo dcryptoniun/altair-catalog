@@ -1,0 +1,22 @@
+[[apps]]
+slug = "caprine"
+name = "Caprine"
+publisher = "sindresorhus"
+summary = "Elegant Facebook Messenger desktop app."
+categories = ["communication", "office-documents", "foss-gems"]
+tags = ["communication", "office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://sindresorhus.com/caprine/"
+repository = "https://github.com/sindresorhus/caprine"
+version = "2.61.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/caprine"
+github_repo = "sindresorhus/caprine"
+github_setup_asset = "Caprine-Setup-{version}.exe"
+portable_available = false

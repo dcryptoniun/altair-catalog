@@ -1,0 +1,22 @@
+[[apps]]
+slug = "logexpert"
+name = "LogExpert"
+publisher = "LogExperts"
+summary = "Windows tail program and log file analyzer."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/LogExperts/LogExpert"
+repository = "https://github.com/LogExperts/LogExpert"
+version = "1.50.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/logexpert"
+github_repo = "LogExperts/LogExpert"
+github_portable_asset = "LogExpert.{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "regiontoshare"
+name = "RegionToShare"
+publisher = "tom-englert"
+summary = "A helper app to share only a part of a screen via video conference apps."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/tom-englert/RegionToShare"
+repository = "https://github.com/tom-englert/RegionToShare"
+version = "1.12.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/regiontoshare"
+github_repo = "tom-englert/RegionToShare"
+github_portable_asset = "RegionToShare.exe"
+portable_available = false

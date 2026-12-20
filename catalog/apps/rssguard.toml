@@ -1,0 +1,21 @@
+[[apps]]
+slug = "rssguard"
+name = "Rssguard"
+publisher = "martinrotter"
+summary = "A simple, light and easy-to-use RSS/ATOM feed aggregator (WebEngine-based viewer variant)."
+categories = ["communication", "foss-gems"]
+tags = ["communication", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/martinrotter/rssguard"
+repository = "https://github.com/martinrotter/rssguard"
+version = "5.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/rssguard"
+github_repo = "martinrotter/rssguard"
+portable_available = true

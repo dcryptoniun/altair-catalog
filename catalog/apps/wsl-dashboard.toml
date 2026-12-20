@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wsl-dashboard"
+name = "Wsl Dashboard"
+publisher = "owu"
+summary = "A modern, lightweight GUI manager for Windows Subsystem for Linux (WSL) instances."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://www.wslui.com"
+repository = "https://github.com/owu/wsl-dashboard"
+version = "0.14.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/wsl-dashboard"
+github_repo = "owu/wsl-dashboard"
+github_portable_asset = "WSLDashboard.{version}.Portable.x64.zip"
+portable_available = true

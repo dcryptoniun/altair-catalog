@@ -1,0 +1,22 @@
+[[apps]]
+slug = "notepadnext"
+name = "NotepadNext"
+publisher = "dail8859"
+summary = "A cross-platform reimplementation of Notepad++."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/dail8859/NotepadNext"
+repository = "https://github.com/dail8859/NotepadNext"
+version = "0.15"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/notepadnext"
+github_repo = "dail8859/NotepadNext"
+github_portable_asset = "NotepadNext-v{version}-win64.zip"
+portable_available = true

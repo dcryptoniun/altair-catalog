@@ -1,0 +1,21 @@
+[[apps]]
+slug = "electerm"
+name = "Electerm"
+publisher = "electerm"
+summary = "Terminal/ssh/serial port/sftp client."
+categories = ["security", "backup-sync", "foss-gems"]
+tags = ["security", "backup-sync", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://electerm.github.io/electerm/"
+repository = "https://github.com/electerm/electerm"
+version = "6.6.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/electerm"
+github_repo = "electerm/electerm"
+portable_available = true

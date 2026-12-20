@@ -1,0 +1,22 @@
+[[apps]]
+slug = "grepwin"
+name = "grepWin"
+publisher = "stefankueng"
+summary = "Regular expression search and replace tool for Windows."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://tools.stefankueng.com/grepWin.html"
+repository = "https://github.com/stefankueng/grepWin"
+version = "2.1.12"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/grepwin"
+github_repo = "stefankueng/grepWin"
+github_portable_asset = "grepWin-x64-{version}_portable.zip"
+portable_available = true

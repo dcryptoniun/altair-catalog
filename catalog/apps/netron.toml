@@ -1,0 +1,22 @@
+[[apps]]
+slug = "netron"
+name = "Netron"
+publisher = "lutzroeder"
+summary = "Visualizer for deep learning and machine learning models."
+categories = ["ai", "education", "foss-gems"]
+tags = ["ai", "education", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://netron.app/"
+repository = "https://github.com/lutzroeder/netron"
+version = "9.4.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/netron"
+github_repo = "lutzroeder/netron"
+github_setup_asset = "Netron-Setup-{version}.exe"
+portable_available = false

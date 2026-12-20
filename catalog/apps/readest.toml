@@ -1,0 +1,22 @@
+[[apps]]
+slug = "readest"
+name = "Readest"
+publisher = "readest"
+summary = "An open-source ebook reader designed for immersive and deep reading experiences."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-or-later"
+homepage = "https://readest.com/"
+repository = "https://github.com/readest/readest"
+version = "0.12.26"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/readest"
+github_repo = "readest/readest"
+github_portable_asset = "Readest_{version}_x64-portable.exe"
+portable_available = true

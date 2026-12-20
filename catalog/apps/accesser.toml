@@ -1,0 +1,22 @@
+[[apps]]
+slug = "accesser"
+name = "Accesser"
+publisher = "URenko"
+summary = "A tool which can help you bypass SNI RST."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://urenko.github.io/Accesser/"
+repository = "https://github.com/URenko/Accesser"
+version = "0.11.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/accesser"
+github_repo = "URenko/Accesser"
+github_portable_asset = "Accesser.exe"
+portable_available = false

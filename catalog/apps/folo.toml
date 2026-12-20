@@ -1,0 +1,22 @@
+[[apps]]
+slug = "folo"
+name = "Folo"
+publisher = "RSSNext"
+summary = "Follow everything in one place."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://folo.is/"
+repository = "https://github.com/RSSNext/Folo"
+version = "1.19.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/folo"
+github_repo = "RSSNext/Folo"
+github_portable_asset = "Folo-{version}-windows-x64.exe"
+portable_available = false

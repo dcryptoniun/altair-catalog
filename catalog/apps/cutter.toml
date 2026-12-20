@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cutter"
+name = "Cutter"
+publisher = "rizinorg"
+summary = "A Qt and C++ GUI for Rizin reverse engineering framework."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://cutter.re"
+repository = "https://github.com/rizinorg/cutter"
+version = "2.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/cutter"
+github_repo = "rizinorg/cutter"
+github_portable_asset = "cutter-v{version}-Windows-x86_64.zip"
+portable_available = true

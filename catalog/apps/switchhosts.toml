@@ -1,0 +1,22 @@
+[[apps]]
+slug = "switchhosts"
+name = "SwitchHosts"
+publisher = "oldj"
+summary = "Hosts management & switching."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://switchhosts.app"
+repository = "https://github.com/oldj/SwitchHosts"
+version = "5.0.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/switchhosts"
+github_repo = "oldj/SwitchHosts"
+github_setup_asset = "SwitchHosts-{version}-windows-x64-setup.exe"
+portable_available = false

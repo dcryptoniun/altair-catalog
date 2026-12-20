@@ -1,0 +1,22 @@
+[[apps]]
+slug = "brows3"
+name = "Brows3"
+publisher = "rgcsekaraa"
+summary = "A high-performance, open-source Amazon S3 browser and desktop client built with Rust and Tauri."
+categories = ["browsers", "cloud", "foss-gems"]
+tags = ["browsers", "cloud", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://brows3.app"
+repository = "https://github.com/rgcsekaraa/brows3"
+version = "0.2.46"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/brows3"
+github_repo = "rgcsekaraa/brows3"
+github_portable_asset = "Brows3_{version}_x64-portable.zip"
+portable_available = true

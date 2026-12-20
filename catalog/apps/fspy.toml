@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fspy"
+name = "fSpy"
+publisher = "stuffmatic"
+summary = "Open source still image camera matching."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://fspy.io/"
+repository = "https://github.com/stuffmatic/fSpy"
+version = "1.0.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/fspy"
+github_repo = "stuffmatic/fSpy"
+github_portable_asset = "fSpy-{version}-win.zip"
+portable_available = true

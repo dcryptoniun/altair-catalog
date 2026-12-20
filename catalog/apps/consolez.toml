@@ -1,0 +1,22 @@
+[[apps]]
+slug = "consolez"
+name = "Console"
+publisher = "cbucher"
+summary = "A modified version of Console 2 for a better experience under Windows Vista/7/8/10 and a better visual rendering."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://github.com/cbucher/console"
+repository = "https://github.com/cbucher/console"
+version = "1.19.0.19104"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/consolez"
+github_repo = "cbucher/console"
+github_portable_asset = "ConsoleZ.x64.{version}.zip"
+portable_available = true

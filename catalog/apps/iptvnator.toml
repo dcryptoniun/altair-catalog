@@ -1,0 +1,22 @@
+[[apps]]
+slug = "iptvnator"
+name = "Iptvnator"
+publisher = "4gray"
+summary = "Cross-platform IPTV player."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/4gray/iptvnator"
+repository = "https://github.com/4gray/iptvnator"
+version = "0.26.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/iptvnator"
+github_repo = "4gray/iptvnator"
+github_setup_asset = "iptvnator-{version}-windows-x64-setup.exe"
+portable_available = false

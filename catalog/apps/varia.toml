@@ -1,0 +1,22 @@
+[[apps]]
+slug = "varia"
+name = "Varia"
+publisher = "giantpinkrobots"
+summary = "Download manager based on aria2."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/giantpinkrobots/varia"
+repository = "https://github.com/giantpinkrobots/varia"
+version = "2026.11.16"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/varia"
+github_repo = "giantpinkrobots/varia"
+github_portable_asset = "varia-windows-portable-amd64.zip"
+portable_available = true

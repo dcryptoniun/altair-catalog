@@ -1,0 +1,22 @@
+[[apps]]
+slug = "uniclipboard"
+name = "UniClipboard"
+publisher = "UniClipboard"
+summary = "Cross-device clipboard synchronization."
+categories = ["backup-sync", "productivity", "foss-gems"]
+tags = ["backup-sync", "productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://uniclipboard.app"
+repository = "https://github.com/UniClipboard/UniClipboard"
+version = "2.5.1.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/uniclipboard"
+github_repo = "UniClipboard/UniClipboard"
+github_portable_asset = "uniclipboard-2.5.1-build.2-windows-amd64-portable.zip"
+portable_available = true

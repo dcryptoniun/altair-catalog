@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nekobox"
+name = "Nekobox"
+publisher = "qr243vbi"
+summary = "A lightweight proxy client, empowered by sing-box and thrift."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/qr243vbi/nekobox"
+repository = "https://github.com/qr243vbi/nekobox"
+version = "5.11.28.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/nekobox"
+github_repo = "qr243vbi/nekobox"
+github_portable_asset = "nekobox-{version}-windows64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rnote"
+name = "Rnote"
+publisher = "flxzt"
+summary = "A vector-based drawing app for sketching, handwritten notes."
+categories = ["office-documents", "design", "foss-gems"]
+tags = ["office-documents", "design", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://rnote.flxzt.net/"
+repository = "https://github.com/flxzt/rnote"
+version = "0.14.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/rnote"
+github_repo = "flxzt/rnote"
+github_setup_asset = "rnote-win-installer-{version}-x86_64.exe"
+portable_available = false

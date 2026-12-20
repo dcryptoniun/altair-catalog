@@ -1,0 +1,22 @@
+[[apps]]
+slug = "firefoxpwa"
+name = "PWAsForFirefox"
+publisher = "filips123"
+summary = "A tool to install, manage and use Progressive Web Apps (PWAs) in Mozilla Firefox (native component)."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "foss"]
+badges = ["foss", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://pwasforfirefox.filips.si/"
+repository = "https://github.com/filips123/PWAsForFirefox"
+version = "2.21.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/firefoxpwa"
+github_repo = "filips123/PWAsForFirefox"
+github_setup_asset = "firefoxpwa-{version}-x86_64.msi"
+portable_available = false

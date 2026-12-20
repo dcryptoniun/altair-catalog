@@ -1,0 +1,21 @@
+[[apps]]
+slug = "dyad"
+name = "Dyad"
+publisher = "dyad-sh"
+summary = "A local, open-source AI app builder for power users."
+categories = ["ai", "foss-gems"]
+tags = ["ai", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0,FSL-1.1-ALv2"
+homepage = "https://dyad.sh"
+repository = "https://github.com/dyad-sh/dyad"
+version = "1.26.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/dyad"
+github_repo = "dyad-sh/dyad"
+portable_available = false

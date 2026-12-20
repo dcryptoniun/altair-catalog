@@ -1,0 +1,22 @@
+[[apps]]
+slug = "blink1control2"
+name = "Blink1Control2"
+publisher = "todbot"
+summary = "Control and hook events to blink(1)."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://blink1.thingm.com/"
+repository = "https://github.com/todbot/Blink1Control2"
+version = "2.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/blink1control2"
+github_repo = "todbot/Blink1Control2"
+github_portable_asset = "Blink1Control2-{version}-win-x64.zip"
+portable_available = true

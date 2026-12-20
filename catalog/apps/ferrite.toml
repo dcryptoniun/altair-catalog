@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ferrite"
+name = "Ferrite"
+publisher = "OlaProeis"
+summary = "A fast, lightweight text editor for Markdown, JSON, YAML, and TOML files."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://getferrite.dev/"
+repository = "https://github.com/OlaProeis/Ferrite"
+version = "0.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/ferrite"
+github_repo = "OlaProeis/Ferrite"
+github_portable_asset = "ferrite-portable-windows-x64.zip"
+portable_available = true

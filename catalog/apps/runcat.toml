@@ -1,0 +1,22 @@
+[[apps]]
+slug = "runcat"
+name = "RunCat365"
+publisher = "Kyome22"
+summary = "A cute running cat animation on your windows taskbar (based on CPU load)."
+categories = ["hardware", "customization", "foss-gems"]
+tags = ["hardware", "customization", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/Kyome22/RunCat365"
+repository = "https://github.com/Kyome22/RunCat365"
+version = "2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/runcat"
+github_repo = "Kyome22/RunCat365"
+github_portable_asset = "RunCat-x64.zip"
+portable_available = true

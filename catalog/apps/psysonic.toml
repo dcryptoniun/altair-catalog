@@ -1,0 +1,22 @@
+[[apps]]
+slug = "psysonic"
+name = "Psysonic"
+publisher = "Psysonic"
+summary = "A lean desktop music player for Subsonic-compatible servers."
+categories = ["customization", "media", "foss-gems"]
+tags = ["customization", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://www.psysonic.de/"
+repository = "https://github.com/Psysonic/psysonic"
+version = "1.57.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/psysonic"
+github_repo = "Psysonic/psysonic"
+github_setup_asset = "Psysonic_{version}_x64-setup.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "horizon-eda"
+name = "Horizon"
+publisher = "horizon-eda"
+summary = "Horizon is a free EDA package."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://horizon-eda.org/"
+repository = "https://github.com/horizon-eda/horizon"
+version = "2.7.2"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/horizon-eda"
+github_repo = "horizon-eda/horizon"
+github_setup_asset = "horizon-eda-{version}-x64.msi"
+portable_available = false

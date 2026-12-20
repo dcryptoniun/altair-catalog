@@ -1,0 +1,22 @@
+[[apps]]
+slug = "saber"
+name = "Saber"
+publisher = "saber-notes"
+summary = "A cross-platform libre handwritten notes app."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/saber-notes/saber"
+repository = "https://github.com/saber-notes/saber"
+version = "1.38.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/saber"
+github_repo = "saber-notes/saber"
+github_setup_asset = "SaberInstaller_v{version}.exe"
+portable_available = false

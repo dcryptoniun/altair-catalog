@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zaproxy"
+name = "Zaproxy"
+publisher = "zaproxy"
+summary = "Integrated penetration testing tool for finding vulnerabilities in web applications."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.zaproxy.org"
+repository = "https://github.com/zaproxy/zaproxy"
+version = "2.17.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/zaproxy"
+github_repo = "zaproxy/zaproxy"
+github_portable_asset = "ZAP_{version}_Crossplatform.zip"
+portable_available = true

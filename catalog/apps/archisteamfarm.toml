@@ -1,0 +1,22 @@
+[[apps]]
+slug = "archisteamfarm"
+name = "ArchiSteamFarm"
+publisher = "JustArchiNET"
+summary = "C# Farming Steam cards from multiple accounts simultaneously."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/JustArchiNET/ArchiSteamFarm"
+repository = "https://github.com/JustArchiNET/ArchiSteamFarm"
+version = "7.0.0.12"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/archisteamfarm"
+github_repo = "JustArchiNET/ArchiSteamFarm"
+github_portable_asset = "ASF-win-x64.zip"
+portable_available = true

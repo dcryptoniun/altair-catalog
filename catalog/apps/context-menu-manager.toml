@@ -1,0 +1,22 @@
+[[apps]]
+slug = "context-menu-manager"
+name = "ContextMenuManager"
+publisher = "BluePointLilac"
+summary = "A program to manage the Windows right-click context menu."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://bluepointlilac.github.io/ContextMenuManager/"
+repository = "https://github.com/BluePointLilac/ContextMenuManager"
+version = "3.3.3.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/context-menu-manager"
+github_repo = "BluePointLilac/ContextMenuManager"
+github_portable_asset = "ContextMenuManager.NET.4.0.exe"
+portable_available = false

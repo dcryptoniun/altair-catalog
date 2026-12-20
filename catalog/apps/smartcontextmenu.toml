@@ -1,0 +1,22 @@
+[[apps]]
+slug = "smartcontextmenu"
+name = "SmartContextMenu"
+publisher = "AlexanderPro"
+summary = "Smart context menu for all windows in the system."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/AlexanderPro/SmartContextMenu"
+repository = "https://github.com/AlexanderPro/SmartContextMenu"
+version = "1.10.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/smartcontextmenu"
+github_repo = "AlexanderPro/SmartContextMenu"
+github_portable_asset = "SmartContextMenu_v{version}.zip"
+portable_available = true

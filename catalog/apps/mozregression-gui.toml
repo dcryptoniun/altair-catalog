@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mozregression-gui"
+name = "Mozregression"
+publisher = "mozilla"
+summary = "Regression range finder for Firefox and other Mozilla products. Helps determining a changeset range corresponding to when a problem was introduced."
+categories = ["browsers", "foss-gems"]
+tags = ["browsers", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://mozilla.github.io/mozregression/"
+repository = "https://github.com/mozilla/mozregression"
+version = "7.8.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/mozregression-gui"
+github_repo = "mozilla/mozregression"
+github_portable_asset = "mozregression-gui-signed.exe"
+portable_available = false

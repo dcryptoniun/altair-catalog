@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ao"
+name = "ao"
+publisher = "klaussinani"
+summary = "An unofficial, featureful, open source, community-driven, free Microsoft To-Do app."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://klaudiosinani.com/ao/"
+repository = "https://github.com/klaussinani/ao"
+version = "6.9.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/ao"
+github_repo = "klaussinani/ao"
+github_portable_asset = "ao-{version}.exe"
+portable_available = false

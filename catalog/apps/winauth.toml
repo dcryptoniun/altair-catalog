@@ -1,0 +1,22 @@
+[[apps]]
+slug = "winauth"
+name = "Winauth"
+publisher = "winauth"
+summary = "Authenticator for a wide variety of websites and services."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://winauth.github.io/winauth/"
+repository = "https://github.com/winauth/winauth"
+version = "3.6.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/winauth"
+github_repo = "winauth/winauth"
+github_portable_asset = "WinAuth-{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nuclear"
+name = "Nuclear"
+publisher = "nukeop"
+summary = "Modern music player focused on streaming from free sources."
+categories = ["gaming", "media", "foss-gems"]
+tags = ["gaming", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://nuclearplayer.com"
+repository = "https://github.com/nukeop/nuclear"
+version = "1.59.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/nuclear"
+github_repo = "nukeop/nuclear"
+github_setup_asset = "Nuclear_{version}_x64-setup.exe"
+portable_available = false

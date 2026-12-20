@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jitsi-meet"
+name = "Jitsi Meet Electron"
+publisher = "jitsi"
+summary = "Secure, Simple and Scalable Video Conferences."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://jitsi.org/meet"
+repository = "https://github.com/jitsi/jitsi-meet-electron"
+version = "2026.12.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/jitsi-meet"
+github_repo = "jitsi/jitsi-meet-electron"
+github_portable_asset = "jitsi-meet.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tribler"
+name = "Tribler"
+publisher = "Tribler"
+summary = "Privacy enhanced BitTorrent client with P2P content discovery."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "LGPL-3.0-only"
+homepage = "https://www.tribler.org"
+repository = "https://github.com/Tribler/tribler"
+version = "8.4.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/tribler"
+github_repo = "Tribler/tribler"
+github_portable_asset = "Tribler_{version}_x64.exe"
+portable_available = false

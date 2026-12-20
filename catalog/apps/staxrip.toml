@@ -1,0 +1,21 @@
+[[apps]]
+slug = "staxrip"
+name = "Staxrip"
+publisher = "staxrip"
+summary = "Video encoding GUI for Windows."
+categories = ["finance", "media", "foss-gems"]
+tags = ["finance", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/staxrip/staxrip"
+repository = "https://github.com/staxrip/staxrip"
+version = "2.52.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/staxrip"
+github_repo = "staxrip/staxrip"
+portable_available = true

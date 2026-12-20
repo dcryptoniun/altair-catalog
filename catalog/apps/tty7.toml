@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tty7"
+name = "Tty7"
+publisher = "l0ng-ai"
+summary = "A terminal workbench in pure Rust: shells, persistent sessions, SSH, coding agents. GPU-rendered on Zed's gpui, VT core from Alacritty."
+categories = ["gaming", "security", "foss-gems"]
+tags = ["gaming", "security", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://tty7.io"
+repository = "https://github.com/l0ng-ai/tty7"
+version = "26.10.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/tty7"
+github_repo = "l0ng-ai/tty7"
+github_portable_asset = "tty7-{version}-windows-x86_64.zip"
+portable_available = true

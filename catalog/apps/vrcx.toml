@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vrcx"
+name = "VRCX"
+publisher = "vrcx-team"
+summary = "Friendship management tool for VRChat."
+categories = ["communication", "foss-gems"]
+tags = ["communication", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/vrcx-team/VRCX"
+repository = "https://github.com/vrcx-team/VRCX"
+version = "2026.11.14"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/vrcx"
+github_repo = "vrcx-team/VRCX"
+github_portable_asset = "VRCX_{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "opennetmeter"
+name = "OpenNetMeter"
+publisher = "Ashfaaq18"
+summary = "A simple program to monitor your network/data usage."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/Ashfaaq18/OpenNetMeter"
+repository = "https://github.com/Ashfaaq18/OpenNetMeter"
+version = "0.16.1"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/opennetmeter"
+github_repo = "Ashfaaq18/OpenNetMeter"
+github_setup_asset = "OpenNetMeter-{version}.msi"
+portable_available = false

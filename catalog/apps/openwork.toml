@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openwork"
+name = "Openwork"
+publisher = "different-ai"
+summary = "An open-source alternative to Claude Cowork, powered by opencode."
+categories = ["ai", "foss-gems"]
+tags = ["ai", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://openwork.software/"
+repository = "https://github.com/different-ai/openwork"
+version = "0.18.81"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/openwork"
+github_repo = "different-ai/openwork"
+github_portable_asset = "openwork-win-x64-{version}.exe"
+portable_available = false

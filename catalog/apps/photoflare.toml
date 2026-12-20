@@ -1,0 +1,22 @@
+[[apps]]
+slug = "photoflare"
+name = "Photoflare"
+publisher = "PhotoFlare"
+summary = "Quick, simple but powerful image editor (Community Edition)."
+categories = ["design", "media", "foss-gems"]
+tags = ["design", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://photoflare.io"
+repository = "https://github.com/PhotoFlare/photoflare"
+version = "1.7.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/photoflare"
+github_repo = "PhotoFlare/photoflare"
+github_portable_asset = "photoflare_{version}_amd64_win_portable.zip"
+portable_available = true

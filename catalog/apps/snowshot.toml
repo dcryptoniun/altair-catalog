@@ -1,0 +1,22 @@
+[[apps]]
+slug = "snowshot"
+name = "Snow Shot"
+publisher = "mg-chao"
+summary = "A screenshot utility for capturing, annotating, pinning, and recognizing screen content."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://snowshot.top"
+repository = "https://github.com/mg-chao/snow-shot"
+version = "1.9.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/snowshot"
+github_repo = "mg-chao/snow-shot"
+github_portable_asset = "snow-shot-{version}-windows-x64-portable.zip"
+portable_available = true

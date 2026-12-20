@@ -1,0 +1,21 @@
+[[apps]]
+slug = "unicodia"
+name = "Unicodia"
+publisher = "Mercury13"
+summary = "Encyclopedia of Unicode characters."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://mercury13.github.io/unicodia/"
+repository = "https://github.com/Mercury13/unicodia"
+version = "3.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/unicodia"
+github_repo = "Mercury13/unicodia"
+portable_available = true

@@ -1,0 +1,21 @@
+[[apps]]
+slug = "eiskaltdcpp"
+name = "Eiskaltdcpp"
+publisher = "eiskaltdcpp"
+summary = "File sharing program using DC and ADC protocols."
+categories = ["hardware", "foss-gems"]
+tags = ["hardware", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/eiskaltdcpp/eiskaltdcpp"
+repository = "https://github.com/eiskaltdcpp/eiskaltdcpp"
+version = "2.4.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/eiskaltdcpp"
+github_repo = "eiskaltdcpp/eiskaltdcpp"
+portable_available = true

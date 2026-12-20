@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mtuner"
+name = "MTuner"
+publisher = "milostosic"
+summary = "A C/C++ memory profiler and memory leak finder for Windows, PlayStation 4 and 3, Android and other platforms."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://github.com/milostosic/MTuner"
+repository = "https://github.com/milostosic/MTuner"
+version = "5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/mtuner"
+github_repo = "milostosic/MTuner"
+github_portable_asset = "mtuner64.zip"
+portable_available = true

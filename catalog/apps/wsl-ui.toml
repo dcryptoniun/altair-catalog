@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wsl-ui"
+name = "Wsl Ui"
+publisher = "octasoft-ltd"
+summary = "A WSL2 Manager desktop application providing a GUI for managing WSL2 distros, settings, networking, and services. Built with Tauri, Vite, React, and TypeScript."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://wsl-ui.octasoft.co.uk"
+repository = "https://github.com/octasoft-ltd/wsl-ui"
+version = "0.21.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/wsl-ui"
+github_repo = "octasoft-ltd/wsl-ui"
+github_portable_asset = "WSL.UI_{version}_x64_portable.exe"
+portable_available = true

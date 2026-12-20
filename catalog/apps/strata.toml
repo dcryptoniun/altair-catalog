@@ -1,0 +1,22 @@
+[[apps]]
+slug = "strata"
+name = "Strata"
+publisher = "Niko1221"
+summary = "Desktop app for chat, code and image input with OpenAI- and Anthropic-compatible localhost APIs."
+categories = ["ai", "communication", "foss-gems"]
+tags = ["ai", "communication", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Niko1221/Strata"
+repository = "https://github.com/Niko1221/Strata"
+version = "0.2.35"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/strata"
+github_repo = "Niko1221/Strata"
+github_setup_asset = "Strata-{version}-windows-x64-setup.exe"
+portable_available = false

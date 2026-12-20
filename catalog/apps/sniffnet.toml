@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sniffnet"
+name = "Sniffnet"
+publisher = "GyulyVGC"
+summary = "An application that allows you to comfortably monitor your network traffic."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0|MIT"
+homepage = "https://www.sniffnet.net"
+repository = "https://github.com/GyulyVGC/sniffnet"
+version = "1.6.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/sniffnet"
+github_repo = "GyulyVGC/sniffnet"
+github_setup_asset = "Sniffnet_Windows_x64.msi"
+portable_available = false

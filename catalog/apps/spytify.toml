@@ -1,0 +1,22 @@
+[[apps]]
+slug = "spytify"
+name = "Spy Spotify"
+publisher = "jwallet"
+summary = "Records Spotify while it plays without ads."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://jwallet.github.io/spy-spotify/overview.html"
+repository = "https://github.com/jwallet/spy-spotify"
+version = "1.13"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/spytify"
+github_repo = "jwallet/spy-spotify"
+github_portable_asset = "Spytify-{version}.zip"
+portable_available = true

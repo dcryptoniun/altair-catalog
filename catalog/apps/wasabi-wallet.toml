@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wasabi-wallet"
+name = "WalletWasabi"
+publisher = "WalletWasabi"
+summary = "An open-source, non-custodial, privacy-focused Bitcoin wallet for desktop, that implements trustless coinjoin over the Tor anonymity network."
+categories = ["security", "finance", "foss-gems"]
+tags = ["security", "finance", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://wasabiwallet.io/"
+repository = "https://github.com/WalletWasabi/WalletWasabi"
+version = "2.8.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/wasabi-wallet"
+github_repo = "WalletWasabi/WalletWasabi"
+github_portable_asset = "Wasabi-{version}-win-x64.zip"
+portable_available = true

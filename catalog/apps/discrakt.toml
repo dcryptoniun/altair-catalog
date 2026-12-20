@@ -1,0 +1,22 @@
+[[apps]]
+slug = "discrakt"
+name = "Discrakt"
+publisher = "afonsojramos"
+summary = "An easy-to-use Trakt/Plex Discord Rich Presence."
+categories = ["communication", "media", "foss-gems"]
+tags = ["communication", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/afonsojramos/discrakt"
+repository = "https://github.com/afonsojramos/discrakt"
+version = "4.1.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/discrakt"
+github_repo = "afonsojramos/discrakt"
+github_portable_asset = "discrakt_win64.exe"
+portable_available = false

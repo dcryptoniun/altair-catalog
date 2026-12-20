@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fladder"
+name = "Fladder"
+publisher = "DonutWare"
+summary = "A simple Jellyfin frontend built on top of Flutter."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/DonutWare/Fladder"
+repository = "https://github.com/DonutWare/Fladder"
+version = "0.12.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/fladder"
+github_repo = "DonutWare/Fladder"
+github_portable_asset = "Fladder-Windows-{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "onthespot"
+name = "Onthespot"
+publisher = "justin025"
+summary = "OnTheSpot is an open-source user-friendly music downloader built with Qt and Python."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/justin025/onthespot"
+repository = "https://github.com/justin025/onthespot"
+version = "1.1.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/onthespot"
+github_repo = "justin025/onthespot"
+github_portable_asset = "OnTheSpot-{version}-x86_64.exe"
+portable_available = false

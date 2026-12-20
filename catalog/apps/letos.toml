@@ -1,0 +1,22 @@
+[[apps]]
+slug = "letos"
+name = "Letos"
+publisher = "pawelsalawa"
+summary = "A SQLite database manager. (Formerly known as SQLiteStudio.)."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://letos.org/"
+repository = "https://github.com/pawelsalawa/letos"
+version = "4.0.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/letos"
+github_repo = "pawelsalawa/letos"
+github_portable_asset = "letos-{version}-windows-x64.zip"
+portable_available = true

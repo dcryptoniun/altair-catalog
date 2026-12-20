@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ffstudio"
+name = "Ff Studio"
+publisher = "Draver93"
+summary = "Graphical User Interface for FFmpeg with powerful features."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://ffstudio.app"
+repository = "https://github.com/Draver93/ff-studio"
+version = "0.2.8"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/ffstudio"
+github_repo = "Draver93/ff-studio"
+github_setup_asset = "ffstudio-{version}-x86_64-pc-windows-msvc.msi"
+portable_available = false

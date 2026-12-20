@@ -1,0 +1,22 @@
+[[apps]]
+slug = "markview"
+name = "Markview"
+publisher = "szdytom"
+summary = "A fast, native Markdown reader with publication-quality typography."
+categories = ["office-documents", "design", "foss-gems"]
+tags = ["office-documents", "design", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/szdytom/markview"
+repository = "https://github.com/szdytom/markview"
+version = "0.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/markview"
+github_repo = "szdytom/markview"
+github_portable_asset = "markview-x86_64-pc-windows-msvc.zip"
+portable_available = true

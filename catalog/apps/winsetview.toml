@@ -1,0 +1,22 @@
+[[apps]]
+slug = "winsetview"
+name = "WinSetView"
+publisher = "LesFerch"
+summary = "Tool that will let you easily set File Explorer default folder views."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/LesFerch/WinSetView"
+repository = "https://github.com/LesFerch/WinSetView"
+version = "3.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/winsetview"
+github_repo = "LesFerch/WinSetView"
+github_portable_asset = "WinSetView.zip"
+portable_available = true

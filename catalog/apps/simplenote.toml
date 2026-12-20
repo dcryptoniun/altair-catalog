@@ -1,0 +1,22 @@
+[[apps]]
+slug = "simplenote"
+name = "Simplenote Electron"
+publisher = "Automattic"
+summary = "Simplenote is an easy way to keep notes, lists, ideas and more. Your notes stay in sync with all your devices for free."
+categories = ["backup-sync", "office-documents", "foss-gems"]
+tags = ["backup-sync", "office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://simplenote.com"
+repository = "https://github.com/Automattic/simplenote-electron"
+version = "2.27.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/simplenote"
+github_repo = "Automattic/simplenote-electron"
+github_portable_asset = "Simplenote-win-{version}.exe"
+portable_available = false
