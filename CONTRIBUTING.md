@@ -45,9 +45,18 @@ portable_available = true
 
 ## Check Locally Before Opening a PR
 
+Check for duplicates instantaneously against all existing slugs, aliases, WinGet IDs, Scoop/Choco IDs, GitHub `owner/repo` slugs, names, and homepages:
+
 ```bash
-python3 scripts/build_catalog.py --check
+python3 scripts/catalog_index.py check <slug-or-winget-or-github-url>
+python3 scripts/catalog_index.py stats
+```
+
+Then validate schemas, duplicate guards, unit tests, and the SQLite build:
+
+```bash
 python3 -m unittest discover -s tests
+python3 scripts/build_catalog.py --check
 ```
 
 ## Embed Your App Badge After Merging

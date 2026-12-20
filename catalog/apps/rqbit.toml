@@ -1,0 +1,23 @@
+[[apps]]
+slug = "rqbit"
+name = "rqbit"
+publisher = "ikatson"
+summary = "Fast, lightweight BitTorrent client with desktop UI and CLI written in Rust."
+description = "Cross-platform BitTorrent client focused on speed and low memory usage, featuring a native desktop app, web UI, HTTP API, and standalone CLI."
+categories = ["utilities", "foss-gems"]
+tags = ["torrent", "bittorrent", "downloader", "rust", "foss"]
+badges = ["foss", "portable", "no-telemetry", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/ikatson/rqbit"
+repository = "https://github.com/ikatson/rqbit"
+version = "9.1.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+github_repo = "ikatson/rqbit"
+github_setup_asset = "rqbit-desktop_{version}_x64_en-US.msi"
+github_portable_asset = "rqbit.exe"
+portable_available = true

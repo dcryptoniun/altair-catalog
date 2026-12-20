@@ -1,0 +1,25 @@
+[[apps]]
+slug = "fnm"
+name = "fnm"
+publisher = "Gal Schlezinger"
+summary = "Fast and simple cross-platform Node.js version manager built in Rust."
+description = "Lightweight alternative to nvm that switches Node.js versions automatically from .node-version or .nvmrc files with native shell speed."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["nodejs", "version-manager", "cli", "rust", "foss"]
+badges = ["foss", "portable", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://fnm.vercel.app/"
+repository = "https://github.com/Schniz/fnm"
+version = "1.39.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 91
+
+[apps.sources]
+winget = "Schniz.fnm"
+scoop = "main/fnm"
+github_repo = "Schniz/fnm"
+github_portable_asset = "fnm-windows.zip"
+github_arm64_asset = "fnm-arm64.zip"
+portable_available = true

@@ -1,0 +1,25 @@
+[[apps]]
+slug = "gyroflow"
+name = "Gyroflow"
+publisher = "Gyroflow Team"
+summary = "Advanced open-source video stabilization using gyroscope motion data."
+description = "Open-source video stabilization tool for cameras and drones that uses recorded gyroscope metadata with GPU-accelerated rendering and NLE plugins."
+categories = ["media", "design", "foss-gems"]
+tags = ["video", "stabilization", "gyroscope", "rust", "foss"]
+badges = ["foss", "portable", "no-telemetry", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://gyroflow.xyz/"
+repository = "https://github.com/gyroflow/gyroflow"
+version = "1.7.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 86
+
+[apps.sources]
+winget = "Gyroflow.Gyroflow"
+scoop = "extras/gyroflow"
+github_repo = "gyroflow/gyroflow"
+github_portable_asset = "Gyroflow-windows64.zip"
+github_arm64_asset = "Gyroflow-windows-arm64.zip"
+portable_available = true

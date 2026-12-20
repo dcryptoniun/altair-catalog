@@ -1,0 +1,23 @@
+[[apps]]
+slug = "opentaskbar"
+name = "OpenTaskbar"
+publisher = "alztrk"
+summary = "Open-source Windows taskbar customization and enhancement utility."
+description = "Native Windows utility written in Rust to customize taskbar appearance, transparency, alignment, and behavior without replacing Windows Explorer."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["taskbar", "windows", "customization", "rust", "foss"]
+badges = ["foss", "portable", "no-telemetry", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/alztrk/opentaskbar"
+repository = "https://github.com/alztrk/opentaskbar"
+version = "0.3.6"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+github_repo = "alztrk/opentaskbar"
+github_setup_asset = "OpenTaskbar-x64.exe"
+github_portable_asset = "OpenTaskbar-x64-portable.zip"
+portable_available = true

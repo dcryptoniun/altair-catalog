@@ -1,0 +1,24 @@
+[[apps]]
+slug = "gitui"
+name = "gitui"
+publisher = "Stephan Dilly"
+summary = "Blazing fast terminal UI for Git written in Rust."
+description = "Keyboard-driven terminal interface for staging, committing, branching, stashing, and inspecting Git history with async performance on large repositories."
+categories = ["developer", "productivity", "foss-gems"]
+tags = ["git", "tui", "terminal", "rust", "foss"]
+badges = ["foss", "portable", "no-telemetry"]
+license = "MIT"
+homepage = "https://github.com/gitui-org/gitui"
+repository = "https://github.com/gitui-org/gitui"
+version = "0.28.1"
+installer_type = "wix"
+self_updating = false
+no_admin_required = false
+popularity_score = 89
+
+[apps.sources]
+winget = "StephanDilly.gitui"
+scoop = "main/gitui"
+github_repo = "gitui-org/gitui"
+github_setup_asset = "gitui-win.msi"
+portable_available = true

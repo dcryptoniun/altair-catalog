@@ -175,6 +175,9 @@ def validate_catalog(
     seen_winget_ids: dict[str, str] = {}
     seen_scoop_ids: dict[str, str] = {}
     seen_choco_ids: dict[str, str] = {}
+    seen_github_repos: dict[str, str] = {}
+    seen_names: dict[str, str] = {}
+    seen_homepages: dict[str, str] = {}
     slug_re = re.compile(r"^[a-z0-9][a-z0-9-]{1,63}$")
     gh_re = re.compile(r"^[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$")
 
@@ -240,9 +243,22 @@ def validate_catalog(
         if len(str(app.get("summary", "")).strip()) < 12:
             errors.append(f"App '{slug}' summary is too short (minimum 12 characters for catalog quality)")
 
+        norm_name = re.sub(r"[^a-z0-9]+", "", str(app.get("name", "")).strip().lower())
+        if norm_name:
+            prev_n = seen_names.get(norm_name)
+            if prev_n and prev_n != slug:
+                errors.append(f"App '{slug}' duplicates normalized name of '{prev_n}'")
+            seen_names[norm_name] = slug
+
         homepage = str(app.get("homepage", "")).strip()
         if not (homepage.startswith("https://") or homepage.startswith("http://")):
             errors.append(f"App '{slug}' missing valid http(s):// homepage URL")
+        else:
+            hp_norm = homepage.split("://", 1)[1].rstrip("/").lower().removeprefix("www.")
+            prev_hp = seen_homepages.get(hp_norm)
+            if prev_hp and prev_hp != slug:
+                warnings.append(f"App '{slug}' shares homepage '{homepage}' with '{prev_hp}'")
+            seen_homepages[hp_norm] = slug
 
         cats = app.get("categories", [])
         if not cats:
@@ -278,6 +294,13 @@ def validate_catalog(
             gh_s = str(gh_repo).strip()
             if not gh_re.match(gh_s):
                 errors.append(f"App '{slug}' has invalid github_repo '{gh_repo}' (expected clean owner/repo)")
+            else:
+                prev_gh = seen_github_repos.get(gh_s.lower())
+                if prev_gh and prev_gh != slug:
+                    errors.append(
+                        f"App '{slug}' duplicates github_repo '{gh_s}' already claimed by '{prev_gh}'"
+                    )
+                seen_github_repos[gh_s.lower()] = slug
 
         for asset_field in ("github_setup_asset", "github_portable_asset", "github_arm64_asset"):
             asset_pat = sources.get(asset_field)
@@ -304,7 +327,9 @@ def validate_catalog(
                 sc_short = sc_s.rsplit("/", 1)[-1].lower()
                 prev = seen_scoop_ids.get(sc_short)
                 if prev and prev != slug:
-                    warnings.append(f"App '{slug}' shares scoop package '{sc_s}' with '{prev}'")
+                    errors.append(
+                        f"App '{slug}' duplicates scoop package '{sc_s}' already claimed by '{prev}'"
+                    )
                 seen_scoop_ids[sc_short] = slug
 
         choco_id = sources.get("choco")
@@ -315,7 +340,9 @@ def validate_catalog(
             else:
                 prev = seen_choco_ids.get(ch_s.lower())
                 if prev and prev != slug:
-                    warnings.append(f"App '{slug}' shares chocolatey ID '{ch_s}' with '{prev}'")
+                    errors.append(
+                        f"App '{slug}' duplicates chocolatey ID '{ch_s}' already claimed by '{prev}'"
+                    )
                 seen_choco_ids[ch_s.lower()] = slug
 
     for idx, alias_slug in enumerate(sorted(seen_aliases)):
