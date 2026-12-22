@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ferium"
+name = "Ferium"
+publisher = "gorilla-devs"
+summary = "Fast and multi-source CLI program for managing Minecraft mods and modpacks from Modrinth, CurseForge, and Github Releases."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "cli", "portable", "foss", "minecraft"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/gorilla-devs/ferium"
+repository = "https://github.com/gorilla-devs/ferium"
+version = "4.7.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/ferium"
+github_repo = "gorilla-devs/ferium"
+github_portable_asset = "ferium-windows-msvc.zip"
+portable_available = true

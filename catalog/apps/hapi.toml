@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hapi"
+name = "Hapi"
+publisher = "tiann"
+summary = "Run official ClaudeCode/Codex/Gemini/OpenCode sessions locally and control them remotely through a Web/PWA/Telegram Mini App."
+categories = ["ai", "communication", "foss-gems"]
+tags = ["ai", "communication", "foss-gems", "cli", "portable", "foss", "claude-code"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://hapi.run"
+repository = "https://github.com/tiann/hapi"
+version = "0.37.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/hapi"
+github_repo = "tiann/hapi"
+github_portable_asset = "hapi-win32-x64.zip"
+portable_available = true

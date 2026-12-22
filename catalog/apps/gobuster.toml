@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gobuster"
+name = "Gobuster"
+publisher = "OJ"
+summary = "A tool to brute-force URIs, DNS subdomains or Virtual Host names."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "cli", "portable", "foss", "go", "pentesting"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/OJ/gobuster"
+repository = "https://github.com/OJ/gobuster"
+version = "3.8.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/gobuster"
+github_repo = "OJ/gobuster"
+github_portable_asset = "gobuster_Windows_x86_64.zip"
+github_arm64_asset = "gobuster_Windows_arm64.zip"
+portable_available = true

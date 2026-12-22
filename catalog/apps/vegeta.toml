@@ -1,0 +1,23 @@
+[[apps]]
+slug = "vegeta"
+name = "Vegeta"
+publisher = "tsenart"
+summary = "Versatile HTTP load testing tool."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "load-testing", "go"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/tsenart/vegeta"
+repository = "https://github.com/tsenart/vegeta"
+version = "12.13.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/vegeta"
+github_repo = "tsenart/vegeta"
+github_portable_asset = "vegeta_{version}_windows_amd64.zip"
+github_arm64_asset = "vegeta_{version}_windows_arm64.zip"
+portable_available = true

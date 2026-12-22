@@ -1,0 +1,22 @@
+[[apps]]
+slug = "solidity"
+name = "Solidity"
+publisher = "argotorg"
+summary = "A statically typed, contract-oriented, high-level language for implementing smart contracts on the Ethereum platform."
+categories = ["finance", "developer", "foss-gems"]
+tags = ["finance", "developer", "foss-gems", "cli", "portable", "foss", "cpp"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://soliditylang.org"
+repository = "https://github.com/argotorg/solidity"
+version = "0.9.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/solidity"
+github_repo = "argotorg/solidity"
+github_portable_asset = "solc-windows.exe"
+portable_available = true

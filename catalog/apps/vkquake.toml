@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vkquake"
+name = "vkQuake"
+publisher = "Novum"
+summary = "Quake 1 port using Vulkan instead of OpenGL for rendering, based on QuakeSpasm."
+categories = ["gaming", "hardware", "foss-gems"]
+tags = ["gaming", "hardware", "foss-gems", "desktop", "portable", "foss", "vulkan"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/Novum/vkQuake"
+repository = "https://github.com/Novum/vkQuake"
+version = "1.38.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "games/vkquake"
+github_repo = "Novum/vkQuake"
+github_portable_asset = "vkQuake-{version}_windows_x64.zip"
+portable_available = true

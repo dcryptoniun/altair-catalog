@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lazpaint"
+name = "LazPaint"
+publisher = "bgrabitmap"
+summary = "Graphic editor with many tools and filters."
+categories = ["design", "foss-gems"]
+tags = ["design", "foss-gems", "desktop", "portable", "foss", "bgrabitmap", "lazpaint"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://lazpaint.github.io/"
+repository = "https://github.com/bgrabitmap/lazpaint"
+version = "7.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/lazpaint"
+github_repo = "bgrabitmap/lazpaint"
+github_portable_asset = "lazpaint{version}_win64_no_install.zip"
+portable_available = true

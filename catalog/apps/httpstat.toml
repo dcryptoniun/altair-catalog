@@ -1,0 +1,22 @@
+[[apps]]
+slug = "httpstat"
+name = "Httpstat"
+publisher = "davecheney"
+summary = "curl(1) statistics visualizer."
+categories = ["education", "developer", "foss-gems"]
+tags = ["education", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/davecheney/httpstat"
+repository = "https://github.com/davecheney/httpstat"
+version = "1.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/httpstat"
+github_repo = "davecheney/httpstat"
+github_portable_asset = "httpstat-windows-amd64-v{version}.exe"
+portable_available = true

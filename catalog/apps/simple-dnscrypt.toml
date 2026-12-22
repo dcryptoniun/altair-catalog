@@ -1,0 +1,22 @@
+[[apps]]
+slug = "simple-dnscrypt"
+name = "Simple DnsCrypt"
+publisher = "DNSCrypt"
+summary = "An easy to use GUI for dnscrypt-proxy."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "desktop", "foss", "dns", "cryptography"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://simplednscrypt.org/"
+repository = "https://github.com/DNSCrypt/SimpleDnsCrypt"
+version = "0.7.1"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/simple-dnscrypt"
+github_repo = "DNSCrypt/SimpleDnsCrypt"
+github_setup_asset = "SimpleDNSCrypt64.msi"
+portable_available = false

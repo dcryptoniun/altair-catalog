@@ -1,0 +1,22 @@
+[[apps]]
+slug = "beef"
+name = "Beef"
+publisher = "beefytech"
+summary = "Performance-oriented compiled programming language which has been built hand-in-hand with its IDE environment."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "foss", "programming-language", "compiler", "ide"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://www.beeflang.org"
+repository = "https://github.com/beefytech/Beef"
+version = "0.43.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/beef"
+github_repo = "beefytech/Beef"
+github_setup_asset = "BeefSetup_0_43_5.exe"
+portable_available = false

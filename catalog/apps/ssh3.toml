@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ssh3"
+name = "Ssh3"
+publisher = "francoismichel"
+summary = "SSH3: faster and rich secure shell using HTTP/3."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://arxiv.org/abs/2312.08396"
+repository = "https://github.com/francoismichel/ssh3"
+version = "0.1.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/ssh3"
+github_repo = "francoismichel/ssh3"
+github_portable_asset = "ssh3_{version}_clientonly_windows_x86_64.zip"
+github_arm64_asset = "ssh3_{version}_clientonly_windows_arm64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lz4"
+name = "lz4"
+publisher = "lz4"
+summary = "Fast LZ compression algorithm library and tool."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "lz4", "compression"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://www.lz4.org"
+repository = "https://github.com/lz4/lz4"
+version = "1.11.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/lz4"
+github_repo = "lz4/lz4"
+github_portable_asset = "lz4_win64_v1_11_1.zip"
+portable_available = true

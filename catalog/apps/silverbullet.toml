@@ -1,0 +1,22 @@
+[[apps]]
+slug = "silverbullet"
+name = "Silverbullet"
+publisher = "silverbulletmd"
+summary = "A Programmable, Private, Browser-based, Open Source, Self Hosted, Personal Knowledge Management Platform."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "knowledge-management"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://silverbullet.md"
+repository = "https://github.com/silverbulletmd/silverbullet"
+version = "3.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/silverbullet"
+github_repo = "silverbulletmd/silverbullet"
+github_portable_asset = "silverbullet-server-windows-x86_64.zip"
+portable_available = true

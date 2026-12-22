@@ -1,0 +1,22 @@
+[[apps]]
+slug = "worktrunk"
+name = "Worktrunk"
+publisher = "max-sixty"
+summary = "A CLI for Git worktree management, designed for parallel AI agent workflows."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss", "agents"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://worktrunk.dev"
+repository = "https://github.com/max-sixty/worktrunk"
+version = "0.85.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/worktrunk"
+github_repo = "max-sixty/worktrunk"
+github_portable_asset = "worktrunk-x86_64-pc-windows-msvc.zip"
+portable_available = true

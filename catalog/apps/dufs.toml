@@ -1,0 +1,23 @@
+[[apps]]
+slug = "dufs"
+name = "Dufs"
+publisher = "sigoden"
+summary = "A file server that supports static serving, uploading, searching, accessing control, webdav..."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "cli", "portable", "foss", "cloud-disk"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/sigoden/dufs"
+repository = "https://github.com/sigoden/dufs"
+version = "0.48.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/dufs"
+github_repo = "sigoden/dufs"
+github_portable_asset = "dufs-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "dufs-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

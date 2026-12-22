@@ -1,0 +1,23 @@
+[[apps]]
+slug = "direnv"
+name = "Direnv"
+publisher = "direnv"
+summary = "load or unload environment variables depending on the current directory."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "direnv", "environment"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://direnv.net"
+repository = "https://github.com/direnv/direnv"
+version = "2.38.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/direnv"
+github_repo = "direnv/direnv"
+github_portable_asset = "direnv.windows-amd64.exe"
+github_arm64_asset = "direnv.windows-arm64.exe"
+portable_available = true

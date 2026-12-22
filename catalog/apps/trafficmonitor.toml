@@ -1,0 +1,22 @@
+[[apps]]
+slug = "trafficmonitor"
+name = "TrafficMonitor"
+publisher = "zhongyang219"
+summary = "Network monitoring floating window software on Windows. It can display the current network speed, CPU and memory usage. It also supports being embedded into the taskbar, theme."
+categories = ["hardware", "customization", "foss-gems"]
+tags = ["hardware", "customization", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/zhongyang219/TrafficMonitor/blob/master/README_en-us.md"
+repository = "https://github.com/zhongyang219/TrafficMonitor"
+version = "1.86"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/trafficmonitor"
+github_repo = "zhongyang219/TrafficMonitor"
+github_portable_asset = "TrafficMonitor_V{version}_x64.zip"
+portable_available = true

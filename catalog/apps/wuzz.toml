@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wuzz"
+name = "Wuzz"
+publisher = "asciimoo"
+summary = "Interactive cli tool for HTTP inspection."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "curl", "golang"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/asciimoo/wuzz"
+repository = "https://github.com/asciimoo/wuzz"
+version = "0.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/wuzz"
+github_repo = "asciimoo/wuzz"
+github_portable_asset = "wuzz_windows_amd64.exe"
+portable_available = true

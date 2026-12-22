@@ -1,0 +1,22 @@
+[[apps]]
+slug = "stash"
+name = "Stash"
+publisher = "stashapp"
+summary = "An organizer for your porn."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss", "go", "golang"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://stashapp.cc"
+repository = "https://github.com/stashapp/stash"
+version = "0.32.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/stash"
+github_repo = "stashapp/stash"
+github_setup_asset = "stash-win.exe"
+portable_available = false

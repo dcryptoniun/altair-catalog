@@ -1,0 +1,22 @@
+[[apps]]
+slug = "forkgram"
+name = "Forkgram"
+publisher = "forkgram"
+summary = "Fork of Telegram Desktop with quality-of-life enhancements."
+categories = ["communication", "foss-gems"]
+tags = ["communication", "foss-gems", "desktop", "portable", "foss", "forkgram", "telegram"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://t.me/forkgram"
+repository = "https://github.com/forkgram/tdesktop"
+version = "7.5.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "extras/forkgram"
+github_repo = "forkgram/tdesktop"
+github_portable_asset = "Telegram.zip"
+portable_available = true

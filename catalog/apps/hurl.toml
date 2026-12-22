@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hurl"
+name = "Hurl"
+publisher = "Orange-OpenSource"
+summary = "Command line tool that performs HTTP requests defined in a simple plain text format."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "curl"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://hurl.dev"
+repository = "https://github.com/Orange-OpenSource/hurl"
+version = "8.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/hurl"
+github_repo = "Orange-OpenSource/hurl"
+github_portable_asset = "hurl-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

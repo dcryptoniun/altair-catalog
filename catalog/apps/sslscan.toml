@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sslscan"
+name = "Sslscan"
+publisher = "rbsec"
+summary = "Tests SSL/TLS enabled services to discover supported cipher suites."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/rbsec/sslscan"
+repository = "https://github.com/rbsec/sslscan"
+version = "2.2.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/sslscan"
+github_repo = "rbsec/sslscan"
+github_portable_asset = "sslscan-{version}.zip"
+portable_available = true

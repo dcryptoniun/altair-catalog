@@ -1,0 +1,22 @@
+[[apps]]
+slug = "haxe"
+name = "Haxe"
+publisher = "HaxeFoundation"
+summary = "High-level, cross-platform, multi-paradigm programming language and compiler."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "haxe", "language"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://haxe.org"
+repository = "https://github.com/HaxeFoundation/haxe"
+version = "4.3.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/haxe"
+github_repo = "HaxeFoundation/haxe"
+github_portable_asset = "haxe-{version}-win64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "telegram-downloader"
+name = "Telegram Downloader"
+publisher = "iyear"
+summary = "A cli utility for downloading files from Telegram, backing up your Telegram data, uploading files to Telegram, and recovering your Telegram data."
+categories = ["cloud", "communication", "foss-gems"]
+tags = ["cloud", "communication", "foss-gems", "desktop", "portable", "foss", "telegram"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/iyear/tdl"
+repository = "https://github.com/iyear/tdl"
+version = "0.20.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/telegram-downloader"
+github_repo = "iyear/tdl"
+github_portable_asset = "tdl_Windows_64bit.zip"
+github_arm64_asset = "tdl_Windows_arm64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mingw"
+name = "Mingw"
+publisher = "niXman"
+summary = "Minimalistic GNU for Windows is a runtime environment for GCC, GDB, make and related binutils."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.mingw-w64.org"
+repository = "https://github.com/niXman/mingw-builds-binaries"
+version = "16.2.0-rt_v14-rev1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/mingw"
+github_repo = "niXman/mingw-builds-binaries"
+github_portable_asset = "x86_64-16.2.0-release-posix-seh-ucrt-rt_v14-rev1.7z"
+portable_available = true

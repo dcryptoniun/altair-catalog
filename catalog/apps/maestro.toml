@@ -1,0 +1,22 @@
+[[apps]]
+slug = "maestro"
+name = "Maestro"
+publisher = "mobile-dev-inc"
+summary = "An open-source framework that makes UI and end-to-end testing for Android, iOS, and web apps simple and fast."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "android"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://maestro.dev"
+repository = "https://github.com/mobile-dev-inc/Maestro"
+version = "2.14.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/maestro"
+github_repo = "mobile-dev-inc/Maestro"
+github_portable_asset = "maestro.zip"
+portable_available = true

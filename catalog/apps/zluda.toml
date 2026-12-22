@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zluda"
+name = "ZLUDA"
+publisher = "vosen"
+summary = "A drop-in replacement for CUDA on non-NVIDIA GPUs."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "cuda", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://vosen.github.io/ZLUDA/"
+repository = "https://github.com/vosen/ZLUDA"
+version = "6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/zluda"
+github_repo = "vosen/ZLUDA"
+github_portable_asset = "zluda-windows-3fe1206.zip"
+portable_available = true

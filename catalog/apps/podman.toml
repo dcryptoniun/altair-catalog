@@ -1,0 +1,23 @@
+[[apps]]
+slug = "podman"
+name = "Podman"
+publisher = "podman-container-tools"
+summary = "A tool for managing OCI containers and pods."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "foss", "containers", "docker", "kubernetes"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://podman.io/"
+repository = "https://github.com/podman-container-tools/podman"
+version = "6.2.1"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/podman"
+github_repo = "podman-container-tools/podman"
+github_setup_asset = "podman-installer-windows-amd64.msi"
+github_arm64_asset = "podman-installer-windows-arm64.msi"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ls-lint"
+name = "Ls Lint"
+publisher = "loeffel-io"
+summary = "An extremely fast directory and filename linter."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "linter", "filesystem-linter"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://ls-lint.org"
+repository = "https://github.com/loeffel-io/ls-lint"
+version = "2.3.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/ls-lint"
+github_repo = "loeffel-io/ls-lint"
+github_portable_asset = "ls-lint-windows-amd64.exe"
+portable_available = true

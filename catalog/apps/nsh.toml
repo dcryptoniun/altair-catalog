@@ -1,0 +1,23 @@
+[[apps]]
+slug = "nsh"
+name = "nsh"
+publisher = "longbridge"
+summary = "Command-line tools and runtimes for building Native Shell apps with TSX and Rust."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "native"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://nsh.dev"
+repository = "https://github.com/longbridge/nsh"
+version = "0.10.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/nsh"
+github_repo = "longbridge/nsh"
+github_portable_asset = "nsh-windows-x86_64.zip"
+github_arm64_asset = "nsh-windows-arm64.zip"
+portable_available = true

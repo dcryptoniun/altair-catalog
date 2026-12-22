@@ -1,0 +1,23 @@
+[[apps]]
+slug = "kubeconform"
+name = "Kubeconform"
+publisher = "yannh"
+summary = "A Kubernetes manifest validation tool. Incorporate it into your CI, or use it locally to validate your Kubernetes configuration!"
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "kubernetes", "validation"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/yannh/kubeconform"
+repository = "https://github.com/yannh/kubeconform"
+version = "0.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/kubeconform"
+github_repo = "yannh/kubeconform"
+github_portable_asset = "kubeconform-windows-amd64.zip"
+github_arm64_asset = "kubeconform-windows-arm64.zip"
+portable_available = true

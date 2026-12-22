@@ -1,0 +1,22 @@
+[[apps]]
+slug = "privatezilla"
+name = "Privatezilla"
+publisher = "builtbybel"
+summary = "Security and privacy checker for Windows 10."
+categories = ["security", "productivity", "foss-gems"]
+tags = ["security", "productivity", "foss-gems", "desktop", "portable", "foss", "windows-10"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.builtbybel.com/ms-apps/privatezilla"
+repository = "https://github.com/builtbybel/privatezilla"
+version = "0.60.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/privatezilla"
+github_repo = "builtbybel/privatezilla"
+github_portable_asset = "privatezilla.zip"
+portable_available = true

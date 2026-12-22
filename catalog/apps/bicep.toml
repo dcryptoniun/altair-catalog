@@ -1,0 +1,23 @@
+[[apps]]
+slug = "bicep"
+name = "Bicep"
+publisher = "Azure"
+summary = "A declarative language for describing and deploying Azure resources."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "arm-templates", "arm-json"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Azure/bicep"
+repository = "https://github.com/Azure/bicep"
+version = "0.50.24"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/bicep"
+github_repo = "Azure/bicep"
+github_portable_asset = "bicep-win-x64.exe"
+github_arm64_asset = "bicep-win-arm64.exe"
+portable_available = true

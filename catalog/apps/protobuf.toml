@@ -1,0 +1,22 @@
+[[apps]]
+slug = "protobuf"
+name = "Protobuf"
+publisher = "protocolbuffers"
+summary = "Protocol compiler used to compile .proto files."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "protobuf", "protocol-buffers"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/protocolbuffers/protobuf"
+repository = "https://github.com/protocolbuffers/protobuf"
+version = "37.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/protobuf"
+github_repo = "protocolbuffers/protobuf"
+github_portable_asset = "protoc-{version}-win64.zip"
+portable_available = true

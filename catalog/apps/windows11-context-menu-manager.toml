@@ -1,0 +1,23 @@
+[[apps]]
+slug = "windows11-context-menu-manager"
+name = "Windows 11 Context Menu Manager"
+publisher = "branhill"
+summary = "Windows 11 Context Menu Manager is a simple tool that allows you to disable unwanted entries in Windows 11 Explorer new right-click context menu."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/branhill/windows-11-context-menu-manager"
+repository = "https://github.com/branhill/windows-11-context-menu-manager"
+version = "1.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/windows11-context-menu-manager"
+github_repo = "branhill/windows-11-context-menu-manager"
+github_portable_asset = "release_win-x64.zip"
+github_arm64_asset = "release_win-arm64.zip"
+portable_available = true

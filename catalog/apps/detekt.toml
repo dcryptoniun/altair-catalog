@@ -1,0 +1,22 @@
+[[apps]]
+slug = "detekt"
+name = "Detekt"
+publisher = "detekt"
+summary = "A static code analysis tool for the Kotlin programming language."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "static", "analysis"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://detekt.dev"
+repository = "https://github.com/detekt/detekt"
+version = "1.23.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/detekt"
+github_repo = "detekt/detekt"
+github_portable_asset = "detekt-cli-{version}.zip"
+portable_available = true

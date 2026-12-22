@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cppcheck"
+name = "Cppcheck"
+publisher = "cppcheck-opensource"
+summary = "Static analysis tool for C/C++ code."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss", "cppcheck", "c-plus-plus", "static-analysis"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://cppcheck.sourceforge.io/"
+repository = "https://github.com/cppcheck-opensource/cppcheck"
+version = "2.23.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/cppcheck"
+github_repo = "cppcheck-opensource/cppcheck"
+github_setup_asset = "cppcheck-{version}-x64-Setup.msi"
+portable_available = false

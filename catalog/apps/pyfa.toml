@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pyfa"
+name = "pyfa"
+publisher = "pyfa-org"
+summary = "Python fitting assistant, cross-platform fitting tool for EVE Online."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss", "eve-online"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/pyfa-org/Pyfa"
+repository = "https://github.com/pyfa-org/Pyfa"
+version = "2.71.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/pyfa"
+github_repo = "pyfa-org/Pyfa"
+github_portable_asset = "pyfa-v{version}-win.zip"
+portable_available = true

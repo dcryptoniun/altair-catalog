@@ -1,0 +1,23 @@
+[[apps]]
+slug = "trzsz"
+name = "Trzsz"
+publisher = "trzsz"
+summary = "trzsz ( trz / tsz ) is a simple file transfer tools, similar to lrzsz ( rz / sz ), and compatible with tmux."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "cli", "portable", "foss", "tmux"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://trzsz.github.io/"
+repository = "https://github.com/trzsz/trzsz-go"
+version = "1.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "main/trzsz"
+github_repo = "trzsz/trzsz-go"
+github_portable_asset = "trzsz_{version}_windows_x86_64.zip"
+github_arm64_asset = "trzsz_{version}_windows_aarch64.zip"
+portable_available = true

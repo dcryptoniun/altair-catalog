@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dupeguru"
+name = "Dupeguru"
+publisher = "arsenetar"
+summary = "Duplicates file finder."
+categories = ["backup-sync", "developer", "foss-gems"]
+tags = ["backup-sync", "developer", "foss-gems", "desktop", "foss", "python", "deduplication"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://dupeguru.voltaicideas.net"
+repository = "https://github.com/arsenetar/dupeguru"
+version = "4.3.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/dupeguru"
+github_repo = "arsenetar/dupeguru"
+github_setup_asset = "dupeGuru_win64_{version}.exe"
+portable_available = false

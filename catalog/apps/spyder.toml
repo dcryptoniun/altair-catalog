@@ -1,0 +1,22 @@
+[[apps]]
+slug = "spyder"
+name = "SPYDER"
+publisher = "spyder-ide"
+summary = "The Scientific Python Development Environment."
+categories = ["education", "developer", "foss-gems"]
+tags = ["education", "developer", "foss-gems", "desktop", "foss", "spyder", "python"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://www.spyder-ide.org/"
+repository = "https://github.com/spyder-ide/spyder"
+version = "5.5.6"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/spyder"
+github_repo = "spyder-ide/spyder"
+github_setup_asset = "Spyder_64bit_full.exe"
+portable_available = false

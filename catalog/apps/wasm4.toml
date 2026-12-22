@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wasm4"
+name = "Wasm4"
+publisher = "aduros"
+summary = "Build retro games using WebAssembly for a fantasy console."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "cli", "portable", "foss", "webassembly"]
+badges = ["foss", "portable", "no-admin"]
+license = "ISC"
+homepage = "https://wasm4.org/"
+repository = "https://github.com/aduros/wasm4"
+version = "2.7.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/wasm4"
+github_repo = "aduros/wasm4"
+github_portable_asset = "w4-windows.zip"
+portable_available = true

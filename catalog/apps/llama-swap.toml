@@ -1,0 +1,22 @@
+[[apps]]
+slug = "llama-swap"
+name = "Llama Swap"
+publisher = "mostlygeek"
+summary = "Reliable model swapping for any local OpenAI/Anthropic compatible server - llama.cpp, vllm, etc."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss", "golang"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/mostlygeek/llama-swap"
+repository = "https://github.com/mostlygeek/llama-swap"
+version = "285"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/llama-swap"
+github_repo = "mostlygeek/llama-swap"
+github_portable_asset = "llama-swap_{version}_windows_amd64.zip"
+portable_available = true

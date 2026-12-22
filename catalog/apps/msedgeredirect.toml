@@ -1,0 +1,22 @@
+[[apps]]
+slug = "msedgeredirect"
+name = "MSEdgeRedirect"
+publisher = "rcmaehl"
+summary = "A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss", "edge", "msedge", "uri-solutions"]
+badges = ["foss", "no-admin"]
+license = "LGPL-3.0"
+homepage = "https://github.com/rcmaehl/MSEdgeRedirect"
+repository = "https://github.com/rcmaehl/MSEdgeRedirect"
+version = "0.8.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/msedgeredirect"
+github_repo = "rcmaehl/MSEdgeRedirect"
+github_setup_asset = "MSEdgeRedirect.exe"
+portable_available = false

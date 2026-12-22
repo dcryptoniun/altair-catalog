@@ -1,0 +1,22 @@
+[[apps]]
+slug = "green-tunnel"
+name = "GreenTunnel"
+publisher = "SadeghHayeri"
+summary = "Anti-censorship utility designed to bypass the DPI (Deep Packet Inspection) system that is put in place by various ISPs to block access to certain websites."
+categories = ["cloud", "security", "foss-gems"]
+tags = ["cloud", "security", "foss-gems", "desktop", "foss", "dpi", "filtering"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/SadeghHayeri/GreenTunnel"
+repository = "https://github.com/SadeghHayeri/GreenTunnel"
+version = "3.0.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/green-tunnel"
+github_repo = "SadeghHayeri/GreenTunnel"
+github_setup_asset = "GreenTunnel.Setup.{version}.exe"
+portable_available = false

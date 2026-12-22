@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ruff"
+name = "Ruff"
+publisher = "astral-sh"
+summary = "An extremely fast Python linter and code formatter, written in Rust."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "linter", "pep8"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://docs.astral.sh/ruff"
+repository = "https://github.com/astral-sh/ruff"
+version = "0.17.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/ruff"
+github_repo = "astral-sh/ruff"
+github_portable_asset = "ruff-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "ruff-aarch64-pc-windows-msvc.zip"
+portable_available = true

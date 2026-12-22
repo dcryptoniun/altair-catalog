@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dotnet-script"
+name = "Dotnet Script"
+publisher = "dotnet-script"
+summary = "Run C# scripts from the .NET CLI."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "csx"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/dotnet-script/dotnet-script"
+repository = "https://github.com/dotnet-script/dotnet-script"
+version = "2.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/dotnet-script"
+github_repo = "dotnet-script/dotnet-script"
+github_portable_asset = "dotnet-script.{version}.zip"
+portable_available = true

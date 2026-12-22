@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pyoxidizer"
+name = "PyOxidizer"
+publisher = "indygreg"
+summary = "A modern Python application packaging and distribution tool."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/indygreg/PyOxidizer"
+repository = "https://github.com/indygreg/PyOxidizer"
+version = "0.24.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/pyoxidizer"
+github_repo = "indygreg/PyOxidizer"
+github_portable_asset = "pyoxidizer-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

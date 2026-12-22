@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rife-ncnn-vulkan"
+name = "Rife Ncnn Vulkan"
+publisher = "nihui"
+summary = "RIFE, Real-Time Intermediate Flow Estimation for Video Frame Interpolation implemented with ncnn library."
+categories = ["hardware", "media", "foss-gems"]
+tags = ["hardware", "media", "foss-gems", "desktop", "portable", "foss", "ncnn"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/nihui/rife-ncnn-vulkan"
+repository = "https://github.com/nihui/rife-ncnn-vulkan"
+version = "20221029"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/rife-ncnn-vulkan"
+github_repo = "nihui/rife-ncnn-vulkan"
+github_portable_asset = "rife-ncnn-vulkan-{version}-windows.zip"
+portable_available = true

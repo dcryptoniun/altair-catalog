@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tflint"
+name = "Tflint"
+publisher = "terraform-linters"
+summary = "A Terraform linter focused on possible errors, best practices, etc."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "terraform", "tflint"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/terraform-linters/tflint"
+repository = "https://github.com/terraform-linters/tflint"
+version = "0.66.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/tflint"
+github_repo = "terraform-linters/tflint"
+github_portable_asset = "tflint_windows_amd64.zip"
+portable_available = true

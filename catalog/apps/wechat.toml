@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wechat"
+name = "WeChat"
+publisher = "cscnk52"
+summary = "Free messaging and calling app by Tencent."
+categories = ["communication", "productivity", "foss-gems"]
+tags = ["communication", "productivity", "foss-gems", "desktop", "foss", "archive", "wechat"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://www.wechat.com/"
+repository = "https://github.com/cscnk52/wechat-windows-versions"
+version = "4.2.1.57"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/wechat"
+github_repo = "cscnk52/wechat-windows-versions"
+github_setup_asset = "weixin_{version}.exe"
+portable_available = false

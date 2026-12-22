@@ -1,0 +1,22 @@
+[[apps]]
+slug = "taiga"
+name = "Taiga"
+publisher = "erengy"
+summary = "Detects anime videos on computer and synchronizes progress with online services."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss", "anime", "myanimelist", "kitsu"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://taiga.moe/"
+repository = "https://github.com/erengy/taiga"
+version = "1.4.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/taiga"
+github_repo = "erengy/taiga"
+github_setup_asset = "TaigaSetup_{version}.exe"
+portable_available = false

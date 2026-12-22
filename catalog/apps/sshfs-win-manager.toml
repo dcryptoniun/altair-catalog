@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sshfs-win-manager"
+name = "SSHFS-Win Manager"
+publisher = "evsar3"
+summary = "A GUI for SSHFS-Win."
+categories = ["cloud", "security", "foss-gems"]
+tags = ["cloud", "security", "foss-gems", "desktop", "portable", "foss", "sshfs"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/evsar3/sshfs-win-manager"
+repository = "https://github.com/evsar3/sshfs-win-manager"
+version = "1.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/sshfs-win-manager"
+github_repo = "evsar3/sshfs-win-manager"
+github_portable_asset = "sshfs-win-manager-v{version}.zip"
+portable_available = true

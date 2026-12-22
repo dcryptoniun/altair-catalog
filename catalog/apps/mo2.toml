@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mo2"
+name = "ModOrganizer"
+publisher = "ModOrganizer2"
+summary = "Mod manager for various PC games."
+categories = ["gaming", "communication", "foss-gems"]
+tags = ["gaming", "communication", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/ModOrganizer2/modorganizer"
+repository = "https://github.com/ModOrganizer2/modorganizer"
+version = "2.5.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "games/mo2"
+github_repo = "ModOrganizer2/modorganizer"
+github_portable_asset = "Mod.Organizer-{version}.7z"
+portable_available = true

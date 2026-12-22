@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bitmessage"
+name = "Bitmessage"
+publisher = "Bitmessage"
+summary = "A P2P communications protocol used to send encrypted messages to another person or to many subscribers."
+categories = ["cloud", "communication", "foss-gems"]
+tags = ["cloud", "communication", "foss-gems", "desktop", "foss", "bitmessage", "pybitmessage"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://bitmessage.org/"
+repository = "https://github.com/Bitmessage/PyBitmessage"
+version = "0.6.3.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/bitmessage"
+github_repo = "Bitmessage/PyBitmessage"
+github_setup_asset = "Bitmessage_x86_{version}.exe"
+portable_available = false

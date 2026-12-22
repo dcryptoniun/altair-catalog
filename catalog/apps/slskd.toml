@@ -1,0 +1,23 @@
+[[apps]]
+slug = "slskd"
+name = "Slskd"
+publisher = "slskd"
+summary = "A modern client-server application for the Soulseek file sharing network."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "portable", "foss", "soulseek"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/slskd/slskd"
+repository = "https://github.com/slskd/slskd"
+version = "0.26.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/slskd"
+github_repo = "slskd/slskd"
+github_portable_asset = "slskd-{version}-win-x64.zip"
+github_arm64_asset = "slskd-{version}-win-arm64.zip"
+portable_available = true

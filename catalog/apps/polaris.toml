@@ -1,0 +1,22 @@
+[[apps]]
+slug = "polaris"
+name = "polaris"
+publisher = "agersant"
+summary = "A music streaming application."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/agersant/polaris"
+repository = "https://github.com/agersant/polaris"
+version = "0.16.1"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/polaris"
+github_repo = "agersant/polaris"
+github_setup_asset = "Polaris_{version}.msi"
+portable_available = false

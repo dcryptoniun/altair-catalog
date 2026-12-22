@@ -1,0 +1,22 @@
+[[apps]]
+slug = "webgal-terre"
+name = "WebGAL_Terre"
+publisher = "OpenWebGAL"
+summary = "Create your own Galgame in the fastest way, and support exporting as web pages and Windows executable files."
+categories = ["gaming", "productivity", "foss-gems"]
+tags = ["gaming", "productivity", "foss-gems", "desktop", "portable", "foss", "electron"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/OpenWebGAL/WebGAL_Terre"
+repository = "https://github.com/OpenWebGAL/WebGAL_Terre"
+version = "4.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "games/webgal-terre"
+github_repo = "OpenWebGAL/WebGAL_Terre"
+github_portable_asset = "WebGAL_Terre_Windows_{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tabletop-club"
+name = "Tabletop Club"
+publisher = "drwhut"
+summary = "An open-source platform for playing tabletop games in a physics-based 3D environment."
+categories = ["gaming", "education", "foss-gems"]
+tags = ["gaming", "education", "foss-gems", "desktop", "portable", "foss", "game"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/drwhut/tabletop-club"
+repository = "https://github.com/drwhut/tabletop-club"
+version = "0.1.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/tabletop-club"
+github_repo = "drwhut/tabletop-club"
+github_portable_asset = "TabletopClub_v{version}_Windows_64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gickup"
+name = "Gickup"
+publisher = "cooperspencer"
+summary = "A tool that allows you to clone/mirror repositories from one host to another."
+categories = ["backup-sync", "developer", "foss-gems"]
+tags = ["backup-sync", "developer", "foss-gems", "cli", "portable", "foss", "git"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://gickup.dev"
+repository = "https://github.com/cooperspencer/gickup"
+version = "0.10.48"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/gickup"
+github_repo = "cooperspencer/gickup"
+github_portable_asset = "gickup_{version}_windows_amd64.zip"
+github_arm64_asset = "gickup_{version}_windows_arm64.zip"
+portable_available = true

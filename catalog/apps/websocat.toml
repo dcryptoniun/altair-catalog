@@ -1,0 +1,22 @@
+[[apps]]
+slug = "websocat"
+name = "Websocat"
+publisher = "vi"
+summary = "Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "websockets"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/vi/websocat"
+repository = "https://github.com/vi/websocat"
+version = "1.14.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/websocat"
+github_repo = "vi/websocat"
+github_portable_asset = "websocat.x86_64-pc-windows-gnu.exe"
+portable_available = true

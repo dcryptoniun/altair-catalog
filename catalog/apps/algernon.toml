@@ -1,0 +1,22 @@
+[[apps]]
+slug = "algernon"
+name = "Algernon"
+publisher = "xyproto"
+summary = "Small self-contained pure-Go web server with Lua, Markdown, HTTP/2, QUIC, Redis and PostgreSQL support."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "redis", "postgresql"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://algernon.roboticoverlords.org"
+repository = "https://github.com/xyproto/algernon"
+version = "1.19.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/algernon"
+github_repo = "xyproto/algernon"
+github_portable_asset = "algernon-{version}-windows_x86_64_static.zip"
+portable_available = true

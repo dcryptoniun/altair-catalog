@@ -1,0 +1,23 @@
+[[apps]]
+slug = "terraform-docs"
+name = "Terraform Docs"
+publisher = "terraform-docs"
+summary = "Generate documentation from Terraform modules in various output formats."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "terraform", "terraform-docs"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://terraform-docs.io"
+repository = "https://github.com/terraform-docs/terraform-docs"
+version = "0.25.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/terraform-docs"
+github_repo = "terraform-docs/terraform-docs"
+github_portable_asset = "terraform-docs-v{version}-windows-amd64.zip"
+github_arm64_asset = "terraform-docs-v{version}-windows-arm64.zip"
+portable_available = true

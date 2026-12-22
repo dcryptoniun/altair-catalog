@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sqldef"
+name = "Sqldef"
+publisher = "sqldef"
+summary = "Idempotent schema management for MySQL, Microsoft SQL Server, and SQLite."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "mysql", "postgresql"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://sqldef.github.io"
+repository = "https://github.com/sqldef/sqldef"
+version = "3.11.31"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/sqldef"
+github_repo = "sqldef/sqldef"
+github_portable_asset = "mssqldef_windows_amd64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "clash-nyanpasu"
+name = "Clash Nyanpasu"
+publisher = "libnyanpasu"
+summary = "An opinionated Clash proxy GUI based on Tauri."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "portable", "foss", "clash"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/libnyanpasu/clash-nyanpasu"
+repository = "https://github.com/libnyanpasu/clash-nyanpasu"
+version = "2.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/clash-nyanpasu"
+github_repo = "libnyanpasu/clash-nyanpasu"
+github_portable_asset = "Clash.Nyanpasu_{version}_x86_64_portable.zip"
+github_arm64_asset = "Clash.Nyanpasu_{version}_aarch64_portable.zip"
+portable_available = true

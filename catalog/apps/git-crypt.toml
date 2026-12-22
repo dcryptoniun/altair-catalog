@@ -1,0 +1,22 @@
+[[apps]]
+slug = "git-crypt"
+name = "Git Crypt"
+publisher = "AGWA"
+summary = "Store encrypted data in git repository."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.agwa.name/projects/git-crypt/"
+repository = "https://github.com/AGWA/git-crypt"
+version = "0.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/git-crypt"
+github_repo = "AGWA/git-crypt"
+github_portable_asset = "git-crypt-{version}-x86_64.exe"
+portable_available = true

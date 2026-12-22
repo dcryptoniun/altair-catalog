@@ -1,0 +1,22 @@
+[[apps]]
+slug = "koboldcpp"
+name = "Koboldcpp"
+publisher = "LostRuins"
+summary = "A simple one-file way to run various GGML models like LLAMA, ALPACA, VICUNA."
+categories = ["ai", "foss-gems"]
+tags = ["ai", "foss-gems", "desktop", "foss", "koboldcpp", "llamacpp", "llm"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/LostRuins/koboldcpp"
+repository = "https://github.com/LostRuins/koboldcpp"
+version = "1.127"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/koboldcpp"
+github_repo = "LostRuins/koboldcpp"
+github_setup_asset = "koboldcpp.exe"
+portable_available = false

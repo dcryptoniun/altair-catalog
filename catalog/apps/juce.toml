@@ -1,0 +1,22 @@
+[[apps]]
+slug = "juce"
+name = "Projucer"
+publisher = "juce-framework"
+summary = "C++ audio application framework."
+categories = ["media"]
+tags = ["media", "desktop", "portable", "juce", "c-plus-plus", "cpp", "audio"]
+badges = ["portable", "no-admin"]
+license = "Proprietary"
+homepage = "https://juce.com"
+repository = "https://github.com/juce-framework/JUCE"
+version = "9.0.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/juce"
+github_repo = "juce-framework/JUCE"
+github_portable_asset = "juce-{version}-windows.zip"
+portable_available = true

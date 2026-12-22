@@ -1,0 +1,23 @@
+[[apps]]
+slug = "jj"
+name = "jj"
+publisher = "jj-vcs"
+summary = "Jujutsu is a Git-compatible DVCS that is both simple and powerful."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://jj-vcs.dev"
+repository = "https://github.com/jj-vcs/jj"
+version = "0.48.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/jj"
+github_repo = "jj-vcs/jj"
+github_portable_asset = "jj-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "jj-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

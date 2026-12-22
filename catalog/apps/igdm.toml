@@ -1,0 +1,22 @@
+[[apps]]
+slug = "igdm"
+name = "Igdm"
+publisher = "igdmapps"
+summary = "Desktop application for Instagram DMs."
+categories = ["communication", "utilities", "foss-gems"]
+tags = ["communication", "utilities", "foss-gems", "desktop", "foss", "instagram", "instagram-client"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/igdmapps/igdm"
+repository = "https://github.com/igdmapps/igdm"
+version = "3.0.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/igdm"
+github_repo = "igdmapps/igdm"
+github_setup_asset = "IGdm.{version}.exe"
+portable_available = false

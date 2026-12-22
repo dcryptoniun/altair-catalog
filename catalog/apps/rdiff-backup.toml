@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rdiff-backup"
+name = "Rdiff Backup"
+publisher = "rdiff-backup"
+summary = "Reverse differential backup tool, over a network or locally."
+categories = ["backup-sync", "utilities", "foss-gems"]
+tags = ["backup-sync", "utilities", "foss-gems", "cli", "portable", "foss", "backup"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://rdiff-backup.net"
+repository = "https://github.com/rdiff-backup/rdiff-backup"
+version = "2.2.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/rdiff-backup"
+github_repo = "rdiff-backup/rdiff-backup"
+github_portable_asset = "rdiff-backup-{version}.win64exe.zip"
+portable_available = true

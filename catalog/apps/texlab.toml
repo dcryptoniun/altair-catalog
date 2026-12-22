@@ -1,0 +1,23 @@
+[[apps]]
+slug = "texlab"
+name = "Texlab"
+publisher = "latex-lsp"
+summary = "Language Server Protocol for LaTeX."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "cli", "portable", "foss", "latex"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/latex-lsp/texlab"
+repository = "https://github.com/latex-lsp/texlab"
+version = "5.26.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/texlab"
+github_repo = "latex-lsp/texlab"
+github_portable_asset = "texlab-x86_64-windows.zip"
+github_arm64_asset = "texlab-aarch64-windows.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "fabric-ai"
+name = "Fabric AI"
+publisher = "danielmiessler"
+summary = "An open-source framework for augmenting humans using AI."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "ai", "augmentation"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://danielmiessler.com/p/fabric-origin-story"
+repository = "https://github.com/danielmiessler/Fabric"
+version = "1.4.623"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/fabric-ai"
+github_repo = "danielmiessler/Fabric"
+github_portable_asset = "fabric_Windows_x86_64.zip"
+github_arm64_asset = "fabric_Windows_arm64.zip"
+portable_available = true

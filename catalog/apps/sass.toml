@@ -1,0 +1,23 @@
+[[apps]]
+slug = "sass"
+name = "Sass"
+publisher = "sass"
+summary = "The primary implementation of Sass, written in Dart."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "sass", "css-preprocessor"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://sass-lang.com/dart-sass"
+repository = "https://github.com/sass/dart-sass"
+version = "2.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/sass"
+github_repo = "sass/dart-sass"
+github_portable_asset = "dart-sass-{version}-windows-x64.zip"
+github_arm64_asset = "dart-sass-{version}-windows-arm64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "protoc-gen-grpc-web"
+name = "Protoc Gen Grpc Web"
+publisher = "grpc"
+summary = "gRPC javascript code generator plugin for Web Clients."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "web", "javascript"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://grpc.io"
+repository = "https://github.com/grpc/grpc-web"
+version = "2.1.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/protoc-gen-grpc-web"
+github_repo = "grpc/grpc-web"
+github_portable_asset = "protoc-gen-grpc-web-{version}-windows-x86_64.exe"
+github_arm64_asset = "protoc-gen-grpc-web-{version}-windows-aarch64.exe"
+portable_available = true

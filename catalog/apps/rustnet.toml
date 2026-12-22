@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rustnet"
+name = "Rustnet"
+publisher = "domcyrus"
+summary = "Network monitoring terminal UI with per-process connection tracking and deep packet inspection."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "ebpf"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/domcyrus/rustnet"
+repository = "https://github.com/domcyrus/rustnet"
+version = "1.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/rustnet"
+github_repo = "domcyrus/rustnet"
+github_portable_asset = "rustnet-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

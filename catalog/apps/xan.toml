@@ -1,0 +1,22 @@
+[[apps]]
+slug = "xan"
+name = "xan"
+publisher = "medialab"
+summary = "xan is a command line tool that can be used to process CSV files directly from the shell."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "cli"]
+badges = ["foss", "portable", "no-admin"]
+license = "Unlicense"
+homepage = "https://github.com/medialab/xan"
+repository = "https://github.com/medialab/xan"
+version = "0.61.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/xan"
+github_repo = "medialab/xan"
+github_portable_asset = "xan-x86_64-pc-windows-msvc.zip"
+portable_available = true

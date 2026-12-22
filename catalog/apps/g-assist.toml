@@ -1,0 +1,22 @@
+[[apps]]
+slug = "g-assist"
+name = "Google Assistant"
+publisher = "Melvin-Abraham"
+summary = "Unofficial desktop client for Google Assistant."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss", "google-assistant", "google-assistant-sdk"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/Melvin-Abraham/Google-Assistant-Unofficial-Desktop-Client"
+repository = "https://github.com/Melvin-Abraham/Google-Assistant-Unofficial-Desktop-Client"
+version = "1.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/g-assist"
+github_repo = "Melvin-Abraham/Google-Assistant-Unofficial-Desktop-Client"
+github_setup_asset = "Google-Assistant-Setup-{version}.exe"
+portable_available = false

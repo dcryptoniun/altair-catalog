@@ -1,0 +1,23 @@
+[[apps]]
+slug = "powerline-go"
+name = "Powerline Go"
+publisher = "justjanne"
+summary = "A Powerline style prompt for your shell."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "go", "powerline"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/justjanne/powerline-go"
+repository = "https://github.com/justjanne/powerline-go"
+version = "1.26"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/powerline-go"
+github_repo = "justjanne/powerline-go"
+github_portable_asset = "powerline-go-windows-amd64.exe"
+github_arm64_asset = "powerline-go-windows-arm64.exe"
+portable_available = true

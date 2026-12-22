@@ -1,0 +1,23 @@
+[[apps]]
+slug = "maaend"
+name = "MaaEnd"
+publisher = "MaaEnd"
+summary = "High-precision automation assistant. Designed for heavy-duty operations and maximum efficiency in Arknights: Endfield."
+categories = ["gaming", "productivity", "foss-gems"]
+tags = ["gaming", "productivity", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/MaaEnd/MaaEnd"
+repository = "https://github.com/MaaEnd/MaaEnd"
+version = "3.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "games/maaend"
+github_repo = "MaaEnd/MaaEnd"
+github_portable_asset = "MaaEnd-win-x86_64-v{version}.zip"
+github_arm64_asset = "MaaEnd-win-aarch64-v{version}.zip"
+portable_available = true

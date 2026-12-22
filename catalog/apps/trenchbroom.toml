@@ -1,0 +1,22 @@
+[[apps]]
+slug = "trenchbroom"
+name = "TrenchBroom"
+publisher = "TrenchBroom"
+summary = "Level editor for Quake-based games."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "c-plus-plus", "games"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://kristianduske.com/trenchbroom/"
+repository = "https://github.com/TrenchBroom/TrenchBroom"
+version = "2026.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "games/trenchbroom"
+github_repo = "TrenchBroom/TrenchBroom"
+github_portable_asset = "TrenchBroom-Win64-AMD64-v{version}-Release.zip"
+portable_available = true

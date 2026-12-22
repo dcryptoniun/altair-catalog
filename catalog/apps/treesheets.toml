@@ -1,0 +1,23 @@
+[[apps]]
+slug = "treesheets"
+name = "TreeSheets"
+publisher = "aardappel"
+summary = "A free form data organizer and a replacement for spreadsheets, mind mappers, outliners, PIMs, text editors and small databases."
+categories = ["office-documents", "utilities", "foss-gems"]
+tags = ["office-documents", "utilities", "foss-gems", "desktop", "portable", "foss", "brainstorming"]
+badges = ["foss", "portable", "no-admin"]
+license = "Zlib"
+homepage = "https://strlen.com/treesheets"
+repository = "https://github.com/aardappel/treesheets"
+version = "2.25.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/treesheets"
+github_repo = "aardappel/treesheets"
+github_portable_asset = "TreeSheets-{version}-winx64.zip"
+github_arm64_asset = "TreeSheets-{version}-winarm64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "another-redis-desktop-manager"
+name = "Another Redis Desktop Manager"
+publisher = "qishibo"
+summary = "A faster, better and more stable Redis desktop manager."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss", "redis-desktop-manager", "redis-cluster"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/qishibo/AnotherRedisDesktopManager"
+repository = "https://github.com/qishibo/AnotherRedisDesktopManager"
+version = "1.7.6"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/another-redis-desktop-manager"
+github_repo = "qishibo/AnotherRedisDesktopManager"
+github_setup_asset = "Another-Redis-Desktop-Manager-win-{version}-x64.exe"
+github_arm64_asset = "Another-Redis-Desktop-Manager-win-{version}-arm64.exe"
+portable_available = false

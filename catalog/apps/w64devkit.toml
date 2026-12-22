@@ -1,0 +1,22 @@
+[[apps]]
+slug = "w64devkit"
+name = "W64DevKit Command Prompt"
+publisher = "skeeto"
+summary = "Portable C and C++ Development Kit for x64 Windows."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Unlicense"
+homepage = "https://github.com/skeeto/w64devkit"
+repository = "https://github.com/skeeto/w64devkit"
+version = "2.12.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/w64devkit"
+github_repo = "skeeto/w64devkit"
+github_setup_asset = "w64devkit-x64-{version}.7z.exe"
+portable_available = false

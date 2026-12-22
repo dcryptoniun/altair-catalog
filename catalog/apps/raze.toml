@@ -1,0 +1,22 @@
+[[apps]]
+slug = "raze"
+name = "Raze"
+publisher = "ZDoom"
+summary = "Modern source port for Duke Nukem 3D, Blood, Redneck Rampage, Shadow Warrior and Exhumed/Powerslave."
+categories = ["gaming"]
+tags = ["gaming", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "Custom"
+homepage = "https://raze.zdoom.org/about"
+repository = "https://github.com/ZDoom/Raze"
+version = "1.11.0b"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/raze"
+github_repo = "ZDoom/Raze"
+github_portable_asset = "Raze-{version}-windows.zip"
+portable_available = true

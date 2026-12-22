@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gltfpack"
+name = "Gltfpack"
+publisher = "zeux"
+summary = "A tool that can automatically optimize glTF files to reduce the download size and improve loading and rendering speed."
+categories = ["hardware", "foss-gems"]
+tags = ["hardware", "foss-gems", "cli", "portable", "foss", "gpu", "mesh-processing"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://meshoptimizer.org/gltf/"
+repository = "https://github.com/zeux/meshoptimizer"
+version = "1.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/gltfpack"
+github_repo = "zeux/meshoptimizer"
+github_portable_asset = "gltfpack-windows.zip"
+portable_available = true

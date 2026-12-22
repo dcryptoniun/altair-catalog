@@ -1,0 +1,22 @@
+[[apps]]
+slug = "weasyprint"
+name = "WeasyPrint"
+publisher = "Kozea"
+summary = "The awesome document factory."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "cli", "portable", "foss", "python"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://weasyprint.org"
+repository = "https://github.com/Kozea/WeasyPrint"
+version = "70.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/weasyprint"
+github_repo = "Kozea/WeasyPrint"
+github_portable_asset = "weasyprint-windows-onedir.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "taisei"
+name = "Taisei"
+publisher = "taisei-project"
+summary = "Free and open source Touhou Project clone and fangame."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "sdl", "game"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/taisei-project/taisei"
+repository = "https://github.com/taisei-project/taisei"
+version = "1.4.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/taisei"
+github_repo = "taisei-project/taisei"
+github_portable_asset = "Taisei-{version}-windows-x86_64.zip"
+portable_available = true

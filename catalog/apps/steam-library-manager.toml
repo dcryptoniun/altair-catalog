@@ -1,0 +1,22 @@
+[[apps]]
+slug = "steam-library-manager"
+name = "Steam Library Manager"
+publisher = "mertcreates"
+summary = "An utility to manage your Steam and Origin libraries in ease of use with multi library support."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss", "steam"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/RevoLand/Steam-Library-Manager"
+repository = "https://github.com/mertcreates/Steam-Library-Manager"
+version = "1.7.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "extras/steam-library-manager"
+github_repo = "mertcreates/Steam-Library-Manager"
+github_portable_asset = "Steam.Library.Manager.zip"
+portable_available = true

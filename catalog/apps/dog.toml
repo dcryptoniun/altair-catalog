@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dog"
+name = "dog"
+publisher = "ogham"
+summary = "Command-line DNS client."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "command-line"]
+badges = ["foss", "portable", "no-admin"]
+license = "EUPL-1.2"
+homepage = "https://github.com/ogham/dog"
+repository = "https://github.com/ogham/dog"
+version = "0.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/dog"
+github_repo = "ogham/dog"
+github_portable_asset = "dog-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

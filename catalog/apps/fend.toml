@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fend"
+name = "Fend"
+publisher = "printfn"
+summary = "Arbitrary-precision unit-aware calculator."
+categories = ["education", "developer", "foss-gems"]
+tags = ["education", "developer", "foss-gems", "cli", "portable", "foss", "calculator"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://printfn.github.io/fend/"
+repository = "https://github.com/printfn/fend"
+version = "1.5.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "main/fend"
+github_repo = "printfn/fend"
+github_portable_asset = "fend-{version}-windows-x64-exe.zip"
+portable_available = true

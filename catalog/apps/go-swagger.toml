@@ -1,0 +1,23 @@
+[[apps]]
+slug = "go-swagger"
+name = "Go Swagger"
+publisher = "go-swagger"
+summary = "Golang implementation of Swagger 2.0 (OpenAPI 2.0)."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "go", "swagger-codegen"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://goswagger.io"
+repository = "https://github.com/go-swagger/go-swagger"
+version = "0.38.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/go-swagger"
+github_repo = "go-swagger/go-swagger"
+github_portable_asset = "swagger_windows_amd64.exe"
+github_arm64_asset = "swagger_windows_arm64.exe"
+portable_available = true

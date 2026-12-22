@@ -1,0 +1,22 @@
+[[apps]]
+slug = "apkeep"
+name = "Apkeep"
+publisher = "EFForg"
+summary = "Command-line tool for downloading APK files from various sources."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/EFForg/apkeep"
+repository = "https://github.com/EFForg/apkeep"
+version = "1.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/apkeep"
+github_repo = "EFForg/apkeep"
+github_setup_asset = "apkeep-x86_64-pc-windows-msvc.exe"
+portable_available = false

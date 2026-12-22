@@ -1,0 +1,22 @@
+[[apps]]
+slug = "undertale-mod-tool"
+name = "Undertale Mod Tool"
+publisher = "UnderminersTeam"
+summary = "The most complete tool for modding, decompiling and unpacking Undertale (and other Game Maker: Studio games!)."
+categories = ["gaming", "security", "foss-gems"]
+tags = ["gaming", "security", "foss-gems", "desktop", "portable", "foss", "game-maker-studio"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/UnderminersTeam/UndertaleModTool"
+repository = "https://github.com/UnderminersTeam/UndertaleModTool"
+version = "0.9.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "games/undertale-mod-tool"
+github_repo = "UnderminersTeam/UndertaleModTool"
+github_portable_asset = "UndertaleModTool_v{version}-Windows.zip"
+portable_available = true

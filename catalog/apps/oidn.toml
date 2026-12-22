@@ -1,0 +1,22 @@
+[[apps]]
+slug = "oidn"
+name = "Oidn"
+publisher = "RenderKit"
+summary = "Intel Open Image Denoise library."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.openimagedenoise.org/"
+repository = "https://github.com/RenderKit/oidn"
+version = "2.5.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/oidn"
+github_repo = "RenderKit/oidn"
+github_portable_asset = "oidn-{version}.x64.windows.zip"
+portable_available = true

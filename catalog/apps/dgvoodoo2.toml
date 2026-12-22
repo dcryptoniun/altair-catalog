@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dgvoodoo2"
+name = "dgVoodoo"
+publisher = "dege-diosg"
+summary = "Glide/DirectX implementation on D3D11/12. Play your old Glide and DirectX games even on the latest, modern versions of Windows."
+categories = ["gaming", "utilities"]
+tags = ["gaming", "utilities", "desktop", "portable", "dgvoodoo", "glide", "directx"]
+badges = ["portable", "no-admin"]
+license = "Freeware"
+homepage = "https://github.com/dege-diosg/dgVoodoo2"
+repository = "https://github.com/dege-diosg/dgVoodoo2"
+version = "2.87.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/dgvoodoo2"
+github_repo = "dege-diosg/dgVoodoo2"
+github_portable_asset = "dgVoodoo2_87_8.zip"
+portable_available = true

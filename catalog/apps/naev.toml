@@ -1,0 +1,22 @@
+[[apps]]
+slug = "naev"
+name = "Naev"
+publisher = "naev"
+summary = "2D action/RPG space game that combines elements from the action, RPG and simulation."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "foss", "game", "space"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://naev.org"
+repository = "https://github.com/naev/naev"
+version = "0.12.6"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/naev"
+github_repo = "naev/naev"
+github_setup_asset = "naev-{version}-win64.exe"
+portable_available = false

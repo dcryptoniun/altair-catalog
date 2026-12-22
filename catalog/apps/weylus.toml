@@ -1,0 +1,22 @@
+[[apps]]
+slug = "weylus"
+name = "Weylus"
+publisher = "H-M-H"
+summary = "Use your tablet as graphic tablet/touch screen on your computer."
+categories = ["hardware", "media", "foss-gems"]
+tags = ["hardware", "media", "foss-gems", "desktop", "portable", "foss", "touch-screen"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-or-later"
+homepage = "https://github.com/H-M-H/Weylus"
+repository = "https://github.com/H-M-H/Weylus"
+version = "0.11.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/weylus"
+github_repo = "H-M-H/Weylus"
+github_portable_asset = "Windows.zip"
+portable_available = true

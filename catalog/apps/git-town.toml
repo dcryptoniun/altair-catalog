@@ -1,0 +1,23 @@
+[[apps]]
+slug = "git-town"
+name = "Git Town"
+publisher = "git-town"
+summary = "Git plugin that adds Git commands that make collaborative software development more efficient and safe."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "git"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.git-town.com"
+repository = "https://github.com/git-town/git-town"
+version = "24.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/git-town"
+github_repo = "git-town/git-town"
+github_portable_asset = "git-town_windows_intel_64.zip"
+github_arm64_asset = "git-town_windows_arm_64.zip"
+portable_available = true

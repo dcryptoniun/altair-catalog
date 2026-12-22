@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dlss-updater"
+name = "DLSS Updater"
+publisher = "Recol"
+summary = "A tool that allows you to conveniently update all the DLSS/XeSS/FSR DLLs for the games detected on your system."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/Recol/DLSS-Updater"
+repository = "https://github.com/Recol/DLSS-Updater"
+version = "5.3.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/dlss-updater"
+github_repo = "Recol/DLSS-Updater"
+github_setup_asset = "DLSS.Updater.{version}.msi"
+portable_available = false

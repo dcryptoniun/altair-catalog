@@ -1,0 +1,23 @@
+[[apps]]
+slug = "secureuxtheme"
+name = "ThemeTool"
+publisher = "namazso"
+summary = "A secure boot compatible in-memory UxTheme patcher."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "portable", "foss", "theme"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-2.1"
+homepage = "https://github.com/namazso/SecureUxTheme"
+repository = "https://github.com/namazso/SecureUxTheme"
+version = "3.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/secureuxtheme"
+github_repo = "namazso/SecureUxTheme"
+github_portable_asset = "SecureUxTheme-amd64.zip"
+github_arm64_asset = "SecureUxTheme-arm64.zip"
+portable_available = true

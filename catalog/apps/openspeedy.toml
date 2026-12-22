@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openspeedy"
+name = "OpenSpeedy"
+publisher = "game1024"
+summary = "Game speed control tool that helps you break frame rate limitations and provides a smoother, silkier gaming acceleration experience."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss", "gamedev"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/game1024/OpenSpeedy"
+repository = "https://github.com/game1024/OpenSpeedy"
+version = "1.7.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "games/openspeedy"
+github_repo = "game1024/OpenSpeedy"
+github_portable_asset = "Speedy-{version}.zip"
+portable_available = true

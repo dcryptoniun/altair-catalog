@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dnsglobe"
+name = "Dnsglobe"
+publisher = "514-labs"
+summary = "Global DNS propagation checker TUI — watch a DNS record propagate across 34 public resolvers worldwide, on a world map in terminal."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "dns"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/514-labs/dnsglobe"
+repository = "https://github.com/514-labs/dnsglobe"
+version = "0.5.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/dnsglobe"
+github_repo = "514-labs/dnsglobe"
+github_portable_asset = "dnsglobe-x86_64-pc-windows-msvc.zip"
+portable_available = true

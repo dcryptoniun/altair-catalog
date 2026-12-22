@@ -1,0 +1,23 @@
+[[apps]]
+slug = "nub"
+name = "nub"
+publisher = "nubjs"
+summary = "The fast all-in-one Node.js toolkit."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "javascript-runtime"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://nubjs.com"
+repository = "https://github.com/nubjs/nub"
+version = "0.11.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/nub"
+github_repo = "nubjs/nub"
+github_portable_asset = "nub-win32-x64.zip"
+github_arm64_asset = "nub-win32-arm64.zip"
+portable_available = true

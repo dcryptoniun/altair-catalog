@@ -1,0 +1,23 @@
+[[apps]]
+slug = "mnemon"
+name = "Mnemon"
+publisher = "mnemon-dev"
+summary = "LLM-supervised persistent memory for AI agents."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss", "agent-memory"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://mnemon.dev"
+repository = "https://github.com/mnemon-dev/mnemon"
+version = "1.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "main/mnemon"
+github_repo = "mnemon-dev/mnemon"
+github_portable_asset = "mnemon_{version}_windows_amd64.zip"
+github_arm64_asset = "mnemon_{version}_windows_arm64.zip"
+portable_available = true

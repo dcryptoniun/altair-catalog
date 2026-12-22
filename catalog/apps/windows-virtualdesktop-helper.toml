@@ -1,0 +1,22 @@
+[[apps]]
+slug = "windows-virtualdesktop-helper"
+name = "Windows Virtual Desktop Helper"
+publisher = "dankrusi"
+summary = "Simple and lightweight app to help with Virtual Desktops for Windows 10 and Windows 11."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://github.com/dankrusi/WindowsVirtualDesktopHelper"
+repository = "https://github.com/dankrusi/WindowsVirtualDesktopHelper"
+version = "3.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/windows-virtualdesktop-helper"
+github_repo = "dankrusi/WindowsVirtualDesktopHelper"
+github_portable_asset = "WindowsVirtualDesktopHelper.Executable.v{version}.zip"
+portable_available = true

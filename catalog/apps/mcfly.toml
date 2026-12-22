@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mcfly"
+name = "Mcfly"
+publisher = "cantino"
+summary = "Fly through your shell history. Great Scott!"
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/cantino/mcfly"
+repository = "https://github.com/cantino/mcfly"
+version = "0.9.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/mcfly"
+github_repo = "cantino/mcfly"
+github_portable_asset = "mcfly-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "eget"
+name = "Eget"
+publisher = "zyedidia"
+summary = "Easily install prebuilt binaries from GitHub."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "command-line-tool"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/zyedidia/eget"
+repository = "https://github.com/zyedidia/eget"
+version = "1.3.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/eget"
+github_repo = "zyedidia/eget"
+github_portable_asset = "eget-{version}-windows_amd64.zip"
+portable_available = true

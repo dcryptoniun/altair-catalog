@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ndm"
+name = "ndm"
+publisher = "720kb"
+summary = "A Open Source npm desktop GUI."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "npm"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://720kb.github.io/ndm/"
+repository = "https://github.com/720kb/ndm"
+version = "1.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/ndm"
+github_repo = "720kb/ndm"
+github_portable_asset = "ndm-{version}-ia32-win.zip"
+portable_available = true

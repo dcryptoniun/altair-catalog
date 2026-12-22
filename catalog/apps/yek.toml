@@ -1,0 +1,23 @@
+[[apps]]
+slug = "yek"
+name = "yek"
+publisher = "prooflinedev"
+summary = "A fast Rust based tool to serialize text-based files in a repository or directory for LLM consumption."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "desktop", "portable", "foss", "cli"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/bodo-run/yek"
+repository = "https://github.com/prooflinedev/yek"
+version = "0.26.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/yek"
+github_repo = "prooflinedev/yek"
+github_portable_asset = "yek-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "yek-aarch64-pc-windows-msvc.zip"
+portable_available = true

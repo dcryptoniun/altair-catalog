@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tikzit"
+name = "TikZit"
+publisher = "tikzit"
+summary = "Graphical tool for rapidly creating graphs and string diagrams using PGF/TikZ."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://tikzit.github.io/"
+repository = "https://github.com/tikzit/tikzit"
+version = "2.1.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/tikzit"
+github_repo = "tikzit/tikzit"
+github_portable_asset = "tikzit-win.zip"
+portable_available = true

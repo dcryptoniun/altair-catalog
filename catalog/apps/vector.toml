@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vector"
+name = "Vector"
+publisher = "vectordotdev"
+summary = "Collect, transform, & route all observability data."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "logs", "metrics"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://vector.dev"
+repository = "https://github.com/vectordotdev/vector"
+version = "0.64.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/vector"
+github_repo = "vectordotdev/vector"
+github_portable_asset = "vector-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

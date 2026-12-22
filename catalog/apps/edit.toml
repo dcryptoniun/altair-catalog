@@ -1,0 +1,23 @@
+[[apps]]
+slug = "edit"
+name = "Edit"
+publisher = "microsoft"
+summary = "Microsoft Edit is an accessible editor that even users largely unfamiliar with terminals can easily use or simple needs."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "editor"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/microsoft/edit/"
+repository = "https://github.com/microsoft/edit"
+version = "2.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/edit"
+github_repo = "microsoft/edit"
+github_portable_asset = "edit-{version}-x86_64-windows.zip"
+github_arm64_asset = "edit-{version}-aarch64-windows.zip"
+portable_available = true

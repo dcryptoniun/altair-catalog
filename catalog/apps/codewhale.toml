@@ -1,0 +1,23 @@
+[[apps]]
+slug = "codewhale"
+name = "Codewhale"
+publisher = "codewhale-hq"
+summary = "Open-source coding agent for your terminal (Formerly known as DeepSeek-TUI)."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://codewhale.net"
+repository = "https://github.com/codewhale-hq/Codewhale"
+version = "0.10.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/codewhale"
+github_repo = "codewhale-hq/Codewhale"
+github_portable_asset = "codewhale-windows-x64-portable.zip"
+github_arm64_asset = "codewhale-windows-arm64-portable.zip"
+portable_available = true

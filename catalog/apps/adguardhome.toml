@@ -1,0 +1,23 @@
+[[apps]]
+slug = "adguardhome"
+name = "AdGuardHome"
+publisher = "AdguardTeam"
+summary = "Network-wide ads & trackers blocking DNS server."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "dns"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://adguard.com/en/adguard-home/overview.html"
+repository = "https://github.com/AdguardTeam/AdGuardHome"
+version = "1.0.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/adguardhome"
+github_repo = "AdguardTeam/AdGuardHome"
+github_portable_asset = "AdGuardHome_windows_amd64.zip"
+github_arm64_asset = "AdGuardHome_windows_arm64.zip"
+portable_available = true

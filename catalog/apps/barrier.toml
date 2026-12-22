@@ -1,0 +1,22 @@
+[[apps]]
+slug = "barrier"
+name = "Barrier"
+publisher = "debauchee"
+summary = "Open-source KVM software."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss", "barrier", "kvm", "keyboard"]
+badges = ["foss", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://github.com/debauchee/barrier"
+repository = "https://github.com/debauchee/barrier"
+version = "2.4.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/barrier"
+github_repo = "debauchee/barrier"
+github_setup_asset = "BarrierSetup-{version}-release.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "trojan"
+name = "Trojan"
+publisher = "trojan-gfw"
+summary = "An unidentifiable mechanism for bypassing GFW."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "cli", "portable", "foss", "china", "censorship-circumvention"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://trojan-gfw.github.io/trojan/"
+repository = "https://github.com/trojan-gfw/trojan"
+version = "1.16.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/trojan"
+github_repo = "trojan-gfw/trojan"
+github_portable_asset = "trojan-{version}-win.zip"
+portable_available = true

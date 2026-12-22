@@ -1,0 +1,22 @@
+[[apps]]
+slug = "steam-desktop-authenticator"
+name = "Steam Desktop Authenticator"
+publisher = "Jessecar96"
+summary = "A desktop implementation of Steam's mobile authenticator."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Jessecar96/SteamDesktopAuthenticator"
+repository = "https://github.com/Jessecar96/SteamDesktopAuthenticator"
+version = "1.0.15"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/steam-desktop-authenticator"
+github_repo = "Jessecar96/SteamDesktopAuthenticator"
+github_portable_asset = "SDA.{version}.zip"
+portable_available = true

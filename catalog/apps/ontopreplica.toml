@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ontopreplica"
+name = "OnTopReplica"
+publisher = "LorenzCK"
+summary = "A real-time always-on-top “replica” of a window."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss", "windows-desktop", "dwm"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/LorenzCK/OnTopReplica"
+repository = "https://github.com/LorenzCK/OnTopReplica"
+version = "3.5.1-fix"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/ontopreplica"
+github_repo = "LorenzCK/OnTopReplica"
+github_portable_asset = "OnTopReplica-v{version}.zip"
+portable_available = true

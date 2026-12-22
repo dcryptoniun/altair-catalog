@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cpufetch"
+name = "Cpufetch"
+publisher = "Dr-Noob"
+summary = "Simple yet fancy CPU architecture fetching tool."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "cli", "portable", "foss", "cpus"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/Dr-Noob/cpufetch"
+repository = "https://github.com/Dr-Noob/cpufetch"
+version = "1.07"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/cpufetch"
+github_repo = "Dr-Noob/cpufetch"
+github_portable_asset = "cpufetch_x86-64_windows.exe"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jaq"
+name = "jaq"
+publisher = "01mf02"
+summary = "A jq clone focussed on correctness, speed, and simplicity."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "jq", "json"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/01mf02/jaq/"
+repository = "https://github.com/01mf02/jaq"
+version = "3.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/jaq"
+github_repo = "01mf02/jaq"
+github_portable_asset = "jaq-x86_64-pc-windows-msvc.exe"
+portable_available = true

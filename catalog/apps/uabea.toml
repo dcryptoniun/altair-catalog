@@ -1,0 +1,22 @@
+[[apps]]
+slug = "uabea"
+name = "UABEA"
+publisher = "nesrak1"
+summary = "Tool for reading and writing Unity Asset Bundles."
+categories = ["gaming", "productivity", "foss-gems"]
+tags = ["gaming", "productivity", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/nesrak1/UABEA"
+repository = "https://github.com/nesrak1/UABEA"
+version = "8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "games/uabea"
+github_repo = "nesrak1/UABEA"
+github_portable_asset = "uabea-windows.zip"
+portable_available = true

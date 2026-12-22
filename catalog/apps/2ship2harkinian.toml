@@ -1,0 +1,22 @@
+[[apps]]
+slug = "2ship2harkinian"
+name = "2 Ship 2 Harkinian"
+publisher = "2ship2harkinian"
+summary = "A PC port of Legend of Zelda: Majora's Mask."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "CC0-1.0"
+homepage = "https://www.shipofharkinian.com"
+repository = "https://github.com/2ship2harkinian/2ship2harkinian"
+version = "5.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "games/2ship2harkinian"
+github_repo = "2ship2harkinian/2ship2harkinian"
+github_portable_asset = "2Ship-Battler-Bravo-Win64.zip"
+portable_available = true

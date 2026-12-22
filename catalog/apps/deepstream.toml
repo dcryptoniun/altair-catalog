@@ -1,0 +1,22 @@
+[[apps]]
+slug = "deepstream"
+name = "Deepstream"
+publisher = "deepstreamIO"
+summary = "Realtime, fast and secure data-sync server for mobile, web & iot."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "deepstream", "rpc"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://deepstream.io"
+repository = "https://github.com/deepstreamIO/deepstream.io"
+version = "10.2.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/deepstream"
+github_repo = "deepstreamIO/deepstream.io"
+github_portable_asset = "deepstream.io-windows-{version}.zip"
+portable_available = true

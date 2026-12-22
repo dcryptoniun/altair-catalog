@@ -1,0 +1,22 @@
+[[apps]]
+slug = "unison"
+name = "Unison"
+publisher = "bcpierce00"
+summary = "A file-synchronization tool."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.cis.upenn.edu/~bcpierce/unison"
+repository = "https://github.com/bcpierce00/unison"
+version = "2.54.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/unison"
+github_repo = "bcpierce00/unison"
+github_portable_asset = "unison-{version}-windows-x86_64.zip"
+portable_available = true

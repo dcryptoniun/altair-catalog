@@ -1,0 +1,22 @@
+[[apps]]
+slug = "landrop"
+name = "LANDrop"
+publisher = "LANDrop"
+summary = "Drop any files to any devices on LAN."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://landrop.app"
+repository = "https://github.com/LANDrop/LANDrop"
+version = "0.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/landrop"
+github_repo = "LANDrop/LANDrop"
+github_portable_asset = "LANDrop-{version}-win.zip"
+portable_available = true

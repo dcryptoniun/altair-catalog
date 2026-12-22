@@ -1,0 +1,22 @@
+[[apps]]
+slug = "awesomebump"
+name = "AwesomeBump"
+publisher = "kmkolasinski"
+summary = "A program written using Qt library that is designed to generate normal, height, specular or ambient occlusion, metallic, roughness textures from a single image. (Requires a GPU)."
+categories = ["hardware", "foss-gems"]
+tags = ["hardware", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/kmkolasinski/AwesomeBump"
+repository = "https://github.com/kmkolasinski/AwesomeBump"
+version = "5.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/awesomebump"
+github_repo = "kmkolasinski/AwesomeBump"
+github_portable_asset = "AwesomeBumpV{version}Bin32x64Win7.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rune"
+name = "Rune"
+publisher = "Losses"
+summary = "Rune is a music player that offers audio analysis and recommendation features."
+categories = ["design", "media", "foss-gems"]
+tags = ["design", "media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/Losses/rune"
+repository = "https://github.com/Losses/rune"
+version = "1.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/rune"
+github_repo = "Losses/rune"
+github_portable_asset = "Rune-v{version}-windows-amd64.zip"
+portable_available = true

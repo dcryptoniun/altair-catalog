@@ -1,0 +1,22 @@
+[[apps]]
+slug = "freedoom"
+name = "Freedoom Manual"
+publisher = "freedoom"
+summary = "Free content replacements for Doom and Doom II single-player game."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://freedoom.github.io/"
+repository = "https://github.com/freedoom/freedoom"
+version = "0.13.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/freedoom"
+github_repo = "freedoom/freedoom"
+github_portable_asset = "freedoom-{version}.zip"
+portable_available = true

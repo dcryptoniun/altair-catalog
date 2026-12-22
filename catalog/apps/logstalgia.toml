@@ -1,0 +1,22 @@
+[[apps]]
+slug = "logstalgia"
+name = "Logstalgia"
+publisher = "acaudwell"
+summary = "Website traffic visualization that replays or streams web-server access logs as a pong-like battle between the web server and an never ending torrent of requests."
+categories = ["cloud", "gaming", "foss-gems"]
+tags = ["cloud", "gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://logstalgia.io/"
+repository = "https://github.com/acaudwell/Logstalgia"
+version = "1.0.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/logstalgia"
+github_repo = "acaudwell/Logstalgia"
+github_portable_asset = "logstalgia-{version}.win64.zip"
+portable_available = true

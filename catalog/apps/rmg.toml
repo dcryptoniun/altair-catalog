@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rmg"
+name = "Rosalie's Mupen GUI"
+publisher = "Rosalie241"
+summary = "Rosalie's Mupen GUI is a free and open source mupen64plus GUI."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Rosalie241/RMG"
+repository = "https://github.com/Rosalie241/RMG"
+version = "0.9.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/rmg"
+github_repo = "Rosalie241/RMG"
+github_portable_asset = "RMG-Portable-Windows64-v{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "opencodex"
+name = "Opencodex"
+publisher = "lidge-jun"
+summary = "Universal provider proxy for OpenAI Codex and Claude Code."
+categories = ["ai", "security", "foss-gems"]
+tags = ["ai", "security", "foss-gems", "cli", "portable", "foss", "ai-tools"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://opencodex.me"
+repository = "https://github.com/lidge-jun/opencodex"
+version = "2.100.31"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/opencodex"
+github_repo = "lidge-jun/opencodex"
+github_portable_asset = "ocx-{version}-bun-windows-x64.zip"
+portable_available = true

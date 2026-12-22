@@ -1,0 +1,23 @@
+[[apps]]
+slug = "talosctl"
+name = "Talosctl"
+publisher = "siderolabs"
+summary = "CLI for out-of-band management of Kubernetes nodes created by Talos."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "linux-distribution", "kubernetes"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://talos.dev"
+repository = "https://github.com/siderolabs/talos"
+version = "1.14.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/talosctl"
+github_repo = "siderolabs/talos"
+github_portable_asset = "talosctl-windows-amd64.exe"
+github_arm64_asset = "talosctl-windows-arm64.exe"
+portable_available = true

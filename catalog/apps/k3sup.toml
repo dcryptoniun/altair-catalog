@@ -1,0 +1,22 @@
+[[apps]]
+slug = "k3sup"
+name = "K3sup"
+publisher = "alexellis"
+summary = "Utility to get from zero to KUBECONFIG with k3s on any local or remote VM."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "kubernetes"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://k3sup.dev"
+repository = "https://github.com/alexellis/k3sup"
+version = "0.13.14"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/k3sup"
+github_repo = "alexellis/k3sup"
+github_portable_asset = "k3sup.exe"
+portable_available = true

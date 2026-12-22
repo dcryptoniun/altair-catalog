@@ -1,0 +1,22 @@
+[[apps]]
+slug = "obscura"
+name = "Obscura"
+publisher = "h4ckf0r0day"
+summary = "The headless browser for AI agents and web scraping."
+categories = ["browsers", "productivity", "foss-gems"]
+tags = ["browsers", "productivity", "foss-gems", "cli", "portable", "foss", "antidetect"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://obscura.sh"
+repository = "https://github.com/h4ckf0r0day/obscura"
+version = "0.2.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/obscura"
+github_repo = "h4ckf0r0day/obscura"
+github_portable_asset = "obscura-x86_64-windows.zip"
+portable_available = true

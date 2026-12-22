@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ghq"
+name = "ghq"
+publisher = "x-motemen"
+summary = "Remote repository clones manager."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/x-motemen/ghq"
+repository = "https://github.com/x-motemen/ghq"
+version = "1.12.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/ghq"
+github_repo = "x-motemen/ghq"
+github_portable_asset = "ghq_windows_amd64.zip"
+github_arm64_asset = "ghq_windows_arm64.zip"
+portable_available = true

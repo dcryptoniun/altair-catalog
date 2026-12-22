@@ -1,0 +1,22 @@
+[[apps]]
+slug = "shawl"
+name = "Shawl"
+publisher = "mtkennerly"
+summary = "Windows service wrapper for arbitrary commands."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/mtkennerly/shawl"
+repository = "https://github.com/mtkennerly/shawl"
+version = "1.9.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/shawl"
+github_repo = "mtkennerly/shawl"
+github_portable_asset = "shawl-v{version}-win64.zip"
+portable_available = true

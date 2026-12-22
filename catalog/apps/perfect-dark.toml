@@ -1,0 +1,22 @@
+[[apps]]
+slug = "perfect-dark"
+name = "Perfect Dark"
+publisher = "perfect-dark-pc-port"
+summary = "Decompiled and PC-modded build of Nintendo 64's Perfect Dark."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/fgsfdsfgs/perfect_dark"
+repository = "https://github.com/perfect-dark-pc-port/perfect_dark"
+version = "20260522-132e59d"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/perfect-dark"
+github_repo = "perfect-dark-pc-port/perfect_dark"
+github_portable_asset = "pd-x86_64-windows.zip"
+portable_available = true

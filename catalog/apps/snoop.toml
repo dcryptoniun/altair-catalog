@@ -1,0 +1,22 @@
+[[apps]]
+slug = "snoop"
+name = "Snoop"
+publisher = "snoopwpf"
+summary = "Spy/browse the visual tree of a running application (without the need for a debugger) and change properties, view triggers, set breakpoints on property changes and more."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "wpf"]
+badges = ["foss", "portable", "no-admin"]
+license = "MS-PL"
+homepage = "https://github.com/snoopwpf/snoopwpf"
+repository = "https://github.com/snoopwpf/snoopwpf"
+version = "6.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/snoop"
+github_repo = "snoopwpf/snoopwpf"
+github_portable_asset = "Snoop.{version}.signed.zip"
+portable_available = true

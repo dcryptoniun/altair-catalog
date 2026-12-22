@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ttyper"
+name = "Ttyper"
+publisher = "max-niederman"
+summary = "Terminal-based typing test."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "cli", "portable", "foss", "typing"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/max-niederman/ttyper"
+repository = "https://github.com/max-niederman/ttyper"
+version = "1.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/ttyper"
+github_repo = "max-niederman/ttyper"
+github_portable_asset = "ttyper-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "ttyper-aarch64-pc-windows-msvc.zip"
+portable_available = true

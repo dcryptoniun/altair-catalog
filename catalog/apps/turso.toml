@@ -1,0 +1,23 @@
+[[apps]]
+slug = "turso"
+name = "Turso"
+publisher = "tursodatabase"
+summary = "An open-source, SQLite-compatible database written in Rust that lets developers create millions of small, file-based databases for AI agents, multi-tenant SaaS applications."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "database", "embedded-database"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://turso.tech"
+repository = "https://github.com/tursodatabase/turso"
+version = "0.8.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/turso"
+github_repo = "tursodatabase/turso"
+github_portable_asset = "turso_cli-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "turso_cli-aarch64-pc-windows-msvc.zip"
+portable_available = true

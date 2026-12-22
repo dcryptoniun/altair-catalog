@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lsd"
+name = "lsd"
+publisher = "lsd-rs"
+summary = "The next gen ls command."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "ls", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/lsd-rs/lsd"
+repository = "https://github.com/lsd-rs/lsd"
+version = "1.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/lsd"
+github_repo = "lsd-rs/lsd"
+github_portable_asset = "lsd-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "evernote-backup"
+name = "Evernote Backup"
+publisher = "vzhd1701"
+summary = "Backup & export all Evernote notes and notebooks."
+categories = ["backup-sync", "foss-gems"]
+tags = ["backup-sync", "foss-gems", "cli", "portable", "foss", "evernote", "yinxiang"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/vzhd1701/evernote-backup"
+repository = "https://github.com/vzhd1701/evernote-backup"
+version = "1.15.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/evernote-backup"
+github_repo = "vzhd1701/evernote-backup"
+github_portable_asset = "bin_evernote_backup_{version}_win_x64.zip"
+github_arm64_asset = "bin_evernote_backup_{version}_win_arm64.zip"
+portable_available = true

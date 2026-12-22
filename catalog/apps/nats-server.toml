@@ -1,0 +1,23 @@
+[[apps]]
+slug = "nats-server"
+name = "Nats Server"
+publisher = "nats-io"
+summary = "High-Performance server for NATS.io, the cloud and edge native messaging system."
+categories = ["communication", "developer", "foss-gems"]
+tags = ["communication", "developer", "foss-gems", "cli", "portable", "foss", "go"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://nats.io"
+repository = "https://github.com/nats-io/nats-server"
+version = "2.15.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/nats-server"
+github_repo = "nats-io/nats-server"
+github_portable_asset = "nats-server-v{version}-windows-amd64.zip"
+github_arm64_asset = "nats-server-v{version}-windows-arm64.zip"
+portable_available = true

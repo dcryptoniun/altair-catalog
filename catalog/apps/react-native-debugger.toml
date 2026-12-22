@@ -1,0 +1,22 @@
+[[apps]]
+slug = "react-native-debugger"
+name = "React Native Debugger"
+publisher = "jhen0409"
+summary = "Standalone app based on official debugger of React Native, and includes React Inspector / Redux DevTools."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "react-native", "debugger"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jhen0409/react-native-debugger"
+repository = "https://github.com/jhen0409/react-native-debugger"
+version = "0.14.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/react-native-debugger"
+github_repo = "jhen0409/react-native-debugger"
+github_portable_asset = "rn-debugger-windows-x64.zip"
+portable_available = true

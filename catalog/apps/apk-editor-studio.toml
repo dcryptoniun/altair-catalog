@@ -1,0 +1,22 @@
+[[apps]]
+slug = "apk-editor-studio"
+name = "APK Editor Studio"
+publisher = "kefir500"
+summary = "Powerful yet easy to use APK editor for PC and Mac."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "desktop", "portable", "foss", "apk-editor", "apk-decompiler"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/kefir500/apk-editor-studio"
+repository = "https://github.com/kefir500/apk-editor-studio"
+version = "1.7.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/apk-editor-studio"
+github_repo = "kefir500/apk-editor-studio"
+github_portable_asset = "apk-editor-studio_windows_{version}.zip"
+portable_available = true

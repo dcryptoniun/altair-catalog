@@ -1,0 +1,23 @@
+[[apps]]
+slug = "dprint"
+name = "Dprint"
+publisher = "dprint"
+summary = "Pluggable and configurable code formatting platform written in Rust."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "formatter"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://dprint.dev"
+repository = "https://github.com/dprint/dprint"
+version = "0.67.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/dprint"
+github_repo = "dprint/dprint"
+github_portable_asset = "dprint-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "dprint-aarch64-pc-windows-msvc.zip"
+portable_available = true

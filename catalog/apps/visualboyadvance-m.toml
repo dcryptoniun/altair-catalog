@@ -1,0 +1,23 @@
+[[apps]]
+slug = "visualboyadvance-m"
+name = "VisualBoyAdvance-M"
+publisher = "visualboyadvance-m"
+summary = "Community-maintained, improved version of the VisualBoyAdvance Game Boy emulator."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://vba-m.com"
+repository = "https://github.com/visualboyadvance-m/visualboyadvance-m"
+version = "2.2.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "games/visualboyadvance-m"
+github_repo = "visualboyadvance-m/visualboyadvance-m"
+github_portable_asset = "visualboyadvance-m-Win-x86_64.zip"
+github_arm64_asset = "visualboyadvance-m-Win-ARM64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "skaffold"
+name = "Skaffold"
+publisher = "GoogleContainerTools"
+summary = "A command line tool that facilitates continuous development for Kubernetes applications."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss", "kubernetes", "developer-tools"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://skaffold.dev"
+repository = "https://github.com/GoogleContainerTools/skaffold"
+version = "2.26.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/skaffold"
+github_repo = "GoogleContainerTools/skaffold"
+github_setup_asset = "skaffold-windows-amd64.exe"
+portable_available = false

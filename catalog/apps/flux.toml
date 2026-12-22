@@ -1,0 +1,23 @@
+[[apps]]
+slug = "flux"
+name = "Flux"
+publisher = "fluxcd"
+summary = "Open and extensible continuous delivery solution for Kubernetes."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "gitops-toolkit", "gitops"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://fluxcd.io"
+repository = "https://github.com/fluxcd/flux2"
+version = "2.10.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/flux"
+github_repo = "fluxcd/flux2"
+github_portable_asset = "flux_{version}_windows_amd64.zip"
+github_arm64_asset = "flux_{version}_windows_arm64.zip"
+portable_available = true

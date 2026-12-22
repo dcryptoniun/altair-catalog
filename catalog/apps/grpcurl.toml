@@ -1,0 +1,23 @@
+[[apps]]
+slug = "grpcurl"
+name = "Grpcurl"
+publisher = "fullstorydev"
+summary = "cURL like utility for gRPC."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "grpc"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.fullstory.com/resources/content/fullstory-engineering-blog/"
+repository = "https://github.com/fullstorydev/grpcurl"
+version = "1.9.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/grpcurl"
+github_repo = "fullstorydev/grpcurl"
+github_portable_asset = "grpcurl_{version}_windows_x86_64.zip"
+github_arm64_asset = "grpcurl_{version}_windows_arm64.zip"
+portable_available = true

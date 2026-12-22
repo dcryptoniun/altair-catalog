@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ghz"
+name = "ghz"
+publisher = "bojand"
+summary = "Simple gRPC benchmarking and load testing tool."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "grpc", "hacktoberfest"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://ghz.sh"
+repository = "https://github.com/bojand/ghz"
+version = "0.121.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/ghz"
+github_repo = "bojand/ghz"
+github_portable_asset = "ghz-windows-x86_64.zip"
+portable_available = true

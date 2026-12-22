@@ -1,0 +1,23 @@
+[[apps]]
+slug = "psmux"
+name = "Psmux"
+publisher = "psmux"
+summary = "Terminal multiplexer for Windows - tmux alternative for PowerShell and Windows Terminal."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "powershell"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://psmux.pages.dev"
+repository = "https://github.com/psmux/psmux"
+version = "3.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/psmux"
+github_repo = "psmux/psmux"
+github_portable_asset = "psmux-v{version}-windows-x64.zip"
+github_arm64_asset = "psmux-v{version}-windows-arm64.zip"
+portable_available = true

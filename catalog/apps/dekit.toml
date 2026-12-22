@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dekit"
+name = "Dekit"
+publisher = "pvolok"
+summary = "Process manager for dev and prod."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://dekit.run"
+repository = "https://github.com/pvolok/dekit"
+version = "0.12.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/dekit"
+github_repo = "pvolok/dekit"
+github_portable_asset = "dekit-x86_64-pc-windows-msvc.zip"
+portable_available = true

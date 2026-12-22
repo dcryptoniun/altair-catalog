@@ -1,0 +1,22 @@
+[[apps]]
+slug = "crip"
+name = "Crip"
+publisher = "Hakky54"
+summary = "A CLI tool to extract server certificates."
+categories = ["security", "media", "foss-gems"]
+tags = ["security", "media", "foss-gems", "desktop", "portable", "foss", "certificate"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/Hakky54/certificate-ripper"
+repository = "https://github.com/Hakky54/certificate-ripper"
+version = "2.7.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/crip"
+github_repo = "Hakky54/certificate-ripper"
+github_portable_asset = "crip-windows-amd64.zip"
+portable_available = true

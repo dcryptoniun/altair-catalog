@@ -1,0 +1,22 @@
+[[apps]]
+slug = "katrain"
+name = "KaTrain"
+publisher = "sanderland"
+summary = "A tool for analyzing and playing go with AI feedback from KataGo."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "go", "baduk"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/sanderland/katrain"
+repository = "https://github.com/sanderland/katrain"
+version = "1.21.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "games/katrain"
+github_repo = "sanderland/katrain"
+github_portable_asset = "KaTrain.zip"
+portable_available = true

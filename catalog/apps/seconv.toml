@@ -1,0 +1,23 @@
+[[apps]]
+slug = "seconv"
+name = "Seconv"
+publisher = "SubtitleEdit"
+summary = "Subtitle Edit's headless command-line converter."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.nikse.dk/subtitleedit/"
+repository = "https://github.com/SubtitleEdit/subtitleedit"
+version = "5.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/seconv"
+github_repo = "SubtitleEdit/subtitleedit"
+github_portable_asset = "SeConv-Windows-x64.zip"
+github_arm64_asset = "SeConv-Windows-ARM64.zip"
+portable_available = true

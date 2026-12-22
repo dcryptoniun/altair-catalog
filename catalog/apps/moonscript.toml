@@ -1,0 +1,22 @@
+[[apps]]
+slug = "moonscript"
+name = "Moonscript"
+publisher = "leafo"
+summary = "A dynamic scripting language that compiles into Lua."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "moonscript", "lua"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://moonscript.org/"
+repository = "https://github.com/leafo/moonscript"
+version = "0.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/moonscript"
+github_repo = "leafo/moonscript"
+github_portable_asset = "moonscript-v{version}-windows-x86_64.zip"
+portable_available = true

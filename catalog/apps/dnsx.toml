@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dnsx"
+name = "Dnsx"
+publisher = "projectdiscovery"
+summary = "Fast and multi-purpose DNS toolkit."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "dns-client"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://docs.projectdiscovery.io/opensource/dnsx/overview"
+repository = "https://github.com/projectdiscovery/dnsx"
+version = "1.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/dnsx"
+github_repo = "projectdiscovery/dnsx"
+github_portable_asset = "dnsx_{version}_windows_amd64.zip"
+portable_available = true

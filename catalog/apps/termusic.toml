@@ -1,0 +1,22 @@
+[[apps]]
+slug = "termusic"
+name = "Termusic"
+publisher = "tramhao"
+summary = "Music Player TUI written in Rust."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/tramhao/termusic"
+repository = "https://github.com/tramhao/termusic"
+version = "0.13.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/termusic"
+github_repo = "tramhao/termusic"
+github_portable_asset = "termusic-v{version}-x86_64-windows.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "skyemu"
+name = "SkyEmu"
+publisher = "skylersaleh"
+summary = "Fast, accurate, and lightweight emulator for GBA, GB, GBC, and NDS (experimental)."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "foss", "gameboy-emulator", "gameboy"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/skylersaleh/SkyEmu"
+repository = "https://github.com/skylersaleh/SkyEmu"
+version = "5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/skyemu"
+github_repo = "skylersaleh/SkyEmu"
+github_setup_asset = "SkyEmu-v5-Windows.exe"
+portable_available = false

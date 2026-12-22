@@ -1,0 +1,22 @@
+[[apps]]
+slug = "aws-sam-cli"
+name = "AWS Sam CLI"
+publisher = "aws"
+summary = "Build, test, debug, and deploy Serverless applications from CLI."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "foss", "serverless", "aws", "lambda"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://aws.amazon.com/serverless/sam/"
+repository = "https://github.com/aws/aws-sam-cli"
+version = "1.175.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/aws-sam-cli"
+github_repo = "aws/aws-sam-cli"
+github_setup_asset = "AWS_SAM_CLI_64_PY3.msi"
+portable_available = false

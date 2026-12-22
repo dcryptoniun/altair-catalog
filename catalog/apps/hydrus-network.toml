@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hydrus-network"
+name = "Hydrus Client"
+publisher = "hydrusnetwork"
+summary = "A personal booru-style media tagger."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "WTFPL"
+homepage = "https://hydrusnetwork.github.io/hydrus/"
+repository = "https://github.com/hydrusnetwork/hydrus"
+version = "699"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/hydrus-network"
+github_repo = "hydrusnetwork/hydrus"
+github_portable_asset = "Hydrus.Network.{version}.-.Windows.-.Extract.only.zip"
+portable_available = true

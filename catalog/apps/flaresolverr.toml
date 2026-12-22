@@ -1,0 +1,22 @@
+[[apps]]
+slug = "flaresolverr"
+name = "FlareSolverr"
+publisher = "FlareSolverr"
+summary = "A proxy server to bypass Cloudflare and DDoS-GUARD protection."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "puppeteer"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/FlareSolverr/FlareSolverr"
+repository = "https://github.com/FlareSolverr/FlareSolverr"
+version = "3.5.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/flaresolverr"
+github_repo = "FlareSolverr/FlareSolverr"
+github_portable_asset = "flaresolverr_windows_x64.zip"
+portable_available = true

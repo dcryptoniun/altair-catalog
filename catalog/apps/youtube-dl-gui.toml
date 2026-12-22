@@ -1,0 +1,22 @@
+[[apps]]
+slug = "youtube-dl-gui"
+name = "yt-dlg"
+publisher = "oleksis"
+summary = "A cross platform front-end GUI of the popular youtube-dl written in wxPython."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss", "python3", "gui-application"]
+badges = ["foss", "no-admin"]
+license = "Unlicense"
+homepage = "https://github.com/oleksis/youtube-dl-gui"
+repository = "https://github.com/oleksis/youtube-dl-gui"
+version = "1.8.5"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/youtube-dl-gui"
+github_repo = "oleksis/youtube-dl-gui"
+github_setup_asset = "yt-dlg-20230224.1.msi"
+portable_available = false

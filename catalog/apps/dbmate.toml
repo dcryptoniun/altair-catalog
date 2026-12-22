@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dbmate"
+name = "Dbmate"
+publisher = "amacneil"
+summary = "A lightweight, framework-agnostic database migration tool."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "database-migrations", "golang"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/amacneil/dbmate"
+repository = "https://github.com/amacneil/dbmate"
+version = "2.39.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/dbmate"
+github_repo = "amacneil/dbmate"
+github_portable_asset = "dbmate-windows-amd64.exe"
+portable_available = true

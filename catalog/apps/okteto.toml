@@ -1,0 +1,22 @@
+[[apps]]
+slug = "okteto"
+name = "Okteto"
+publisher = "okteto"
+summary = "Development platform for Kubernetes applications."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "kubernetes", "cloud-native-developers"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://okteto.com"
+repository = "https://github.com/okteto/okteto"
+version = "3.26.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/okteto"
+github_repo = "okteto/okteto"
+github_portable_asset = "okteto.exe"
+portable_available = true

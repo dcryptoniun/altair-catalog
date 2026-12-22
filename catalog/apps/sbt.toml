@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sbt"
+name = "sbt"
+publisher = "sbt"
+summary = "A build tool for Scala, Java, and more."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "scala", "build-tool"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.scala-sbt.org"
+repository = "https://github.com/sbt/sbt"
+version = "2.1.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/sbt"
+github_repo = "sbt/sbt"
+github_portable_asset = "sbt-{version}.zip"
+portable_available = true

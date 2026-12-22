@@ -1,0 +1,22 @@
+[[apps]]
+slug = "xxhash"
+name = "xxHash"
+publisher = "Cyan4973"
+summary = "An extremely fast non-cryptographic hash algorithm, working at RAM speed limit."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "cli", "portable", "foss", "xxhash", "smhasher"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://xxhash.com"
+repository = "https://github.com/Cyan4973/xxHash"
+version = "0.8.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/xxhash"
+github_repo = "Cyan4973/xxHash"
+github_portable_asset = "xxhsum_win64_v0_8_4.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jstock"
+name = "JStock"
+publisher = "yccheok"
+summary = "Free stock market software for 28 countries."
+categories = ["finance", "foss-gems"]
+tags = ["finance", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://jstock.org"
+repository = "https://github.com/yccheok/jstock"
+version = "1.0.7.60"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "extras/jstock"
+github_repo = "yccheok/jstock"
+github_portable_asset = "jstock-{version}-bin.zip"
+portable_available = true

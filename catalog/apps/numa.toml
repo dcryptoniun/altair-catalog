@@ -1,0 +1,22 @@
+[[apps]]
+slug = "numa"
+name = "Numa"
+publisher = "razvandimescu"
+summary = "A portable DNS resolver in a single binary."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "dns"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://numa.rs"
+repository = "https://github.com/razvandimescu/numa"
+version = "0.25.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/numa"
+github_repo = "razvandimescu/numa"
+github_portable_asset = "numa-windows-x86_64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "winget"
+name = "Winget"
+publisher = "microsoft"
+summary = "Windows Package Manager CLI (aka winget)."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "foss", "package-manager", "winget"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://learn.microsoft.com/windows/package-manager/"
+repository = "https://github.com/microsoft/winget-cli"
+version = "1.30.320"
+installer_type = "msix"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/winget"
+github_repo = "microsoft/winget-cli"
+github_setup_asset = "Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle"
+portable_available = false

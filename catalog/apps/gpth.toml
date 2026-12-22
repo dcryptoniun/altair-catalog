@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gpth"
+name = "Gpth"
+publisher = "TheLastGimbus"
+summary = "Script that organizes the Google Takeout archive into one big chronological folder."
+categories = ["design", "developer", "foss-gems"]
+tags = ["design", "developer", "foss-gems", "cli", "portable", "foss", "google-photos"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://aur.archlinux.org/packages/gpth-bin"
+repository = "https://github.com/TheLastGimbus/GooglePhotosTakeoutHelper"
+version = "3.4.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/gpth"
+github_repo = "TheLastGimbus/GooglePhotosTakeoutHelper"
+github_portable_asset = "gpth-windoza.exe"
+portable_available = true

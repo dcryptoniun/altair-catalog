@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cloudfoundry-cli"
+name = "Cloudfoundry CLI"
+publisher = "cloudfoundry"
+summary = "The official command line client for Cloud Foundry."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "cloud-foundry"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/cloudfoundry/cli"
+repository = "https://github.com/cloudfoundry/cli"
+version = "8.19.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/cloudfoundry-cli"
+github_repo = "cloudfoundry/cli"
+github_portable_asset = "cf8-cli_{version}_winx64.zip"
+portable_available = true

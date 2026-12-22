@@ -1,0 +1,22 @@
+[[apps]]
+slug = "clipboard"
+name = "Clipboard"
+publisher = "Slackadays"
+summary = "Cut, copy, and paste anything, anywhere in the terminal."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "clipboard"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://getclipboard.app"
+repository = "https://github.com/Slackadays/Clipboard"
+version = "0.10.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/clipboard"
+github_repo = "Slackadays/Clipboard"
+github_portable_asset = "clipboard-windows-amd64.zip"
+portable_available = true

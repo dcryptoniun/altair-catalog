@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ttt"
+name = "ttt"
+publisher = "eugenioenko"
+summary = "Terminal text editor IDE with LSP, git integration, tabs, and multi-cursor editing, in a single zero-config binary."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "cli", "portable", "foss", "code-editor"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://tttedit.dev/"
+repository = "https://github.com/eugenioenko/ttt"
+version = "2.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/ttt"
+github_repo = "eugenioenko/ttt"
+github_portable_asset = "ttt-windows-amd64.exe"
+portable_available = true

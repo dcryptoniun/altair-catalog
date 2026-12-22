@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vmaf"
+name = "Vmaf"
+publisher = "Netflix"
+summary = "Perceptual video quality assessment based on multi-method fusion."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause-Patent"
+homepage = "https://github.com/Netflix/vmaf"
+repository = "https://github.com/Netflix/vmaf"
+version = "3.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/vmaf"
+github_repo = "Netflix/vmaf"
+github_portable_asset = "vmaf.exe"
+portable_available = true

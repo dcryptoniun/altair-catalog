@@ -1,0 +1,22 @@
+[[apps]]
+slug = "keyboard-chatter-blocker"
+name = "Keyboard Chatter Blocker"
+publisher = "FreneticLLC"
+summary = "Utility for blocking keyboard chatter."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/mcmonkeyprojects/KeyboardChatterBlocker"
+repository = "https://github.com/FreneticLLC/KeyboardChatterBlocker"
+version = "1.21"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/keyboard-chatter-blocker"
+github_repo = "FreneticLLC/KeyboardChatterBlocker"
+github_setup_asset = "KeyboardChatterBlocker.exe"
+portable_available = false

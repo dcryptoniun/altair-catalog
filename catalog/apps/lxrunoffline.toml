@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lxrunoffline"
+name = "LxRunOffline"
+publisher = "DDoSolitary"
+summary = "A full-featured utility for Windows Subsystem for Linux (WSL)."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "wsl"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/DDoSolitary/LxRunOffline"
+repository = "https://github.com/DDoSolitary/LxRunOffline"
+version = "3.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/lxrunoffline"
+github_repo = "DDoSolitary/LxRunOffline"
+github_portable_asset = "LxRunOffline-v{version}-msvc.zip"
+portable_available = true

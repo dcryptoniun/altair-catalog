@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cdogs-sdl"
+name = "C-Dogs SDL"
+publisher = "cxong"
+summary = "Classic overhead run-and-gun game."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "game", "sdl2"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://cxong.github.io/cdogs-sdl/"
+repository = "https://github.com/cxong/cdogs-sdl"
+version = "2.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/cdogs-sdl"
+github_repo = "cxong/cdogs-sdl"
+github_portable_asset = "C-Dogs.SDL-{version}-win32.zip"
+portable_available = true

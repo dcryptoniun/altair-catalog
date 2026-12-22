@@ -1,0 +1,23 @@
+[[apps]]
+slug = "stockfish"
+name = "Stockfish"
+publisher = "official-stockfish"
+summary = "Free and open-source UCI chess engine."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "cli", "portable", "foss", "chess", "chess-engine"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://stockfishchess.org/"
+repository = "https://github.com/official-stockfish/Stockfish"
+version = "19"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "games/stockfish"
+github_repo = "official-stockfish/Stockfish"
+github_portable_asset = "stockfish-windows-x86-64-universal.zip"
+github_arm64_asset = "stockfish-windows-arm64-universal.zip"
+portable_available = true

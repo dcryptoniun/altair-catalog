@@ -1,0 +1,23 @@
+[[apps]]
+slug = "cue"
+name = "cue"
+publisher = "cue-lang"
+summary = "CUE is an open source data constraint language which aims to simplify tasks involving defining and using data."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "data"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://cuelang.org"
+repository = "https://github.com/cue-lang/cue"
+version = "0.18.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/cue"
+github_repo = "cue-lang/cue"
+github_portable_asset = "cue_v{version}_windows_amd64.zip"
+github_arm64_asset = "cue_v{version}_windows_arm64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openhv"
+name = "OpenHV"
+publisher = "OpenHV"
+summary = "90s pixelart science-fiction real-time strategy game."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "openra", "rts"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.openhv.net/"
+repository = "https://github.com/OpenHV/OpenHV"
+version = "20250725"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/openhv"
+github_repo = "OpenHV/OpenHV"
+github_portable_asset = "OpenHV-{version}-x64-winportable.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rgbds"
+name = "Rgbds"
+publisher = "gbdev"
+summary = "Rednex Game Boy Development System - An assembly toolchain for the Nintendo Game Boy and Game Boy Color."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "cli", "portable", "foss", "gameboy", "gbdev"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://rgbds.gbdev.io/"
+repository = "https://github.com/gbdev/rgbds"
+version = "1.0.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/rgbds"
+github_repo = "gbdev/rgbds"
+github_portable_asset = "rgbds-win64.zip"
+portable_available = true

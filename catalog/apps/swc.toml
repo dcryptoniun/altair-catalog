@@ -1,0 +1,23 @@
+[[apps]]
+slug = "swc"
+name = "swc"
+publisher = "swc-project"
+summary = "A super-fast TypeScript / JavaScript compiler written in Rust."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "ecmascript", "compiler"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://swc.rs"
+repository = "https://github.com/swc-project/swc"
+version = "1.16.32"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/swc"
+github_repo = "swc-project/swc"
+github_portable_asset = "swc-win32-x64-msvc.exe"
+github_arm64_asset = "swc-win32-arm64-msvc.exe"
+portable_available = true

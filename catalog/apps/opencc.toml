@@ -1,0 +1,22 @@
+[[apps]]
+slug = "opencc"
+name = "OpenCC"
+publisher = "BYVoid"
+summary = "A precise conversion engine for Traditional Chinese, Simplified Chinese, Japanese Kanji, variants, and regional wording across Mainland China, Taiwan, and Hong Kong."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "chinese-translation", "traditional-chinese"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://opencc.byvoid.com"
+repository = "https://github.com/BYVoid/OpenCC"
+version = "1.4.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/opencc"
+github_repo = "BYVoid/OpenCC"
+github_portable_asset = "OpenCC-{version}-windows-x64-portable.zip"
+portable_available = true

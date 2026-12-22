@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gitu"
+name = "Gitu"
+publisher = "altsem"
+summary = "A TUI Git client inspired by Magit."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "cli", "git"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/altsem/gitu"
+repository = "https://github.com/altsem/gitu"
+version = "0.44.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/gitu"
+github_repo = "altsem/gitu"
+github_portable_asset = "gitu-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

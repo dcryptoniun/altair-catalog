@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jo"
+name = "jo"
+publisher = "jpmens"
+summary = "A tool for creating JSON objects from CLI."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://jpmens.net/2016/03/05/a-shell-command-to-create-json-jo/"
+repository = "https://github.com/jpmens/jo"
+version = "1.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/jo"
+github_repo = "jpmens/jo"
+github_portable_asset = "jo-{version}.exe"
+portable_available = true

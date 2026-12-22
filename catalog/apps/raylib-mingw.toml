@@ -1,0 +1,22 @@
+[[apps]]
+slug = "raylib-mingw"
+name = "Raylib Mingw"
+publisher = "raysan5"
+summary = "A simple and easy-to-use library to enjoy videogames programming (this version is for the MinGW compiler)."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "raylib", "programming"]
+badges = ["foss", "portable", "no-admin"]
+license = "Zlib"
+homepage = "https://www.raylib.com/"
+repository = "https://github.com/raysan5/raylib"
+version = "6.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/raylib-mingw"
+github_repo = "raysan5/raylib"
+github_portable_asset = "raylib-{version}_win64_mingw-w64.zip"
+portable_available = true

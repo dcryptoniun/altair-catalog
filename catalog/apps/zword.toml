@@ -1,0 +1,23 @@
+[[apps]]
+slug = "zword"
+name = "Zword"
+publisher = "sai2fast"
+summary = "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://zword.to/"
+repository = "https://github.com/sai2fast/zword"
+version = "0.2.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/zword"
+github_repo = "sai2fast/zword"
+github_portable_asset = "zword-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "zword-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

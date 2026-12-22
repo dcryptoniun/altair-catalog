@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tailwindcss"
+name = "Tailwindcss"
+publisher = "tailwindlabs"
+summary = "TailwindCSS framework CLI for rapid UI development."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "tailwindcss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://tailwindcss.com/"
+repository = "https://github.com/tailwindlabs/tailwindcss"
+version = "4.3.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/tailwindcss"
+github_repo = "tailwindlabs/tailwindcss"
+github_portable_asset = "tailwindcss-windows-x64.exe"
+portable_available = true

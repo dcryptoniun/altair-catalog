@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pueue"
+name = "Pueue"
+publisher = "Nukesor"
+summary = "Command-line task management tool for sequential and parallel execution of long-running tasks."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "daemon"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/Nukesor/pueue"
+repository = "https://github.com/Nukesor/pueue"
+version = "4.0.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/pueue"
+github_repo = "Nukesor/pueue"
+github_portable_asset = "pueue-x86_64-pc-windows-msvc.exe"
+portable_available = true

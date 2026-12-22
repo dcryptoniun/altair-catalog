@@ -1,0 +1,22 @@
+[[apps]]
+slug = "trunk"
+name = "Trunk"
+publisher = "trunk-rs"
+summary = "Build, bundle & ship your Rust WASM application to the web."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "rust", "wasm"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://trunk-rs.github.io/trunk"
+repository = "https://github.com/trunk-rs/trunk"
+version = "0.22.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/trunk"
+github_repo = "trunk-rs/trunk"
+github_portable_asset = "trunk-x86_64-pc-windows-msvc.zip"
+portable_available = true

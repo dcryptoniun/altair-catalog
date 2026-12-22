@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sameboy"
+name = "SameBoy"
+publisher = "LIJI32"
+summary = "A Game Boy and Game Boy Color emulator written in C."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "gameboy-color", "gameboy"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://sameboy.github.io/"
+repository = "https://github.com/LIJI32/SameBoy"
+version = "1.0.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "games/sameboy"
+github_repo = "LIJI32/SameBoy"
+github_portable_asset = "sameboy_winsdl_v{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "aws-iam-authenticator"
+name = "AWS Iam Authenticator"
+publisher = "kubernetes-sigs"
+summary = "A tool to use AWS IAM credentials to authenticate to a Kubernetes cluster."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "kubernetes", "iam"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/kubernetes-sigs/aws-iam-authenticator"
+repository = "https://github.com/kubernetes-sigs/aws-iam-authenticator"
+version = "0.7.25"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/aws-iam-authenticator"
+github_repo = "kubernetes-sigs/aws-iam-authenticator"
+github_portable_asset = "aws-iam-authenticator_{version}_windows_amd64.exe"
+portable_available = true

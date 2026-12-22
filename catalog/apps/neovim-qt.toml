@@ -1,0 +1,22 @@
+[[apps]]
+slug = "neovim-qt"
+name = "Neovim Qt"
+publisher = "equalsraf"
+summary = "Neovim client library and GUI, in Qt5."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "qt", "neovim-guis"]
+badges = ["foss", "portable", "no-admin"]
+license = "ISC"
+homepage = "https://github.com/equalsraf/neovim-qt"
+repository = "https://github.com/equalsraf/neovim-qt"
+version = "0.2.20"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/neovim-qt"
+github_repo = "equalsraf/neovim-qt"
+github_portable_asset = "neovim-qt.zip"
+portable_available = true

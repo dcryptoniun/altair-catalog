@@ -1,0 +1,23 @@
+[[apps]]
+slug = "osquery"
+name = "Osquery"
+publisher = "osquery"
+summary = "SQL powered operating system instrumentation, monitoring, and analytics."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "monitoring"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://osquery.io/"
+repository = "https://github.com/osquery/osquery"
+version = "5.24.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/osquery"
+github_repo = "osquery/osquery"
+github_portable_asset = "osquery-{version}.windows_x86_64.zip"
+github_arm64_asset = "osquery-{version}.windows_arm64.zip"
+portable_available = true

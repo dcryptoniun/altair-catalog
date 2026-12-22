@@ -1,0 +1,23 @@
+[[apps]]
+slug = "officecli"
+name = "OfficeCLI"
+publisher = "iOfficeAI"
+summary = "The world's first and the best Office suite designed for AI agents."
+categories = ["ai", "office-documents", "foss-gems"]
+tags = ["ai", "office-documents", "foss-gems", "cli", "portable", "foss", "agent"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://officecli.ai"
+repository = "https://github.com/iOfficeAI/OfficeCLI"
+version = "1.0.165"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/officecli"
+github_repo = "iOfficeAI/OfficeCLI"
+github_portable_asset = "officecli-win-x64.exe"
+github_arm64_asset = "officecli-win-arm64.exe"
+portable_available = true

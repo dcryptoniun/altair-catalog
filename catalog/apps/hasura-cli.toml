@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hasura-cli"
+name = "Hasura CLI"
+publisher = "hasura"
+summary = "Hasura GraphQL Engine CLI."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "graphql", "graphql-server"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://hasura.io/"
+repository = "https://github.com/hasura/graphql-engine"
+version = "2.51.10"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/hasura-cli"
+github_repo = "hasura/graphql-engine"
+github_portable_asset = "cli-hasura-windows-amd64.exe"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "raven-reader"
+name = "Raven Reader"
+publisher = "mrgodhani"
+summary = "An open source desktop news/RSS reader with flexible settings to optimize your experience."
+categories = ["communication", "developer", "foss-gems"]
+tags = ["communication", "developer", "foss-gems", "desktop", "foss", "electron", "vue"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://ravenreader.app/"
+repository = "https://github.com/mrgodhani/raven-reader"
+version = "1.0.80"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/raven-reader"
+github_repo = "mrgodhani/raven-reader"
+github_setup_asset = "Raven-Reader-Setup-{version}.exe"
+portable_available = false

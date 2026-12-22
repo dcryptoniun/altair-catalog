@@ -1,0 +1,22 @@
+[[apps]]
+slug = "amber"
+name = "Amber"
+publisher = "dalance"
+summary = "Recursively searches/replaces directories for a regex pattern."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/dalance/amber"
+repository = "https://github.com/dalance/amber"
+version = "0.6.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/amber"
+github_repo = "dalance/amber"
+github_portable_asset = "amber-v{version}-x86_64-win.zip"
+portable_available = true

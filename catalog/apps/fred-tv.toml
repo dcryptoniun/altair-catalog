@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fred-tv"
+name = "Fred TV"
+publisher = "Fredolx"
+summary = "Ultra-fast, simple and open-source IPTV app."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/Fredolx/open-tv"
+repository = "https://github.com/Fredolx/open-tv"
+version = "1.9.1"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/fred-tv"
+github_repo = "Fredolx/open-tv"
+github_setup_asset = "Fred.TV_{version}_x64_en-US.msi"
+portable_available = false

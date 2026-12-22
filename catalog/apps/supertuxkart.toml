@@ -1,0 +1,22 @@
+[[apps]]
+slug = "supertuxkart"
+name = "SuperTuxKart"
+publisher = "supertuxkart"
+summary = "Arcade 3D racer with a variety of characters, tracks and modes."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://supertuxkart.net/Main_Page"
+repository = "https://github.com/supertuxkart/stk-code"
+version = "1.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "games/supertuxkart"
+github_repo = "supertuxkart/stk-code"
+github_setup_asset = "SuperTuxKart-{version}-installer-x86_64.exe"
+portable_available = false

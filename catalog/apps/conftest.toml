@@ -1,0 +1,23 @@
+[[apps]]
+slug = "conftest"
+name = "Conftest"
+publisher = "open-policy-agent"
+summary = "Test utility for structured configuration files."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "kubernetes"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.conftest.dev"
+repository = "https://github.com/open-policy-agent/conftest"
+version = "0.71.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/conftest"
+github_repo = "open-policy-agent/conftest"
+github_portable_asset = "conftest_{version}_Windows_x86_64.zip"
+github_arm64_asset = "conftest_{version}_Windows_arm64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "garnet"
+name = "Garnet"
+publisher = "microsoft"
+summary = "A high-performance cache-store from Microsoft Research."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "cache"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://microsoft.github.io/garnet"
+repository = "https://github.com/microsoft/garnet"
+version = "2.2.15"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/garnet"
+github_repo = "microsoft/garnet"
+github_portable_asset = "win-x64-based-readytorun.zip"
+github_arm64_asset = "win-arm64-based-readytorun.zip"
+portable_available = true

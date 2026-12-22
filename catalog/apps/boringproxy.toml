@@ -1,0 +1,22 @@
+[[apps]]
+slug = "boringproxy"
+name = "Boringproxy"
+publisher = "boringproxy"
+summary = "Simple tunneling reverse proxy with a fast web UI and auto HTTPS."
+categories = ["cloud", "security", "foss-gems"]
+tags = ["cloud", "security", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/boringproxy/boringproxy"
+repository = "https://github.com/boringproxy/boringproxy"
+version = "0.10.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/boringproxy"
+github_repo = "boringproxy/boringproxy"
+github_portable_asset = "boringproxy-windows-x86_64.exe"
+portable_available = true

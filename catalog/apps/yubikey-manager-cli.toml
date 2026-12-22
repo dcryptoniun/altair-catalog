@@ -1,0 +1,22 @@
+[[apps]]
+slug = "yubikey-manager-cli"
+name = "Yubikey Manager CLI"
+publisher = "Yubico"
+summary = "Python library and command line tool for configuring any YubiKey over all USB interfaces."
+categories = ["security", "hardware", "foss-gems"]
+tags = ["security", "hardware", "foss-gems", "cli", "foss", "yubikey", "python"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://developers.yubico.com/yubikey-manager/"
+repository = "https://github.com/Yubico/yubikey-manager"
+version = "5.9.2"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/yubikey-manager-cli"
+github_repo = "Yubico/yubikey-manager"
+github_setup_asset = "yubikey-manager-{version}-win64.msi"
+portable_available = false

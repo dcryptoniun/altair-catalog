@@ -1,0 +1,23 @@
+[[apps]]
+slug = "clice"
+name = "Clice"
+publisher = "clice-io"
+summary = "A C/C++ language server and command-line tool built on Clang."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "cpp"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://docs.clice.io/clice/"
+repository = "https://github.com/clice-io/clice"
+version = "1.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/clice"
+github_repo = "clice-io/clice"
+github_portable_asset = "clice-{version}.x86_64-w64-mingw32.zip"
+github_arm64_asset = "clice-{version}.aarch64-w64-mingw32.zip"
+portable_available = true

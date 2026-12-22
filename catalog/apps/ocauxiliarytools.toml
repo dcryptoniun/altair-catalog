@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ocauxiliarytools"
+name = "OpenCore Auxiliary Tools"
+publisher = "ic005k"
+summary = "A GUI-based Configurator for editing config.plist files for Acidanthera's OpenCore Boot Manager."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ic005k/OCAuxiliaryTools"
+repository = "https://github.com/ic005k/OCAuxiliaryTools"
+version = "20250001"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/ocauxiliarytools"
+github_repo = "ic005k/OCAuxiliaryTools"
+github_portable_asset = "OCAT-Win64.zip"
+portable_available = true

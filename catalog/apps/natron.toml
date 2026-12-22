@@ -1,0 +1,22 @@
+[[apps]]
+slug = "natron"
+name = "Natron"
+publisher = "NatronGitHub"
+summary = "Compositing software for VFX and motion graphics."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://natrongithub.github.io/"
+repository = "https://github.com/NatronGitHub/Natron"
+version = "2.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/natron"
+github_repo = "NatronGitHub/Natron"
+github_portable_asset = "Natron-{version}-Windows-x86_64.zip"
+portable_available = true

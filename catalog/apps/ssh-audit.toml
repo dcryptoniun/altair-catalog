@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ssh-audit"
+name = "SSH Audit"
+publisher = "jtesta"
+summary = "SSH server & client configuration auditing tool for cryptographic security."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "auditing"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jtesta/ssh-audit"
+repository = "https://github.com/jtesta/ssh-audit"
+version = "3.9.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/ssh-audit"
+github_repo = "jtesta/ssh-audit"
+github_portable_asset = "ssh-audit.exe"
+portable_available = true

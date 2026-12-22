@@ -1,0 +1,22 @@
+[[apps]]
+slug = "elm"
+name = "Elm"
+publisher = "elm"
+summary = "Elm language compiler."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "foss", "elm", "compiler"]
+badges = ["foss", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://elm-lang.org"
+repository = "https://github.com/elm/compiler"
+version = "0.19.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/elm"
+github_repo = "elm/compiler"
+github_setup_asset = "installer-for-windows.exe"
+portable_available = false

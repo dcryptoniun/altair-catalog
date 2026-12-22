@@ -1,0 +1,23 @@
+[[apps]]
+slug = "matterircd"
+name = "Matterircd"
+publisher = "42wim"
+summary = "Connects to mattermost or slack using IRC-client."
+categories = ["communication", "security", "foss-gems"]
+tags = ["communication", "security", "foss-gems", "desktop", "foss", "ircd", "mattermost"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/42wim/matterircd"
+repository = "https://github.com/42wim/matterircd"
+version = "0.36.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 62
+
+[apps.sources]
+scoop = "extras/matterircd"
+github_repo = "42wim/matterircd"
+github_setup_asset = "matterircd-{version}-windows-amd64.exe"
+github_arm64_asset = "matterircd-{version}-windows-arm64.exe"
+portable_available = false

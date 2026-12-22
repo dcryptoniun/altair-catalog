@@ -1,0 +1,22 @@
+[[apps]]
+slug = "numbat"
+name = "Numbat"
+publisher = "sharkdp"
+summary = "A statically typed programming language for scientific computations with first class support for physical dimensions and units."
+categories = ["education", "developer", "foss-gems"]
+tags = ["education", "developer", "foss-gems", "cli", "portable", "foss", "calculator"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://numbat.dev/"
+repository = "https://github.com/sharkdp/numbat"
+version = "1.24.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/numbat"
+github_repo = "sharkdp/numbat"
+github_portable_asset = "numbat-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

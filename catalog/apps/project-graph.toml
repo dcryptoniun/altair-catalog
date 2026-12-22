@@ -1,0 +1,22 @@
+[[apps]]
+slug = "project-graph"
+name = "Project Graph"
+publisher = "graphif"
+summary = "A node-based visual tool for organizing thoughts and notes in a non-linear way."
+categories = ["developer"]
+tags = ["developer", "desktop", "reactjs", "reactjs-project", "tailwind", "tailwind-css", "tauri-app"]
+badges = ["no-admin"]
+license = "Proprietary"
+homepage = "https://graphif.dev"
+repository = "https://github.com/graphif/project-graph"
+version = "4.3.8"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/project-graph"
+github_repo = "graphif/project-graph"
+github_setup_asset = "Project.Graph_{version}_x64-setup.exe"
+portable_available = false

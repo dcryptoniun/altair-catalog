@@ -1,0 +1,22 @@
+[[apps]]
+slug = "miniforge3"
+name = "Miniforge3"
+publisher = "conda-forge"
+summary = "Community-driven minimalistic conda installer using the conda-forge channel as default."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/conda-forge/miniforge"
+repository = "https://github.com/conda-forge/miniforge"
+version = "26.11.0-0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/miniforge3"
+github_repo = "conda-forge/miniforge"
+github_setup_asset = "Miniforge3-{version}-Windows-x86_64.exe"
+portable_available = false

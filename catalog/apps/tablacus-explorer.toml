@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tablacus-explorer"
+name = "TablacusExplorer"
+publisher = "tablacus"
+summary = "A tabbed file manager with Add-on support."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://tablacus.github.io/explorer_en.html"
+repository = "https://github.com/tablacus/TablacusExplorer"
+version = "26.12.20"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/tablacus-explorer"
+github_repo = "tablacus/TablacusExplorer"
+github_portable_asset = "te261220.zip"
+portable_available = true

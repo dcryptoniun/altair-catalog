@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bloxstrap"
+name = "Bloxstrap"
+publisher = "selvoxel"
+summary = "An alternative bootstrapper for Roblox with a bunch of extra features."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "cli", "foss", "roblox", "launcher", "mod"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://bloxstraplabs.com/"
+repository = "https://github.com/selvoxel/corestrap"
+version = "2.11.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "games/bloxstrap"
+github_repo = "selvoxel/corestrap"
+github_setup_asset = "Bloxstrap-v{version}.exe"
+portable_available = false

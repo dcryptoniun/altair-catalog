@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tailcat"
+name = "Tailcat"
+publisher = "tailscale"
+summary = "Tailscale's netcat-like tool over its open-source data plane, without the control plane."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://tailscale.com/tailcat"
+repository = "https://github.com/tailscale/tailcat"
+version = "0.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/tailcat"
+github_repo = "tailscale/tailcat"
+github_portable_asset = "tailcat_{version}_windows_amd64.zip"
+github_arm64_asset = "tailcat_{version}_windows_arm64.zip"
+portable_available = true

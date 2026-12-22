@@ -1,0 +1,22 @@
+[[apps]]
+slug = "luau"
+name = "Luau"
+publisher = "luau-lang"
+summary = "A fast, small, safe, gradually typed embeddable scripting language derived from Lua."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "lua", "programming-language"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://luau-lang.org/"
+repository = "https://github.com/luau-lang/luau"
+version = "0.751"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/luau"
+github_repo = "luau-lang/luau"
+github_portable_asset = "luau-windows.zip"
+portable_available = true

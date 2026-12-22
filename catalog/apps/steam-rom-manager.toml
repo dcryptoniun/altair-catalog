@@ -1,0 +1,23 @@
+[[apps]]
+slug = "steam-rom-manager"
+name = "Steam ROM Manager"
+publisher = "SteamGridDB"
+summary = "Steam ROM Manager adds non-Steam games to steam in bulk and manages their artwork assets."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://steamgriddb.github.io/steam-rom-manager/"
+repository = "https://github.com/SteamGridDB/steam-rom-manager"
+version = "2.6.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "games/steam-rom-manager"
+github_repo = "SteamGridDB/steam-rom-manager"
+github_portable_asset = "Steam-ROM-Manager-portable-{version}.exe"
+github_arm64_asset = "Steam-ROM-Manager-portable-{version}.exe"
+portable_available = true

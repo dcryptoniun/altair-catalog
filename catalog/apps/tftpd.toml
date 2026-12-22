@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tftpd"
+name = "Tftpd"
+publisher = "PJO2"
+summary = "Lightweight multi-threaded TFTP, DNS, SNTP, SYSLOG and DHCP server."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://pjo2.github.io/tftpd64/"
+repository = "https://github.com/PJO2/tftpd64"
+version = "4.74"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/tftpd"
+github_repo = "PJO2/tftpd64"
+github_portable_asset = "tftpd64_portable_v{version}.zip"
+portable_available = true

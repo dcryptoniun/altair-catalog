@@ -1,0 +1,22 @@
+[[apps]]
+slug = "iperf3"
+name = "Iperf3"
+publisher = "ar51an"
+summary = "Tool for measuring the maximum achievable bandwidth on IP networks."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "cli", "portable", "foss", "iperf3"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://iperf.fr/"
+repository = "https://github.com/ar51an/iperf3-win-builds"
+version = "3.22.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/iperf3"
+github_repo = "ar51an/iperf3-win-builds"
+github_portable_asset = "iperf-{version}-win64.zip"
+portable_available = true

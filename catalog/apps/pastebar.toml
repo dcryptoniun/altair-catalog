@@ -1,0 +1,23 @@
+[[apps]]
+slug = "pastebar"
+name = "PasteBar"
+publisher = "PasteBar"
+summary = "Limitless, Free Clipboard Manager for Mac and Windows."
+categories = ["customization", "productivity"]
+tags = ["customization", "productivity", "desktop", "portable", "clipboard", "clipboard-copy", "clipboard-history"]
+badges = ["portable", "no-admin"]
+license = "CC-BY-NC-SA-4.0"
+homepage = "https://www.pastebar.app/"
+repository = "https://github.com/PasteBar/PasteBarApp"
+version = "0.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/pastebar"
+github_repo = "PasteBar/PasteBarApp"
+github_portable_asset = "PasteBar_{version}_x64-portable.zip"
+github_arm64_asset = "PasteBar_{version}_arm64-portable.zip"
+portable_available = true

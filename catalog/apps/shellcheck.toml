@@ -1,0 +1,22 @@
+[[apps]]
+slug = "shellcheck"
+name = "Shellcheck"
+publisher = "koalaman"
+summary = "Static analysis tool for shell scripts."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "haskell", "shell"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://shellcheck.net/"
+repository = "https://github.com/koalaman/shellcheck"
+version = "0.12.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/shellcheck"
+github_repo = "koalaman/shellcheck"
+github_portable_asset = "shellcheck-v{version}.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ninja"
+name = "Ninja"
+publisher = "ninja-build"
+summary = "A small build system with a focus on speed."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://ninja-build.org/"
+repository = "https://github.com/ninja-build/ninja"
+version = "1.13.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/ninja"
+github_repo = "ninja-build/ninja"
+github_portable_asset = "ninja-win.zip"
+github_arm64_asset = "ninja-winarm64.zip"
+portable_available = true

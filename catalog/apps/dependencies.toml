@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dependencies"
+name = "Dependencies GUI"
+publisher = "lucasg"
+summary = "A rewrite of the old legacy software 'depends.exe' in C# for Windows devs to troubleshoot dll load dependencies issues."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss", "dll", "wpf"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/lucasg/Dependencies"
+repository = "https://github.com/lucasg/Dependencies"
+version = "1.11.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/dependencies"
+github_repo = "lucasg/Dependencies"
+github_portable_asset = "Dependencies_x64_Release.zip"
+portable_available = true

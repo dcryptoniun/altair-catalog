@@ -1,0 +1,23 @@
+[[apps]]
+slug = "fx"
+name = "fx"
+publisher = "antonmedv"
+summary = "Terminal JSON viewer."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "json"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://fx.wtf"
+repository = "https://github.com/antonmedv/fx"
+version = "40.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/fx"
+github_repo = "antonmedv/fx"
+github_portable_asset = "fx_windows_amd64.exe"
+github_arm64_asset = "fx_windows_arm64.exe"
+portable_available = true

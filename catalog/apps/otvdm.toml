@@ -1,0 +1,22 @@
+[[apps]]
+slug = "otvdm"
+name = "Otvdm"
+publisher = "otya128"
+summary = "16-bit Windows (Windows 1.x, 2.x, 3.0, 3.1, etc.) emulator for 64-bit Windows."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss", "win16"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/otya128/winevdm/"
+repository = "https://github.com/otya128/winevdm"
+version = "0.9.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/otvdm"
+github_repo = "otya128/winevdm"
+github_portable_asset = "otvdm-v{version}.zip"
+portable_available = true

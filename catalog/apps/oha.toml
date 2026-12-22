@@ -1,0 +1,22 @@
+[[apps]]
+slug = "oha"
+name = "oha"
+publisher = "hatoo"
+summary = "Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation."
+categories = ["hardware", "design", "foss-gems"]
+tags = ["hardware", "design", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/hatoo/oha"
+repository = "https://github.com/hatoo/oha"
+version = "1.17.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/oha"
+github_repo = "hatoo/oha"
+github_portable_asset = "oha-windows-amd64.exe"
+portable_available = true

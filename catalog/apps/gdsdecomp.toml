@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gdsdecomp"
+name = "gdsdecomp"
+publisher = "GDRETools"
+summary = "Godot reverse engineering tools."
+categories = ["gaming", "security", "foss-gems"]
+tags = ["gaming", "security", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/GDRETools/gdsdecomp"
+repository = "https://github.com/GDRETools/gdsdecomp"
+version = "2.7.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "games/gdsdecomp"
+github_repo = "GDRETools/gdsdecomp"
+github_portable_asset = "GDRE_tools-v{version}-windows.zip"
+portable_available = true

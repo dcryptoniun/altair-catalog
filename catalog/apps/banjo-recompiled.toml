@@ -1,0 +1,22 @@
+[[apps]]
+slug = "banjo-recompiled"
+name = "Banjo - Recompiled"
+publisher = "BanjoRecomp"
+summary = "PC Port of Banjo-Kazooie made using N64: Recompiled."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/BanjoRecomp/BanjoRecomp"
+repository = "https://github.com/BanjoRecomp/BanjoRecomp"
+version = "1.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "games/banjo-recompiled"
+github_repo = "BanjoRecomp/BanjoRecomp"
+github_portable_asset = "BanjoRecompiled-v{version}-Windows.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tinode-mysql"
+name = "Tinode Mysql"
+publisher = "tinode"
+summary = "Instant messaging server."
+categories = ["communication", "developer", "foss-gems"]
+tags = ["communication", "developer", "foss-gems", "desktop", "portable", "foss", "chat"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/tinode/chat"
+repository = "https://github.com/tinode/chat"
+version = "0.25.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/tinode-mysql"
+github_repo = "tinode/chat"
+github_portable_asset = "tinode-mysql.windows-amd64.zip"
+portable_available = true

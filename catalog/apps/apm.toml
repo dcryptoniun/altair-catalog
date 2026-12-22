@@ -1,0 +1,22 @@
+[[apps]]
+slug = "apm"
+name = "apm"
+publisher = "microsoft"
+summary = "The package manager for AI-Native Development."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss", "ai-agents"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://microsoft.github.io/apm/"
+repository = "https://github.com/microsoft/apm"
+version = "1.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/apm"
+github_repo = "microsoft/apm"
+github_portable_asset = "apm-windows-x86_64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bzip3"
+name = "Bzip3"
+publisher = "iczelia"
+summary = "A better and stronger spiritual successor to BZip2."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss", "compression"]
+badges = ["foss", "no-admin"]
+license = "LGPL-3.0"
+homepage = "https://github.com/kspalaiologos/bzip3"
+repository = "https://github.com/iczelia/bzip3"
+version = "1.5.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/bzip3"
+github_repo = "iczelia/bzip3"
+github_setup_asset = "bzip3-x86_64.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jira"
+name = "Jira"
+publisher = "go-jira"
+summary = "simple command line client for Atlassian's Jira service written in Go."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/go-jira/jira"
+repository = "https://github.com/go-jira/jira"
+version = "1.0.27"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/jira"
+github_repo = "go-jira/jira"
+github_portable_asset = "jira-windows-amd64.exe"
+portable_available = true

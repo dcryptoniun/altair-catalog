@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sharik"
+name = "Sharik"
+publisher = "marchellodev"
+summary = "Sharing files via Wi-Fi or Mobile Hotspot."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "portable", "foss", "file-sharing"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/marchellodev/sharik"
+repository = "https://github.com/marchellodev/sharik"
+version = "3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/sharik"
+github_repo = "marchellodev/sharik"
+github_portable_asset = "sharik_v{version}_windows.zip"
+portable_available = true

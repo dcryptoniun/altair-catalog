@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tev"
+name = "tev - The EXR Viewer"
+publisher = "Tom94"
+summary = "High dynamic range (HDR) image comparison tool for graphics people. tev allows viewing images through various tonemapping operators and inspecting the values of individual."
+categories = ["hardware", "media", "foss-gems"]
+tags = ["hardware", "media", "foss-gems", "desktop", "foss", "exr", "hdr"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Tom94/tev"
+repository = "https://github.com/Tom94/tev"
+version = "2.14.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/tev"
+github_repo = "Tom94/tev"
+github_setup_asset = "tev.exe"
+portable_available = false

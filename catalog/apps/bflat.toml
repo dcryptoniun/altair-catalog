@@ -1,0 +1,23 @@
+[[apps]]
+slug = "bflat"
+name = "Bflat"
+publisher = "bflattened"
+summary = "C# as you know it but with Go-inspired tooling that produces small, selfcontained, and native executables out of the box."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/bflattened/bflat"
+repository = "https://github.com/bflattened/bflat"
+version = "8.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/bflat"
+github_repo = "bflattened/bflat"
+github_portable_asset = "bflat-{version}-windows-x64.zip"
+github_arm64_asset = "bflat-{version}-windows-arm64.zip"
+portable_available = true

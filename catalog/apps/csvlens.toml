@@ -1,0 +1,23 @@
+[[apps]]
+slug = "csvlens"
+name = "Csvlens"
+publisher = "YS-L"
+summary = "Command line csv viewer."
+categories = ["office-documents", "utilities", "foss-gems"]
+tags = ["office-documents", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/YS-L/csvlens"
+repository = "https://github.com/YS-L/csvlens"
+version = "0.15.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/csvlens"
+github_repo = "YS-L/csvlens"
+github_portable_asset = "csvlens-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "csvlens-aarch64-pc-windows-msvc.zip"
+portable_available = true

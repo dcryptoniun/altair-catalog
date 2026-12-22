@@ -1,0 +1,22 @@
+[[apps]]
+slug = "browseros"
+name = "BrowserOS"
+publisher = "browseros-ai"
+summary = "BrowserOS is an open-source chromium fork that runs AI agents natively. Your open-source, privacy-first alternative to ChatGPT Atlas, Perplexity Comet, Dia."
+categories = ["ai", "security", "foss-gems"]
+tags = ["ai", "security", "foss-gems", "desktop", "foss", "browser", "browseros"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/browseros-ai/BrowserOS"
+repository = "https://github.com/browseros-ai/BrowserOS"
+version = "0.51.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/browseros"
+github_repo = "browseros-ai/BrowserOS"
+github_setup_asset = "BrowserOS_v{version}_x64_installer.exe"
+portable_available = false

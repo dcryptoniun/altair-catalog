@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tabiew"
+name = "Tabiew"
+publisher = "shshemi"
+summary = "A lightweight TUI application to view and query tabular data files, such as CSV, TSV, and parquet."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/shshemi/tabiew"
+repository = "https://github.com/shshemi/tabiew"
+version = "0.16.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/tabiew"
+github_repo = "shshemi/tabiew"
+github_portable_asset = "tw-x86_64-pc-windows-msvc.exe"
+github_arm64_asset = "tw-aarch64-pc-windows-msvc.exe"
+portable_available = true

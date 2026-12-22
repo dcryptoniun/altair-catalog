@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fmodel"
+name = "FModel"
+publisher = "4sval"
+summary = "Archive explorer for Unreal Engine games that uses CUE4Parse as its core parsing library, providing robust support for the latest UE4 and UE5 archive formats."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss", "explorer"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/4sval/FModel"
+repository = "https://github.com/4sval/FModel"
+version = "4.4.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "games/fmodel"
+github_repo = "4sval/FModel"
+github_portable_asset = "FModel.zip"
+portable_available = true

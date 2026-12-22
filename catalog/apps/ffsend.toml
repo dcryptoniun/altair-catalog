@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ffsend"
+name = "Ffsend"
+publisher = "timvisee"
+summary = "Easily and securely share files from the command line. A fully featured Firefox Send client."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "firefox-send"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/timvisee/ffsend"
+repository = "https://github.com/timvisee/ffsend"
+version = "0.2.76"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/ffsend"
+github_repo = "timvisee/ffsend"
+github_portable_asset = "ffsend-v{version}-windows-x64-static.exe"
+portable_available = true

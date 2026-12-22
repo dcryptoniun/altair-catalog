@@ -1,0 +1,22 @@
+[[apps]]
+slug = "win11dragdroptaskbarfix"
+name = "Windows 11 Drag & Drop to the Taskbar"
+publisher = "HerMajestyDrMona"
+summary = "Fixes the missing 'Drag & Drop to the Taskbar' support in Windows 11."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "foss", "drag", "drop"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/HerMajestyDrMona/Windows11DragAndDropToTaskbarFix"
+repository = "https://github.com/HerMajestyDrMona/Windows11DragAndDropToTaskbarFix"
+version = "2.4.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/win11dragdroptaskbarfix"
+github_repo = "HerMajestyDrMona/Windows11DragAndDropToTaskbarFix"
+github_setup_asset = "Windows11DragAndDropToTaskbarFix.exe"
+portable_available = false

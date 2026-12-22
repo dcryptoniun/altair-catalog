@@ -1,0 +1,22 @@
+[[apps]]
+slug = "digital"
+name = "Digital"
+publisher = "hneemann"
+summary = "A digital logic designer and circuit simulator."
+categories = ["education", "foss-gems"]
+tags = ["education", "foss-gems", "desktop", "portable", "foss", "circuit", "digital-circuits"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/hneemann/Digital"
+repository = "https://github.com/hneemann/Digital"
+version = "0.31"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/digital"
+github_repo = "hneemann/Digital"
+github_portable_asset = "Digital.zip"
+portable_available = true

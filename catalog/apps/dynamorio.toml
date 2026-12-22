@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dynamorio"
+name = "Dynamorio"
+publisher = "DynamoRIO"
+summary = "DynamoRIO is a runtime code manipulation system that supports code transformations on any part of a program, while it executes."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "dynamorio"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause-Clear"
+homepage = "https://dynamorio.org"
+repository = "https://github.com/DynamoRIO/dynamorio"
+version = "11.92.20806"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/dynamorio"
+github_repo = "DynamoRIO/dynamorio"
+github_portable_asset = "DynamoRIO-Windows-{version}.zip"
+portable_available = true

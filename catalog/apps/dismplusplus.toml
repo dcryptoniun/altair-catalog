@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dismplusplus"
+name = "Dismplusplus"
+publisher = "Chuyu-Team"
+summary = "A gratis Windows utility similar to DISM, but with a GUI and based on CBS."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Chuyu-Team/Dism-Multi-language/"
+repository = "https://github.com/Chuyu-Team/Dism-Multi-language"
+version = "10.1.1002.1B"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/dismplusplus"
+github_repo = "Chuyu-Team/Dism-Multi-language"
+github_portable_asset = "Dism++{version}.zip"
+portable_available = true

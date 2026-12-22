@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lobster"
+name = "Lobster"
+publisher = "aardappel"
+summary = "The Lobster Programming Language."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://strlen.com/lobster"
+repository = "https://github.com/aardappel/lobster"
+version = "2026.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/lobster"
+github_repo = "aardappel/lobster"
+github_portable_asset = "lobster_windows_release.zip"
+portable_available = true

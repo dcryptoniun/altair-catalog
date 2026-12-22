@@ -1,0 +1,22 @@
+[[apps]]
+slug = "drmemory"
+name = "Drmemory"
+publisher = "DynamoRIO"
+summary = "Memory monitoring tool capable of identifying memory-related programming errors such as accesses of uninitialized/unaddressable/freed memory, double frees, memory leaks, handle."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-2.1-only"
+homepage = "https://drmemory.org"
+repository = "https://github.com/DynamoRIO/drmemory"
+version = "2.6.20799"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/drmemory"
+github_repo = "DynamoRIO/drmemory"
+github_portable_asset = "DrMemory-Windows-{version}.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "v2ray"
+name = "V2ray"
+publisher = "v2fly"
+summary = "A platform for building proxies to bypass network restrictions."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "cli", "portable", "foss", "proxy", "network"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.v2fly.org/en_US/"
+repository = "https://github.com/v2fly/v2ray-core"
+version = "5.53.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/v2ray"
+github_repo = "v2fly/v2ray-core"
+github_portable_asset = "v2ray-windows-64.zip"
+github_arm64_asset = "v2ray-windows-arm64-v8a.zip"
+portable_available = true

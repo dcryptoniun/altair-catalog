@@ -1,0 +1,23 @@
+[[apps]]
+slug = "migrate"
+name = "Migrate"
+publisher = "golang-migrate"
+summary = "Reads and applies migrations in correct order to a database."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "go", "golang"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/golang-migrate/migrate"
+repository = "https://github.com/golang-migrate/migrate"
+version = "4.20.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/migrate"
+github_repo = "golang-migrate/migrate"
+github_portable_asset = "migrate.windows-amd64.zip"
+github_arm64_asset = "migrate.windows-arm64.zip"
+portable_available = true

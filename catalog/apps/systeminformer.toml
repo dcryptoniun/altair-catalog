@@ -1,0 +1,22 @@
+[[apps]]
+slug = "systeminformer"
+name = "System Informer"
+publisher = "winsiderss"
+summary = "A powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "portable", "foss", "administrator"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://systeminformer.sourceforge.io/"
+repository = "https://github.com/winsiderss/systeminformer"
+version = "4.0.26241.138"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/systeminformer"
+github_repo = "winsiderss/systeminformer"
+github_portable_asset = "systeminformer-{version}-bin.zip"
+portable_available = true

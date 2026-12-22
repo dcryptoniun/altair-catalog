@@ -1,0 +1,23 @@
+[[apps]]
+slug = "picoclaw"
+name = "Picoclaw"
+publisher = "sipeed"
+summary = "Tiny, fast, and deployable AI assistant and agent framework in Go."
+categories = ["ai", "foss-gems"]
+tags = ["ai", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://picoclaw.io"
+repository = "https://github.com/sipeed/picoclaw"
+version = "0.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/picoclaw"
+github_repo = "sipeed/picoclaw"
+github_portable_asset = "picoclaw_Windows_x86_64.zip"
+github_arm64_asset = "picoclaw_Windows_arm64.zip"
+portable_available = true

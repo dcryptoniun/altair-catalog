@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tumblthree"
+name = "TumblThree"
+publisher = "TumblThreeApp"
+summary = "A Tumblr Backup Application."
+categories = ["backup-sync", "cloud", "foss-gems"]
+tags = ["backup-sync", "cloud", "foss-gems", "desktop", "portable", "foss", "csharp"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/TumblThreeApp/TumblThree"
+repository = "https://github.com/TumblThreeApp/TumblThree"
+version = "2.23.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "extras/tumblthree"
+github_repo = "TumblThreeApp/TumblThree"
+github_portable_asset = "TumblThree-v{version}-x64-Application.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gemini-api-cli"
+name = "Gemini API CLI"
+publisher = "google-gemini"
+summary = "CLI for the Gemini API."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "gemini", "gemini-api"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://aistudio.google.com/docs/cli"
+repository = "https://github.com/google-gemini/gemini-api-cli"
+version = "0.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/gemini-api-cli"
+github_repo = "google-gemini/gemini-api-cli"
+github_portable_asset = "gemini-api_Windows_x86_64.zip"
+github_arm64_asset = "gemini-api_Windows_arm64.zip"
+portable_available = true

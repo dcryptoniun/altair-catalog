@@ -1,0 +1,22 @@
+[[apps]]
+slug = "opennbs"
+name = "Minecraft Note Block Studio"
+publisher = "OpenNBS"
+summary = "An open-source Minecraft music maker."
+categories = ["gaming", "media", "foss-gems"]
+tags = ["gaming", "media", "foss-gems", "desktop", "portable", "foss", "minecraft"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://opennbs.org/"
+repository = "https://github.com/OpenNBS/NoteBlockStudio"
+version = "3.11.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/opennbs"
+github_repo = "OpenNBS/NoteBlockStudio"
+github_portable_asset = "Minecraft.Note.Block.Studio.zip"
+portable_available = true

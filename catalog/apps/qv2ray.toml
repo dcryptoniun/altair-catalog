@@ -1,0 +1,22 @@
+[[apps]]
+slug = "qv2ray"
+name = "Qv2ray"
+publisher = "Qv2ray"
+summary = "Graphical frontend for v2ray."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "portable", "foss", "v2ray"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Qv2ray/Qv2ray"
+repository = "https://github.com/Qv2ray/Qv2ray"
+version = "2.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/qv2ray"
+github_repo = "Qv2ray/Qv2ray"
+github_portable_asset = "Qv2ray-v{version}-Windows.7z"
+portable_available = true

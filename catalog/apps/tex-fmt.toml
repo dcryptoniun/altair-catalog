@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tex-fmt"
+name = "TeX Fmt"
+publisher = "WGUNDERWOOD"
+summary = "An extremely fast LaTeX formatter written in Rust."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "portable", "foss", "formatter"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/WGUNDERWOOD/tex-fmt"
+repository = "https://github.com/WGUNDERWOOD/tex-fmt"
+version = "0.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/tex-fmt"
+github_repo = "WGUNDERWOOD/tex-fmt"
+github_portable_asset = "tex-fmt-x86_64-windows.zip"
+github_arm64_asset = "tex-fmt-aarch64-windows.zip"
+portable_available = true

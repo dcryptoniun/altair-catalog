@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cloud-nuke"
+name = "Cloud Nuke"
+publisher = "gruntwork-io"
+summary = "A tool for cleaning up your cloud accounts by nuking (deleting) all resources within it."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://gruntwork.io/"
+repository = "https://github.com/gruntwork-io/cloud-nuke"
+version = "0.53.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/cloud-nuke"
+github_repo = "gruntwork-io/cloud-nuke"
+github_portable_asset = "cloud-nuke_windows_amd64.exe"
+portable_available = true

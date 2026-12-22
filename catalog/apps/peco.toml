@@ -1,0 +1,22 @@
+[[apps]]
+slug = "peco"
+name = "Peco"
+publisher = "peco"
+summary = "Simplistic interactive filtering tool."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/peco/peco"
+repository = "https://github.com/peco/peco"
+version = "0.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/peco"
+github_repo = "peco/peco"
+github_portable_asset = "peco_{version}_windows_amd64.zip"
+portable_available = true

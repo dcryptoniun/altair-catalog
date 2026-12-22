@@ -1,0 +1,23 @@
+[[apps]]
+slug = "easytier-gui"
+name = "EasyTier"
+publisher = "EasyTier"
+summary = "A simple, decentralized mesh VPN with WireGuard support. (GUI version)."
+categories = ["cloud", "security", "foss-gems"]
+tags = ["cloud", "security", "foss-gems", "desktop", "foss", "nat-traversal", "p2p"]
+badges = ["foss", "no-admin"]
+license = "LGPL-3.0"
+homepage = "https://github.com/EasyTier/EasyTier"
+repository = "https://github.com/EasyTier/EasyTier"
+version = "2.6.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/easytier-gui"
+github_repo = "EasyTier/EasyTier"
+github_setup_asset = "easytier-gui_{version}_x64-setup.exe"
+github_arm64_asset = "easytier-gui_{version}_arm64-setup.exe"
+portable_available = false

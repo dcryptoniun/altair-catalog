@@ -1,0 +1,23 @@
+[[apps]]
+slug = "window-switcher"
+name = "Window Switcher"
+publisher = "sigoden"
+summary = "Easily switch between windows of the same app with Alt+` (Backtick), also switch between apps with Alt+Tab."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/sigoden/window-switcher"
+repository = "https://github.com/sigoden/window-switcher"
+version = "1.20.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/window-switcher"
+github_repo = "sigoden/window-switcher"
+github_portable_asset = "window-switcher-v{version}-windows-64.zip"
+github_arm64_asset = "window-switcher-v{version}-windows-arm64.zip"
+portable_available = true

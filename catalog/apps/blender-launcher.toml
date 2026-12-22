@@ -1,0 +1,22 @@
+[[apps]]
+slug = "blender-launcher"
+name = "Blender Launcher"
+publisher = "Victor-IX"
+summary = "Standalone client for managing official builds of Blender 3D."
+categories = ["design", "productivity", "foss-gems"]
+tags = ["design", "productivity", "foss-gems", "desktop", "portable", "foss", "b3d"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Victor-IX/Blender-Launcher"
+repository = "https://github.com/Victor-IX/Blender-Launcher-V2"
+version = "2.8.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "extras/blender-launcher"
+github_repo = "Victor-IX/Blender-Launcher-V2"
+github_portable_asset = "Blender_Launcher_v{version}_Windows_x64.zip"
+portable_available = true

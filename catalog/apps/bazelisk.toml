@@ -1,0 +1,23 @@
+[[apps]]
+slug = "bazelisk"
+name = "Bazelisk"
+publisher = "bazelbuild"
+summary = "A user-friendly launcher for Bazel."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/bazelbuild/bazelisk"
+repository = "https://github.com/bazelbuild/bazelisk"
+version = "1.31.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/bazelisk"
+github_repo = "bazelbuild/bazelisk"
+github_portable_asset = "bazelisk-windows-amd64.exe"
+github_arm64_asset = "bazelisk-windows-arm64.exe"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openspades"
+name = "OpenSpades"
+publisher = "yvt"
+summary = "Voxel first-person shooter compatible with Ace of Spades 0.75."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "c-plus-plus", "game"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://openspades.yvt.jp/"
+repository = "https://github.com/yvt/openspades"
+version = "0.1.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/openspades"
+github_repo = "yvt/openspades"
+github_portable_asset = "OpenSpades-{version}-Windows.zip"
+portable_available = true

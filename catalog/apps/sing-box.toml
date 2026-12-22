@@ -1,0 +1,23 @@
+[[apps]]
+slug = "sing-box"
+name = "Sing Box"
+publisher = "SagerNet"
+summary = "The universal proxy platform."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://sing-box.sagernet.org/"
+repository = "https://github.com/SagerNet/sing-box"
+version = "1.14.10"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/sing-box"
+github_repo = "SagerNet/sing-box"
+github_portable_asset = "sing-box-{version}-windows-amd64.zip"
+github_arm64_asset = "sing-box-{version}-windows-arm64.zip"
+portable_available = true

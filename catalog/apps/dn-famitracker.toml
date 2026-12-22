@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dn-famitracker"
+name = "Dn-FamiTracker"
+publisher = "Dn-Programming-Core-Management"
+summary = "A fork of 0CC-FamiTracker that incorporates numerous fixes and features."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "nes", "famicom"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/Dn-Programming-Core-Management/Dn-FamiTracker"
+repository = "https://github.com/Dn-Programming-Core-Management/Dn-FamiTracker"
+version = "0.5.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/dn-famitracker"
+github_repo = "Dn-Programming-Core-Management/Dn-FamiTracker"
+github_portable_asset = "Dn-FamiTracker_v053_x64_Release.7z"
+portable_available = true

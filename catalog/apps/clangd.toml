@@ -1,0 +1,22 @@
+[[apps]]
+slug = "clangd"
+name = "Clangd"
+publisher = "clangd"
+summary = "Language server for C/C++, by the LLVM project."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "language-server", "cplusplus"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://clangd.llvm.org/"
+repository = "https://github.com/clangd/clangd"
+version = "23.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/clangd"
+github_repo = "clangd/clangd"
+github_portable_asset = "clangd-windows-{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "genact"
+name = "Genact"
+publisher = "svenstaro"
+summary = "A nonsense activity generator."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "fake", "nonsense"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://svenstaro.github.io/genact/"
+repository = "https://github.com/svenstaro/genact"
+version = "1.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/genact"
+github_repo = "svenstaro/genact"
+github_portable_asset = "genact-{version}-x86_64-pc-windows-msvc.exe"
+portable_available = true

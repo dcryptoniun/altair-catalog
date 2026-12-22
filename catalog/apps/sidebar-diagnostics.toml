@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sidebar-diagnostics"
+name = "Sidebar Diagnostics"
+publisher = "ArcadeRenegade"
+summary = "A simple sidebar that displays hardware diagnostic information."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/ArcadeRenegade/SidebarDiagnostics"
+repository = "https://github.com/ArcadeRenegade/SidebarDiagnostics"
+version = "3.6.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/sidebar-diagnostics"
+github_repo = "ArcadeRenegade/SidebarDiagnostics"
+github_portable_asset = "Standalone.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cloc"
+name = "Cloc"
+publisher = "AlDanial"
+summary = "Counts blank lines, comment lines, and physical lines of source code in many programming languages."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "cloc", "count-lines"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/AlDanial/cloc"
+repository = "https://github.com/AlDanial/cloc"
+version = "2.12"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/cloc"
+github_repo = "AlDanial/cloc"
+github_portable_asset = "cloc-{version}.exe"
+portable_available = true

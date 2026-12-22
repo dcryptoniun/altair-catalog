@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dasel"
+name = "Dasel"
+publisher = "TomWright"
+summary = "DAta-SELector. Command line utility for querying and modifying data structures inside JSON, TOML, YAML, ..."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss", "json", "yaml"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/TomWright/dasel"
+repository = "https://github.com/TomWright/dasel"
+version = "3.12.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/dasel"
+github_repo = "TomWright/dasel"
+github_setup_asset = "dasel_windows_amd64.exe"
+portable_available = false

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "rclone-ui"
+name = "Rclone UI"
+publisher = "rclone"
+summary = "The cross-platform GUI for rclone & S3."
+categories = ["backup-sync", "cloud", "foss-gems"]
+tags = ["backup-sync", "cloud", "foss-gems", "desktop", "portable", "foss", "nextui"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://rcloneui.com"
+repository = "https://github.com/rclone/rclone-ui"
+version = "4.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/rclone-ui"
+github_repo = "rclone/rclone-ui"
+github_portable_asset = "Rclone-UI-windows-x64-portable.zip"
+github_arm64_asset = "Rclone-UI-windows-arm64-portable.zip"
+portable_available = true

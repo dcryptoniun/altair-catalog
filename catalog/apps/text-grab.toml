@@ -1,0 +1,23 @@
+[[apps]]
+slug = "text-grab"
+name = "Text Grab"
+publisher = "TheJoeFin"
+summary = "Minimal Windows utility for copying and pasting any visible text, without internet access."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "foss", "ocr", "wpf"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/TheJoeFin/Text-Grab"
+repository = "https://github.com/TheJoeFin/Text-Grab"
+version = "4.17.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/text-grab"
+github_repo = "TheJoeFin/Text-Grab"
+github_setup_asset = "Text-Grab.exe"
+github_arm64_asset = "Text-Grab-arm64.exe"
+portable_available = false

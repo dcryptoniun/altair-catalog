@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tinynvidiaupdatechecker"
+name = "TinyNvidiaUpdateChecker"
+publisher = "HawaiiBeach"
+summary = "NVIDIA GPU driver updater."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "foss", "nvidia", "gpu"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/HawaiiBeach/TinyNvidiaUpdateChecker"
+repository = "https://github.com/HawaiiBeach/TinyNvidiaUpdateChecker"
+version = "1.30.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/tinynvidiaupdatechecker"
+github_repo = "HawaiiBeach/TinyNvidiaUpdateChecker"
+github_setup_asset = "TinyNvidiaUpdateChecker.exe"
+portable_available = false

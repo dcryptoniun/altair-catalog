@@ -1,0 +1,22 @@
+[[apps]]
+slug = "macrocreator"
+name = "Pullover's Macro Creator"
+publisher = "Pulover"
+summary = "Automation tool and script generator based on AutoHotkey language."
+categories = ["customization", "productivity", "foss-gems"]
+tags = ["customization", "productivity", "foss-gems", "desktop", "portable", "foss", "ahk"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://www.macrocreator.com"
+repository = "https://github.com/Pulover/PuloversMacroCreator"
+version = "5.4.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/macrocreator"
+github_repo = "Pulover/PuloversMacroCreator"
+github_portable_asset = "PuloversMacroCreator-Portable.zip"
+portable_available = true

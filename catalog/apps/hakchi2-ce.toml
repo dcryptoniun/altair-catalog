@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hakchi2-ce"
+name = "Hakchi"
+publisher = "TeamShinkansen"
+summary = "A modification for Nintendo Classic and Sega Mini systems to add additional games and content."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://hakchi.net/"
+repository = "https://github.com/TeamShinkansen/Hakchi2-CE"
+version = "3.9.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/hakchi2-ce"
+github_repo = "TeamShinkansen/Hakchi2-CE"
+github_portable_asset = "hakchi2-ce-{version}-portable.zip"
+portable_available = true

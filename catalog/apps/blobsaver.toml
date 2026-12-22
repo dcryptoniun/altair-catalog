@@ -1,0 +1,22 @@
+[[apps]]
+slug = "blobsaver"
+name = "blobsaver"
+publisher = "airsquared"
+summary = "A GUI and CLI app for automatically saving SHSH blobs."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss", "java", "javafx", "javafx-application"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/airsquared/blobsaver"
+repository = "https://github.com/airsquared/blobsaver"
+version = "3.6.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/blobsaver"
+github_repo = "airsquared/blobsaver"
+github_setup_asset = "blobsaver-{version}.exe"
+portable_available = false

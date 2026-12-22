@@ -1,0 +1,22 @@
+[[apps]]
+slug = "realesrgan-ncnn-vulkan"
+name = "Real ESRGAN Ncnn Vulkan"
+publisher = "xinntao"
+summary = "NCNN implementation of Real-ESRGAN image upscaling software."
+categories = ["hardware", "design", "foss-gems"]
+tags = ["hardware", "design", "foss-gems", "cli", "portable", "foss", "real-esrgan"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan"
+repository = "https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan"
+version = "0.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/realesrgan-ncnn-vulkan"
+github_repo = "xinntao/Real-ESRGAN-ncnn-vulkan"
+github_portable_asset = "realesrgan-ncnn-vulkan-v{version}-windows.zip"
+portable_available = true

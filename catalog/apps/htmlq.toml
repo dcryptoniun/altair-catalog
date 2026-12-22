@@ -1,0 +1,22 @@
+[[apps]]
+slug = "htmlq"
+name = "Htmlq"
+publisher = "mgdm"
+summary = "Like jq, but for HTML. (Uses CSS selectors to extract bits of content from HTML files)."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/mgdm/htmlq"
+repository = "https://github.com/mgdm/htmlq"
+version = "0.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/htmlq"
+github_repo = "mgdm/htmlq"
+github_portable_asset = "htmlq-x86_64-windows.zip"
+portable_available = true

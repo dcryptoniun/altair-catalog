@@ -1,0 +1,22 @@
+[[apps]]
+slug = "anx-reader"
+name = "Anx Reader"
+publisher = "Anxcye"
+summary = "A thoughtfully crafted e-book reader for book lovers."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "portable", "foss", "ebook-reader", "flutter"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Anxcye/anx-reader"
+repository = "https://github.com/Anxcye/anx-reader"
+version = "1.14.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/anx-reader"
+github_repo = "Anxcye/anx-reader"
+github_portable_asset = "Anx-Reader-windows-{version}.zip"
+portable_available = true

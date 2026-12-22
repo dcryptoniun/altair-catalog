@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openlens"
+name = "OpenLens"
+publisher = "MuhammedKalkan"
+summary = "build of the open source portion of Lens."
+categories = ["developer"]
+tags = ["developer", "desktop"]
+badges = ["no-admin"]
+license = "Freeware"
+homepage = "https://github.com/MuhammedKalkan/OpenLens"
+repository = "https://github.com/MuhammedKalkan/OpenLens"
+version = "6.5.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/openlens"
+github_repo = "MuhammedKalkan/OpenLens"
+github_setup_asset = "OpenLens-{version}.exe"
+portable_available = false

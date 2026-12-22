@@ -1,0 +1,22 @@
+[[apps]]
+slug = "replibyte"
+name = "Replibyte"
+publisher = "Qovery"
+summary = "Seed development database with real data."
+categories = ["backup-sync", "cloud", "foss-gems"]
+tags = ["backup-sync", "cloud", "foss-gems", "cli", "portable", "foss", "database"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://replibyte.com"
+repository = "https://github.com/Qovery/Replibyte"
+version = "0.10.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/replibyte"
+github_repo = "Qovery/Replibyte"
+github_portable_asset = "replibyte_v{version}_x86_64-pc-windows-gnu.exe.zip"
+portable_available = true

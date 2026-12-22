@@ -1,0 +1,22 @@
+[[apps]]
+slug = "windows-application-driver"
+name = "Windows Application Driver"
+publisher = "microsoft"
+summary = "Supports Selenium-like UI Test Automation on Windows Applications."
+categories = ["hardware", "productivity", "foss-gems"]
+tags = ["hardware", "productivity", "foss-gems", "cli", "foss", "appium", "ui-testing"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/microsoft/WinAppDriver"
+repository = "https://github.com/microsoft/WinAppDriver"
+version = "1.2.1"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/windows-application-driver"
+github_repo = "microsoft/WinAppDriver"
+github_setup_asset = "WindowsApplicationDriver_{version}.msi"
+portable_available = false

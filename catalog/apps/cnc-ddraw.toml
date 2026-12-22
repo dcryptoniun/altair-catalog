@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cnc-ddraw"
+name = "Cnc Ddraw"
+publisher = "FunkyFr3sh"
+summary = "cnc-ddraw can fix compatibility issues with older games, such as black screen, bad performance, crashes, or defective Alt+Tab. It does this by wrapping DirectDraw to renderers."
+categories = ["gaming", "design", "foss-gems"]
+tags = ["gaming", "design", "foss-gems", "cli", "portable", "foss", "borderless"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/CnCNet/cnc-ddraw"
+repository = "https://github.com/FunkyFr3sh/cnc-ddraw"
+version = "7.1.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "games/cnc-ddraw"
+github_repo = "FunkyFr3sh/cnc-ddraw"
+github_portable_asset = "cnc-ddraw.zip"
+portable_available = true

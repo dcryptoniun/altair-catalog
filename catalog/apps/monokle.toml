@@ -1,0 +1,22 @@
+[[apps]]
+slug = "monokle"
+name = "Monokle"
+publisher = "kubeshop"
+summary = "K8s tool for creating, validating, debugging and managing manifests."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss", "kubernetes", "ide", "helm"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://kubeshop.github.io/monokle"
+repository = "https://github.com/kubeshop/monokle"
+version = "2.4.8"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/monokle"
+github_repo = "kubeshop/monokle"
+github_setup_asset = "Monokle-win-{version}-x64.exe"
+portable_available = false

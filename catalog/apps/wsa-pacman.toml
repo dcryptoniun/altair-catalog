@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wsa-pacman"
+name = "WSA Package Manager"
+publisher = "alesimula"
+summary = "A GUI package manager and package installer for Windows Subsystem for Android (WSA)."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/alesimula/wsa_pacman"
+repository = "https://github.com/alesimula/wsa_pacman"
+version = "1.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/wsa-pacman"
+github_repo = "alesimula/wsa_pacman"
+github_portable_asset = "WSA-pacman-v{version}-portable.zip"
+portable_available = true

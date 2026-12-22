@@ -1,0 +1,22 @@
+[[apps]]
+slug = "argocd"
+name = "Argo CD"
+publisher = "argoproj"
+summary = "CLI for ArgoCD - declarative, GitOps continuous delivery tool for Kubernetes."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "argo", "kubernetes"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://argo-cd.readthedocs.io"
+repository = "https://github.com/argoproj/argo-cd"
+version = "3.6.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/argocd"
+github_repo = "argoproj/argo-cd"
+github_portable_asset = "argocd-windows-amd64.exe"
+portable_available = true

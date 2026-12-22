@@ -1,0 +1,22 @@
+[[apps]]
+slug = "colorcontrol"
+name = "ColorControl"
+publisher = "Maassoft"
+summary = "Easily change NVIDIA display settings and/or control LG TV's."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Maassoft/ColorControl"
+repository = "https://github.com/Maassoft/ColorControl"
+version = "11.0.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/colorcontrol"
+github_repo = "Maassoft/ColorControl"
+github_portable_asset = "ColorControl.zip"
+portable_available = true

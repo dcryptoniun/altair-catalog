@@ -1,0 +1,22 @@
+[[apps]]
+slug = "axolotl-launcher"
+name = "Axolotl Launcher"
+publisher = "Axolotl-Launcher"
+summary = "Free and open-source Minecraft Java Edition launcher with Modrinth and CurseForge integration."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss", "minecraft"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://axlmc.org"
+repository = "https://github.com/Axolotl-Launcher/Axolotl"
+version = "1.11.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/axolotl-launcher"
+github_repo = "Axolotl-Launcher/Axolotl"
+github_portable_asset = "Axolotl_Launcher_{version}_x64_portable.zip"
+portable_available = true

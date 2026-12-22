@@ -1,0 +1,23 @@
+[[apps]]
+slug = "task"
+name = "Task"
+publisher = "go-task"
+summary = "A task runner / simpler Make alternative written in Go."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "go", "make"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://taskfile.dev/"
+repository = "https://github.com/go-task/task"
+version = "3.55.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/task"
+github_repo = "go-task/task"
+github_portable_asset = "task_windows_amd64.zip"
+github_arm64_asset = "task_windows_arm64.zip"
+portable_available = true

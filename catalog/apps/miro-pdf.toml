@@ -1,0 +1,22 @@
+[[apps]]
+slug = "miro-pdf"
+name = "Miro PDF"
+publisher = "vincent-uden"
+summary = "A native pdf viewer with configurable keybindings."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "foss", "mupdf", "pdf-viewer"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/vincent-uden/miro"
+repository = "https://github.com/vincent-uden/miro"
+version = "0.12.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/miro-pdf"
+github_repo = "vincent-uden/miro"
+github_setup_asset = "miro-pdf.exe"
+portable_available = false

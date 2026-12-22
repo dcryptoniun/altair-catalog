@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fission-cli"
+name = "Fission CLI"
+publisher = "fission"
+summary = "Fast and Simple Serverless Functions for Kubernetes."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "kubernetes"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://fission.io/"
+repository = "https://github.com/fission/fission"
+version = "1.27.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/fission-cli"
+github_repo = "fission/fission"
+github_portable_asset = "fission-v{version}-windows-amd64.exe"
+portable_available = true

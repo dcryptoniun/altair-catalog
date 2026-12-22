@@ -1,0 +1,22 @@
+[[apps]]
+slug = "broot"
+name = "Broot"
+publisher = "Canop"
+summary = "A new way to see and navigate directory trees."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://dystroy.org/broot/"
+repository = "https://github.com/Canop/broot"
+version = "1.63.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/broot"
+github_repo = "Canop/broot"
+github_portable_asset = "broot_{version}.zip"
+portable_available = true

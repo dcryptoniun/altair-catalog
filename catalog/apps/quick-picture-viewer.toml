@@ -1,0 +1,22 @@
+[[apps]]
+slug = "quick-picture-viewer"
+name = "Quick Picture Viewer"
+publisher = "ModuleArt"
+summary = "A lightweight, versatile desktop photo viewer."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss", "image-viewer", "winforms"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://moduleart.github.io/"
+repository = "https://github.com/ModuleArt/quick-picture-viewer"
+version = "3.1.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "extras/quick-picture-viewer"
+github_repo = "ModuleArt/quick-picture-viewer"
+github_setup_asset = "QuickPictureViewer-Setup.exe"
+portable_available = false

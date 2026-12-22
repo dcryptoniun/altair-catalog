@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ytdlp-interface"
+name = "Ytdlp Interface"
+publisher = "ErrorFlynn"
+summary = "Windows graphical interface for yt-dlp, designed as a simple YouTube downloader."
+categories = ["cloud", "media", "foss-gems"]
+tags = ["cloud", "media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ErrorFlynn/ytdlp-interface"
+repository = "https://github.com/ErrorFlynn/ytdlp-interface"
+version = "2.21.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/ytdlp-interface"
+github_repo = "ErrorFlynn/ytdlp-interface"
+github_portable_asset = "ytdlp-interface.7z"
+portable_available = true

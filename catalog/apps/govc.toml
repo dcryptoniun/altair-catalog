@@ -1,0 +1,23 @@
+[[apps]]
+slug = "govc"
+name = "Govc"
+publisher = "vmware"
+summary = "A vSphere CLI built on top of govmomi."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "vmware", "go"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/vmware/govmomi"
+repository = "https://github.com/vmware/govmomi"
+version = "0.56.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/govc"
+github_repo = "vmware/govmomi"
+github_portable_asset = "govc_Windows_x86_64.zip"
+github_arm64_asset = "govc_Windows_arm64.zip"
+portable_available = true

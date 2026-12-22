@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tailspin"
+name = "Tailspin"
+publisher = "bensadeh"
+summary = "A log file highlighter."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "tail", "log"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/bensadeh/tailspin"
+repository = "https://github.com/bensadeh/tailspin"
+version = "7.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/tailspin"
+github_repo = "bensadeh/tailspin"
+github_portable_asset = "tailspin-x86_64-pc-windows-msvc.zip"
+portable_available = true

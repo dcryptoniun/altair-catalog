@@ -1,0 +1,22 @@
+[[apps]]
+slug = "chezscheme"
+name = "ChezScheme"
+publisher = "cisco"
+summary = "A programming language and an implementation of that language, with supporting tools and documentation."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://cisco.github.io/ChezScheme/"
+repository = "https://github.com/cisco/ChezScheme"
+version = "10.4.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/chezscheme"
+github_repo = "cisco/ChezScheme"
+github_setup_asset = "ChezScheme{version}.exe"
+portable_available = false

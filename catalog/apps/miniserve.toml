@@ -1,0 +1,22 @@
+[[apps]]
+slug = "miniserve"
+name = "Miniserve"
+publisher = "svenstaro"
+summary = "a CLI tool to serve files and dirs over HTTP."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "serve"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/svenstaro/miniserve"
+repository = "https://github.com/svenstaro/miniserve"
+version = "0.35.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/miniserve"
+github_repo = "svenstaro/miniserve"
+github_portable_asset = "miniserve-{version}-x86_64-pc-windows-msvc.exe"
+portable_available = true

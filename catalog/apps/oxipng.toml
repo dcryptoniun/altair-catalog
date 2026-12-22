@@ -1,0 +1,22 @@
+[[apps]]
+slug = "oxipng"
+name = "Oxipng"
+publisher = "oxipng"
+summary = "Multi-threaded lossless PNG optimizer."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "image-compression"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/oxipng/oxipng"
+repository = "https://github.com/oxipng/oxipng"
+version = "10.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/oxipng"
+github_repo = "oxipng/oxipng"
+github_portable_asset = "oxipng-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

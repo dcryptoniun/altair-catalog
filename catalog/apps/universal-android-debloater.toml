@@ -1,0 +1,22 @@
+[[apps]]
+slug = "universal-android-debloater"
+name = "Universal Android Debloater"
+publisher = "0x192"
+summary = "A GUI to debloat non-rooted android devices using ADB."
+categories = ["security", "hardware", "foss-gems"]
+tags = ["security", "hardware", "foss-gems", "desktop", "foss", "android", "privacy"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/0x192/universal-android-debloater"
+repository = "https://github.com/0x192/universal-android-debloater"
+version = "0.5.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/universal-android-debloater"
+github_repo = "0x192/universal-android-debloater"
+github_setup_asset = "uad_gui-windows.exe"
+portable_available = false

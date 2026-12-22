@@ -1,0 +1,22 @@
+[[apps]]
+slug = "marp"
+name = "Marp"
+publisher = "marp-team"
+summary = "A CLI interface for Marp and Marpit based converters."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "cli", "portable", "foss", "markdown"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/marp-team/marp-cli"
+repository = "https://github.com/marp-team/marp-cli"
+version = "4.5.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/marp"
+github_repo = "marp-team/marp-cli"
+github_portable_asset = "marp-cli-v{version}-win.zip"
+portable_available = true

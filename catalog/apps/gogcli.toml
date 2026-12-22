@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gogcli"
+name = "Gogcli"
+publisher = "openclaw"
+summary = "Fast, script-friendly CLI for Gmail, Drive, Calendar, and other Google Workspace apps."
+categories = ["cloud", "productivity", "foss-gems"]
+tags = ["cloud", "productivity", "foss-gems", "cli", "portable", "foss", "gcal"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://gogcli.sh"
+repository = "https://github.com/openclaw/gogcli"
+version = "0.50.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/gogcli"
+github_repo = "openclaw/gogcli"
+github_portable_asset = "gogcli_{version}_windows_amd64.zip"
+github_arm64_asset = "gogcli_{version}_windows_arm64.zip"
+portable_available = true

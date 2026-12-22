@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kotlin-native"
+name = "Kotlin Native"
+publisher = "JetBrains"
+summary = "An LLVM backend for the Kotlin compiler, runtime implementation, and native code generation facility using the LLVM toolchain for native binaries runnable without a virtual."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "kotlin", "programming-language"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://kotlinlang.org"
+repository = "https://github.com/JetBrains/kotlin"
+version = "2.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/kotlin-native"
+github_repo = "JetBrains/kotlin"
+github_portable_asset = "kotlin-native-prebuilt-windows-x86_64-{version}.zip"
+portable_available = true

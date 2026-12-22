@@ -1,0 +1,23 @@
+[[apps]]
+slug = "mage"
+name = "Mage"
+publisher = "magefile"
+summary = "A make/rake-like build tool for Go."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "make", "buildscript"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://magefile.org"
+repository = "https://github.com/magefile/mage"
+version = "1.17.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/mage"
+github_repo = "magefile/mage"
+github_portable_asset = "mage_{version}_Windows-64bit.zip"
+github_arm64_asset = "mage_{version}_Windows-arm64.zip"
+portable_available = true

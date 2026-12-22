@@ -1,0 +1,22 @@
+[[apps]]
+slug = "macast"
+name = "Macast"
+publisher = "xfangfang"
+summary = "A tool which uses mpv as DLNA Media Renderer and allows you to push videos, pictures or music from your mobile phone to your computer."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss", "mpv", "dlna"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/xfangfang/Macast"
+repository = "https://github.com/xfangfang/Macast"
+version = "0.7"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/macast"
+github_repo = "xfangfang/Macast"
+github_setup_asset = "Macast-Windows-v{version}.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "doom-retro"
+name = "DOOM Retro"
+publisher = "bradharding"
+summary = "A classic redefined DOOM source port."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss", "doom"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.doomretro.com/"
+repository = "https://github.com/bradharding/doomretro"
+version = "6.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "games/doom-retro"
+github_repo = "bradharding/doomretro"
+github_portable_asset = "doomretro-{version}-win64.zip"
+portable_available = true

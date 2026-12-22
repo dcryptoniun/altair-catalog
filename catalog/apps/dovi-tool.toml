@@ -1,0 +1,23 @@
+[[apps]]
+slug = "dovi-tool"
+name = "Dovi Tool"
+publisher = "quietvoid"
+summary = "A CLI tool combining multiple utilities for working with Dolby Vision."
+categories = ["hardware", "media", "foss-gems"]
+tags = ["hardware", "media", "foss-gems", "desktop", "portable", "foss", "hdr"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/quietvoid/dovi_tool"
+repository = "https://github.com/quietvoid/dovi_tool"
+version = "2.3.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/dovi-tool"
+github_repo = "quietvoid/dovi_tool"
+github_portable_asset = "dovi_tool-{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "dovi_tool-{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

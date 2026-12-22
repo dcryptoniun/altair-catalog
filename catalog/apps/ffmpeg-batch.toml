@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ffmpeg-batch"
+name = "FFmpeg Batch"
+publisher = "eibols"
+summary = "An ffmpeg gui with batch processing, video downloading, and more."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss", "video", "audio"]
+badges = ["foss", "no-admin"]
+license = "LGPL-2.1"
+homepage = "https://github.com/eibol/ffmpeg_batch"
+repository = "https://github.com/eibols/ffmpeg_batch"
+version = "3.4.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/ffmpeg-batch"
+github_repo = "eibols/ffmpeg_batch"
+github_setup_asset = "FFBatch_AV_Converter_{version}_64bit.exe"
+portable_available = false

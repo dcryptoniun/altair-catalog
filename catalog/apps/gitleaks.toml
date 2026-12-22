@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gitleaks"
+name = "Gitleaks"
+publisher = "gitleaks"
+summary = "SAST tool for detecting and preventing hardcoded secrets like passwords, api keys, and tokens in git repos."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "security-tools"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://gitleaks.io"
+repository = "https://github.com/gitleaks/gitleaks"
+version = "8.30.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/gitleaks"
+github_repo = "gitleaks/gitleaks"
+github_portable_asset = "gitleaks_{version}_windows_x64.zip"
+github_arm64_asset = "gitleaks_{version}_windows_arm64.zip"
+portable_available = true

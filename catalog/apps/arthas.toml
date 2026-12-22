@@ -1,0 +1,22 @@
+[[apps]]
+slug = "arthas"
+name = "Arthas"
+publisher = "alibaba"
+summary = "Arthas is a Java Diagnostic tool open sourced by Alibaba."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "java", "agent"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://arthas.aliyun.com/"
+repository = "https://github.com/alibaba/arthas"
+version = "4.3.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/arthas"
+github_repo = "alibaba/arthas"
+github_portable_asset = "arthas-bin.zip"
+portable_available = true

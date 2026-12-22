@@ -1,0 +1,22 @@
+[[apps]]
+slug = "luanti"
+name = "Luanti"
+publisher = "luanti-org"
+summary = "An open source voxel game-creation platform with easy modding and game creation (formerly Minetest)."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss", "c-plus-plus"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-2.1-or-later"
+homepage = "https://www.luanti.org/"
+repository = "https://github.com/luanti-org/luanti"
+version = "5.18.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "games/luanti"
+github_repo = "luanti-org/luanti"
+github_portable_asset = "luanti-{version}-win64.zip"
+portable_available = true

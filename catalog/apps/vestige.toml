@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vestige"
+name = "Vestige"
+publisher = "samvallad33"
+summary = "A local-first guardrail and causal memory ledger for AI coding agents."
+categories = ["ai", "finance", "foss-gems"]
+tags = ["ai", "finance", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://samvallad33.github.io/vestige/"
+repository = "https://github.com/samvallad33/vestige"
+version = "7.2.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "main/vestige"
+github_repo = "samvallad33/vestige"
+github_portable_asset = "vestige-mcp-x86_64-pc-windows-msvc.zip"
+portable_available = true

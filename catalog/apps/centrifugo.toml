@@ -1,0 +1,22 @@
+[[apps]]
+slug = "centrifugo"
+name = "Centrifugo"
+publisher = "centrifugal"
+summary = "Language-agnostic real-time messaging server. Centrifugo supports at moment: Websocket and SockJS."
+categories = ["communication", "media", "foss-gems"]
+tags = ["communication", "media", "foss-gems", "cli", "portable", "foss", "websocket"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://centrifugal.dev"
+repository = "https://github.com/centrifugal/centrifugo"
+version = "6.10.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/centrifugo"
+github_repo = "centrifugal/centrifugo"
+github_portable_asset = "centrifugo_{version}_windows_amd64.zip"
+portable_available = true

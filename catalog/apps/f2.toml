@@ -1,0 +1,22 @@
+[[apps]]
+slug = "f2"
+name = "f2"
+publisher = "ayoisaiah"
+summary = "Batch renaming files and directories quickly and safely."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "golang"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://f2.freshman.tech"
+repository = "https://github.com/ayoisaiah/f2"
+version = "2.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/f2"
+github_repo = "ayoisaiah/f2"
+github_portable_asset = "f2_{version}_windows_amd64.zip"
+portable_available = true

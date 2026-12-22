@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rga"
+name = "Rga"
+publisher = "phiresky"
+summary = "ripgrep-all: ripgrep, but also search in PDFs, E-Books, Office documents, zip, tar.gz, etc."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-or-later"
+homepage = "https://github.com/phiresky/ripgrep-all"
+repository = "https://github.com/phiresky/ripgrep-all"
+version = "0.10.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/rga"
+github_repo = "phiresky/ripgrep-all"
+github_portable_asset = "ripgrep_all-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

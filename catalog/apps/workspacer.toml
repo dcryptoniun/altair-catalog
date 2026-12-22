@@ -1,0 +1,22 @@
+[[apps]]
+slug = "workspacer"
+name = "workspacer"
+publisher = "workspacer"
+summary = "A tiling window manager for Windows 10."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "portable", "foss", "tiling-window-manager"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://workspacer.org"
+repository = "https://github.com/workspacer/workspacer"
+version = "0.9.11"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/workspacer"
+github_repo = "workspacer/workspacer"
+github_portable_asset = "workspacer-{version}-stable.zip"
+portable_available = true

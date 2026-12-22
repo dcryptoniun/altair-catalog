@@ -1,0 +1,22 @@
+[[apps]]
+slug = "awakened-poe-trade"
+name = "Awakened PoE Trade"
+publisher = "SnosMe"
+summary = "Price-checking tool for Path of Exile items."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss", "vue", "electron", "pathofexile"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/SnosMe/awakened-poe-trade"
+repository = "https://github.com/SnosMe/awakened-poe-trade"
+version = "3.30.103"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "games/awakened-poe-trade"
+github_repo = "SnosMe/awakened-poe-trade"
+github_setup_asset = "Awakened-PoE-Trade-{version}.exe"
+portable_available = false

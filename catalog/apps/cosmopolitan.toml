@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cosmopolitan"
+name = "Cosmopolitan"
+publisher = "jart"
+summary = "Cosmopolitan C/C++ toolchain + Cosmos POSIX userland."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "cli", "portable", "foss", "polyglot", "containers"]
+badges = ["foss", "portable", "no-admin"]
+license = "ISC"
+homepage = "https://github.com/jart/cosmopolitan"
+repository = "https://github.com/jart/cosmopolitan"
+version = "5.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/cosmopolitan"
+github_repo = "jart/cosmopolitan"
+github_portable_asset = "cosmocc-{version}.zip"
+portable_available = true

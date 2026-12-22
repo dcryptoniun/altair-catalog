@@ -1,0 +1,23 @@
+[[apps]]
+slug = "eksctl"
+name = "Eksctl"
+publisher = "eksctl-io"
+summary = "A simple CLI tool for creating clusters on EKS - Amazon’s new managed Kubernetes service for EC2."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "kubernetes"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://eksctl.io"
+repository = "https://github.com/eksctl-io/eksctl"
+version = "0.234.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/eksctl"
+github_repo = "eksctl-io/eksctl"
+github_portable_asset = "eksctl_Windows_amd64.zip"
+github_arm64_asset = "eksctl_Windows_arm64.zip"
+portable_available = true

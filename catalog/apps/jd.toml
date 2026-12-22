@@ -1,0 +1,23 @@
+[[apps]]
+slug = "jd"
+name = "jd"
+publisher = "josephburnett"
+summary = "jd is a commandline utility and Go library for diffing and patching JSON values."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss", "diff", "json"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/josephburnett/jd"
+repository = "https://github.com/josephburnett/jd"
+version = "2.5.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/jd"
+github_repo = "josephburnett/jd"
+github_setup_asset = "jd-amd64-windows.exe"
+github_arm64_asset = "jd-arm64-windows.exe"
+portable_available = false

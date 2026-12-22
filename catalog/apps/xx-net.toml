@@ -1,0 +1,22 @@
+[[apps]]
+slug = "xx-net"
+name = "XX-Net"
+publisher = "XX-net"
+summary = "An HTTP/HTTPS MITM proxy to circumvent Internet censorship, successor of GoAgent."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "portable", "foss", "goagent"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://github.com/XX-net/XX-Net"
+repository = "https://github.com/XX-net/XX-Net"
+version = "5.16.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/xx-net"
+github_repo = "XX-net/XX-Net"
+github_portable_asset = "XX-Net-win10-{version}.zip"
+portable_available = true

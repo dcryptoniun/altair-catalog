@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hatch"
+name = "Hatch"
+publisher = "pypa"
+summary = "A modern, extensible Python project manager."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "python"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://hatch.pypa.io"
+repository = "https://github.com/pypa/hatch"
+version = "1.18.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/hatch"
+github_repo = "pypa/hatch"
+github_portable_asset = "hatch-x86_64-pc-windows-msvc.zip"
+portable_available = true

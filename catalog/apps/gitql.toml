@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gitql"
+name = "Gitql"
+publisher = "AmrDeveloper"
+summary = "SQL like lanuage to perform queries on .git files."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "git"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://amrdeveloper.github.io/GQL/"
+repository = "https://github.com/AmrDeveloper/GQL"
+version = "0.43.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/gitql"
+github_repo = "AmrDeveloper/GQL"
+github_portable_asset = "gql-x86_64-windows.exe"
+portable_available = true

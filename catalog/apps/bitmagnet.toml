@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bitmagnet"
+name = "Bitmagnet"
+publisher = "bitmagnet-io"
+summary = "A self-hosted BitTorrent indexer, DHT crawler, content classifier and torrent search engine with web UI, GraphQL API and Servarr stack integration."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "cli", "portable", "foss", "bittorrent"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://bitmagnet.io/"
+repository = "https://github.com/bitmagnet-io/bitmagnet"
+version = "0.10.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/bitmagnet"
+github_repo = "bitmagnet-io/bitmagnet"
+github_portable_asset = "bitmagnet_{version}_windows_x86_64.zip"
+portable_available = true

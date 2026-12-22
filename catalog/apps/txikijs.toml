@@ -1,0 +1,22 @@
+[[apps]]
+slug = "txikijs"
+name = "Txiki.js"
+publisher = "saghul"
+summary = "A tiny JavaScript runtime."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "libuv", "quickjs"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://txikijs.org"
+repository = "https://github.com/saghul/txiki.js"
+version = "26.11.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/txikijs"
+github_repo = "saghul/txiki.js"
+github_portable_asset = "txiki-windows-x86_64.zip"
+portable_available = true

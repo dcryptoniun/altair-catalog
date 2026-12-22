@@ -1,0 +1,23 @@
+[[apps]]
+slug = "mailpit"
+name = "Mailpit"
+publisher = "axllent"
+summary = "An email and SMTP testing tool with API for developers."
+categories = ["communication", "developer", "foss-gems"]
+tags = ["communication", "developer", "foss-gems", "cli", "portable", "foss", "email-testing"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://mailpit.axllent.org"
+repository = "https://github.com/axllent/mailpit"
+version = "1.35.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/mailpit"
+github_repo = "axllent/mailpit"
+github_portable_asset = "mailpit-windows-amd64.zip"
+github_arm64_asset = "mailpit-windows-arm64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "curlie"
+name = "Curlie"
+publisher = "rs"
+summary = "The power of curl, the ease of use of httpie."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "curl"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://rs.github.io/curlie"
+repository = "https://github.com/rs/curlie"
+version = "1.8.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/curlie"
+github_repo = "rs/curlie"
+github_portable_asset = "curlie_{version}_windows_amd64.zip"
+github_arm64_asset = "curlie_{version}_windows_arm64.zip"
+portable_available = true

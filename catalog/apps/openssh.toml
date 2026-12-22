@@ -1,0 +1,23 @@
+[[apps]]
+slug = "openssh"
+name = "Openssh"
+publisher = "PowerShell"
+summary = "The premier connectivity tool for remote login with the SSH protocol. (Microsoft build)."
+categories = ["security", "utilities"]
+tags = ["security", "utilities", "cli", "portable", "ssh"]
+badges = ["portable", "no-admin"]
+license = "SSH-OpenSSH"
+homepage = "https://www.openssh.com"
+repository = "https://github.com/PowerShell/Win32-OpenSSH"
+version = "10.4.0.0p1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/openssh"
+github_repo = "PowerShell/Win32-OpenSSH"
+github_portable_asset = "OpenSSH-Win64.zip"
+github_arm64_asset = "OpenSSH-ARM64.zip"
+portable_available = true

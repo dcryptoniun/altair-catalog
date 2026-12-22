@@ -1,0 +1,22 @@
+[[apps]]
+slug = "git-branchless"
+name = "Git Branchless"
+publisher = "arxanas"
+summary = "A suite of tools that enhances Git in several ways."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "git"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/arxanas/git-branchless"
+repository = "https://github.com/arxanas/git-branchless"
+version = "0.11.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/git-branchless"
+github_repo = "arxanas/git-branchless"
+github_portable_asset = "git-branchless-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

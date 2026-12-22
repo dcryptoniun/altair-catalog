@@ -1,0 +1,23 @@
+[[apps]]
+slug = "xerj"
+name = "Xerj"
+publisher = "xerj-org"
+summary = "AI search engine and MCP server for bots and agents."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss", "elasticsearch"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://xerj.org"
+repository = "https://github.com/xerj-org/xerj"
+version = "1.0.0-rc.107"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/xerj"
+github_repo = "xerj-org/xerj"
+github_portable_asset = "xerj-{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "xerj-{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

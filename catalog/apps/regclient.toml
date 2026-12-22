@@ -1,0 +1,22 @@
+[[apps]]
+slug = "regclient"
+name = "Regclient"
+publisher = "regclient"
+summary = "Command line interface and tools for the regclient Go library (regctl, regbot, regsync)."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss", "docker", "registry"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://regclient.org/"
+repository = "https://github.com/regclient/regclient"
+version = "0.12.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/regclient"
+github_repo = "regclient/regclient"
+github_setup_asset = "regctl-windows-amd64.exe"
+portable_available = false

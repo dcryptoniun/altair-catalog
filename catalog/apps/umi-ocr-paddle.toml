@@ -1,0 +1,22 @@
+[[apps]]
+slug = "umi-ocr-paddle"
+name = "Umi-OCR"
+publisher = "hiroi-sora"
+summary = "OCR software, free and offline. (Paddle)."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "foss", "paddleocr", "ocr"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/hiroi-sora/Umi-OCR"
+repository = "https://github.com/hiroi-sora/Umi-OCR"
+version = "2.1.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/umi-ocr-paddle"
+github_repo = "hiroi-sora/Umi-OCR"
+github_setup_asset = "Umi-OCR_Paddle_v{version}.7z.exe"
+portable_available = false

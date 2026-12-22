@@ -1,0 +1,22 @@
+[[apps]]
+slug = "collapse-launcher"
+name = "Collapse Launcher"
+publisher = "CollapseLauncher"
+summary = "An advanced open-source launcher for miHoYo games."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "game-launcher", "genshin-impact"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/CollapseLauncher/Collapse"
+repository = "https://github.com/CollapseLauncher/Collapse"
+version = "1.84.11"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/collapse-launcher"
+github_repo = "CollapseLauncher/Collapse"
+github_portable_asset = "CL-{version}_Portable.7z"
+portable_available = true

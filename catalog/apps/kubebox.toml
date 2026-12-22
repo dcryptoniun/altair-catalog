@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kubebox"
+name = "Kubebox"
+publisher = "astefanutti"
+summary = "Terminal and Web console for Kubernetes."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss", "kubernetes", "terminal", "console"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/astefanutti/kubebox"
+repository = "https://github.com/astefanutti/kubebox"
+version = "0.10.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/kubebox"
+github_repo = "astefanutti/kubebox"
+github_setup_asset = "kubebox-windows.exe"
+portable_available = false

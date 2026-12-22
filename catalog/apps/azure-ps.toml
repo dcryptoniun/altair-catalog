@@ -1,0 +1,22 @@
+[[apps]]
+slug = "azure-ps"
+name = "Azure Ps"
+publisher = "Azure"
+summary = "PowerShell cmdlets for developers and administrators to develop, deploy and manage Microsoft Azure applications."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "foss", "azure", "powershell", "arm"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://aka.ms/azpsdocs"
+repository = "https://github.com/Azure/azure-powershell"
+version = "17.1.0.41426"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/azure-ps"
+github_repo = "Azure/azure-powershell"
+github_setup_asset = "Az-Cmdlets-{version}-x64.msi"
+portable_available = false

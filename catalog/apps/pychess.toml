@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pychess"
+name = "PyChess"
+publisher = "pychess"
+summary = "A chess client for Linux and Windows."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss", "chess", "pgn"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://pychess.github.io/"
+repository = "https://github.com/pychess/pychess"
+version = "1.1.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "games/pychess"
+github_repo = "pychess/pychess"
+github_setup_asset = "pychess-{version}-mingw_x86_64_msvcrt_gnu.msi"
+portable_available = false

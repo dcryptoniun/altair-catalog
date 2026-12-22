@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jadx"
+name = "JADX GUI"
+publisher = "skylot"
+summary = "Dex to Java decompiler."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "portable", "foss", "android"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/skylot/jadx"
+repository = "https://github.com/skylot/jadx"
+version = "1.5.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/jadx"
+github_repo = "skylot/jadx"
+github_portable_asset = "jadx-{version}.zip"
+portable_available = true

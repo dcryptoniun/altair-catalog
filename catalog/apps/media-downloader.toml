@@ -1,0 +1,22 @@
+[[apps]]
+slug = "media-downloader"
+name = "Media Downloader"
+publisher = "mhogomchungu"
+summary = "A Qt/C++ front-end to yt-dlp, youtube-dl, gallery-dl, lux, you-get, svtplay-dl, aria2c, wget and safari books."
+categories = ["cloud", "media", "foss-gems"]
+tags = ["cloud", "media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/mhogomchungu/media-downloader"
+repository = "https://github.com/mhogomchungu/media-downloader"
+version = "5.6.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/media-downloader"
+github_repo = "mhogomchungu/media-downloader"
+github_portable_asset = "MediaDownloaderQt6-{version}.zip"
+portable_available = true

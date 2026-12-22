@@ -1,0 +1,23 @@
+[[apps]]
+slug = "kiota"
+name = "Kiota"
+publisher = "microsoft"
+summary = "Kiota is a command line tool for generating an API client to call any OpenAPI described API you are interested in. The goal is to eliminate the need to take a dependency on a."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "openapi"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://aka.ms/kiota/docs"
+repository = "https://github.com/microsoft/kiota"
+version = "1.40.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/kiota"
+github_repo = "microsoft/kiota"
+github_portable_asset = "win-x64.zip"
+github_arm64_asset = "win-arm64.zip"
+portable_available = true

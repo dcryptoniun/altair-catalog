@@ -1,0 +1,22 @@
+[[apps]]
+slug = "grype"
+name = "Grype"
+publisher = "anchore"
+summary = "A vulnerability scanner for container images and filesystems."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "containers"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/anchore/grype"
+repository = "https://github.com/anchore/grype"
+version = "0.124.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/grype"
+github_repo = "anchore/grype"
+github_portable_asset = "grype_{version}_windows_amd64.zip"
+portable_available = true

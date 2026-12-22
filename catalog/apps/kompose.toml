@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kompose"
+name = "Kompose"
+publisher = "kubernetes"
+summary = "Conversion tool for Docker Compose to container orchestrators such as Kubernetes (or OpenShift)."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "kubernetes", "docker"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://kompose.io/"
+repository = "https://github.com/kubernetes/kompose"
+version = "1.39.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/kompose"
+github_repo = "kubernetes/kompose"
+github_portable_asset = "kompose-windows-amd64.exe"
+portable_available = true

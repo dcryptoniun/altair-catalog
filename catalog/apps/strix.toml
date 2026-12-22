@@ -1,0 +1,22 @@
+[[apps]]
+slug = "strix"
+name = "Strix"
+publisher = "usestrix"
+summary = "Open-source AI penetration testing tool to find and fix your app's vulnerabilities."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "agents"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.strix.ai"
+repository = "https://github.com/usestrix/strix"
+version = "1.8.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/strix"
+github_repo = "usestrix/strix"
+github_portable_asset = "strix-{version}-windows-x86_64.zip"
+portable_available = true

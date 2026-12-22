@@ -1,0 +1,22 @@
+[[apps]]
+slug = "opentabletdriver"
+name = "OpenTabletDriver"
+publisher = "OpenTabletDriver"
+summary = "Open source, cross-platform, user-mode tablet driver."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "desktop", "portable", "foss", "driver"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-3.0"
+homepage = "https://opentabletdriver.net"
+repository = "https://github.com/OpenTabletDriver/OpenTabletDriver"
+version = "0.6.8.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/opentabletdriver"
+github_repo = "OpenTabletDriver/OpenTabletDriver"
+github_portable_asset = "OpenTabletDriver-{version}_win-x64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tusk"
+name = "Tusk"
+publisher = "klaudiosinani"
+summary = "Refined Evernote desktop app."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss", "evernote", "yinxiang", "hacktoberfest"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://klaussinani.tech/tusk/"
+repository = "https://github.com/klaudiosinani/tusk"
+version = "0.23.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/tusk"
+github_repo = "klaudiosinani/tusk"
+github_setup_asset = "tusk-{version}.exe"
+portable_available = false

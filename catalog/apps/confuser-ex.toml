@@ -1,0 +1,22 @@
+[[apps]]
+slug = "confuser-ex"
+name = "ConfuserEx"
+publisher = "mkaring"
+summary = "Protector for .NET applications."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://mkaring.github.io/ConfuserEx/"
+repository = "https://github.com/mkaring/ConfuserEx"
+version = "1.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/confuser-ex"
+github_repo = "mkaring/ConfuserEx"
+github_portable_asset = "ConfuserEx.zip"
+portable_available = true

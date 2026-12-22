@@ -1,0 +1,22 @@
+[[apps]]
+slug = "linkerd"
+name = "Linkerd"
+publisher = "linkerd"
+summary = "An ultralight service mesh for Kubernetes."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "foss", "service-mesh", "rust"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://linkerd.io/"
+repository = "https://github.com/linkerd/linkerd2"
+version = "2.14.10"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/linkerd"
+github_repo = "linkerd/linkerd2"
+github_setup_asset = "linkerd2-cli-stable-{version}-windows.exe"
+portable_available = false

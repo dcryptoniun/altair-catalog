@@ -1,0 +1,23 @@
+[[apps]]
+slug = "thorium-reader"
+name = "Thorium"
+publisher = "edrlab"
+summary = "A cross platform desktop reading app, based on the Readium Desktop toolkit."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "foss", "typescript", "electron"]
+badges = ["foss", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/edrlab/thorium-reader"
+repository = "https://github.com/edrlab/thorium-reader"
+version = "3.5.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/thorium-reader"
+github_repo = "edrlab/thorium-reader"
+github_setup_asset = "Thorium-{version}-x64.exe"
+github_arm64_asset = "Thorium-{version}-arm64.exe"
+portable_available = false

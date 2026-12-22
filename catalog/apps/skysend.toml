@@ -1,0 +1,22 @@
+[[apps]]
+slug = "skysend"
+name = "SkySend"
+publisher = "Skyfay"
+summary = "Share sensitive information securely with client-side encryption and self-destructing messages."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "foss", "aes-256-gcm", "docker"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://skysend.app"
+repository = "https://github.com/Skyfay/SkySend"
+version = "3.5.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/skysend"
+github_repo = "Skyfay/SkySend"
+github_setup_asset = "skysend-windows-x64.exe"
+portable_available = false

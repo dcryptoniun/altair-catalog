@@ -1,0 +1,22 @@
+[[apps]]
+slug = "restic-browser"
+name = "Restic Browser"
+publisher = "emuell"
+summary = "A GUI to browse and restore restic backup repositories."
+categories = ["backup-sync", "foss-gems"]
+tags = ["backup-sync", "foss-gems", "desktop", "portable", "foss", "lit-element", "mobx"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/emuell/restic-browser"
+repository = "https://github.com/emuell/restic-browser"
+version = "0.3.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/restic-browser"
+github_repo = "emuell/restic-browser"
+github_portable_asset = "Restic-Browser-v{version}-windows.zip"
+portable_available = true

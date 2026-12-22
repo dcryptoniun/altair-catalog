@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fselect"
+name = "Fselect"
+publisher = "jhspetersson"
+summary = "Find files with SQL-like queries."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "find"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://fselect.rocks"
+repository = "https://github.com/jhspetersson/fselect"
+version = "0.10.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/fselect"
+github_repo = "jhspetersson/fselect"
+github_portable_asset = "fselect-x86_64-win.zip"
+portable_available = true

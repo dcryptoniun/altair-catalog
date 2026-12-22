@@ -1,0 +1,22 @@
+[[apps]]
+slug = "captfencoder"
+name = "CaptfEncoder"
+publisher = "guyoung"
+summary = "A network security tool suite, providing network security related code conversion, classical cryptography, cryptography, asymmetric encryption, miscellaneous tools."
+categories = ["finance", "security", "foss-gems"]
+tags = ["finance", "security", "foss-gems", "desktop", "foss", "electron", "network-security"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/guyoung/CaptfEncoder"
+repository = "https://github.com/guyoung/CaptfEncoder"
+version = "3.1.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/captfencoder"
+github_repo = "guyoung/CaptfEncoder"
+github_setup_asset = "CaptfEncoder-win-x64-{version}.exe"
+portable_available = false

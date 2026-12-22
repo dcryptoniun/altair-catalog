@@ -1,0 +1,22 @@
+[[apps]]
+slug = "windowsspyblocker"
+name = "WindowsSpyBlocker"
+publisher = "crazy-max"
+summary = "Block spying and tracking on Windows."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "foss", "spy", "blocker"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/crazy-max/WindowsSpyBlocker"
+repository = "https://github.com/crazy-max/WindowsSpyBlocker"
+version = "4.39.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/windowsspyblocker"
+github_repo = "crazy-max/WindowsSpyBlocker"
+github_setup_asset = "WindowsSpyBlocker.exe"
+portable_available = false

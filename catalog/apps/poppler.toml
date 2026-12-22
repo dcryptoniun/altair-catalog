@@ -1,0 +1,22 @@
+[[apps]]
+slug = "poppler"
+name = "Poppler"
+publisher = "oschwartz10612"
+summary = "PDF rendering library."
+categories = ["office-documents", "utilities", "foss-gems"]
+tags = ["office-documents", "utilities", "foss-gems", "cli", "portable", "foss", "poppler"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/oschwartz10612/poppler-windows"
+repository = "https://github.com/oschwartz10612/poppler-windows"
+version = "26.09.0-0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/poppler"
+github_repo = "oschwartz10612/poppler-windows"
+github_portable_asset = "Release-{version}.zip"
+portable_available = true

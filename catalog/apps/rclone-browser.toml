@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rclone-browser"
+name = "Rclone Browser"
+publisher = "kapitainsky"
+summary = "Simple cross platform GUI for rclone. Supports macOS, GNU/Linux, BSD family and Windows."
+categories = ["backup-sync", "utilities", "foss-gems"]
+tags = ["backup-sync", "utilities", "foss-gems", "desktop", "foss", "rclone", "rclone-browser"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/kapitainsky/RcloneBrowser"
+repository = "https://github.com/kapitainsky/RcloneBrowser"
+version = "1.8.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/rclone-browser"
+github_repo = "kapitainsky/RcloneBrowser"
+github_setup_asset = "rclone-browser-{version}-a0b66c6-windows-64-bit.exe"
+portable_available = false

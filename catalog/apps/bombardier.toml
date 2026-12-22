@@ -1,0 +1,23 @@
+[[apps]]
+slug = "bombardier"
+name = "Bombardier"
+publisher = "codesenberg"
+summary = "Fast cross-platform HTTP benchmarking tool written in Go."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "fast"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/codesenberg/bombardier"
+repository = "https://github.com/codesenberg/bombardier"
+version = "2.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/bombardier"
+github_repo = "codesenberg/bombardier"
+github_portable_asset = "bombardier-windows-amd64.exe"
+github_arm64_asset = "bombardier-windows-arm64.exe"
+portable_available = true

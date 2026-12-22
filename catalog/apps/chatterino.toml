@@ -1,0 +1,22 @@
+[[apps]]
+slug = "chatterino"
+name = "Chatterino"
+publisher = "Chatterino"
+summary = "Chat client for Twitch."
+categories = ["communication", "media", "foss-gems"]
+tags = ["communication", "media", "foss-gems", "desktop", "portable", "foss", "twitch"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://chatterino.com"
+repository = "https://github.com/Chatterino/chatterino2"
+version = "2.5.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/chatterino"
+github_repo = "Chatterino/chatterino2"
+github_portable_asset = "Chatterino.Portable.zip"
+portable_available = true

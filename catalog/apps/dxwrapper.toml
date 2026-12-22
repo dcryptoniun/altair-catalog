@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dxwrapper"
+name = "Dxwrapper"
+publisher = "elishacloud"
+summary = "Wrapper for legacy DirectX APIs to fix compatibility issues with old games."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "cli", "portable", "foss", "gamedev"]
+badges = ["foss", "portable", "no-admin"]
+license = "Zlib"
+homepage = "https://github.com/elishacloud/dxwrapper"
+repository = "https://github.com/elishacloud/dxwrapper"
+version = "1.10.8800.25"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/dxwrapper"
+github_repo = "elishacloud/dxwrapper"
+github_portable_asset = "dxwrapper.zip"
+portable_available = true

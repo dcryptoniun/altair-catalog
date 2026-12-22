@@ -1,0 +1,22 @@
+[[apps]]
+slug = "applewin"
+name = "AppleWin"
+publisher = "AppleWin"
+summary = "Apple II emulator for Windows."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss", "appleii"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/AppleWin/AppleWin"
+repository = "https://github.com/AppleWin/AppleWin"
+version = "1.32.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/applewin"
+github_repo = "AppleWin/AppleWin"
+github_portable_asset = "AppleWin{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "adguardian"
+name = "Adguardian"
+publisher = "lissy93"
+summary = "AdGuard Home traffic monitoring and statistics in your terminal."
+categories = ["security", "education", "foss-gems"]
+tags = ["security", "education", "foss-gems", "desktop", "foss", "adguard", "dns"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://adguardian.as93.net"
+repository = "https://github.com/lissy93/AdGuardian-Term"
+version = "1.8.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/adguardian"
+github_repo = "lissy93/AdGuardian-Term"
+github_setup_asset = "adguardian-windows.exe"
+portable_available = false

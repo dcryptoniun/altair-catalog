@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sbom-tool"
+name = "Sbom Tool"
+publisher = "microsoft"
+summary = "The SBOM tool is a highly scalable and enterprise ready tool to create SPDX 2.2 compatible SBOMs for any variety of artifacts."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss", "sbom", "sbom-generator"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/microsoft/sbom-tool"
+repository = "https://github.com/microsoft/sbom-tool"
+version = "4.1.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/sbom-tool"
+github_repo = "microsoft/sbom-tool"
+github_setup_asset = "sbom-tool-win-x64.exe"
+portable_available = false

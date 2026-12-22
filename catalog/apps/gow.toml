@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gow"
+name = "gow"
+publisher = "bmatzelle"
+summary = "Unix command line utilities installer for Windows."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/bmatzelle/gow"
+repository = "https://github.com/bmatzelle/gow"
+version = "0.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/gow"
+github_repo = "bmatzelle/gow"
+github_portable_asset = "Gow-{version}.exe"
+portable_available = true

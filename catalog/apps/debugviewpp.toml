@@ -1,0 +1,22 @@
+[[apps]]
+slug = "debugviewpp"
+name = "Debugview++"
+publisher = "CobaltFusion"
+summary = "Collect, view and filter application logs."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss", "outputdebugstring", "filter"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSL-1.0"
+homepage = "https://github.com/CobaltFusion/DebugViewPP"
+repository = "https://github.com/CobaltFusion/DebugViewPP"
+version = "1.31.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/debugviewpp"
+github_repo = "CobaltFusion/DebugViewPP"
+github_portable_asset = "debugviewpp-v{version}.zip"
+portable_available = true

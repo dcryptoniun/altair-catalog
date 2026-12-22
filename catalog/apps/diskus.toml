@@ -1,0 +1,22 @@
+[[apps]]
+slug = "diskus"
+name = "Diskus"
+publisher = "sharkdp"
+summary = "A minimal, fast alternative to 'du -sh'."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "command-line"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/sharkdp/diskus"
+repository = "https://github.com/sharkdp/diskus"
+version = "0.9.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/diskus"
+github_repo = "sharkdp/diskus"
+github_portable_asset = "diskus-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

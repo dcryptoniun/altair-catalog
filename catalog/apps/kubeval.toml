@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kubeval"
+name = "Kubeval"
+publisher = "instrumenta"
+summary = "Kubernetes resource files linter."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "kubernetes", "instrumenta"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://kubeval.instrumenta.dev"
+repository = "https://github.com/instrumenta/kubeval"
+version = "0.16.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/kubeval"
+github_repo = "instrumenta/kubeval"
+github_portable_asset = "kubeval-windows-amd64.zip"
+portable_available = true

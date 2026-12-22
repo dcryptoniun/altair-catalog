@@ -1,0 +1,22 @@
+[[apps]]
+slug = "alephone-marathon-trilogy"
+name = "Aleph One"
+publisher = "Aleph-One-Marathon"
+summary = "Free, enhanced port of the classic FPS Marathon trilogy by Bungie Software."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://alephone.lhowon.org/"
+repository = "https://github.com/Aleph-One-Marathon/alephone"
+version = "20260930"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "games/alephone-marathon-trilogy"
+github_repo = "Aleph-One-Marathon/alephone"
+github_portable_asset = "Marathon-{version}-Win.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "petools"
+name = "PE Tools"
+publisher = "petoolse"
+summary = "Portable executable (PE) manipulation toolkit. Process Viewer and PE files Editor, Dumper, Rebuilder, Comparator, Analyzer are included."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "desktop", "portable", "foss", "pefile"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://petoolse.github.io/petools/"
+repository = "https://github.com/petoolse/petools"
+version = "1.9.762.2018"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/petools"
+github_repo = "petoolse/petools"
+github_portable_asset = "PE.Tools.v{version}.7z"
+portable_available = true

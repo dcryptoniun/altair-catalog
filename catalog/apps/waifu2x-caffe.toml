@@ -1,0 +1,22 @@
+[[apps]]
+slug = "waifu2x-caffe"
+name = "waifu2x-caffe"
+publisher = "lltcggie"
+summary = "AI-powered image upscaler."
+categories = ["design", "foss-gems"]
+tags = ["design", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/lltcggie/waifu2x-caffe"
+repository = "https://github.com/lltcggie/waifu2x-caffe"
+version = "1.2.0.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/waifu2x-caffe"
+github_repo = "lltcggie/waifu2x-caffe"
+github_portable_asset = "waifu2x-caffe.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "leopardwm"
+name = "LeopardWM"
+publisher = "jcardama"
+summary = "Scroll-first tiling window manager for Windows, inspired by niri."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/jcardama/LeopardWM"
+repository = "https://github.com/jcardama/LeopardWM"
+version = "0.4.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/leopardwm"
+github_repo = "jcardama/LeopardWM"
+github_portable_asset = "LeopardWM-{version}-x86_64-windows.zip"
+portable_available = true

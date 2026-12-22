@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rimsort"
+name = "RimSort"
+publisher = "RimSort"
+summary = "Mod manager for RimWorld."
+categories = ["gaming", "media", "foss-gems"]
+tags = ["gaming", "media", "foss-gems", "desktop", "portable", "foss", "mod-manager"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/RimSort/RimSort"
+repository = "https://github.com/RimSort/RimSort"
+version = "1.17.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/rimsort"
+github_repo = "RimSort/RimSort"
+github_portable_asset = "RimSort-v{version}-Windows_x86_64.zip"
+portable_available = true

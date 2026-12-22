@@ -1,0 +1,22 @@
+[[apps]]
+slug = "redis"
+name = "Redis"
+publisher = "redis-windows"
+summary = "In-memory data structure store, used as a database, cache and message broker."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "redis"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://redis.io"
+repository = "https://github.com/redis-windows/redis-windows"
+version = "8.12.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/redis"
+github_repo = "redis-windows/redis-windows"
+github_portable_asset = "Redis-{version}-Windows-x64-msys2.zip"
+portable_available = true

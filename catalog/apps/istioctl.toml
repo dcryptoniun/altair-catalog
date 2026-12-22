@@ -1,0 +1,22 @@
+[[apps]]
+slug = "istioctl"
+name = "Istioctl"
+publisher = "istio"
+summary = "Configuration command line utility for service operators to debug and diagnose their Istio mesh."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "microservices"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://istio.io/latest/docs/reference/commands/istioctl/"
+repository = "https://github.com/istio/istio"
+version = "1.32.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/istioctl"
+github_repo = "istio/istio"
+github_portable_asset = "istioctl-{version}-win.zip"
+portable_available = true

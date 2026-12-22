@@ -1,0 +1,22 @@
+[[apps]]
+slug = "flatc"
+name = "Flatc"
+publisher = "google"
+summary = "An efficient serialization library for multiple languages."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "flatbuffers", "serialization"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://google.github.io/flatbuffers/index.html"
+repository = "https://github.com/google/flatbuffers"
+version = "26.12.11"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/flatc"
+github_repo = "google/flatbuffers"
+github_portable_asset = "Windows.flatc.binary.zip"
+portable_available = true

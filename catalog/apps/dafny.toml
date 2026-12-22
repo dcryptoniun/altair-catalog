@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dafny"
+name = "Dafny"
+publisher = "dafny-lang"
+summary = "A programming language with a program verifier."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "programming-language", "verification"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://dafny-lang.github.io/dafny/"
+repository = "https://github.com/dafny-lang/dafny"
+version = "4.11.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/dafny"
+github_repo = "dafny-lang/dafny"
+github_portable_asset = "dafny-{version}-x64-windows-2022.zip"
+portable_available = true

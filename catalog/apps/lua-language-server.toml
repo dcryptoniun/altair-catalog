@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lua-language-server"
+name = "Lua Language Server"
+publisher = "LuaLS"
+summary = "A language server written in Lua that offers Lua language support."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "lua", "language-server"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://luals.github.io"
+repository = "https://github.com/LuaLS/lua-language-server"
+version = "3.19.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/lua-language-server"
+github_repo = "LuaLS/lua-language-server"
+github_portable_asset = "lua-language-server-{version}-win32-x64.zip"
+portable_available = true

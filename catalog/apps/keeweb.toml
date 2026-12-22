@@ -1,0 +1,22 @@
+[[apps]]
+slug = "keeweb"
+name = "KeeWeb"
+publisher = "keeweb"
+summary = "A password manager compatible with KeePass."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "portable", "foss", "keeweb"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://keeweb.info"
+repository = "https://github.com/keeweb/keeweb"
+version = "1.18.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/keeweb"
+github_repo = "keeweb/keeweb"
+github_portable_asset = "KeeWeb-{version}.win.x64.zip"
+portable_available = true

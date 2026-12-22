@@ -1,0 +1,23 @@
+[[apps]]
+slug = "sucrose"
+name = "Sucrose"
+publisher = "Taiizor"
+summary = "Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers."
+categories = ["customization", "foss-gems"]
+tags = ["customization", "foss-gems", "desktop", "foss", "engine", "wallpaper", "wallpaper-app"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Taiizor/Sucrose"
+repository = "https://github.com/Taiizor/Sucrose"
+version = "26.11.22.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/sucrose"
+github_repo = "Taiizor/Sucrose"
+github_setup_asset = "Sucrose_Bundle_.NET_Framework_4.8_x64_{version}.exe"
+github_arm64_asset = "Sucrose_Bundle_.NET_Framework_4.8_ARM64_{version}.exe"
+portable_available = false

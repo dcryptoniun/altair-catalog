@@ -1,0 +1,23 @@
+[[apps]]
+slug = "dua"
+name = "Dua"
+publisher = "Byron"
+summary = "View disk space usage and delete unwanted data, fast."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "disk"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://lib.rs/crates/dua-cli"
+repository = "https://github.com/Byron/dua-cli"
+version = "3.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/dua"
+github_repo = "Byron/dua-cli"
+github_portable_asset = "dua-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "dua-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

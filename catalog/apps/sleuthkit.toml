@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sleuthkit"
+name = "Sleuthkit"
+publisher = "sleuthkit"
+summary = "A collection of command line digital forensics tools that allow you to investigate volume and file system data."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "cli", "portable", "foss", "sleuthkit", "tct"]
+badges = ["foss", "portable", "no-admin"]
+license = "CPL-1.0"
+homepage = "https://www.sleuthkit.org/sleuthkit/"
+repository = "https://github.com/sleuthkit/sleuthkit"
+version = "4.15.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/sleuthkit"
+github_repo = "sleuthkit/sleuthkit"
+github_portable_asset = "sleuthkit-{version}-win32.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "clash-verge-rev"
+name = "Clash Verge"
+publisher = "clash-verge-rev"
+summary = "Continuation of Clash Verge - A Clash Meta GUI based on Tauri."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "desktop", "foss", "clash", "clash-meta"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/clash-verge-rev/clash-verge-rev"
+repository = "https://github.com/clash-verge-rev/clash-verge-rev"
+version = "2.6.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/clash-verge-rev"
+github_repo = "clash-verge-rev/clash-verge-rev"
+github_setup_asset = "Clash.Verge_{version}_x64-setup.exe"
+github_arm64_asset = "Clash.Verge_{version}_arm64-setup.exe"
+portable_available = false

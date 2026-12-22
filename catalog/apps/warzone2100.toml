@@ -1,0 +1,23 @@
+[[apps]]
+slug = "warzone2100"
+name = "Warzone 2100"
+publisher = "Warzone2100"
+summary = "Real-time strategy game set in a futuristic universe."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss", "game"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://wz2100.net/"
+repository = "https://github.com/Warzone2100/warzone2100"
+version = "4.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "games/warzone2100"
+github_repo = "Warzone2100/warzone2100"
+github_portable_asset = "warzone2100_win_x64_archive.zip"
+github_arm64_asset = "warzone2100_win_arm64_archive.zip"
+portable_available = true

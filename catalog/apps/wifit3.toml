@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wifit3"
+name = "Wifit3"
+publisher = "derv82"
+summary = "A standalone USB Wi-Fi auditor for Linux, Windows, and macOS."
+categories = ["security", "hardware", "foss-gems"]
+tags = ["security", "hardware", "foss-gems", "cli", "portable", "foss", "userland"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/derv82/wifit3"
+repository = "https://github.com/derv82/wifit3"
+version = "0.8.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/wifit3"
+github_repo = "derv82/wifit3"
+github_portable_asset = "wifit3-windows-x64.exe"
+portable_available = true

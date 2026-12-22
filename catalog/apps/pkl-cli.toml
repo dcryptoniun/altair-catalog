@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pkl-cli"
+name = "Pkl CLI"
+publisher = "apple"
+summary = "A configuration as code language with rich validation and tooling."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "pkl", "java"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://pkl-lang.org/"
+repository = "https://github.com/apple/pkl"
+version = "0.33.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/pkl-cli"
+github_repo = "apple/pkl"
+github_portable_asset = "pkl-windows-amd64.exe"
+portable_available = true

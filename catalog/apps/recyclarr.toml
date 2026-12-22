@@ -1,0 +1,23 @@
+[[apps]]
+slug = "recyclarr"
+name = "Recyclarr"
+publisher = "recyclarr"
+summary = "A command-line application that will automatically synchronize recommended settings from the TRaSH guides to your Sonarr/Radarr instances."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "cli"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://recyclarr.dev/"
+repository = "https://github.com/recyclarr/recyclarr"
+version = "9.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/recyclarr"
+github_repo = "recyclarr/recyclarr"
+github_portable_asset = "recyclarr-win-x64.zip"
+github_arm64_asset = "recyclarr-win-arm64.zip"
+portable_available = true

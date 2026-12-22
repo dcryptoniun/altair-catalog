@@ -1,0 +1,23 @@
+[[apps]]
+slug = "llmfit"
+name = "Llmfit"
+publisher = "AlexsJones"
+summary = "A terminal tool that right-sizes LLM models to your system's RAM, CPU, and GPU."
+categories = ["ai", "hardware", "foss-gems"]
+tags = ["ai", "hardware", "foss-gems", "cli", "portable", "foss", "llm"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/AlexsJones/llmfit"
+repository = "https://github.com/AlexsJones/llmfit"
+version = "1.1.27"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/llmfit"
+github_repo = "AlexsJones/llmfit"
+github_portable_asset = "llmfit-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "llmfit-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

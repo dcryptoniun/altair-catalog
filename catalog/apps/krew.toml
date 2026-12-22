@@ -1,0 +1,22 @@
+[[apps]]
+slug = "krew"
+name = "Krew"
+publisher = "kubernetes-sigs"
+summary = "Krew is the package manager for kubectl plugins."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "foss", "kubectl", "kubectl-plugins"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://krew.sigs.k8s.io/"
+repository = "https://github.com/kubernetes-sigs/krew"
+version = "0.5.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/krew"
+github_repo = "kubernetes-sigs/krew"
+github_setup_asset = "krew.exe"
+portable_available = false

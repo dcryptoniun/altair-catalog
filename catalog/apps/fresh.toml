@@ -1,0 +1,23 @@
+[[apps]]
+slug = "fresh"
+name = "Fresh"
+publisher = "sinelaw"
+summary = "Easy, powerful and fast text editor for your terminal."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "ide"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://getfresh.dev"
+repository = "https://github.com/sinelaw/fresh"
+version = "0.5.13"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/fresh"
+github_repo = "sinelaw/fresh"
+github_portable_asset = "fresh-editor-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "fresh-editor-aarch64-pc-windows-msvc.zip"
+portable_available = true

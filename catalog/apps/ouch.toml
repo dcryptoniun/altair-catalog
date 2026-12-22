@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ouch"
+name = "Ouch"
+publisher = "ouch-org"
+summary = "Painless compression and decompression for your terminal."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "rust", "compression"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ouch-org/ouch"
+repository = "https://github.com/ouch-org/ouch"
+version = "0.8.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/ouch"
+github_repo = "ouch-org/ouch"
+github_portable_asset = "ouch-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "ouch-aarch64-pc-windows-msvc.zip"
+portable_available = true

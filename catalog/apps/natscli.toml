@@ -1,0 +1,23 @@
+[[apps]]
+slug = "natscli"
+name = "Natscli"
+publisher = "nats-io"
+summary = "The NATS Command Line Interface."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/nats-io/natscli"
+repository = "https://github.com/nats-io/natscli"
+version = "0.5.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "extras/natscli"
+github_repo = "nats-io/natscli"
+github_portable_asset = "nats-{version}-windows-amd64.zip"
+github_arm64_asset = "nats-{version}-windows-arm64.zip"
+portable_available = true

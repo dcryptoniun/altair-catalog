@@ -1,0 +1,23 @@
+[[apps]]
+slug = "lazysql"
+name = "Lazysql"
+publisher = "jorgerojas26"
+summary = "A cross-platform TUI database management tool written in Go."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jorgerojas26/lazysql"
+repository = "https://github.com/jorgerojas26/lazysql"
+version = "0.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/lazysql"
+github_repo = "jorgerojas26/lazysql"
+github_portable_asset = "lazysql_Windows_x86_64.zip"
+github_arm64_asset = "lazysql_Windows_arm64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "smolvm"
+name = "Smolvm"
+publisher = "smol-machines"
+summary = "Manage and run custom Linux virtual machines locally by using a portable, lightweight, self-contained virtual machine."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss", "containers"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://smolmachines.com"
+repository = "https://github.com/smol-machines/smolvm"
+version = "1.45.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/smolvm"
+github_repo = "smol-machines/smolvm"
+github_portable_asset = "smolvm-{version}-windows-x86_64.zip"
+portable_available = true

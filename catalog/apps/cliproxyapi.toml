@@ -1,0 +1,23 @@
+[[apps]]
+slug = "cliproxyapi"
+name = "CLIProxyAPI"
+publisher = "router-for-me"
+summary = "Wrap Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Grok Build as an OpenAI/Gemini/Claude/Codex compatible API service."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss", "claude-code"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://help.router-for.me"
+repository = "https://github.com/router-for-me/CLIProxyAPI"
+version = "8.1.35"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/cliproxyapi"
+github_repo = "router-for-me/CLIProxyAPI"
+github_portable_asset = "CLIProxyAPI_{version}_windows_amd64.zip"
+github_arm64_asset = "CLIProxyAPI_{version}_windows_aarch64.zip"
+portable_available = true

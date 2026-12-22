@@ -1,0 +1,22 @@
+[[apps]]
+slug = "diskspd"
+name = "Diskspd"
+publisher = "microsoft"
+summary = "A storage performance tool."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/microsoft/diskspd"
+repository = "https://github.com/microsoft/diskspd"
+version = "2.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/diskspd"
+github_repo = "microsoft/diskspd"
+github_portable_asset = "DiskSpd.ZIP"
+portable_available = true

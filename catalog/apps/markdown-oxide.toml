@@ -1,0 +1,22 @@
+[[apps]]
+slug = "markdown-oxide"
+name = "Markdown Oxide"
+publisher = "Feel-ix-343"
+summary = "Robust, Minimalist, Unbundled PKM for your favorite text-editor through the LSP."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "language-server-protocol"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://oxide.md"
+repository = "https://github.com/Feel-ix-343/markdown-oxide"
+version = "0.25.12"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/markdown-oxide"
+github_repo = "Feel-ix-343/markdown-oxide"
+github_portable_asset = "markdown-oxide-v{version}-x86_64-pc-windows-gnu.zip"
+portable_available = true

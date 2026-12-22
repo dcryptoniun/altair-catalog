@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gleam"
+name = "Gleam"
+publisher = "gleam-lang"
+summary = "A friendly language for building type-safe, scalable systems."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "gleam", "programming-language"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://gleam.run/"
+repository = "https://github.com/gleam-lang/gleam"
+version = "1.19.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/gleam"
+github_repo = "gleam-lang/gleam"
+github_portable_asset = "gleam-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "gleam-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

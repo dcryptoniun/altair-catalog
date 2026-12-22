@@ -1,0 +1,23 @@
+[[apps]]
+slug = "openai-cli"
+name = "Openai CLI"
+publisher = "openai"
+summary = "Official command-line tool for the OpenAI API."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/openai/openai-cli"
+repository = "https://github.com/openai/openai-cli"
+version = "1.66.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/openai-cli"
+github_repo = "openai/openai-cli"
+github_portable_asset = "openai_{version}_windows_amd64.zip"
+github_arm64_asset = "openai_{version}_windows_arm64.zip"
+portable_available = true

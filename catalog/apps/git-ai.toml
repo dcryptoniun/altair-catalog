@@ -1,0 +1,23 @@
+[[apps]]
+slug = "git-ai"
+name = "Git AI"
+publisher = "git-ai-project"
+summary = "An open source git extension that tracks AI-generated code in your repositories, linking every AI-written line to the agent, model, and transcripts that generated it."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "ai", "coding-agents"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://usegitai.com"
+repository = "https://github.com/git-ai-project/git-ai"
+version = "1.7.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/git-ai"
+github_repo = "git-ai-project/git-ai"
+github_portable_asset = "git-ai-windows-x64.exe"
+github_arm64_asset = "git-ai-windows-arm64.exe"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "oxfmt"
+name = "Oxfmt"
+publisher = "oxc-project"
+summary = "A high-performance formatter for the JavaScript ecosystem."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "compiler", "javascript"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://oxc.rs/docs/guide/usage/formatter"
+repository = "https://github.com/oxc-project/oxc"
+version = "0.84.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/oxfmt"
+github_repo = "oxc-project/oxc"
+github_portable_asset = "oxfmt-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "oxfmt-aarch64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "noir"
+name = "NOIR"
+publisher = "Verlintas"
+summary = "Desktop Android leak auditor that maps app permissions and APK endpoints to data flows and generates rollback-safe remediations over adb."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "adb"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://verlintas.dev/noir/"
+repository = "https://github.com/Verlintas/NOIR"
+version = "0.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/noir"
+github_repo = "Verlintas/NOIR"
+github_portable_asset = "noir-v{version}-Windows-portable.zip"
+portable_available = true

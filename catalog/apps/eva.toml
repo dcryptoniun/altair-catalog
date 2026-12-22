@@ -1,0 +1,22 @@
+[[apps]]
+slug = "eva"
+name = "eva"
+publisher = "oppiliappan"
+summary = "A calculator REPL, similar to bc(1)."
+categories = ["education", "developer", "foss-gems"]
+tags = ["education", "developer", "foss-gems", "cli", "portable", "foss", "calculator"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/oppiliappan/eva"
+repository = "https://github.com/oppiliappan/eva"
+version = "0.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "main/eva"
+github_repo = "oppiliappan/eva"
+github_portable_asset = "eva.exe"
+portable_available = true

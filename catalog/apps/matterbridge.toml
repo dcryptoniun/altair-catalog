@@ -1,0 +1,22 @@
+[[apps]]
+slug = "matterbridge"
+name = "Matterbridge"
+publisher = "42wim"
+summary = "Bridges between a growing number of protocols."
+categories = ["cloud", "communication", "foss-gems"]
+tags = ["cloud", "communication", "foss-gems", "desktop", "foss", "mattermost", "xmpp"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/42wim/matterbridge"
+repository = "https://github.com/42wim/matterbridge"
+version = "1.26.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/matterbridge"
+github_repo = "42wim/matterbridge"
+github_setup_asset = "matterbridge-{version}-windows-64bit.exe"
+portable_available = false
