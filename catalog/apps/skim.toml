@@ -1,0 +1,22 @@
+[[apps]]
+slug = "skim"
+name = "Skim"
+publisher = "skim-rs"
+summary = "Fuzzy Finder in rust!"
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "skim"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/skim-rs/skim"
+repository = "https://github.com/skim-rs/skim"
+version = "5.9.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/skim"
+github_repo = "skim-rs/skim"
+github_portable_asset = "skim-x86_64-pc-windows-msvc.zip"
+portable_available = true

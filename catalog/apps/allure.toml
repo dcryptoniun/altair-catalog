@@ -1,0 +1,22 @@
+[[apps]]
+slug = "allure"
+name = "Allure"
+publisher = "allure-framework"
+summary = "A flexible lightweight multi-language test report tool."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "allure"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://allurereport.org/"
+repository = "https://github.com/allure-framework/allure2"
+version = "2.46.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/allure"
+github_repo = "allure-framework/allure2"
+github_portable_asset = "allure-{version}.zip"
+portable_available = true

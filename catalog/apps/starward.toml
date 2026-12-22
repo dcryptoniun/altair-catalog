@@ -1,0 +1,23 @@
+[[apps]]
+slug = "starward"
+name = "Starward"
+publisher = "Scighost"
+summary = "Game Launcher for miHoYo."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "genshin", "genshin-impact"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Scighost/Starward"
+repository = "https://github.com/Scighost/Starward"
+version = "0.19.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "games/starward"
+github_repo = "Scighost/Starward"
+github_portable_asset = "Starward_Portable_{version}_x64.7z"
+github_arm64_asset = "Starward_Portable_{version}_arm64.7z"
+portable_available = true

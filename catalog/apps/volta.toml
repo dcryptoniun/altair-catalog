@@ -1,0 +1,23 @@
+[[apps]]
+slug = "volta"
+name = "Volta"
+publisher = "volta-cli"
+summary = "Volta is a hassle-free way to manage your JavaScript command-line tools."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "node"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://volta.sh/"
+repository = "https://github.com/volta-cli/volta"
+version = "2.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/volta"
+github_repo = "volta-cli/volta"
+github_portable_asset = "volta-{version}-windows.zip"
+github_arm64_asset = "volta-{version}-windows-arm64.zip"
+portable_available = true

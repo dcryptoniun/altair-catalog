@@ -1,0 +1,22 @@
+[[apps]]
+slug = "google-workspace-cli"
+name = "Google Workspace CLI"
+publisher = "googleworkspace"
+summary = "Official command-line tool for Gooogle Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "google-workspace"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://developers.google.com/workspace"
+repository = "https://github.com/googleworkspace/cli"
+version = "0.22.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/google-workspace-cli"
+github_repo = "googleworkspace/cli"
+github_portable_asset = "google-workspace-cli-x86_64-pc-windows-msvc.zip"
+portable_available = true

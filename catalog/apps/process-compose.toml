@@ -1,0 +1,23 @@
+[[apps]]
+slug = "process-compose"
+name = "Process Compose"
+publisher = "F1bonacc1"
+summary = "A simple and flexible scheduler and orchestrator to manage non-containerized applications."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "go"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://f1bonacc1.github.io/process-compose/"
+repository = "https://github.com/F1bonacc1/process-compose"
+version = "1.130.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/process-compose"
+github_repo = "F1bonacc1/process-compose"
+github_portable_asset = "process-compose_windows_amd64.zip"
+github_arm64_asset = "process-compose_windows_arm64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ncspot"
+name = "Ncspot"
+publisher = "hrkfdn"
+summary = "ncurses Spotify client written in Rust."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://github.com/hrkfdn/ncspot"
+repository = "https://github.com/hrkfdn/ncspot"
+version = "1.5.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/ncspot"
+github_repo = "hrkfdn/ncspot"
+github_portable_asset = "ncspot-v{version}-windows-x86_64.zip"
+portable_available = true

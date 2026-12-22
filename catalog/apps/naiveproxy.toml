@@ -1,0 +1,23 @@
+[[apps]]
+slug = "naiveproxy"
+name = "Naiveproxy"
+publisher = "klzgrad"
+summary = "A proxy using Chrome's network stack to camouflage traffic with strong censorship resistence and low detectablility."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/klzgrad/naiveproxy"
+repository = "https://github.com/klzgrad/naiveproxy"
+version = "154.0.8037.49-5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/naiveproxy"
+github_repo = "klzgrad/naiveproxy"
+github_portable_asset = "naiveproxy-v{version}-win-x64.zip"
+github_arm64_asset = "naiveproxy-v{version}-win-arm64.zip"
+portable_available = true

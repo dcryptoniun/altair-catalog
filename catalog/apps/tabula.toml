@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tabula"
+name = "tabula"
+publisher = "tabulapdf"
+summary = "A tool for liberating data tables trapped inside PDF files."
+categories = ["office-documents", "utilities", "foss-gems"]
+tags = ["office-documents", "utilities", "foss-gems", "desktop", "portable", "foss", "pdf"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://tabula.technology/"
+repository = "https://github.com/tabulapdf/tabula"
+version = "1.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/tabula"
+github_repo = "tabulapdf/tabula"
+github_portable_asset = "tabula-win-{version}.zip"
+portable_available = true

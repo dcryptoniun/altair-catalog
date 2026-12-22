@@ -1,0 +1,22 @@
+[[apps]]
+slug = "n-m3u8dl-cli"
+name = "N m3u8DL CLI"
+publisher = "nilaoda"
+summary = "[.NET] m3u8 downloader 开源的命令行m3u8/HLS/dash下载器，支持普通AES-128-CBC解密，多线程，自定义请求头等. 支持简体中文,繁体中文和英文. English Supported."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "cli", "portable", "foss", "m3u8dl-cli"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://nilaoda.github.io/N_m3u8DL-CLI/"
+repository = "https://github.com/nilaoda/N_m3u8DL-CLI"
+version = "3.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/n-m3u8dl-cli"
+github_repo = "nilaoda/N_m3u8DL-CLI"
+github_portable_asset = "N_m3u8DL-CLI_v{version}.exe"
+portable_available = true

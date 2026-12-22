@@ -1,0 +1,22 @@
+[[apps]]
+slug = "moltis"
+name = "Moltis"
+publisher = "moltis-org"
+summary = "Self-hosted AI assistant with a command-line interface, persistent memory and support for multiple model providers."
+categories = ["ai", "communication", "foss-gems"]
+tags = ["ai", "communication", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://moltis.org"
+repository = "https://github.com/moltis-org/moltis"
+version = "20261023.01"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/moltis"
+github_repo = "moltis-org/moltis"
+github_portable_asset = "moltis-{version}-x86_64-pc-windows-msvc.exe"
+portable_available = true

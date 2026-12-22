@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pympress"
+name = "Pympress"
+publisher = "Cimbali"
+summary = "Pympress is a PDF presentation tool designed for dual-screen setups such as presentations and public talks."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "portable", "foss", "presentation"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/Cimbali/pympress"
+repository = "https://github.com/Cimbali/pympress"
+version = "1.8.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/pympress"
+github_repo = "Cimbali/pympress"
+github_portable_asset = "pympress-{version}-x86_64.zip"
+portable_available = true

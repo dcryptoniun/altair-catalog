@@ -1,0 +1,23 @@
+[[apps]]
+slug = "osv-scanner"
+name = "Osv Scanner"
+publisher = "google"
+summary = "Find existing vulnerabilities affecting your project's dependencies."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "cli", "portable", "foss", "scanner"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://google.github.io/osv-scanner/"
+repository = "https://github.com/google/osv-scanner"
+version = "2.8.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/osv-scanner"
+github_repo = "google/osv-scanner"
+github_portable_asset = "osv-scanner_windows_amd64.exe"
+github_arm64_asset = "osv-scanner_windows_arm64.exe"
+portable_available = true

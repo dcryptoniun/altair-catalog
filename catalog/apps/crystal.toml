@@ -1,0 +1,22 @@
+[[apps]]
+slug = "crystal"
+name = "Crystal"
+publisher = "crystal-lang"
+summary = "The Crystal Programming Language."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "crystal", "hacktoberfest"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.crystal-lang.org/"
+repository = "https://github.com/crystal-lang/crystal"
+version = "1.22.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/crystal"
+github_repo = "crystal-lang/crystal"
+github_portable_asset = "crystal-{version}-windows-x86_64-msvc-unsupported.zip"
+portable_available = true

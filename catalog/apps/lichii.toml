@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lichii"
+name = "Lichii"
+publisher = "zortos293"
+summary = "Open source Nintendo Switch 2 emulator (forked from Eglantine)."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/zortos293/Lichii"
+repository = "https://github.com/zortos293/Lichii"
+version = "731"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "games/lichii"
+github_repo = "zortos293/Lichii"
+github_portable_asset = "lichii-windows-x86_64-pgo.zip"
+portable_available = true

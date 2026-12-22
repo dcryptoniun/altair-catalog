@@ -1,0 +1,23 @@
+[[apps]]
+slug = "chiaki-ng"
+name = "chiaki-ng"
+publisher = "chiaki-ng"
+summary = "Next-Generation of Chiaki (the open-source remote play client for PlayStation)."
+categories = ["gaming", "media", "foss-gems"]
+tags = ["gaming", "media", "foss-gems", "desktop", "portable", "foss", "game-streaming"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://streetpea.github.io/chiaki-ng/"
+repository = "https://github.com/chiaki-ng/chiaki-ng"
+version = "1.10.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "games/chiaki-ng"
+github_repo = "chiaki-ng/chiaki-ng"
+github_portable_asset = "chiaki-ng-win_x64-MSYS2-Release-portable.zip"
+github_arm64_asset = "chiaki-ng-win_arm64-MSYS2-Release-portable.zip"
+portable_available = true

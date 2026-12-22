@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pear-desktop"
+name = "Pear Desktop"
+publisher = "pear-devs"
+summary = "Unofficial YouTube Music Desktop App bundled with custom plugins."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss", "music", "desktop-app"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/pear-devs/pear-desktop"
+repository = "https://github.com/pear-devs/pear-desktop"
+version = "3.12.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/pear-desktop"
+github_repo = "pear-devs/pear-desktop"
+github_setup_asset = "YouTube-Music-{version}.exe"
+portable_available = false

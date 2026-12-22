@@ -1,0 +1,22 @@
+[[apps]]
+slug = "better-joy"
+name = "BetterJoy"
+publisher = "Davidobot"
+summary = "Allows to use the Nintendo Switch Pro Controller, Joycons and SNES controller in various emulators or as generic XInput."
+categories = ["gaming", "hardware", "foss-gems"]
+tags = ["gaming", "hardware", "foss-gems", "desktop", "portable", "foss", "cemu-emulator"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Davidobot/BetterJoy"
+repository = "https://github.com/Davidobot/BetterJoy"
+version = "7.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/better-joy"
+github_repo = "Davidobot/BetterJoy"
+github_portable_asset = "BetterJoy_v{version}.zip"
+portable_available = true

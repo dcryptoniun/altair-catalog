@@ -1,0 +1,22 @@
+[[apps]]
+slug = "suwayomi-server"
+name = "Suwayomi Server"
+publisher = "Suwayomi"
+summary = "A manga reader compatible with Tachiyomi extensions and backups."
+categories = ["cloud", "office-documents", "foss-gems"]
+tags = ["cloud", "office-documents", "foss-gems", "desktop", "portable", "foss", "tachiyomi"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/Suwayomi/Suwayomi-Server"
+repository = "https://github.com/Suwayomi/Suwayomi-Server"
+version = "2.4.2373"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/suwayomi-server"
+github_repo = "Suwayomi/Suwayomi-Server"
+github_portable_asset = "Suwayomi-Server-v{version}-windows-x64.zip"
+portable_available = true

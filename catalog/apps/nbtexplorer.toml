@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nbtexplorer"
+name = "NBTExplorer"
+publisher = "jaquadro"
+summary = "Graphical NBT editor for all Minecraft NBT data sources."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jaquadro/NBTExplorer"
+repository = "https://github.com/jaquadro/NBTExplorer"
+version = "2.8.0-"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "games/nbtexplorer"
+github_repo = "jaquadro/NBTExplorer"
+github_portable_asset = "NBTExplorer-2.8.0.zip"
+portable_available = true

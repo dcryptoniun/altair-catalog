@@ -1,0 +1,22 @@
+[[apps]]
+slug = "captura"
+name = "Captura"
+publisher = "MathewSachin"
+summary = "Capture Screen, Audio, Cursor, Mouse Clicks and Keystrokes."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "portable", "foss", "capture"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://mathewsachin.github.io/Captura/"
+repository = "https://github.com/MathewSachin/Captura"
+version = "8.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/captura"
+github_repo = "MathewSachin/Captura"
+github_portable_asset = "Captura-Portable.zip"
+portable_available = true

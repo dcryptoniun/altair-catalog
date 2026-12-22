@@ -1,0 +1,23 @@
+[[apps]]
+slug = "microsandbox"
+name = "Microsandbox"
+publisher = "superradcompany"
+summary = "Easy, fast, local microVMs for untrusted workloads."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "agents"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://microsandbox.dev"
+repository = "https://github.com/superradcompany/microsandbox"
+version = "0.8.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/microsandbox"
+github_repo = "superradcompany/microsandbox"
+github_portable_asset = "microsandbox-windows-x86_64.zip"
+github_arm64_asset = "microsandbox-windows-aarch64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "chsrc"
+name = "Chsrc"
+publisher = "RubyMetric"
+summary = "Change Source for every software on every platform."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "gem"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://chsrc.run/"
+repository = "https://github.com/RubyMetric/chsrc"
+version = "0.2.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/chsrc"
+github_repo = "RubyMetric/chsrc"
+github_portable_asset = "chsrc-x64-windows.exe"
+github_arm64_asset = "chsrc-arm64-windows.exe"
+portable_available = true

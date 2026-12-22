@@ -1,0 +1,23 @@
+[[apps]]
+slug = "lark-cli"
+name = "Lark CLI"
+publisher = "larksuite"
+summary = "Official Lark/Feishu CLI tool, built for humans and AI Agents."
+categories = ["ai", "communication", "foss-gems"]
+tags = ["ai", "communication", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.larksuite.com"
+repository = "https://github.com/larksuite/cli"
+version = "1.0.101"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/lark-cli"
+github_repo = "larksuite/cli"
+github_portable_asset = "lark-cli-{version}-windows-amd64.zip"
+github_arm64_asset = "lark-cli-{version}-windows-arm64.zip"
+portable_available = true

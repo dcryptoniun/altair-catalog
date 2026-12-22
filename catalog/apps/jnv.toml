@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jnv"
+name = "jnv"
+publisher = "ynqa"
+summary = "Interactive JSON filter using jq."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "autocomplete"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ynqa/jnv"
+repository = "https://github.com/ynqa/jnv"
+version = "0.7.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/jnv"
+github_repo = "ynqa/jnv"
+github_portable_asset = "jnv-x86_64-pc-windows-msvc.zip"
+portable_available = true

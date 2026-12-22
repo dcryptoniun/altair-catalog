@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cubiomes-viewer"
+name = "Cubiomes Viewer"
+publisher = "Cubitect"
+summary = "An efficient graphical Minecraft seed finder and map viewer."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss", "minecraft", "seed"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Cubitect/cubiomes-viewer"
+repository = "https://github.com/Cubitect/cubiomes-viewer"
+version = "4.1.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/cubiomes-viewer"
+github_repo = "Cubitect/cubiomes-viewer"
+github_setup_asset = "cubiomes-viewer-static-w64.exe"
+portable_available = false

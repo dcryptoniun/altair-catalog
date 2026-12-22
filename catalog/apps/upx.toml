@@ -1,0 +1,22 @@
+[[apps]]
+slug = "upx"
+name = "upx"
+publisher = "upx"
+summary = "UPX is a free, portable, extendable, high-performance executable packer for several executable formats."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://upx.github.io/"
+repository = "https://github.com/upx/upx"
+version = "5.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/upx"
+github_repo = "upx/upx"
+github_portable_asset = "upx-{version}-win64.zip"
+portable_available = true

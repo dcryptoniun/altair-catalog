@@ -1,0 +1,22 @@
+[[apps]]
+slug = "netch"
+name = "Netch"
+publisher = "netchx"
+summary = "A simple proxy client."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "desktop", "portable", "foss", "netch", "socks"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/NetchX/Netch"
+repository = "https://github.com/netchx/netch"
+version = "1.9.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/netch"
+github_repo = "netchx/netch"
+github_portable_asset = "Netch.7z"
+portable_available = true

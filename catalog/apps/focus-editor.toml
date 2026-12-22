@@ -1,0 +1,22 @@
+[[apps]]
+slug = "focus-editor"
+name = "Focus Editor"
+publisher = "focus-editor"
+summary = "A simple editor whose goal is to get out of your way and let you do work."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/focus-editor/focus"
+repository = "https://github.com/focus-editor/focus"
+version = "0.3.9"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/focus-editor"
+github_repo = "focus-editor/focus"
+github_setup_asset = "focus.exe"
+portable_available = false

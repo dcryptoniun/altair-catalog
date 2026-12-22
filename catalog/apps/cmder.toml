@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cmder"
+name = "Cmder"
+publisher = "cmderdev"
+summary = "Portable console emulator for Windows. (Mini version)."
+categories = ["security", "gaming", "foss-gems"]
+tags = ["security", "gaming", "foss-gems", "desktop", "portable", "foss", "cmder"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://cmder.app"
+repository = "https://github.com/cmderdev/cmder"
+version = "1.3.26"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/cmder"
+github_repo = "cmderdev/cmder"
+github_portable_asset = "cmder_mini.zip"
+portable_available = true

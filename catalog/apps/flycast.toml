@@ -1,0 +1,22 @@
+[[apps]]
+slug = "flycast"
+name = "Flycast"
+publisher = "flyinghead"
+summary = "Flycast is a multi-platform Sega Dreamcast, Naomi and Atomiswave emulator derived from reicast."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "emulation", "sega-dreamcast"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/flyinghead/flycast"
+repository = "https://github.com/flyinghead/flycast"
+version = "2.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "games/flycast"
+github_repo = "flyinghead/flycast"
+github_portable_asset = "flycast-win64-{version}.zip"
+portable_available = true

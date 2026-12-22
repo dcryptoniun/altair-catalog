@@ -1,0 +1,23 @@
+[[apps]]
+slug = "kimi-code"
+name = "Kimi Code"
+publisher = "MoonshotAI"
+summary = "AI coding agent built by Moonshot AI that runs in your terminal."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.kimi.com/code/"
+repository = "https://github.com/MoonshotAI/kimi-code"
+version = "2.10.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/kimi-code"
+github_repo = "MoonshotAI/kimi-code"
+github_portable_asset = "kimi-code-win32-x64.zip"
+github_arm64_asset = "kimi-code-win32-arm64.zip"
+portable_available = true

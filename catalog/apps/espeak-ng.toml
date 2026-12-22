@@ -1,0 +1,22 @@
+[[apps]]
+slug = "espeak-ng"
+name = "Espeak Ng"
+publisher = "espeak-ng"
+summary = "An open source speech synthesizer that supports more than hundred languages and accents."
+categories = ["ai", "media", "foss-gems"]
+tags = ["ai", "media", "foss-gems", "cli", "foss", "espeak-ng", "espeak"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/espeak-ng/espeak-ng"
+repository = "https://github.com/espeak-ng/espeak-ng"
+version = "1.52.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/espeak-ng"
+github_repo = "espeak-ng/espeak-ng"
+github_setup_asset = "espeak-ng.msi"
+portable_available = false

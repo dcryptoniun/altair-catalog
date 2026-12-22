@@ -1,0 +1,23 @@
+[[apps]]
+slug = "codegraph"
+name = "Codegraph"
+publisher = "colbymchenry"
+summary = "A local-first code-intelligence tool that turns any codebase into a queryable knowledge graph for AI coding agents."
+categories = ["ai", "productivity", "foss-gems"]
+tags = ["ai", "productivity", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://colbymchenry.github.io/codegraph/"
+repository = "https://github.com/colbymchenry/codegraph"
+version = "1.6.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/codegraph"
+github_repo = "colbymchenry/codegraph"
+github_portable_asset = "codegraph-win32-x64.zip"
+github_arm64_asset = "codegraph-win32-arm64.zip"
+portable_available = true

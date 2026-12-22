@@ -1,0 +1,22 @@
+[[apps]]
+slug = "exiled-exchange-2"
+name = "Exiled Exchange 2"
+publisher = "Kvan7"
+summary = "Price-checking tool for Path of Exile 2 items."
+categories = ["gaming", "finance", "foss-gems"]
+tags = ["gaming", "finance", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Kvan7/Exiled-Exchange-2"
+repository = "https://github.com/Kvan7/Exiled-Exchange-2"
+version = "1.0.104"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/exiled-exchange-2"
+github_repo = "Kvan7/Exiled-Exchange-2"
+github_setup_asset = "Exiled-Exchange-2-{version}.exe"
+portable_available = false

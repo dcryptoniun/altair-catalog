@@ -1,0 +1,22 @@
+[[apps]]
+slug = "trdsql"
+name = "Trdsql"
+publisher = "noborus"
+summary = "CLI tool that can execute SQL queries on CSV, LTSV, JSON, YAML and TBLN. Can output to various formats."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "sql"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://noborus.github.io/trdsql/"
+repository = "https://github.com/noborus/trdsql"
+version = "1.2.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/trdsql"
+github_repo = "noborus/trdsql"
+github_portable_asset = "trdsql_v{version}_windows_amd64.zip"
+portable_available = true

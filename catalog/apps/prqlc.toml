@@ -1,0 +1,22 @@
+[[apps]]
+slug = "prqlc"
+name = "Prqlc"
+publisher = "PRQL"
+summary = "A simple, powerful, pipelined SQL replacement."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "data", "pipeline"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://prql-lang.org/"
+repository = "https://github.com/PRQL/prql"
+version = "0.13.14"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/prqlc"
+github_repo = "PRQL/prql"
+github_portable_asset = "prqlc-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

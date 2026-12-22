@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zeroclaw"
+name = "Zeroclaw"
+publisher = "zeroclaw-labs"
+summary = "Fast, small, and fully autonomous AI assistant infrastructure."
+categories = ["ai", "foss-gems"]
+tags = ["ai", "foss-gems", "cli", "portable", "foss", "agent", "agentic"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://zeroclawlabs.ai"
+repository = "https://github.com/zeroclaw-labs/zeroclaw"
+version = "0.9.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/zeroclaw"
+github_repo = "zeroclaw-labs/zeroclaw"
+github_portable_asset = "zeroclaw-x86_64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "youtubedownloader"
+name = "YoutubeDownloader"
+publisher = "Tyrrrz"
+summary = "Download videos from YouTube."
+categories = ["cloud", "media", "foss-gems"]
+tags = ["cloud", "media", "foss-gems", "desktop", "portable", "foss", "youtube"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Tyrrrz/YoutubeDownloader"
+repository = "https://github.com/Tyrrrz/YoutubeDownloader"
+version = "1.17.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/youtubedownloader"
+github_repo = "Tyrrrz/YoutubeDownloader"
+github_portable_asset = "YoutubeDownloader.win-x64.zip"
+github_arm64_asset = "YoutubeDownloader.win-arm64.zip"
+portable_available = true

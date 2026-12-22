@@ -1,0 +1,23 @@
+[[apps]]
+slug = "sophia-script"
+name = "Sophia Script"
+publisher = "farag2"
+summary = "Sophia Script for Windows (Windows 11, PowerShell 5.1). The most advanced PowerShell module on GitHub for fine-tuning Windows and automating routine tasks."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "powershell"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/farag2/Sophia-Script-for-Windows"
+repository = "https://github.com/farag2/Sophia-Script-for-Windows"
+version = "8.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/sophia-script"
+github_repo = "farag2/Sophia-Script-for-Windows"
+github_portable_asset = "Sophia.Script.for.Windows.11.v{version}.zip"
+github_arm64_asset = "Sophia.Script.for.Windows.11.Arm.v{version}.zip"
+portable_available = true

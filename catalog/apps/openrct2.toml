@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openrct2"
+name = "OpenRCT2"
+publisher = "OpenRCT2"
+summary = "Open source re-implementation of RollerCoaster Tycoon 2."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss", "c-plus-plus"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/OpenRCT2/OpenRCT2"
+repository = "https://github.com/OpenRCT2/OpenRCT2"
+version = "0.5.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "games/openrct2"
+github_repo = "OpenRCT2/OpenRCT2"
+github_portable_asset = "OpenRCT2-v{version}-windows-portable-x64.zip"
+portable_available = true

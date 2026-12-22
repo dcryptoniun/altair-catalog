@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gsudo"
+name = "Gsudo"
+publisher = "gerardog"
+summary = "A Sudo for Windows."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "elevated-commands"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://gerardog.github.io/gsudo"
+repository = "https://github.com/gerardog/gsudo"
+version = "2.6.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/gsudo"
+github_repo = "gerardog/gsudo"
+github_portable_asset = "gsudo.portable.zip"
+portable_available = true

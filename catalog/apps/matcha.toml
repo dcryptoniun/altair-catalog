@@ -1,0 +1,23 @@
+[[apps]]
+slug = "matcha"
+name = "Matcha"
+publisher = "floatpane"
+summary = "A powerful, feature-rich email client for your terminal, built with Go and the charming Bubble Tea TUI library."
+categories = ["communication", "developer", "foss-gems"]
+tags = ["communication", "developer", "foss-gems", "cli", "portable", "foss", "bubbletea"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://matcha.email"
+repository = "https://github.com/floatpane/matcha"
+version = "1.8.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/matcha"
+github_repo = "floatpane/matcha"
+github_portable_asset = "matcha_{version}_windows_amd64.zip"
+github_arm64_asset = "matcha_{version}_windows_arm64.zip"
+portable_available = true

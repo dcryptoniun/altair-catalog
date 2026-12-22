@@ -1,0 +1,23 @@
+[[apps]]
+slug = "mmdr"
+name = "Mmdr"
+publisher = "1jehuang"
+summary = "A fast native Rust Mermaid diagram renderer that requires no browser."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "cli", "portable", "foss", "diagram"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/1jehuang/mermaid-rs-renderer"
+repository = "https://github.com/1jehuang/mermaid-rs-renderer"
+version = "0.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/mmdr"
+github_repo = "1jehuang/mermaid-rs-renderer"
+github_portable_asset = "mmdr-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "mmdr-aarch64-pc-windows-msvc.zip"
+portable_available = true

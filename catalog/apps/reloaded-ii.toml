@@ -1,0 +1,22 @@
+[[apps]]
+slug = "reloaded-ii"
+name = "Reloaded II"
+publisher = "Reloaded-Project"
+summary = "Universal .NET-powered modding framework for any native x86/x64 game."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "cli", "portable", "foss", "csharp"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://reloaded-project.github.io/Reloaded-II/"
+repository = "https://github.com/Reloaded-Project/Reloaded-II"
+version = "1.32.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/reloaded-ii"
+github_repo = "Reloaded-Project/Reloaded-II"
+github_portable_asset = "Release.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "inlyne"
+name = "Inlyne"
+publisher = "Inlyne-Project"
+summary = "A GPU powered yet browserless tool to help you quickly view markdown files in the blink of an eye."
+categories = ["hardware", "foss-gems"]
+tags = ["hardware", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Inlyne-Project/inlyne"
+repository = "https://github.com/Inlyne-Project/inlyne"
+version = "0.5.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/inlyne"
+github_repo = "Inlyne-Project/inlyne"
+github_portable_asset = "inlyne-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

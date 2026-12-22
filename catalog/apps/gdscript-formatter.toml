@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gdscript-formatter"
+name = "GDScript Formatter"
+publisher = "GDQuest"
+summary = "A fast code formatter for GDScript in Godot 4."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss", "formatter"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.gdquest.com/library/gdscript_formatter/"
+repository = "https://github.com/GDQuest/GDScript-formatter"
+version = "0.28.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/gdscript-formatter"
+github_repo = "GDQuest/GDScript-formatter"
+github_portable_asset = "gdscript-formatter-{version}-windows-x86_64.exe.zip"
+github_arm64_asset = "gdscript-formatter-{version}-windows-aarch64.exe.zip"
+portable_available = true

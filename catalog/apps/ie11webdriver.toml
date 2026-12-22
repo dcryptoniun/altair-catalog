@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ie11webdriver"
+name = "Ie11webdriver"
+publisher = "SeleniumHQ"
+summary = "Selenium WebDriver for Internet Explorer 11."
+categories = ["browsers", "productivity", "foss-gems"]
+tags = ["browsers", "productivity", "foss-gems", "cli", "portable", "foss", "selenium"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://selenium.dev"
+repository = "https://github.com/SeleniumHQ/selenium"
+version = "4.14.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/ie11webdriver"
+github_repo = "SeleniumHQ/selenium"
+github_portable_asset = "IEDriverServer_x64_{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rbtray"
+name = "RBTray"
+publisher = "benbuck"
+summary = "Background program making any application minimizable to the system tray by right-clicking its Minimize button."
+categories = ["customization", "developer", "foss-gems"]
+tags = ["customization", "developer", "foss-gems", "desktop", "portable", "foss", "tray"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/benbuck/rbtray"
+repository = "https://github.com/benbuck/rbtray"
+version = "4.14"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/rbtray"
+github_repo = "benbuck/rbtray"
+github_portable_asset = "x64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fio"
+name = "fio"
+publisher = "axboe"
+summary = "Flexible I/O Tester."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/axboe/fio"
+repository = "https://github.com/axboe/fio"
+version = "3.43"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/fio"
+github_repo = "axboe/fio"
+github_setup_asset = "fio-{version}-x64.msi"
+portable_available = false

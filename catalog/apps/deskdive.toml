@@ -1,0 +1,22 @@
+[[apps]]
+slug = "deskdive"
+name = "DeskDive"
+publisher = "lymvista"
+summary = "An open-source alternative to OpenAI Skydive that lets any AI model observe and control your desktop through a native MCP server."
+categories = ["ai", "productivity", "foss-gems"]
+tags = ["ai", "productivity", "foss-gems", "cli", "portable", "foss", "codex"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://lymvista.github.io/DeskDive/"
+repository = "https://github.com/lymvista/DeskDive"
+version = "0.4.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/deskdive"
+github_repo = "lymvista/DeskDive"
+github_portable_asset = "deskdive-x86_64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "everything-powertoys"
+name = "EverythingPowerToys"
+publisher = "lin-ycv"
+summary = "This plugin adds Everything search results to PowerToys Run."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss", "everything-search", "everything"]
+badges = ["foss", "portable", "no-admin"]
+license = "EPL-2.0"
+homepage = "https://github.com/lin-ycv/EverythingPowerToys"
+repository = "https://github.com/lin-ycv/EverythingPowerToys"
+version = "0.91.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/everything-powertoys"
+github_repo = "lin-ycv/EverythingPowerToys"
+github_portable_asset = "EverythingPT-{version}-x64.zip"
+github_arm64_asset = "EverythingPT-{version}-ARM64.zip"
+portable_available = true

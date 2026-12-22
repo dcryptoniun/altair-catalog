@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nunustudio"
+name = "nunuStudio"
+publisher = "tentone"
+summary = "Web powered cross-platform 3D, WebXR game engine."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "webgl", "game-engine"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.nunustudio.org/"
+repository = "https://github.com/tentone/nunuStudio"
+version = "0.9.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/nunustudio"
+github_repo = "tentone/nunuStudio"
+github_portable_asset = "nunuStudio_{version}_win_x64.zip"
+portable_available = true

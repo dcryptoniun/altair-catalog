@@ -1,0 +1,22 @@
+[[apps]]
+slug = "shadered"
+name = "SHADERed"
+publisher = "dfranx"
+summary = "Lightweight, cross-platform & full-featured desktop IDE for HLSL and GLSL shaders."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss", "shaders"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://shadered.org"
+repository = "https://github.com/dfranx/SHADERed"
+version = "1.5.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/shadered"
+github_repo = "dfranx/SHADERed"
+github_portable_asset = "Win64.zip"
+portable_available = true

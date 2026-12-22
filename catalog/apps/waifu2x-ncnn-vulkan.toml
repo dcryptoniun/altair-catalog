@@ -1,0 +1,22 @@
+[[apps]]
+slug = "waifu2x-ncnn-vulkan"
+name = "Waifu2x Ncnn Vulkan"
+publisher = "nihui"
+summary = "waifu2x converter ncnn version."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "cli", "portable", "foss", "waifu2x"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/nihui/waifu2x-ncnn-vulkan"
+repository = "https://github.com/nihui/waifu2x-ncnn-vulkan"
+version = "20250915"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/waifu2x-ncnn-vulkan"
+github_repo = "nihui/waifu2x-ncnn-vulkan"
+github_portable_asset = "waifu2x-ncnn-vulkan-{version}-windows.zip"
+portable_available = true

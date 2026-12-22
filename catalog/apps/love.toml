@@ -1,0 +1,22 @@
+[[apps]]
+slug = "love"
+name = "LOVE"
+publisher = "love2d"
+summary = "A framework you can use to make 2D games in Lua."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss", "love2d"]
+badges = ["foss", "portable", "no-admin"]
+license = "Zlib"
+homepage = "https://love2d.org"
+repository = "https://github.com/love2d/love"
+version = "11.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/love"
+github_repo = "love2d/love"
+github_portable_asset = "love-{version}-win64.zip"
+portable_available = true

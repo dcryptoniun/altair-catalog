@@ -1,0 +1,22 @@
+[[apps]]
+slug = "erlang"
+name = "Erlang"
+publisher = "erlang"
+summary = "A programming language used to build massively scalable soft real-time systems with requirements on high availability."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.erlang.org"
+repository = "https://github.com/erlang/otp"
+version = "29.2.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/erlang"
+github_repo = "erlang/otp"
+github_setup_asset = "otp_win64_{version}.exe"
+portable_available = false

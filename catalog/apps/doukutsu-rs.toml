@@ -1,0 +1,22 @@
+[[apps]]
+slug = "doukutsu-rs"
+name = "Cave Story"
+publisher = "doukutsu-rs"
+summary = "Faithful reimplementation Cave Story's engine written in Rust."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "foss", "doukutsu-monogatari", "cave-story"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/doukutsu-rs/doukutsu-rs"
+repository = "https://github.com/doukutsu-rs/doukutsu-rs"
+version = "1.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/doukutsu-rs"
+github_repo = "doukutsu-rs/doukutsu-rs"
+github_setup_asset = "doukutsu-rs_windows_{version}.x86_64.exe"
+portable_available = false

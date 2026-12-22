@@ -1,0 +1,22 @@
+[[apps]]
+slug = "thinkrail"
+name = "Thinkrail"
+publisher = "JetBrains"
+summary = "The worktree IDE by JetBrains for the pi coding agent."
+categories = ["ai", "productivity", "foss-gems"]
+tags = ["ai", "productivity", "foss-gems", "cli", "portable", "foss", "agent"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://thinkrail.ai"
+repository = "https://github.com/JetBrains/thinkrail"
+version = "0.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/thinkrail"
+github_repo = "JetBrains/thinkrail"
+github_portable_asset = "thinkrail-windows-x64.exe"
+portable_available = true

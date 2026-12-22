@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mole"
+name = "Mole"
+publisher = "tw93"
+summary = "Deep clean, uninstall apps, optimize, analyze disk, and monitor Windows from the terminal."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "clean"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/tw93/Mole/tree/windows"
+repository = "https://github.com/tw93/Mole"
+version = "1.48.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/mole"
+github_repo = "tw93/Mole"
+github_portable_asset = "mole-{version}-x64.zip"
+portable_available = true

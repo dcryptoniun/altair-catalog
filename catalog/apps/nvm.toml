@@ -1,0 +1,23 @@
+[[apps]]
+slug = "nvm"
+name = "nvm"
+publisher = "nvm-windows"
+summary = "A node.js version management utility for Windows."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "foss", "node", "version-manager"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/nvm-windows/nvm"
+repository = "https://github.com/nvm-windows/nvm"
+version = "2.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/nvm"
+github_repo = "nvm-windows/nvm"
+github_setup_asset = "nvm-{version}-x64-setup.exe"
+github_arm64_asset = "nvm-{version}-arm64-setup.exe"
+portable_available = false

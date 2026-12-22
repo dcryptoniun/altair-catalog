@@ -1,0 +1,22 @@
+[[apps]]
+slug = "stella"
+name = "Stella"
+publisher = "stella-emu"
+summary = "Multi-platform Atari 2600 VCS emulator."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "atari2600", "atari-2600"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://stella-emu.github.io/"
+repository = "https://github.com/stella-emu/stella"
+version = "7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "games/stella"
+github_repo = "stella-emu/stella"
+github_portable_asset = "Stella-{version}c-windows.zip"
+portable_available = true

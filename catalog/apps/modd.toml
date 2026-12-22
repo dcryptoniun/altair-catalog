@@ -1,0 +1,22 @@
+[[apps]]
+slug = "modd"
+name = "Modd"
+publisher = "cortesi"
+summary = "A flexible developer tool that runs processes and responds to filesystem changes."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "developer-tools"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://corte.si/posts/modd/announce/index.html"
+repository = "https://github.com/cortesi/modd"
+version = "0.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/modd"
+github_repo = "cortesi/modd"
+github_portable_asset = "modd-{version}-windows64.zip"
+portable_available = true

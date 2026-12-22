@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dysk"
+name = "Dysk"
+publisher = "Canop"
+summary = "A utility for listing filesystems, with customizable columns, filtering, and sorting."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "filesystem"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://dystroy.org/dysk/"
+repository = "https://github.com/Canop/dysk"
+version = "3.8.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/dysk"
+github_repo = "Canop/dysk"
+github_portable_asset = "dysk-v{version}-x86_64-pc-windows-gnu.zip"
+portable_available = true

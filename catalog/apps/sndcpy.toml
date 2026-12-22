@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sndcpy"
+name = "Sndcpy"
+publisher = "rom1v"
+summary = "Android audio forwarding (scrcpy, but for audio)."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "cli", "portable", "foss", "android", "audio"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/rom1v/sndcpy"
+repository = "https://github.com/rom1v/sndcpy"
+version = "1.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/sndcpy"
+github_repo = "rom1v/sndcpy"
+github_portable_asset = "sndcpy-v{version}.zip"
+portable_available = true

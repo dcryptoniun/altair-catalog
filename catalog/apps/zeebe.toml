@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zeebe"
+name = "Zeebe"
+publisher = "camunda"
+summary = "Distributed Workflow Engine for Microservices Orchestration."
+categories = ["ai", "productivity"]
+tags = ["ai", "productivity", "cli", "portable", "microservices", "orchestration-framework", "workflow-engine"]
+badges = ["portable", "no-admin"]
+license = "Proprietary"
+homepage = "https://camunda.com/products/cloud/workflow-engine/"
+repository = "https://github.com/camunda/camunda"
+version = "8.10.14"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/zeebe"
+github_repo = "camunda/camunda"
+github_portable_asset = "camunda-zeebe-{version}.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "doggo"
+name = "Doggo"
+publisher = "mr-karan"
+summary = "Command-line DNS Client for Humans."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "dns"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://doggo.mrkaran.dev/"
+repository = "https://github.com/mr-karan/doggo"
+version = "1.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/doggo"
+github_repo = "mr-karan/doggo"
+github_portable_asset = "doggo-windows-x86_64.zip"
+github_arm64_asset = "doggo-windows-aarch64.zip"
+portable_available = true

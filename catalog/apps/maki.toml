@@ -1,0 +1,22 @@
+[[apps]]
+slug = "maki"
+name = "Maki"
+publisher = "tontinton"
+summary = "An efficient AI coding agent extendable by neovim like Lua plugins."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://maki.sh"
+repository = "https://github.com/tontinton/maki"
+version = "0.8.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/maki"
+github_repo = "tontinton/maki"
+github_portable_asset = "maki-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

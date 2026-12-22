@@ -1,0 +1,23 @@
+[[apps]]
+slug = "libjpeg-turbo"
+name = "Libjpeg Turbo"
+publisher = "libjpeg-turbo"
+summary = "A JPEG image codec that uses SIMD instructions."
+categories = ["media", "developer"]
+tags = ["media", "developer", "cli", "portable"]
+badges = ["portable", "no-admin"]
+license = "IJG"
+homepage = "https://libjpeg-turbo.org/"
+repository = "https://github.com/libjpeg-turbo/libjpeg-turbo"
+version = "3.2.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/libjpeg-turbo"
+github_repo = "libjpeg-turbo/libjpeg-turbo"
+github_portable_asset = "libjpeg-turbo-{version}-vc-x64.exe"
+github_arm64_asset = "libjpeg-turbo-{version}-vc-arm64.exe"
+portable_available = true

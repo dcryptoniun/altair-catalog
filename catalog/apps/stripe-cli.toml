@@ -1,0 +1,22 @@
+[[apps]]
+slug = "stripe-cli"
+name = "Stripe CLI"
+publisher = "stripe"
+summary = "Officially command-line tool for Stripe."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://stripe.com/docs/stripe-cli"
+repository = "https://github.com/stripe/stripe-cli"
+version = "1.57.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/stripe-cli"
+github_repo = "stripe/stripe-cli"
+github_portable_asset = "stripe_{version}_windows_x86_64.zip"
+portable_available = true

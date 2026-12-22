@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mailhog"
+name = "MailHog"
+publisher = "mailhog"
+summary = "Web and API based SMTP testing."
+categories = ["communication", "developer", "foss-gems"]
+tags = ["communication", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/mailhog/MailHog"
+repository = "https://github.com/mailhog/MailHog"
+version = "1.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/mailhog"
+github_repo = "mailhog/MailHog"
+github_portable_asset = "MailHog_windows_amd64.exe"
+portable_available = true

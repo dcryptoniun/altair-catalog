@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hiddify"
+name = "Hiddify"
+publisher = "hiddify"
+summary = "A cross-platform auto-proxy client based on the Sing-box universal proxy toolchain, supporting protocols such as Sing-box, Xray, TUIC, Hysteria, Reality, Trojan, SSH, etc., and."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "desktop", "portable", "foss", "proxy", "singbox"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://hiddify.com"
+repository = "https://github.com/hiddify/hiddify-app"
+version = "5.9.15"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/hiddify"
+github_repo = "hiddify/hiddify-app"
+github_portable_asset = "Hiddify-Windows-Portable-x64.zip"
+portable_available = true

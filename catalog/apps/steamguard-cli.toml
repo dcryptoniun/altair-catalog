@@ -1,0 +1,22 @@
+[[apps]]
+slug = "steamguard-cli"
+name = "Steamguard CLI"
+publisher = "dyc3"
+summary = "A utility for generating 2FA codes for Steam and managing Steam trade confirmations."
+categories = ["security", "gaming", "foss-gems"]
+tags = ["security", "gaming", "foss-gems", "desktop", "foss", "steam", "steamguard-cli"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/dyc3/steamguard-cli"
+repository = "https://github.com/dyc3/steamguard-cli"
+version = "0.19.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/steamguard-cli"
+github_repo = "dyc3/steamguard-cli"
+github_setup_asset = "steamguard-windows-x86_64.exe"
+portable_available = false

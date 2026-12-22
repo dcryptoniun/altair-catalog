@@ -1,0 +1,23 @@
+[[apps]]
+slug = "dingtalk-workspace-cli"
+name = "Dingtalk Workspace CLI"
+publisher = "DingTalk-Real-AI"
+summary = "Officially CLI tool from DingTalk, designed for both human users and AI agent scenarios."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli"
+repository = "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli"
+version = "1.0.73"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/dingtalk-workspace-cli"
+github_repo = "DingTalk-Real-AI/dingtalk-workspace-cli"
+github_portable_asset = "dws-windows-amd64.zip"
+github_arm64_asset = "dws-windows-arm64.zip"
+portable_available = true

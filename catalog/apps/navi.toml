@@ -1,0 +1,22 @@
+[[apps]]
+slug = "navi"
+name = "Navi"
+publisher = "denisidoro"
+summary = "An interactive cheatsheet tool for the command-line."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "command-line"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/denisidoro/navi/"
+repository = "https://github.com/denisidoro/navi"
+version = "2.24.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/navi"
+github_repo = "denisidoro/navi"
+github_portable_asset = "navi-v{version}-x86_64-pc-windows-gnu.zip"
+portable_available = true

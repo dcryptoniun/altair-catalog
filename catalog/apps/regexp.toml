@@ -1,0 +1,22 @@
+[[apps]]
+slug = "regexp"
+name = "RegExp"
+publisher = "zodiacon"
+summary = "Enhanced Registry editor/explorer."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/zodiacon/RegExp"
+repository = "https://github.com/zodiacon/TotalRegistry"
+version = "0.92"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/regexp"
+github_repo = "zodiacon/TotalRegistry"
+github_setup_asset = "RegExp.exe"
+portable_available = false

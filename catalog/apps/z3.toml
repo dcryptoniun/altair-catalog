@@ -1,0 +1,23 @@
+[[apps]]
+slug = "z3"
+name = "z3"
+publisher = "Z3Prover"
+summary = "Theorem prover from Microsoft Research."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Z3Prover/z3"
+repository = "https://github.com/Z3Prover/z3"
+version = "5.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/z3"
+github_repo = "Z3Prover/z3"
+github_portable_asset = "z3-{version}-x64-win.zip"
+github_arm64_asset = "z3-{version}-arm64-win.zip"
+portable_available = true

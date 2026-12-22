@@ -1,0 +1,22 @@
+[[apps]]
+slug = "stack"
+name = "Stack"
+publisher = "commercialhaskell"
+summary = "The Haskell Tool Stack."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://www.haskellstack.org"
+repository = "https://github.com/commercialhaskell/stack"
+version = "3.11.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/stack"
+github_repo = "commercialhaskell/stack"
+github_portable_asset = "stack-{version}-windows-x86_64.zip"
+portable_available = true

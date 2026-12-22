@@ -1,0 +1,22 @@
+[[apps]]
+slug = "clumsy"
+name = "clumsy"
+publisher = "jagt"
+summary = "Broken network simulator."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://jagt.github.io/clumsy/"
+repository = "https://github.com/jagt/clumsy"
+version = "0.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/clumsy"
+github_repo = "jagt/clumsy"
+github_portable_asset = "clumsy-{version}-win64-a.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "vfox"
+name = "Vfox"
+publisher = "version-fox"
+summary = "Manage multiple SDK versions with a single CLI tool, extendable via plugins."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "plugin-manager"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://vfox.dev/"
+repository = "https://github.com/version-fox/vfox"
+version = "1.1.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/vfox"
+github_repo = "version-fox/vfox"
+github_portable_asset = "vfox_{version}_windows_x86_64.zip"
+github_arm64_asset = "vfox_{version}_windows_aarch64.zip"
+portable_available = true

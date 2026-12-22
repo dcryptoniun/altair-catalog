@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kaf"
+name = "kaf"
+publisher = "birdayz"
+summary = "Modern CLI for Apache Kafka."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/birdayz/kaf"
+repository = "https://github.com/birdayz/kaf"
+version = "1.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/kaf"
+github_repo = "birdayz/kaf"
+github_portable_asset = "kaf_v{version}_windows_amd64.zip"
+portable_available = true

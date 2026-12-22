@@ -1,0 +1,22 @@
+[[apps]]
+slug = "minify"
+name = "Minify"
+publisher = "tdewolff"
+summary = "Go minifiers for web formats."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "minifier", "go"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://go.tacodewolff.nl/minify"
+repository = "https://github.com/tdewolff/minify"
+version = "2.25.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/minify"
+github_repo = "tdewolff/minify"
+github_portable_asset = "minify_windows_amd64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "longbridge"
+name = "Longbridge"
+publisher = "longbridge"
+summary = "An AI-native command-line tool with 130+ commands covering every Longbridge OpenAPI endpoint, including real-time market data, fundamentals, account management, and trading."
+categories = ["finance", "developer", "foss-gems"]
+tags = ["finance", "developer", "foss-gems", "cli", "portable", "foss", "tui"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://open.longbridge.com/docs/cli"
+repository = "https://github.com/longbridge/longbridge-terminal"
+version = "0.35.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "main/longbridge"
+github_repo = "longbridge/longbridge-terminal"
+github_portable_asset = "longbridge-terminal-windows-amd64.zip"
+portable_available = true

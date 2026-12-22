@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lorien"
+name = "Lorien"
+publisher = "mbrlabs"
+summary = "Lorien is an infinite canvas drawing/note-taking app that is focused on performance, small savefiles and simplicity."
+categories = ["gaming", "design", "foss-gems"]
+tags = ["gaming", "design", "foss-gems", "desktop", "portable", "foss", "notebook"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/mbrlabs/Lorien"
+repository = "https://github.com/mbrlabs/Lorien"
+version = "0.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/lorien"
+github_repo = "mbrlabs/Lorien"
+github_portable_asset = "Lorien_v{version}_Windows.zip"
+portable_available = true

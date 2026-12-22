@@ -1,0 +1,22 @@
+[[apps]]
+slug = "yara-x"
+name = "Yara X"
+publisher = "VirusTotal"
+summary = "A malware samples pattern matching tool, re-incarnation of YARA."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://virustotal.github.io/yara-x/"
+repository = "https://github.com/VirusTotal/yara-x"
+version = "1.25.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/yara-x"
+github_repo = "VirusTotal/yara-x"
+github_portable_asset = "yara-x-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

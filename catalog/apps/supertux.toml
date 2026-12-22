@@ -1,0 +1,22 @@
+[[apps]]
+slug = "supertux"
+name = "SuperTux"
+publisher = "SuperTux"
+summary = "2D platformer inspired by the Super Mario Bros series."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "foss", "supertux", "c-plus-plus"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.supertux.org/"
+repository = "https://github.com/SuperTux/supertux"
+version = "0.7.0.1"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "games/supertux"
+github_repo = "SuperTux/supertux"
+github_setup_asset = "SuperTux-v{version}-win64.msi"
+portable_available = false

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "bifrost"
+name = "Bifrost"
+publisher = "zacharee"
+summary = "Samsung Firmware Downloader."
+categories = ["cloud", "hardware", "foss-gems"]
+tags = ["cloud", "hardware", "foss-gems", "desktop", "portable", "foss", "compose-multiplatform"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://bifrost.zwander.dev"
+repository = "https://github.com/zacharee/Bifrost"
+version = "2.1.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/bifrost"
+github_repo = "zacharee/Bifrost"
+github_portable_asset = "bifrost-{version}-windows-amd64.zip"
+github_arm64_asset = "bifrost-{version}-windows-aarch64.zip"
+portable_available = true

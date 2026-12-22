@@ -1,0 +1,23 @@
+[[apps]]
+slug = "nullclaw"
+name = "Nullclaw"
+publisher = "nullclaw"
+summary = "Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss", "assistant"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://nullclaw.io"
+repository = "https://github.com/nullclaw/nullclaw"
+version = "2026.5.29"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/nullclaw"
+github_repo = "nullclaw/nullclaw"
+github_portable_asset = "nullclaw-windows-x86_64.zip"
+github_arm64_asset = "nullclaw-windows-aarch64.zip"
+portable_available = true

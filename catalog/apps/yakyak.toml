@@ -1,0 +1,22 @@
+[[apps]]
+slug = "yakyak"
+name = "YakYak"
+publisher = "yakyak"
+summary = "Unofficial chat client for Google Hangouts."
+categories = ["communication", "foss-gems"]
+tags = ["communication", "foss-gems", "desktop", "portable", "foss", "google-hangouts", "yakyak"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/yakyak/yakyak"
+repository = "https://github.com/yakyak/yakyak"
+version = "1.5.11.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/yakyak"
+github_repo = "yakyak/yakyak"
+github_portable_asset = "yakyak-{version}-win32-x64.zip"
+portable_available = true

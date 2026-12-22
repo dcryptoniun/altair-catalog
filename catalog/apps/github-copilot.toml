@@ -1,0 +1,23 @@
+[[apps]]
+slug = "github-copilot"
+name = "GitHub Copilot"
+publisher = "github"
+summary = "GitHub Copilot, an agent-native desktop development environment."
+categories = ["developer"]
+tags = ["developer", "desktop"]
+badges = ["no-admin"]
+license = "Proprietary"
+homepage = "https://github.com/github/app"
+repository = "https://github.com/github/app"
+version = "1.8.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/github-copilot"
+github_repo = "github/app"
+github_setup_asset = "GitHub-Copilot-windows-x64.msi"
+github_arm64_asset = "GitHub-Copilot-windows-arm64.msi"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "liquidsoap"
+name = "Liquidsoap"
+publisher = "savonet"
+summary = "Icecast-compatible streamer for streaming audio and video."
+categories = ["media", "productivity", "foss-gems"]
+tags = ["media", "productivity", "foss-gems", "desktop", "portable", "foss", "liquidsoap"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://www.liquidsoap.info"
+repository = "https://github.com/savonet/liquidsoap"
+version = "2.4.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/liquidsoap"
+github_repo = "savonet/liquidsoap"
+github_portable_asset = "liquidsoap-{version}-win64.zip"
+portable_available = true

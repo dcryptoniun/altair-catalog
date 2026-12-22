@@ -1,0 +1,23 @@
+[[apps]]
+slug = "oh-my-pi"
+name = "Oh My Pi"
+publisher = "can1357"
+summary = "AI Coding agent for the terminal — hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and more (fork of pi)."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss", "bun"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://omp.sh"
+repository = "https://github.com/can1357/oh-my-pi"
+version = "19.8.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/oh-my-pi"
+github_repo = "can1357/oh-my-pi"
+github_portable_asset = "omp-windows-x64.exe"
+github_arm64_asset = "omp-windows-arm64.exe"
+portable_available = true

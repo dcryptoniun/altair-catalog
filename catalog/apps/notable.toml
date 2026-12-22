@@ -1,0 +1,22 @@
+[[apps]]
+slug = "notable"
+name = "Notable"
+publisher = "notable"
+summary = "The markdown-based note-taking app that doesn't suck."
+categories = ["productivity", "utilities"]
+tags = ["productivity", "utilities", "desktop", "electron", "react", "note", "markdown"]
+badges = ["no-admin"]
+license = "Freeware"
+homepage = "https://github.com/notable/notable"
+repository = "https://github.com/notable/notable"
+version = "1.8.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/notable"
+github_repo = "notable/notable"
+github_setup_asset = "Notable.Setup.{version}.exe"
+portable_available = false

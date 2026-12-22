@@ -1,0 +1,22 @@
+[[apps]]
+slug = "duelyst"
+name = "Duelyst"
+publisher = "open-duelyst"
+summary = "Digital collectible card game and turn-based strategy hybrid."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "CC0-1.0"
+homepage = "https://github.com/open-duelyst/duelyst"
+repository = "https://github.com/open-duelyst/duelyst"
+version = "1.97.13"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "games/duelyst"
+github_repo = "open-duelyst/duelyst"
+github_portable_asset = "duelyst-desktop-v{version}-windows-x64.zip"
+portable_available = true

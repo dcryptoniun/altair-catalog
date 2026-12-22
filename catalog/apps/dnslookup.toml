@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dnslookup"
+name = "Dnslookup"
+publisher = "ameshkov"
+summary = "Simple command line utility to make DNS lookups to the specified server."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ameshkov/dnslookup"
+repository = "https://github.com/ameshkov/dnslookup"
+version = "1.12.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/dnslookup"
+github_repo = "ameshkov/dnslookup"
+github_portable_asset = "dnslookup-windows-amd64-v{version}.zip"
+portable_available = true

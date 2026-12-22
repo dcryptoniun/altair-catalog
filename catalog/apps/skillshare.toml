@@ -1,0 +1,23 @@
+[[apps]]
+slug = "skillshare"
+name = "Skillshare"
+publisher = "runkids"
+summary = "Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
+categories = ["ai", "security", "foss-gems"]
+tags = ["ai", "security", "foss-gems", "cli", "portable", "foss", "codex"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://skillshare.runkids.cc"
+repository = "https://github.com/runkids/skillshare"
+version = "0.38.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/skillshare"
+github_repo = "runkids/skillshare"
+github_portable_asset = "skillshare_{version}_windows_amd64.zip"
+github_arm64_asset = "skillshare_{version}_windows_arm64.zip"
+portable_available = true

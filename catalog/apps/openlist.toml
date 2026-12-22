@@ -1,0 +1,23 @@
+[[apps]]
+slug = "openlist"
+name = "OpenList"
+publisher = "OpenListTeam"
+summary = "A file list program that supports multiple storages, powered by Gin and SolidJS, fork of AList."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "alist", "aliyunpan"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://oplist.org/"
+repository = "https://github.com/OpenListTeam/OpenList"
+version = "4.2.10"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/openlist"
+github_repo = "OpenListTeam/OpenList"
+github_portable_asset = "openlist-windows-amd64.zip"
+github_arm64_asset = "openlist-windows-arm64.zip"
+portable_available = true

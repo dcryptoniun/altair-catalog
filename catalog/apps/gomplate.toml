@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gomplate"
+name = "Gomplate"
+publisher = "hairyhenderson"
+summary = "Template renderer with various datasource support."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "golang", "template"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://gomplate.ca"
+repository = "https://github.com/hairyhenderson/gomplate"
+version = "5.3.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/gomplate"
+github_repo = "hairyhenderson/gomplate"
+github_portable_asset = "gomplate_windows-amd64.exe"
+portable_available = true

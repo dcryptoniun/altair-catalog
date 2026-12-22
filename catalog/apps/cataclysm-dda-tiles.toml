@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cataclysm-dda-tiles"
+name = "Cataclysm DDA Tiles"
+publisher = "CleverRaven"
+summary = "Roguelike in a post-apocalyptic world (with sprite-based graphics)."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "cataclysm", "c-plus-plus"]
+badges = ["foss", "portable", "no-admin"]
+license = "CC-BY-SA-3.0"
+homepage = "https://cataclysmdda.org"
+repository = "https://github.com/CleverRaven/Cataclysm-DDA"
+version = "0.I-1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "games/cataclysm-dda-tiles"
+github_repo = "CleverRaven/Cataclysm-DDA"
+github_portable_asset = "cdda-windows-with-graphics-and-sounds-x64-2026-09-19-2324.zip"
+portable_available = true

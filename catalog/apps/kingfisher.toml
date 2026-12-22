@@ -1,0 +1,23 @@
+[[apps]]
+slug = "kingfisher"
+name = "Kingfisher"
+publisher = "mongodb"
+summary = "A blazingly fast secret scanner that detects leaked secrets, validates which credentials are live, maps their blast radius, and revokes exposed secrets."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "credentials"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://mongodb.github.io/kingfisher/"
+repository = "https://github.com/mongodb/kingfisher"
+version = "2.25.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/kingfisher"
+github_repo = "mongodb/kingfisher"
+github_portable_asset = "kingfisher-windows-x64.zip"
+github_arm64_asset = "kingfisher-windows-arm64.zip"
+portable_available = true

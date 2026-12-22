@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ntfs2btrfs"
+name = "Ntfs2btrfs"
+publisher = "maharmstone"
+summary = "Conversion tool from NTFS to Btrfs."
+categories = ["hardware", "foss-gems"]
+tags = ["hardware", "foss-gems", "cli", "portable", "foss", "btrfs", "ntfs"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/maharmstone/ntfs2btrfs"
+repository = "https://github.com/maharmstone/ntfs2btrfs"
+version = "20260810"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/ntfs2btrfs"
+github_repo = "maharmstone/ntfs2btrfs"
+github_portable_asset = "ntfs2btrfs-{version}.zip"
+portable_available = true

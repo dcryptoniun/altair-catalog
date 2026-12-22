@@ -1,0 +1,22 @@
+[[apps]]
+slug = "television"
+name = "Television"
+publisher = "alexpasmantier"
+summary = "Blazing fast general purpose fuzzy finder TUI."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "cli"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/alexpasmantier/television"
+repository = "https://github.com/alexpasmantier/television"
+version = "0.15.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/television"
+github_repo = "alexpasmantier/television"
+github_portable_asset = "tv-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

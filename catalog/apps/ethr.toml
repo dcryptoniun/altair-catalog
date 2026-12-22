@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ethr"
+name = "Ethr"
+publisher = "microsoft"
+summary = "Comprehensive Network Measurement Tool for TCP, UDP & ICMP."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/microsoft/ethr"
+repository = "https://github.com/microsoft/ethr"
+version = "1.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/ethr"
+github_repo = "microsoft/ethr"
+github_portable_asset = "ethr_windows.zip"
+portable_available = true

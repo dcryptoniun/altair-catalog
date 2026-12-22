@@ -1,0 +1,23 @@
+[[apps]]
+slug = "servy"
+name = "Servy"
+publisher = "aelassas"
+summary = "Servy lets you run any app as a native Windows service with full control over the working directory, startup type, process priority, CPU affinity, logging, health checks."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "portable", "foss", "servy"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://servy-win.github.io"
+repository = "https://github.com/aelassas/servy"
+version = "11.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/servy"
+github_repo = "aelassas/servy"
+github_portable_asset = "servy-{version}-x64-portable.7z"
+github_arm64_asset = "servy-{version}-arm64-portable.7z"
+portable_available = true

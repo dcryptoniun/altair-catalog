@@ -1,0 +1,22 @@
+[[apps]]
+slug = "soundnode"
+name = "Soundnode"
+publisher = "Soundnode"
+summary = "SoundCloud desktop application."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "portable", "foss", "javascript"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://soundnode.github.io/soundnode-website/"
+repository = "https://github.com/Soundnode/soundnode-app"
+version = "7.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/soundnode"
+github_repo = "Soundnode/soundnode-app"
+github_portable_asset = "Soundnode-win32-x64.zip"
+portable_available = true

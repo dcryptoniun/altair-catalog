@@ -1,0 +1,22 @@
+[[apps]]
+slug = "shadowsocksr-csharp"
+name = "ShadowsocksR .Net 4.0"
+publisher = "shadowsocksrr"
+summary = "An Internet censorship circumventing tunnel tool, forked by Breakwa11 from shadowsocks, maintained now by Akariiin."
+categories = ["cloud", "security", "foss-gems"]
+tags = ["cloud", "security", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/shadowsocksrr/shadowsocksr-csharp"
+repository = "https://github.com/shadowsocksrr/shadowsocksr-csharp"
+version = "4.9.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/shadowsocksr-csharp"
+github_repo = "shadowsocksrr/shadowsocksr-csharp"
+github_portable_asset = "ShadowsocksR-win-{version}.zip"
+portable_available = true

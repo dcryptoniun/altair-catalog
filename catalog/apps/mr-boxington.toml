@@ -1,0 +1,23 @@
+[[apps]]
+slug = "mr-boxington"
+name = "Mr Boxington"
+publisher = "jdx"
+summary = "A shared cache for Cargo builds that reuses compiler work across projects, worktrees, and CI."
+categories = ["finance", "developer", "foss-gems"]
+tags = ["finance", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://mr-boxington.jdx.dev"
+repository = "https://github.com/jdx/mr-boxington"
+version = "2.5.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "main/mr-boxington"
+github_repo = "jdx/mr-boxington"
+github_portable_asset = "mbx-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "mbx-aarch64-pc-windows-msvc.zip"
+portable_available = true

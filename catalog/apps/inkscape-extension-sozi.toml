@@ -1,0 +1,22 @@
+[[apps]]
+slug = "inkscape-extension-sozi"
+name = "Inkscape Extension Sozi"
+publisher = "sozi-projects"
+summary = "Inkscape extension to insert video or audio to SVG document."
+categories = ["office-documents", "design", "foss-gems"]
+tags = ["office-documents", "design", "foss-gems", "desktop", "portable", "foss", "svg"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://sozi.baierouge.fr/"
+repository = "https://github.com/sozi-projects/Sozi"
+version = "23.07.25"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/inkscape-extension-sozi"
+github_repo = "sozi-projects/Sozi"
+github_portable_asset = "sozi-extras-media-{version}-1690311612-inkscape-1.0.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "legit"
+name = "Legit"
+publisher = "frostming"
+summary = "Complementary command-line interface for Git."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "git"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://frostming.github.io/legit/"
+repository = "https://github.com/frostming/legit"
+version = "1.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/legit"
+github_repo = "frostming/legit"
+github_portable_asset = "legit.exe"
+portable_available = true

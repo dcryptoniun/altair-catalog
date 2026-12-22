@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gridea"
+name = "Gridea"
+publisher = "getgridea"
+summary = "A static blog writing client."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "desktop", "foss", "electron", "vue"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://gridea.dev/en/"
+repository = "https://github.com/getgridea/gridea"
+version = "0.9.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/gridea"
+github_repo = "getgridea/gridea"
+github_setup_asset = "Gridea.Setup.{version}.exe"
+portable_available = false

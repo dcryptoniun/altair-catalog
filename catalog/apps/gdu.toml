@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gdu"
+name = "gdu"
+publisher = "dundee"
+summary = "A Fast Console Disk Usage Analyzer."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "filesystem"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/dundee/gdu"
+repository = "https://github.com/dundee/gdu"
+version = "6.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/gdu"
+github_repo = "dundee/gdu"
+github_portable_asset = "gdu_windows_amd64.exe.zip"
+portable_available = true

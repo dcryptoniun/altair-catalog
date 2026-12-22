@@ -1,0 +1,22 @@
+[[apps]]
+slug = "trivy"
+name = "Trivy"
+publisher = "aquasecurity"
+summary = "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "security-tools"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://trivy.dev"
+repository = "https://github.com/aquasecurity/trivy"
+version = "0.77.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/trivy"
+github_repo = "aquasecurity/trivy"
+github_portable_asset = "trivy_{version}_windows-64bit.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "keyguard"
+name = "Keyguard"
+publisher = "AChep"
+summary = "Keyguard is an alternative client for the Bitwarden® platform, created to provide the best user experience possible."
+categories = ["security", "developer"]
+tags = ["security", "developer", "desktop", "android", "bitwarden", "compose", "jvm"]
+badges = ["no-admin"]
+license = "Proprietary"
+homepage = "https://keyguard.dev"
+repository = "https://github.com/AChep/keyguard-app"
+version = "3.15.0-20261217"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/keyguard"
+github_repo = "AChep/keyguard-app"
+github_setup_asset = "Keyguard-3.15.0.msi"
+portable_available = false

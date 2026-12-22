@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wsl2-distro-manager"
+name = "WSL Manager"
+publisher = "bostrot"
+summary = "A quick way to manage your WSL instances with a GUI."
+categories = ["ai", "backup-sync", "foss-gems"]
+tags = ["ai", "backup-sync", "foss-gems", "desktop", "portable", "foss", "wsl2"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/bostrot/wsl2-distro-manager"
+repository = "https://github.com/bostrot/wslmanager"
+version = "2.8.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/wsl2-distro-manager"
+github_repo = "bostrot/wslmanager"
+github_portable_asset = "wsl2-distro-manager-v{version}.zip"
+portable_available = true

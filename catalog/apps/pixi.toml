@@ -1,0 +1,23 @@
+[[apps]]
+slug = "pixi"
+name = "Pixi"
+publisher = "prefix-dev"
+summary = "Package management made easy."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "conda"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://pixi.sh"
+repository = "https://github.com/prefix-dev/pixi"
+version = "0.87.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/pixi"
+github_repo = "prefix-dev/pixi"
+github_portable_asset = "pixi-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "pixi-aarch64-pc-windows-msvc.zip"
+portable_available = true

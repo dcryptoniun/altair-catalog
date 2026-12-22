@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openmohaa"
+name = "MoH Allied Assault"
+publisher = "openmoh"
+summary = "Open re-implementation of Medal of Honor: Allied Assault and expansions."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/openmoh/openmohaa"
+repository = "https://github.com/openmoh/openmohaa"
+version = "0.82.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/openmohaa"
+github_repo = "openmoh/openmohaa"
+github_portable_asset = "openmohaa-v{version}-windows-x64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openloco"
+name = "OpenLoco"
+publisher = "OpenLoco"
+summary = "Open source re-implementation of Chris Sawyer's Locomotion."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss", "c-plus-plus"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://openloco.io"
+repository = "https://github.com/OpenLoco/OpenLoco"
+version = "26.12"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/openloco"
+github_repo = "OpenLoco/OpenLoco"
+github_portable_asset = "OpenLoco-v{version}-windows-portable-x64.zip"
+portable_available = true

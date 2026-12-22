@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sophiapp"
+name = "SophiApp"
+publisher = "farag2"
+summary = "An open-source app for configuring and fine-tuning Windows 10 & Windows 11."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "gui"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Sophia-Community/SophiApp/"
+repository = "https://github.com/farag2/SophiApp-for-Windows"
+version = "1.0.97"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/sophiapp"
+github_repo = "farag2/SophiApp-for-Windows"
+github_portable_asset = "SophiApp.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mingw-mstorsjo-llvm-msvcrt"
+name = "Mingw Mstorsjo Llvm Msvcrt"
+publisher = "mstorsjo"
+summary = "LLVM toolchain based on mingw-w64. (MSVCRT, mstorsjo build)."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/mstorsjo/llvm-mingw/"
+repository = "https://github.com/mstorsjo/llvm-mingw"
+version = "23.1.8-20261215"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/mingw-mstorsjo-llvm-msvcrt"
+github_repo = "mstorsjo/llvm-mingw"
+github_portable_asset = "llvm-mingw-{version}-msvcrt-x86_64.zip"
+portable_available = true

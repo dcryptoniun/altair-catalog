@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sq"
+name = "sq"
+publisher = "neilotoole"
+summary = "A command line tool that provides jq-style access to structured data sources."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "cli", "portable", "foss", "sql"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://sq.io"
+repository = "https://github.com/neilotoole/sq"
+version = "0.57.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/sq"
+github_repo = "neilotoole/sq"
+github_portable_asset = "sq-{version}-windows-amd64.zip"
+portable_available = true

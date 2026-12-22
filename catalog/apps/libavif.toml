@@ -1,0 +1,22 @@
+[[apps]]
+slug = "libavif"
+name = "Libavif"
+publisher = "AOMediaCodec"
+summary = "Tools and library for encoding and decoding AV1 video streams (.avif)."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://github.com/AOMediaCodec/libavif"
+repository = "https://github.com/AOMediaCodec/libavif"
+version = "1.4.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/libavif"
+github_repo = "AOMediaCodec/libavif"
+github_portable_asset = "windows-artifacts.zip"
+portable_available = true

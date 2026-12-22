@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mellow"
+name = "Mellow"
+publisher = "mellow-io"
+summary = "A rule-based global transparent proxy client. Also a Proxifier alternative."
+categories = ["security", "utilities"]
+tags = ["security", "utilities", "desktop", "proxy", "vpn", "proxifier-alternative"]
+badges = ["no-admin"]
+license = "Freeware"
+homepage = "https://github.com/mellow-io/mellow"
+repository = "https://github.com/mellow-io/mellow"
+version = "0.1.22"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/mellow"
+github_repo = "mellow-io/mellow"
+github_setup_asset = "Mellow.Setup.{version}.exe"
+portable_available = false

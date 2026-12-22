@@ -1,0 +1,22 @@
+[[apps]]
+slug = "unrealpakviewer"
+name = "UnrealPakViewer"
+publisher = "jashking"
+summary = "Allows the user to view the contents of Unreal .pak files."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "ue4", "ue4-program"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jashking/UnrealPakViewer"
+repository = "https://github.com/jashking/UnrealPakViewer"
+version = "1.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/unrealpakviewer"
+github_repo = "jashking/UnrealPakViewer"
+github_portable_asset = "UnrealPakViewer_Win64.zip"
+portable_available = true

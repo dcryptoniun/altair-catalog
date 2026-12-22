@@ -1,0 +1,22 @@
+[[apps]]
+slug = "etterna"
+name = "Etterna"
+publisher = "etternagame"
+summary = "Advanced cross-platform rhythm game focused on keyboard play."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss", "stepmania", "game"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://etternaonline.com/"
+repository = "https://github.com/etternagame/etterna"
+version = "0.74.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "games/etterna"
+github_repo = "etternagame/etterna"
+github_setup_asset = "Etterna-{version}-win64.exe"
+portable_available = false

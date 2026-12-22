@@ -1,0 +1,22 @@
+[[apps]]
+slug = "livesplit"
+name = "LiveSplit"
+publisher = "LiveSplit"
+summary = "A sleek, highly customizable timer for speedrunners."
+categories = ["gaming", "productivity", "foss-gems"]
+tags = ["gaming", "productivity", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://livesplit.org/"
+repository = "https://github.com/LiveSplit/LiveSplit"
+version = "1.8.37"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/livesplit"
+github_repo = "LiveSplit/LiveSplit"
+github_portable_asset = "LiveSplit_{version}.zip"
+portable_available = true

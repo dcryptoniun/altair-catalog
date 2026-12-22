@@ -1,0 +1,22 @@
+[[apps]]
+slug = "activate-linux"
+name = "Activate Linux"
+publisher = "MrGlockenspiel"
+summary = "The \"Activate Windows\" watermark ported to Linux, backported to Windows."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/MrGlockenspiel/activate-linux"
+repository = "https://github.com/MrGlockenspiel/activate-linux"
+version = "1.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/activate-linux"
+github_repo = "MrGlockenspiel/activate-linux"
+github_setup_asset = "activate-windows-clang64.exe"
+portable_available = false

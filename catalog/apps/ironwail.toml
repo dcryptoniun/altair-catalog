@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ironwail"
+name = "Ironwail"
+publisher = "andrei-drexler"
+summary = "Fork of QuakeSpasm with a focus on high performance instead of maximum compatibility, with a few extra features sprinkled on top."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "quake", "opengl4"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/andrei-drexler/ironwail"
+repository = "https://github.com/andrei-drexler/ironwail"
+version = "0.8.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/ironwail"
+github_repo = "andrei-drexler/ironwail"
+github_portable_asset = "ironwail-{version}-win64.zip"
+portable_available = true

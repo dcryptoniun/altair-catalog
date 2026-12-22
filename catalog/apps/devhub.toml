@@ -1,0 +1,22 @@
+[[apps]]
+slug = "devhub"
+name = "DevHub"
+publisher = "devhubapp"
+summary = "TweetDeck for GitHub."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss", "github", "typescript", "react"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://devhubapp.com"
+repository = "https://github.com/devhubapp/devhub"
+version = "0.102.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/devhub"
+github_repo = "devhubapp/devhub"
+github_setup_asset = "devhub-setup-{version}.exe"
+portable_available = false

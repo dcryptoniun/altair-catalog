@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wslgit"
+name = "Wslgit"
+publisher = "andy-5"
+summary = "A small executable that forwards all arguments to git running inside Bash on Windows/Windows Subsystem for Linux (WSL)."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss", "git", "wsl"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/andy-5/wslgit"
+repository = "https://github.com/andy-5/wslgit"
+version = "1.3.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/wslgit"
+github_repo = "andy-5/wslgit"
+github_setup_asset = "wslgit.exe"
+portable_available = false

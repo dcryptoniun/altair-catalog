@@ -1,0 +1,22 @@
+[[apps]]
+slug = "chunker-cli"
+name = "Chunker CLI"
+publisher = "HiveGamesOSS"
+summary = "Convert Minecraft worlds between Java Edition and Bedrock Edition."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "cli", "portable", "foss", "minecraft"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/HiveGamesOSS/Chunker"
+repository = "https://github.com/HiveGamesOSS/Chunker"
+version = "1.22.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/chunker-cli"
+github_repo = "HiveGamesOSS/Chunker"
+github_portable_asset = "chunker-cli-windows-x86.zip"
+portable_available = true

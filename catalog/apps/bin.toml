@@ -1,0 +1,23 @@
+[[apps]]
+slug = "bin"
+name = "bin"
+publisher = "marcosnils"
+summary = "Effortless binary manager."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss", "cli", "package-manager"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/marcosnils/bin"
+repository = "https://github.com/marcosnils/bin"
+version = "0.30.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/bin"
+github_repo = "marcosnils/bin"
+github_setup_asset = "bin_{version}_windows_amd64.exe"
+github_arm64_asset = "bin_{version}_windows_arm64.exe"
+portable_available = false

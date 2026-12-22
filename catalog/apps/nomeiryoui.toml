@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nomeiryoui"
+name = "No!! Meiryo UI"
+publisher = "Tatsu-syo"
+summary = "No!! MeiryoUI is Windows system font setting tool on Windows 8.1/10/11."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Tatsu-syo/noMeiryoUI"
+repository = "https://github.com/Tatsu-syo/noMeiryoUI"
+version = "3.5.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/nomeiryoui"
+github_repo = "Tatsu-syo/noMeiryoUI"
+github_portable_asset = "noMeiryoUI{version}.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "termscp"
+name = "Termscp"
+publisher = "veeso"
+summary = "Terminal UI file explorer with SCP/SFTP/FTP support."
+categories = ["cloud", "security", "foss-gems"]
+tags = ["cloud", "security", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://termscp.rs"
+repository = "https://github.com/veeso/termscp"
+version = "1.2.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/termscp"
+github_repo = "veeso/termscp"
+github_portable_asset = "termscp-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "termscp-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

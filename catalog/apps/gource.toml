@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gource"
+name = "Gource"
+publisher = "acaudwell"
+summary = "OpenGL-based 3D visualisation tool for source control repositories."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://gource.io/"
+repository = "https://github.com/acaudwell/Gource"
+version = "0.53"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/gource"
+github_repo = "acaudwell/Gource"
+github_portable_asset = "gource-{version}.win64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "streamlink-twitch-gui"
+name = "Streamlink Twitch GUI"
+publisher = "streamlink"
+summary = "A multi platform Twitch.tv browser for Streamlink."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "portable", "foss", "streamlink"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://streamlink.github.io/streamlink-twitch-gui/"
+repository = "https://github.com/streamlink/streamlink-twitch-gui"
+version = "2.5.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/streamlink-twitch-gui"
+github_repo = "streamlink/streamlink-twitch-gui"
+github_portable_asset = "streamlink-twitch-gui-v{version}-win64.zip"
+portable_available = true

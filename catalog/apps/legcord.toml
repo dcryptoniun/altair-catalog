@@ -1,0 +1,23 @@
+[[apps]]
+slug = "legcord"
+name = "Legcord"
+publisher = "Legcord"
+summary = "A custom client designed to enhance your Discord experience while keeping everything lightweight."
+categories = ["communication", "developer"]
+tags = ["communication", "developer", "desktop", "portable", "electron", "discord", "discord-theme"]
+badges = ["portable", "no-admin"]
+license = "OSL-3.0"
+homepage = "https://legcord.app/"
+repository = "https://github.com/Legcord/Legcord"
+version = "1.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/legcord"
+github_repo = "Legcord/Legcord"
+github_portable_asset = "Legcord-{version}-win-x64.zip"
+github_arm64_asset = "Legcord-{version}-win-arm64.zip"
+portable_available = true

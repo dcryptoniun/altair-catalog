@@ -1,0 +1,22 @@
+[[apps]]
+slug = "aider-desk"
+name = "Aider Desk"
+publisher = "magiksoft"
+summary = "Desktop application for Aider AI assistant."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "desktop", "foss", "ai-coding", "ai-coding-tools"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/hotovo/aider-desk"
+repository = "https://github.com/magiksoft/aider-desk"
+version = "0.97.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/aider-desk"
+github_repo = "magiksoft/aider-desk"
+github_setup_asset = "aider-desk-{version}-setup.exe"
+portable_available = false

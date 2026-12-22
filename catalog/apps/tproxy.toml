@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tproxy"
+name = "Tproxy"
+publisher = "kevwan"
+summary = "A cli tool to proxy and analyze TCP connections."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "monitoring-tool"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://go-zero.dev"
+repository = "https://github.com/kevwan/tproxy"
+version = "0.9.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/tproxy"
+github_repo = "kevwan/tproxy"
+github_portable_asset = "tproxy-v{version}-windows-amd64.zip"
+github_arm64_asset = "tproxy-v{version}-windows-arm64.zip"
+portable_available = true

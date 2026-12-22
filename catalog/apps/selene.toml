@@ -1,0 +1,22 @@
+[[apps]]
+slug = "selene"
+name = "Selene"
+publisher = "Kampfkarren"
+summary = "A blazing-fast modern Lua linter written in Rust."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "hacktoberfest"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://kampfkarren.github.io/selene/"
+repository = "https://github.com/Kampfkarren/selene"
+version = "0.33.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/selene"
+github_repo = "Kampfkarren/selene"
+github_portable_asset = "selene-{version}-windows.zip"
+portable_available = true

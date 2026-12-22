@@ -1,0 +1,22 @@
+[[apps]]
+slug = "glfw"
+name = "Glfw"
+publisher = "glfw"
+summary = "GLFW is an Open Source, multi-platform library for OpenGL, OpenGL ES and Vulkan application development."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "cli", "portable", "foss", "vulkan", "opengl"]
+badges = ["foss", "portable", "no-admin"]
+license = "Zlib"
+homepage = "https://www.glfw.org"
+repository = "https://github.com/glfw/glfw"
+version = "3.5.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/glfw"
+github_repo = "glfw/glfw"
+github_portable_asset = "glfw-{version}.bin.WIN64.zip"
+portable_available = true

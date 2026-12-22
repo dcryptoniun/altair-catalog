@@ -1,0 +1,22 @@
+[[apps]]
+slug = "presentmon"
+name = "PresentMon"
+publisher = "GameTechDev"
+summary = "Tool for collection and processing of ETW events related to frame presentation on Windows."
+categories = ["office-documents", "utilities", "foss-gems"]
+tags = ["office-documents", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://game.intel.com/story/intel-presentmon/"
+repository = "https://github.com/GameTechDev/PresentMon"
+version = "2.6.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/presentmon"
+github_repo = "GameTechDev/PresentMon"
+github_portable_asset = "PresentMon-{version}-x64.exe"
+portable_available = true

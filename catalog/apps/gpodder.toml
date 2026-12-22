@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gpodder"
+name = "gPodder"
+publisher = "gpodder"
+summary = "Simple open source podcast client written in Python using GTK+."
+categories = ["communication", "media", "foss-gems"]
+tags = ["communication", "media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://gpodder.org/"
+repository = "https://github.com/gpodder/gpodder"
+version = "3.11.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/gpodder"
+github_repo = "gpodder/gpodder"
+github_portable_asset = "windows-gpodder-{version}-portable.exe"
+portable_available = true

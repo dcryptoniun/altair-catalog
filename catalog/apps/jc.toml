@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jc"
+name = "jc"
+publisher = "kellyjonbrazil"
+summary = "Convert the output of CLI, file-types, and common strings to JSON, YAML, or Dictionaries."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "parsers"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://kellyjonbrazil.github.io/jc/"
+repository = "https://github.com/kellyjonbrazil/jc"
+version = "1.26.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/jc"
+github_repo = "kellyjonbrazil/jc"
+github_portable_asset = "jc-{version}-windows.zip"
+portable_available = true

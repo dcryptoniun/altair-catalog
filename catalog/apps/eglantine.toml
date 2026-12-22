@@ -1,0 +1,22 @@
+[[apps]]
+slug = "eglantine"
+name = "Eglantine"
+publisher = "Eglantine-Community"
+summary = "Open source Nintendo Switch 2 emulator (forked from Eden)."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss", "eden"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://eglantine-emu.org/"
+repository = "https://github.com/Eglantine-Community/Eglantine"
+version = "20261209042729-aeb37f6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "games/eglantine"
+github_repo = "Eglantine-Community/Eglantine"
+github_portable_asset = "eglantine-windows-x86_64-pgo.zip"
+portable_available = true

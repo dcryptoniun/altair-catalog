@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openshift-okd-client"
+name = "Openshift Okd Client"
+publisher = "okd-project"
+summary = "OKD is the community distribution of Kubernetes optimized for continuous application development and multi-tenant deployment. OKD adds developer and operations-centric tools on."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "kubernetes", "kubernetes-distribution"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://okd.io"
+repository = "https://github.com/okd-project/okd"
+version = "5.1.0-okd-scos.ec.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/openshift-okd-client"
+github_repo = "okd-project/okd"
+github_portable_asset = "openshift-client-windows-{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "universalpausebutton"
+name = "UniversalPauseButton"
+publisher = "ryanries"
+summary = "A pause button that pauses the unpausable. Handy for video game cut scenes especially."
+categories = ["gaming", "media", "foss-gems"]
+tags = ["gaming", "media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ryanries/UniversalPauseButton"
+repository = "https://github.com/ryanries/UniversalPauseButton"
+version = "1.1.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/universalpausebutton"
+github_repo = "ryanries/UniversalPauseButton"
+github_portable_asset = "UniversalPauseButton_v{version}.zip"
+portable_available = true

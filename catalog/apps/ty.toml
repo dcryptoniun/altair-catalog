@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ty"
+name = "ty"
+publisher = "astral-sh"
+summary = "An extremely fast Python type checker and language server, written in Rust."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://docs.astral.sh/ty/"
+repository = "https://github.com/astral-sh/ty"
+version = "1.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/ty"
+github_repo = "astral-sh/ty"
+github_portable_asset = "ty-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "ty-aarch64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "locale-remulator"
+name = "Locale Remulator Installer"
+publisher = "InWILL"
+summary = "System Region and Language Simulator."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-3.0"
+homepage = "https://github.com/InWILL/Locale_Remulator"
+repository = "https://github.com/InWILL/Locale_Remulator"
+version = "1.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/locale-remulator"
+github_repo = "InWILL/Locale_Remulator"
+github_portable_asset = "Locale_Remulator.{version}.zip"
+portable_available = true

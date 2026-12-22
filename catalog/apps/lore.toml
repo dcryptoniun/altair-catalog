@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lore"
+name = "Lore"
+publisher = "EpicGames"
+summary = "An open source version control system designed for unprecedented scalability of both data and teams, optimized for projects that combine code with large binary assets."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://lore.org"
+repository = "https://github.com/EpicGames/lore"
+version = "0.16.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/lore"
+github_repo = "EpicGames/lore"
+github_portable_asset = "lore-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gitversion"
+name = "GitVersion"
+publisher = "GitTools"
+summary = "Easy Semantic Versioning for projects using Git."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "c-sharp", "git"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://gitversion.net/docs/"
+repository = "https://github.com/GitTools/GitVersion"
+version = "7.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/gitversion"
+github_repo = "GitTools/GitVersion"
+github_portable_asset = "gitversion-win-x64-{version}.zip"
+github_arm64_asset = "gitversion-win-arm64-{version}.zip"
+portable_available = true

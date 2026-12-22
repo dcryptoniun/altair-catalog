@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nbping"
+name = "NBping"
+publisher = "hanshuaikang"
+summary = "A Ping Tool in Rust with Real-Time Data and Visualizations."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/hanshuaikang/NBping"
+repository = "https://github.com/hanshuaikang/NBping"
+version = "0.7.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/nbping"
+github_repo = "hanshuaikang/NBping"
+github_portable_asset = "nbping-x86_64-pc-windows-msvc.zip"
+portable_available = true

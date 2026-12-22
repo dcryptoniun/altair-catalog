@@ -1,0 +1,23 @@
+[[apps]]
+slug = "plannotator"
+name = "Plannotator"
+publisher = "backnotprop"
+summary = "Annotate plans, specs, markdown, HTML, and other interactive artifacts. Review diffs and PRs. Send feedback to your agent."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss", "claude-code"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://plannotator.ai"
+repository = "https://github.com/backnotprop/plannotator"
+version = "0.29.51"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/plannotator"
+github_repo = "backnotprop/plannotator"
+github_portable_asset = "plannotator-win32-x64.exe"
+github_arm64_asset = "plannotator-win32-arm64.exe"
+portable_available = true

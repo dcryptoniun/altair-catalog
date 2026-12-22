@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bedrock-launcher"
+name = "Bedrock Launcher"
+publisher = "BedrockLauncher"
+summary = "An unofficial Minecraft Bedrock for Windows Launcher."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://bedrocklauncher.github.io/"
+repository = "https://github.com/BedrockLauncher/BedrockLauncher"
+version = "2025.8.25.24"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/bedrock-launcher"
+github_repo = "BedrockLauncher/BedrockLauncher"
+github_portable_asset = "BedrockLauncher.{version}.zip"
+portable_available = true

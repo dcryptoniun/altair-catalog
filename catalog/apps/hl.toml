@@ -1,0 +1,23 @@
+[[apps]]
+slug = "hl"
+name = "hl"
+publisher = "pamburus"
+summary = "A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/pamburus/hl"
+repository = "https://github.com/pamburus/hl"
+version = "0.36.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/hl"
+github_repo = "pamburus/hl"
+github_portable_asset = "hl-windows.zip"
+github_arm64_asset = "hl-windows-arm64.zip"
+portable_available = true

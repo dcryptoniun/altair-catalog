@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wsl-distrod"
+name = "WSL Distrod"
+publisher = "nullpo-head"
+summary = "A meta-distro for WSL 2 which installs Ubuntu, Arch, Debian, Gentoo, etc. with systemd in a minute for you."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "wsl"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/nullpo-head/wsl-distrod"
+repository = "https://github.com/nullpo-head/wsl-distrod"
+version = "0.1.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/wsl-distrod"
+github_repo = "nullpo-head/wsl-distrod"
+github_portable_asset = "distrod_wsl_launcher-x86_64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fclones"
+name = "Fclones"
+publisher = "pkolaczk"
+summary = "Efficient duplicate file finder."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/pkolaczk/fclones"
+repository = "https://github.com/pkolaczk/fclones"
+version = "0.35.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/fclones"
+github_repo = "pkolaczk/fclones"
+github_portable_asset = "fclones-{version}-windows-x86_64.zip"
+portable_available = true

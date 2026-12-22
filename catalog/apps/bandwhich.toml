@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bandwhich"
+name = "Bandwhich"
+publisher = "imsnif"
+summary = "Terminal bandwidth utilization tool."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "networking", "bandwidth"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/imsnif/bandwhich"
+repository = "https://github.com/imsnif/bandwhich"
+version = "0.23.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/bandwhich"
+github_repo = "imsnif/bandwhich"
+github_portable_asset = "bandwhich-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

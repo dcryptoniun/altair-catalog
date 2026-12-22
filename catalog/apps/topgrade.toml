@@ -1,0 +1,22 @@
+[[apps]]
+slug = "topgrade"
+name = "Topgrade"
+publisher = "topgrade-rs"
+summary = "Upgrade everything, keep your system up to date by detecting which tools you use and run their appropriate package managers."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/topgrade-rs/topgrade"
+repository = "https://github.com/topgrade-rs/topgrade"
+version = "18.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/topgrade"
+github_repo = "topgrade-rs/topgrade"
+github_portable_asset = "topgrade-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

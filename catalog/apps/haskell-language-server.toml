@@ -1,0 +1,22 @@
+[[apps]]
+slug = "haskell-language-server"
+name = "Haskell Language Server"
+publisher = "haskell"
+summary = "The official language server for Haskell."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "lsp-server", "haskell-language-server"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/haskell/haskell-language-server"
+repository = "https://github.com/haskell/haskell-language-server"
+version = "2.15.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/haskell-language-server"
+github_repo = "haskell/haskell-language-server"
+github_portable_asset = "haskell-language-server-{version}-x86_64-mingw64.zip"
+portable_available = true

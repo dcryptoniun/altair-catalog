@@ -1,0 +1,22 @@
+[[apps]]
+slug = "stlink"
+name = "Stlink"
+publisher = "stlink-org"
+summary = "Open source STM32 MCU programming toolset."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "cli", "portable", "foss", "stlink"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/stlink-org/stlink"
+repository = "https://github.com/stlink-org/stlink"
+version = "1.9.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/stlink"
+github_repo = "stlink-org/stlink"
+github_portable_asset = "stlink-{version}-x86_64-w64-mingw32.zip"
+portable_available = true

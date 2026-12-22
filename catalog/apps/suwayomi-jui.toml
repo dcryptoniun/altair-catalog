@@ -1,0 +1,22 @@
+[[apps]]
+slug = "suwayomi-jui"
+name = "Suwayomi-JUI"
+publisher = "Suwayomi"
+summary = "A Suwayomi-Server client built in Compose Multiplatform."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "foss", "tachiyomi", "manga"]
+badges = ["foss", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/Suwayomi/Suwayomi-JUI"
+repository = "https://github.com/Suwayomi/Suwayomi-JUI"
+version = "1.3.3"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/suwayomi-jui"
+github_repo = "Suwayomi/Suwayomi-JUI"
+github_setup_asset = "Suwayomi-JUI-windows-x64-{version}.msi"
+portable_available = false

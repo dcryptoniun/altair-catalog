@@ -1,0 +1,22 @@
+[[apps]]
+slug = "probe-rs"
+name = "Probe Rs"
+publisher = "probe-rs"
+summary = "A debugging toolset and library for debugging embedded ARM and RISC-V targets on a separate host."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "arm", "debug"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://probe.rs"
+repository = "https://github.com/probe-rs/probe-rs"
+version = "0.32.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/probe-rs"
+github_repo = "probe-rs/probe-rs"
+github_portable_asset = "probe-rs-tools-x86_64-pc-windows-msvc.zip"
+portable_available = true

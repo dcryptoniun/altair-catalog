@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fossa"
+name = "Fossa"
+publisher = "fossas"
+summary = "Dependency analysis tool. Supports license & vulnerability scanning. Language-agnostic; integrates with 20+ build systems."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "open-source-licensing"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://fossa.com"
+repository = "https://github.com/fossas/fossa-cli"
+version = "3.24.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/fossa"
+github_repo = "fossas/fossa-cli"
+github_portable_asset = "fossa_{version}_windows_amd64.zip"
+portable_available = true

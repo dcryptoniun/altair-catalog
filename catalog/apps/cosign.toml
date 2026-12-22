@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cosign"
+name = "Cosign"
+publisher = "sigstore"
+summary = "Container Signing, Verification and Storage in an OCI registry."
+categories = ["customization", "developer", "foss-gems"]
+tags = ["customization", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/sigstore/cosign"
+repository = "https://github.com/sigstore/cosign"
+version = "3.1.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/cosign"
+github_repo = "sigstore/cosign"
+github_portable_asset = "cosign-windows-amd64.exe"
+portable_available = true

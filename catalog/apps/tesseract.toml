@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tesseract"
+name = "Tesseract"
+publisher = "tesseract-ocr"
+summary = "Open Source OCR Engine."
+categories = ["office-documents", "education", "foss-gems"]
+tags = ["office-documents", "education", "foss-gems", "cli", "foss", "tesseract", "tesseract-ocr"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://tesseract-ocr.github.io"
+repository = "https://github.com/tesseract-ocr/tesseract"
+version = "5.5.6.20261219"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/tesseract"
+github_repo = "tesseract-ocr/tesseract"
+github_setup_asset = "tesseract-ocr-w64-setup-{version}.exe"
+portable_available = false

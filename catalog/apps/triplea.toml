@@ -1,0 +1,22 @@
+[[apps]]
+slug = "triplea"
+name = "TripleA"
+publisher = "triplea-game"
+summary = "Turn-based free and open-source strategy game based on the Axis & Allies board game."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss", "game", "free", "strategy-game"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://triplea-game.org/"
+repository = "https://github.com/triplea-game/triplea"
+version = "2.5.22294"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/triplea"
+github_repo = "triplea-game/triplea"
+github_setup_asset = "TripleA_{version}_windows-64bit.exe"
+portable_available = false

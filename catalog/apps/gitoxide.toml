@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gitoxide"
+name = "Gitoxide"
+publisher = "GitoxideLabs"
+summary = "An idiomatic, lean, fast & safe pure Rust implementation of Git."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "git", "blazingly-fast"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/GitoxideLabs/gitoxide"
+repository = "https://github.com/GitoxideLabs/gitoxide"
+version = "0.62.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/gitoxide"
+github_repo = "GitoxideLabs/gitoxide"
+github_portable_asset = "gitoxide-max-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "gitoxide-max-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

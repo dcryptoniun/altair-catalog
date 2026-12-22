@@ -1,0 +1,22 @@
+[[apps]]
+slug = "uefitool"
+name = "UEFITool"
+publisher = "LongSoft"
+summary = "UEFI firmware image viewer and editor."
+categories = ["hardware", "media", "foss-gems"]
+tags = ["hardware", "media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://github.com/LongSoft/UEFITool"
+repository = "https://github.com/LongSoft/UEFITool"
+version = "A78"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/uefitool"
+github_repo = "LongSoft/UEFITool"
+github_portable_asset = "UEFITool_NE_{version}_win64.zip"
+portable_available = true

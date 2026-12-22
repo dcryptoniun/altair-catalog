@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openal-soft"
+name = "OpenAL Soft Configuration"
+publisher = "kcat"
+summary = "A software implementation of the OpenAL 3D audio API."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-2.0-or-later"
+homepage = "https://openal-soft.org"
+repository = "https://github.com/kcat/openal-soft"
+version = "1.25.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/openal-soft"
+github_repo = "kcat/openal-soft"
+github_portable_asset = "openal-soft-{version}-bin.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "driverstoreexplorer"
+name = "DriverStore Explorer"
+publisher = "lostindark"
+summary = "A GUI tool to manage Windows driver store."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "portable", "foss", "driver-store"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/lostindark/DriverStoreExplorer"
+repository = "https://github.com/lostindark/DriverStoreExplorer"
+version = "1.0.75"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/driverstoreexplorer"
+github_repo = "lostindark/DriverStoreExplorer"
+github_portable_asset = "DriverStoreExplorer-v{version}.zip"
+portable_available = true

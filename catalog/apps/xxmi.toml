@@ -1,0 +1,22 @@
+[[apps]]
+slug = "xxmi"
+name = "XXMI Launcher"
+publisher = "SpectrumQT"
+summary = "Modding Platform for GI, HSR, WW and ZZZ."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/SpectrumQT/XXMI-Launcher"
+repository = "https://github.com/SpectrumQT/XXMI-Launcher"
+version = "2.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "games/xxmi"
+github_repo = "SpectrumQT/XXMI-Launcher"
+github_portable_asset = "XXMI-Launcher-Portable-v{version}.zip"
+portable_available = true

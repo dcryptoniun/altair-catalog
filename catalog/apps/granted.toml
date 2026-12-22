@@ -1,0 +1,23 @@
+[[apps]]
+slug = "granted"
+name = "Granted"
+publisher = "fwdcloudsec"
+summary = "Granted is a command line interface (CLI) application which simplifies access to cloud roles and allows multiple cloud accounts to be opened in your web browser simultaneously."
+categories = ["browsers", "security", "foss-gems"]
+tags = ["browsers", "security", "foss-gems", "cli", "portable", "foss", "iam"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://granted.dev"
+repository = "https://github.com/fwdcloudsec/granted"
+version = "0.40.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/granted"
+github_repo = "fwdcloudsec/granted"
+github_portable_asset = "granted_{version}_windows_x86_64.zip"
+github_arm64_asset = "granted_{version}_windows_arm64.zip"
+portable_available = true

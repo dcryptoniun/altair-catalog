@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ispc"
+name = "Ispc"
+publisher = "ispc"
+summary = "Intel® Implicit SPMD (Single Program Multiple Data) Compiler."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "ispc", "programming-language"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://ispc.github.io/"
+repository = "https://github.com/ispc/ispc"
+version = "1.32.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/ispc"
+github_repo = "ispc/ispc"
+github_portable_asset = "ispc-v{version}-windows.zip"
+portable_available = true

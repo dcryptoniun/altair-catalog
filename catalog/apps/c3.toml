@@ -1,0 +1,23 @@
+[[apps]]
+slug = "c3"
+name = "C3"
+publisher = "c3lang"
+summary = "The Ergonomic, Safe and Familiar Evolution of C."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "language", "compiler"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://c3-lang.org"
+repository = "https://github.com/c3lang/c3c"
+version = "0.8.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/c3"
+github_repo = "c3lang/c3c"
+github_portable_asset = "c3-windows.zip"
+github_arm64_asset = "c3-windows-aarch64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "capstone"
+name = "Capstone"
+publisher = "capstone-engine"
+summary = "Capstone disassembly/disassembler framework."
+categories = ["finance", "security", "foss-gems"]
+tags = ["finance", "security", "foss-gems", "cli", "portable", "foss", "reverse-engineering"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause-Clear"
+homepage = "https://www.capstone-engine.org"
+repository = "https://github.com/capstone-engine/capstone"
+version = "4.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/capstone"
+github_repo = "capstone-engine/capstone"
+github_portable_asset = "capstone-{version}-win64.zip"
+portable_available = true

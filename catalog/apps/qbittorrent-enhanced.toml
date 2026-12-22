@@ -1,0 +1,22 @@
+[[apps]]
+slug = "qbittorrent-enhanced"
+name = "qBittorrent Enhanced Edition"
+publisher = "c0re100"
+summary = "qBittorrent BitTorrent client with anti-leech enhancements."
+categories = ["cloud", "foss-gems"]
+tags = ["cloud", "foss-gems", "desktop", "foss", "bittorrent", "bittorrent-client"]
+badges = ["foss", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://github.com/c0re100/qBittorrent-Enhanced-Edition"
+repository = "https://github.com/c0re100/qBittorrent-Enhanced-Edition"
+version = "5.3.1.10"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/qbittorrent-enhanced"
+github_repo = "c0re100/qBittorrent-Enhanced-Edition"
+github_setup_asset = "qbittorrent_enhanced_{version}_x64_setup.exe"
+portable_available = false

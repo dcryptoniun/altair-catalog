@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lua-for-windows"
+name = "Luaforwindows"
+publisher = "rjpcomputing"
+summary = "A 'batteries included environment' for the Lua scripting language on Windows."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/rjpcomputing/luaforwindows"
+repository = "https://github.com/rjpcomputing/luaforwindows"
+version = "5.1.5-52"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/lua-for-windows"
+github_repo = "rjpcomputing/luaforwindows"
+github_portable_asset = "LuaForWindows_v{version}.exe"
+portable_available = true

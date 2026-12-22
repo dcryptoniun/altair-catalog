@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tileiconifier"
+name = "TileIconifier"
+publisher = "Jonno12345"
+summary = "Creates tiles for most Windows 8.1 and 10 start menu icons."
+categories = ["gaming", "customization", "foss-gems"]
+tags = ["gaming", "customization", "foss-gems", "desktop", "portable", "foss", "custom-shortcuts"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Jonno12345/TileIconifier"
+repository = "https://github.com/Jonno12345/TileIconifier"
+version = "3.1.1.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/tileiconifier"
+github_repo = "Jonno12345/TileIconifier"
+github_portable_asset = "TileIconifier.v{version}.x64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "angband"
+name = "Angband"
+publisher = "angband"
+summary = "A free single-player dungeon exploration Roguelike."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "game", "roguelike"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://rephial.org/"
+repository = "https://github.com/angband/angband"
+version = "4.2.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/angband"
+github_repo = "angband/angband"
+github_portable_asset = "angband-{version}-win.zip"
+portable_available = true

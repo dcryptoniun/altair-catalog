@@ -1,0 +1,22 @@
+[[apps]]
+slug = "actools"
+name = "Assetto Corsa Content Manager"
+publisher = "gro-ove"
+summary = "Alternative launcher for Assetto Corsa named Content Manager, and some utils as well."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss", "assetto-corsa"]
+badges = ["foss", "portable", "no-admin"]
+license = "MS-PL"
+homepage = "https://github.com/gro-ove/actools"
+repository = "https://github.com/gro-ove/actools"
+version = "0.8.2782.39874"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "games/actools"
+github_repo = "gro-ove/actools"
+github_portable_asset = "Content.Manager.zip"
+portable_available = true

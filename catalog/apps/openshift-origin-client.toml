@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openshift-origin-client"
+name = "Openshift Origin Client"
+publisher = "openshift"
+summary = "OpenShift Origin is a distribution of Kubernetes optimized for continuous application development and multi-tenant deployment. OpenShift adds developer and operations-centric."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "openshift", "kubernetes"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.openshift.org"
+repository = "https://github.com/openshift/origin"
+version = "3.11.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/openshift-origin-client"
+github_repo = "openshift/origin"
+github_portable_asset = "openshift-origin-client-tools-v{version}-0cbc58b-windows.zip"
+portable_available = true

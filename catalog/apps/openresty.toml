@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openresty"
+name = "Openresty"
+publisher = "openresty"
+summary = "Dynamic web platform based on NGINX and LuaJIT."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://openresty.org"
+repository = "https://github.com/openresty/openresty"
+version = "1.31.9.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/openresty"
+github_repo = "openresty/openresty"
+github_portable_asset = "openresty-windows-x86_64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "navidrome"
+name = "Navidrome"
+publisher = "navidrome"
+summary = "Navidrome is an open source web-based music collection server and streamer. It gives you freedom to listen to your music collection from any browser or mobile device. It's like."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "cli", "portable", "foss", "music"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.navidrome.org/"
+repository = "https://github.com/navidrome/navidrome"
+version = "0.65.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/navidrome"
+github_repo = "navidrome/navidrome"
+github_portable_asset = "navidrome_{version}_windows_amd64.zip"
+portable_available = true

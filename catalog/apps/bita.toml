@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bita"
+name = "Bita"
+publisher = "oll3"
+summary = "An HTTP-based file synchronization tool optimized to minimize bandwidth by reusing existing data without requiring pre-built patches or specialized servers."
+categories = ["backup-sync", "developer", "foss-gems"]
+tags = ["backup-sync", "developer", "foss-gems", "desktop", "foss", "differential-updates", "synchronization"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/oll3/bita"
+repository = "https://github.com/oll3/bita"
+version = "0.15.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 62
+
+[apps.sources]
+scoop = "extras/bita"
+github_repo = "oll3/bita"
+github_setup_asset = "bita-v{version}-x86_64-pc-windows-msvc.exe"
+portable_available = false

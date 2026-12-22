@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hollows-hunter"
+name = "Hollows Hunter"
+publisher = "hasherezade"
+summary = "Scans all running processes. Recognizes and dumps a variety of potentially malicious implants (replaced/injected PEs, shellcodes, hooks, in-memory patches)."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "cli", "portable", "foss", "pe-sieve", "anti-malware"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://hshrzd.wordpress.com/pe-sieve/"
+repository = "https://github.com/hasherezade/hollows_hunter"
+version = "0.4.1.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/hollows-hunter"
+github_repo = "hasherezade/hollows_hunter"
+github_portable_asset = "hollows_hunter64.zip"
+portable_available = true

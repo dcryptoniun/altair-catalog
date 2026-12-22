@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ab-av1"
+name = "Ab Av1"
+publisher = "alexheretic"
+summary = "AV1 re-encoding using ffmpeg, svt-av1 & vmaf."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/alexheretic/ab-av1"
+repository = "https://github.com/alexheretic/ab-av1"
+version = "0.12.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/ab-av1"
+github_repo = "alexheretic/ab-av1"
+github_setup_asset = "ab-av1.exe"
+portable_available = false

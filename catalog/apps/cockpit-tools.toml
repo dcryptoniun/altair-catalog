@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cockpit-tools"
+name = "Cockpit Tools"
+publisher = "jlcodes99"
+summary = "A universal AI IDE account management tool."
+categories = ["productivity", "developer"]
+tags = ["productivity", "developer", "desktop", "account-manager", "ai", "antigravity", "codex"]
+badges = ["no-admin"]
+license = "CC-BY-NC-SA-4.0"
+homepage = "https://github.com/jlcodes99/cockpit-tools"
+repository = "https://github.com/jlcodes99/cockpit-tools"
+version = "1.6.6"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/cockpit-tools"
+github_repo = "jlcodes99/cockpit-tools"
+github_setup_asset = "Cockpit.Tools_{version}_x64_en-US.msi"
+portable_available = false

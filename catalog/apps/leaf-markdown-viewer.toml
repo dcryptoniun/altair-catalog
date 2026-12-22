@@ -1,0 +1,22 @@
+[[apps]]
+slug = "leaf-markdown-viewer"
+name = "Leaf Markdown Viewer"
+publisher = "RivoLink"
+summary = "Terminal Markdown previewer."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "markdown", "markdown-viewer"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://leaf.rivolink.mg"
+repository = "https://github.com/RivoLink/leaf"
+version = "1.29.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/leaf-markdown-viewer"
+github_repo = "RivoLink/leaf"
+github_portable_asset = "leaf-windows-x86_64.exe"
+portable_available = true

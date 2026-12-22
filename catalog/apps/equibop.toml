@@ -1,0 +1,23 @@
+[[apps]]
+slug = "equibop"
+name = "Equicord Desktop"
+publisher = "Equicord"
+summary = "A Vesktop fork aiming to give you a snappier Discord experience with additional plugins, custom splashes, and extra features."
+categories = ["communication", "foss-gems"]
+tags = ["communication", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Equicord/Equibop"
+repository = "https://github.com/Equicord/Equibop"
+version = "3.3.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "extras/equibop"
+github_repo = "Equicord/Equibop"
+github_portable_asset = "Equibop-{version}-win.zip"
+github_arm64_asset = "Equibop-{version}-arm64-win.zip"
+portable_available = true

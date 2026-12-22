@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gsmartcontrol"
+name = "GSmartControl"
+publisher = "ashaduri"
+summary = "Hard disk drive and SSD health inspection tool."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "desktop", "foss", "smart", "smartctl"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://gsmartcontrol.shaduri.dev/"
+repository = "https://github.com/ashaduri/gsmartcontrol"
+version = "2.0.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "extras/gsmartcontrol"
+github_repo = "ashaduri/gsmartcontrol"
+github_setup_asset = "gsmartcontrol-{version}-win64.exe"
+portable_available = false

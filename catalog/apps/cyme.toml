@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cyme"
+name = "Cyme"
+publisher = "tuna-f1sh"
+summary = "A modern cross-platform `lsusb` tool that lists system USB buses and devices."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "cli", "portable", "foss", "lsusb"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/tuna-f1sh/cyme"
+repository = "https://github.com/tuna-f1sh/cyme"
+version = "3.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/cyme"
+github_repo = "tuna-f1sh/cyme"
+github_portable_asset = "cyme-v{version}-x86_64-pc-windows-gnu.zip"
+portable_available = true

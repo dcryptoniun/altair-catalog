@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ast-grep"
+name = "Ast Grep"
+publisher = "ast-grep"
+summary = "A fast and polyglot tool for code searching, linting, rewriting at large scale."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "codemod"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://ast-grep.github.io"
+repository = "https://github.com/ast-grep/ast-grep"
+version = "0.51.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/ast-grep"
+github_repo = "ast-grep/ast-grep"
+github_portable_asset = "app-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "app-aarch64-pc-windows-msvc.zip"
+portable_available = true

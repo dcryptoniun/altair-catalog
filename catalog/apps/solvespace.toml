@@ -1,0 +1,22 @@
+[[apps]]
+slug = "solvespace"
+name = "SolveSpace"
+publisher = "solvespace"
+summary = "Parametric 2D/3D CAD tool."
+categories = ["design", "foss-gems"]
+tags = ["design", "foss-gems", "desktop", "foss", "cad", "parametric"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/solvespace/solvespace"
+repository = "https://github.com/solvespace/solvespace"
+version = "3.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/solvespace"
+github_repo = "solvespace/solvespace"
+github_setup_asset = "solvespace_x64.exe"
+portable_available = false

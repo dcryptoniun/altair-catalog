@@ -1,0 +1,22 @@
+[[apps]]
+slug = "marksman"
+name = "Marksman"
+publisher = "artempyanykh"
+summary = "Write Markdown with code assist and intelligence in the comfort of your favourite editor."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "markdown"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/artempyanykh/marksman"
+repository = "https://github.com/artempyanykh/marksman"
+version = "2026-12-18"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/marksman"
+github_repo = "artempyanykh/marksman"
+github_portable_asset = "marksman.exe"
+portable_available = true

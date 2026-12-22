@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mdbook"
+name = "mdBook"
+publisher = "rust-lang"
+summary = "Create a book from markdown files."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://rust-lang.github.io/mdBook/"
+repository = "https://github.com/rust-lang/mdBook"
+version = "0.5.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/mdbook"
+github_repo = "rust-lang/mdBook"
+github_portable_asset = "mdbook-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

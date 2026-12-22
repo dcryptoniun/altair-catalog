@@ -1,0 +1,22 @@
+[[apps]]
+slug = "simple-http-server"
+name = "Simple HTTP Server"
+publisher = "TheWaWaR"
+summary = "Simple http server in Rust (Windows/Mac/Linux)."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "static"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/TheWaWaR/simple-http-server"
+repository = "https://github.com/TheWaWaR/simple-http-server"
+version = "0.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/simple-http-server"
+github_repo = "TheWaWaR/simple-http-server"
+github_portable_asset = "x86_64-pc-windows-msvc-simple-http-server.exe"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ayugram"
+name = "AyuGram"
+publisher = "AyuGram"
+summary = "AyuGram is a Telegram client with ghost mode and message history."
+categories = ["communication", "foss-gems"]
+tags = ["communication", "foss-gems", "desktop", "portable", "foss", "anti-recall", "anti-revoke"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/AyuGram/AyuGramDesktop"
+repository = "https://github.com/AyuGram/AyuGramDesktop"
+version = "7.2.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/ayugram"
+github_repo = "AyuGram/AyuGramDesktop"
+github_portable_asset = "AyuGram.zip"
+portable_available = true

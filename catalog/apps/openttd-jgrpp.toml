@@ -1,0 +1,23 @@
+[[apps]]
+slug = "openttd-jgrpp"
+name = "OpenTTD"
+publisher = "JGRennison"
+summary = "Simulation game based upon Transport Tycoon Deluxe (JGR's Patchpack)."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://github.com/JGRennison/OpenTTD-patches"
+repository = "https://github.com/JGRennison/OpenTTD-patches"
+version = "0.74.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "games/openttd-jgrpp"
+github_repo = "JGRennison/OpenTTD-patches"
+github_portable_asset = "openttd-jgrpp-{version}-windows-win64.zip"
+github_arm64_asset = "openttd-jgrpp-{version}-windows-arm64.zip"
+portable_available = true

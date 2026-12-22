@@ -1,0 +1,22 @@
+[[apps]]
+slug = "glslviewer"
+name = "glslViewer"
+publisher = "patriciogonzalezvivo"
+summary = "GlslViewer is a flexible console-base OpenGL Sandbox to display 2D/3D GLSL shaders without the need of an UI."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "shaders"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://patriciogonzalezvivo.github.io/glslViewer/"
+repository = "https://github.com/patriciogonzalezvivo/glslViewer"
+version = "3.5.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/glslviewer"
+github_repo = "patriciogonzalezvivo/glslViewer"
+github_portable_asset = "glslViewer-{version}-win64-AMD64.zip"
+portable_available = true

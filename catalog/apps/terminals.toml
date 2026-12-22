@@ -1,0 +1,22 @@
+[[apps]]
+slug = "terminals"
+name = "Terminals"
+publisher = "Terminals-Origin"
+summary = "A secure, multi tab terminal services/remote desktop client."
+categories = ["security", "developer"]
+tags = ["security", "developer", "desktop", "portable", "rdp", "ssh", "telnet"]
+badges = ["portable", "no-admin"]
+license = "Freeware"
+homepage = "https://github.com/Terminals-Origin/Terminals"
+repository = "https://github.com/Terminals-Origin/Terminals"
+version = "4.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/terminals"
+github_repo = "Terminals-Origin/Terminals"
+github_portable_asset = "Terminals_v{version}.zip"
+portable_available = true

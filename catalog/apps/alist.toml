@@ -1,0 +1,23 @@
+[[apps]]
+slug = "alist"
+name = "Alist"
+publisher = "AlistGo"
+summary = "A file list program that supports multiple storage, powered by Gin and Solidjs."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "cli", "portable", "foss", "golang"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://alist.nn.ci"
+repository = "https://github.com/AlistGo/alist"
+version = "3.70.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/alist"
+github_repo = "AlistGo/alist"
+github_portable_asset = "alist-windows-amd64.zip"
+github_arm64_asset = "alist-windows-arm64.zip"
+portable_available = true

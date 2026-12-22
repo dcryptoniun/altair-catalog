@@ -1,0 +1,22 @@
+[[apps]]
+slug = "usql"
+name = "Usql"
+publisher = "xo"
+summary = "Universal command-line interface for SQL databases."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "sql"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/xo/usql"
+repository = "https://github.com/xo/usql"
+version = "0.21.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/usql"
+github_repo = "xo/usql"
+github_portable_asset = "usql-{version}-windows-amd64.zip"
+portable_available = true

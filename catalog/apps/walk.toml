@@ -1,0 +1,23 @@
+[[apps]]
+slug = "walk"
+name = "Walk"
+publisher = "antonmedv"
+summary = "Terminal file manager."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "file-manager"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/antonmedv/walk"
+repository = "https://github.com/antonmedv/walk"
+version = "1.14.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/walk"
+github_repo = "antonmedv/walk"
+github_portable_asset = "walk_windows_amd64.exe"
+github_arm64_asset = "walk_windows_arm64.exe"
+portable_available = true

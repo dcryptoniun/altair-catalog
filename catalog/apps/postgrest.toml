@@ -1,0 +1,22 @@
+[[apps]]
+slug = "postgrest"
+name = "Postgrest"
+publisher = "PostgREST"
+summary = "REST API for any Postgres database."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "haskell", "database"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://postgrest.org"
+repository = "https://github.com/PostgREST/postgrest"
+version = "16.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/postgrest"
+github_repo = "PostgREST/postgrest"
+github_portable_asset = "postgrest-v{version}-windows-x86-64.zip"
+portable_available = true

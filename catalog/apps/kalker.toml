@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kalker"
+name = "Kalker"
+publisher = "PaddiM8"
+summary = "Calculator with math syntax that supports user-defined variables and functions, complex numbers, and estimation of derivatives and integrals."
+categories = ["education", "developer", "foss-gems"]
+tags = ["education", "developer", "foss-gems", "cli", "foss", "calculator", "rust-crate"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://kalker.xyz"
+repository = "https://github.com/PaddiM8/kalker"
+version = "2.2.3"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/kalker"
+github_repo = "PaddiM8/kalker"
+github_setup_asset = "kalker-windows.msi"
+portable_available = false

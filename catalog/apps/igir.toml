@@ -1,0 +1,23 @@
+[[apps]]
+slug = "igir"
+name = "Igir"
+publisher = "emmercm"
+summary = "A zero-setup ROM collection manager that sorts, filters, extracts or archives, patches, and reports on collections of various size."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss", "1g1r"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://igir.io/"
+repository = "https://github.com/emmercm/igir"
+version = "5.8.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/igir"
+github_repo = "emmercm/igir"
+github_portable_asset = "igir-{version}-Windows-x64.zip"
+github_arm64_asset = "igir-{version}-Windows-arm64.zip"
+portable_available = true

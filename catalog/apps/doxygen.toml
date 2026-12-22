@@ -1,0 +1,22 @@
+[[apps]]
+slug = "doxygen"
+name = "Doxygen"
+publisher = "doxygen"
+summary = "Documentation generator from annotated source code."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "doxygen", "doxygen-documentation"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://www.doxygen.nl/"
+repository = "https://github.com/doxygen/doxygen"
+version = "1.18.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/doxygen"
+github_repo = "doxygen/doxygen"
+github_portable_asset = "doxygen-{version}.windows.x64.bin.zip"
+portable_available = true

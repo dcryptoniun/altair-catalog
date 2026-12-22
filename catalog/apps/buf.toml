@@ -1,0 +1,23 @@
+[[apps]]
+slug = "buf"
+name = "buf"
+publisher = "bufbuild"
+summary = "A tool for working with Protocol Buffers APIs, offering a range of features not found in the standard protoc compiler."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "protocol-buffers"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://buf.build/"
+repository = "https://github.com/bufbuild/buf"
+version = "1.76.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/buf"
+github_repo = "bufbuild/buf"
+github_portable_asset = "buf-Windows-x86_64.exe"
+github_arm64_asset = "buf-Windows-arm64.exe"
+portable_available = true

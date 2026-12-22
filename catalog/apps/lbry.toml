@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lbry"
+name = "LBRY"
+publisher = "lbryio"
+summary = "The official browser for the blockchain-based file-sharing, and payment network."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss", "lbry", "electron", "blockchain"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://lbry.com/"
+repository = "https://github.com/lbryio/lbry-desktop"
+version = "0.53.9"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/lbry"
+github_repo = "lbryio/lbry-desktop"
+github_setup_asset = "LBRY_{version}.exe"
+portable_available = false

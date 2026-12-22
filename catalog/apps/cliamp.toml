@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cliamp"
+name = "Cliamp"
+publisher = "bjarneo"
+summary = "A retro terminal music player inspired by Winamp."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "cli", "portable", "foss", "m3u"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.cliamp.stream"
+repository = "https://github.com/bjarneo/cliamp"
+version = "3.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/cliamp"
+github_repo = "bjarneo/cliamp"
+github_portable_asset = "cliamp-windows-amd64.zip"
+portable_available = true

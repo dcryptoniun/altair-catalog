@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gauge"
+name = "Gauge"
+publisher = "getgauge"
+summary = "Test automation tool."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "test-automation"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://gauge.org"
+repository = "https://github.com/getgauge/gauge"
+version = "1.6.44"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/gauge"
+github_repo = "getgauge/gauge"
+github_portable_asset = "gauge-{version}-windows.x86_64.zip"
+portable_available = true

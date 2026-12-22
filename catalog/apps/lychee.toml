@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lychee"
+name = "Lychee"
+publisher = "lycheeverse"
+summary = "A command-line link checker."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "link-checker"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://lychee.cli.rs"
+repository = "https://github.com/lycheeverse/lychee"
+version = "0.24.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/lychee"
+github_repo = "lycheeverse/lychee"
+github_portable_asset = "lychee-x86_64-pc-windows-msvc.zip"
+portable_available = true

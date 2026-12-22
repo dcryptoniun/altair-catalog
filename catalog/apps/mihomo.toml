@@ -1,0 +1,23 @@
+[[apps]]
+slug = "mihomo"
+name = "Mihomo"
+publisher = "MetaCubeX"
+summary = "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "honkai-star-rail", "mihomo"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://wiki.metacubex.one"
+repository = "https://github.com/MetaCubeX/mihomo"
+version = "1.19.35"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/mihomo"
+github_repo = "MetaCubeX/mihomo"
+github_portable_asset = "mihomo-windows-amd64-v{version}.zip"
+github_arm64_asset = "mihomo-windows-arm64-v{version}.zip"
+portable_available = true

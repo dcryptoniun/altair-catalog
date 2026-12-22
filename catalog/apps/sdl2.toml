@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sdl2"
+name = "Sdl2"
+publisher = "libsdl-org"
+summary = "SDL (Simple DirectMedia Layer) is a cross-platform development library designed to provide low level access to audio, keyboard, mouse, joystick, and graphics hardware via."
+categories = ["gaming", "hardware", "foss-gems"]
+tags = ["gaming", "hardware", "foss-gems", "desktop", "portable", "foss", "sdl2"]
+badges = ["foss", "portable", "no-admin"]
+license = "Zlib"
+homepage = "https://www.libsdl.org"
+repository = "https://github.com/libsdl-org/SDL"
+version = "2.32.10"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/sdl2"
+github_repo = "libsdl-org/SDL"
+github_portable_asset = "SDL2-devel-{version}-VC.zip"
+portable_available = true

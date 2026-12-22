@@ -1,0 +1,23 @@
+[[apps]]
+slug = "no-mistakes"
+name = "No Mistakes"
+publisher = "kunchenguid"
+summary = "A local Git proxy that AI-validates your code before push, forwarding only clean commits upstream."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://kunchenguid.github.io/no-mistakes"
+repository = "https://github.com/kunchenguid/no-mistakes"
+version = "1.106.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/no-mistakes"
+github_repo = "kunchenguid/no-mistakes"
+github_portable_asset = "no-mistakes-v{version}-windows-amd64.zip"
+github_arm64_asset = "no-mistakes-v{version}-windows-arm64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vkquake2"
+name = "vkQuake2"
+publisher = "kondrak"
+summary = "Quake II source port based on v3.21 with Vulkan support."
+categories = ["gaming", "hardware", "foss-gems"]
+tags = ["gaming", "hardware", "foss-gems", "desktop", "portable", "foss", "vulkan"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/kondrak/vkQuake2"
+repository = "https://github.com/kondrak/vkQuake2"
+version = "1.5.10"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/vkquake2"
+github_repo = "kondrak/vkQuake2"
+github_portable_asset = "vkquake2-{version}_win64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "retdec"
+name = "Retdec"
+publisher = "avast"
+summary = "A retargetable machine-code decompiler based on LLVM."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://retdec.com/"
+repository = "https://github.com/avast/retdec"
+version = "5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/retdec"
+github_repo = "avast/retdec"
+github_portable_asset = "RetDec-v{version}-Windows-Release.7z"
+portable_available = true

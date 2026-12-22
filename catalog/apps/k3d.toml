@@ -1,0 +1,22 @@
+[[apps]]
+slug = "k3d"
+name = "k3d"
+publisher = "k3d-io"
+summary = "Creates multi-node k3s cluster on a single machine using docker."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "kubernetes"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://k3d.io/"
+repository = "https://github.com/k3d-io/k3d"
+version = "5.9.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/k3d"
+github_repo = "k3d-io/k3d"
+github_portable_asset = "k3d-windows-amd64.exe"
+portable_available = true

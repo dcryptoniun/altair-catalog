@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kubelogin"
+name = "Kubelogin"
+publisher = "int128"
+summary = "kubectl plugin for Kubernetes OpenID Connect authentication (kubectl oidc-login)."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "kubernetes", "kubectl"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/int128/kubelogin"
+repository = "https://github.com/int128/kubelogin"
+version = "1.36.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/kubelogin"
+github_repo = "int128/kubelogin"
+github_portable_asset = "kubelogin_windows_amd64.zip"
+portable_available = true

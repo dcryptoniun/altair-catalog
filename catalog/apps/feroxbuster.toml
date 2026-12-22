@@ -1,0 +1,22 @@
+[[apps]]
+slug = "feroxbuster"
+name = "Feroxbuster"
+publisher = "epi052"
+summary = "A fast, simple, recursive content discovery tool written in Rust."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "web"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://epi052.github.io/feroxbuster-docs/"
+repository = "https://github.com/epi052/feroxbuster"
+version = "2.14.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/feroxbuster"
+github_repo = "epi052/feroxbuster"
+github_portable_asset = "x86_64-windows-feroxbuster.exe.zip"
+portable_available = true

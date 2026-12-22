@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ntfy"
+name = "Ntfy"
+publisher = "binwiederhier"
+summary = "Send push notifications to your phone or desktop via PUT/POST."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "rest-api", "pubsub"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://ntfy.sh"
+repository = "https://github.com/binwiederhier/ntfy"
+version = "2.38.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/ntfy"
+github_repo = "binwiederhier/ntfy"
+github_portable_asset = "ntfy_{version}_windows_amd64.zip"
+portable_available = true

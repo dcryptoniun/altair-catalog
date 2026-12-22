@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zellij"
+name = "Zellij Terminal"
+publisher = "zellij-org"
+summary = "A terminal workspace with batteries included."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "workspace", "terminal"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://zellij.dev/"
+repository = "https://github.com/zellij-org/zellij"
+version = "0.46.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/zellij"
+github_repo = "zellij-org/zellij"
+github_portable_asset = "zellij-x86_64-pc-windows-msvc.zip"
+portable_available = true

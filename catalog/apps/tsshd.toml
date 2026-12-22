@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tsshd"
+name = "Tsshd"
+publisher = "trzsz"
+summary = "A UDP-based SSH server with roaming support."
+categories = ["security", "hardware", "foss-gems"]
+tags = ["security", "hardware", "foss-gems", "desktop", "portable", "foss", "lrzsz"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://trzsz.github.io/tsshd"
+repository = "https://github.com/trzsz/tsshd"
+version = "0.1.11"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/tsshd"
+github_repo = "trzsz/tsshd"
+github_portable_asset = "tsshd_{version}_windows_x86_64.zip"
+github_arm64_asset = "tsshd_{version}_windows_aarch64.zip"
+portable_available = true

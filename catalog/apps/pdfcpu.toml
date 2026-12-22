@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pdfcpu"
+name = "Pdfcpu"
+publisher = "pdfcpu"
+summary = "A PDF processor written in Go, supporting encryption."
+categories = ["security", "office-documents", "foss-gems"]
+tags = ["security", "office-documents", "foss-gems", "cli", "portable", "foss", "go"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://pdfcpu.io"
+repository = "https://github.com/pdfcpu/pdfcpu"
+version = "0.16.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/pdfcpu"
+github_repo = "pdfcpu/pdfcpu"
+github_portable_asset = "pdfcpu_{version}_Windows_x86_64.zip"
+portable_available = true

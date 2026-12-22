@@ -1,0 +1,22 @@
+[[apps]]
+slug = "earthly"
+name = "Earthly"
+publisher = "earthly"
+summary = "Super simple build framework with fast, repeatable builds and an instantly familiar syntax - like Dockerfile and Makefile had a baby."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "build-automation"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://earthly.dev"
+repository = "https://github.com/earthly/earthly"
+version = "0.8.16"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/earthly"
+github_repo = "earthly/earthly"
+github_portable_asset = "earthly-windows-amd64.exe"
+portable_available = true

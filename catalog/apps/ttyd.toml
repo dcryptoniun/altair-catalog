@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ttyd"
+name = "Ttyd"
+publisher = "tsl0922"
+summary = "A cli appication for sharing your terminal all over the web."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "tty"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://tsl0922.github.io/ttyd"
+repository = "https://github.com/tsl0922/ttyd"
+version = "1.7.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/ttyd"
+github_repo = "tsl0922/ttyd"
+github_portable_asset = "ttyd.win32.exe"
+portable_available = true

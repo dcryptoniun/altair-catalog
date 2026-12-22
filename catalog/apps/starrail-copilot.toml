@@ -1,0 +1,22 @@
+[[apps]]
+slug = "starrail-copilot"
+name = "StarRail Copilot"
+publisher = "LmeSzinc"
+summary = "StarRailCopilot - Automated Star Rail Assistant."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "honkai-star-rail"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/LmeSzinc/StarRailCopilot"
+repository = "https://github.com/LmeSzinc/StarRailCopilot"
+version = "0.5.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "games/starrail-copilot"
+github_repo = "LmeSzinc/StarRailCopilot"
+github_portable_asset = "StarRailCopilot_{version}_full.7z"
+portable_available = true

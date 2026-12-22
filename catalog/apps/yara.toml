@@ -1,0 +1,22 @@
+[[apps]]
+slug = "yara"
+name = "Yara"
+publisher = "VirusTotal"
+summary = "A malware samples pattern matching tool."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://virustotal.github.io/yara/"
+repository = "https://github.com/VirusTotal/yara"
+version = "4.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/yara"
+github_repo = "VirusTotal/yara"
+github_portable_asset = "yara-{version}-2443-win64.zip"
+portable_available = true

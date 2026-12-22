@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ddev"
+name = "Ddev"
+publisher = "ddev"
+summary = "An open source tool that makes it simple to get local PHP development environments up and running in minutes."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "drupal"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://ddev.readthedocs.io/en/latest/"
+repository = "https://github.com/ddev/ddev"
+version = "1.25.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/ddev"
+github_repo = "ddev/ddev"
+github_portable_asset = "ddev_windows-amd64.v{version}.zip"
+github_arm64_asset = "ddev_windows-arm64.v{version}.zip"
+portable_available = true

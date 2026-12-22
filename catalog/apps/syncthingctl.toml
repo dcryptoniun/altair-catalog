@@ -1,0 +1,23 @@
+[[apps]]
+slug = "syncthingctl"
+name = "Syncthingctl"
+publisher = "Martchus"
+summary = "Command line app to control Syncthing."
+categories = ["backup-sync", "utilities", "foss-gems"]
+tags = ["backup-sync", "utilities", "foss-gems", "desktop", "portable", "foss", "tray-application"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://github.com/Martchus/syncthingtray"
+repository = "https://github.com/Martchus/syncthingtray"
+version = "2.1.10"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/syncthingctl"
+github_repo = "Martchus/syncthingtray"
+github_portable_asset = "syncthingctl-{version}-x86_64-w64-mingw32.exe.zip"
+github_arm64_asset = "syncthingctl-{version}-aarch64-w64-mingw32.exe.zip"
+portable_available = true

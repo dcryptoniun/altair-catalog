@@ -1,0 +1,22 @@
+[[apps]]
+slug = "scrawler"
+name = "SCrawler"
+publisher = "AAndyProgram"
+summary = "A program to download photos and videos from any site (e.g. Reddit, Twitter, Instagram, TikTok, RedGifs, PornHub, XHamster, XVIDEOS, LPSG)."
+categories = ["cloud", "communication", "foss-gems"]
+tags = ["cloud", "communication", "foss-gems", "desktop", "portable", "foss", "reddit"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/AAndyProgram/SCrawler"
+repository = "https://github.com/AAndyProgram/SCrawler"
+version = "2026.11.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/scrawler"
+github_repo = "AAndyProgram/SCrawler"
+github_portable_asset = "SCrawler_{version}_x64.zip"
+portable_available = true

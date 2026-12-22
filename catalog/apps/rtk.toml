@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rtk"
+name = "rtk"
+publisher = "rtk-ai"
+summary = "A CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. (aka Rust Token Killer)."
+categories = ["ai", "security", "foss-gems"]
+tags = ["ai", "security", "foss-gems", "cli", "portable", "foss", "agentic-coding"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.rtk-ai.app"
+repository = "https://github.com/rtk-ai/rtk"
+version = "1.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/rtk"
+github_repo = "rtk-ai/rtk"
+github_portable_asset = "rtk-x86_64-pc-windows-msvc.zip"
+portable_available = true

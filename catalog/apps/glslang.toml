@@ -1,0 +1,22 @@
+[[apps]]
+slug = "glslang"
+name = "Glslang"
+publisher = "KhronosGroup"
+summary = "The official reference compiler front end for the OpenGL ES and OpenGL shading languages."
+categories = ["developer"]
+tags = ["developer", "cli", "portable", "glsl", "hlsl", "compiler", "spir-v"]
+badges = ["portable", "no-admin"]
+license = "Freeware"
+homepage = "https://github.com/KhronosGroup/glslang"
+repository = "https://github.com/KhronosGroup/glslang"
+version = "16.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/glslang"
+github_repo = "KhronosGroup/glslang"
+github_portable_asset = "glslang-{version}-windows-x86_64-release.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "superputty"
+name = "SuperPutty"
+publisher = "jimradford"
+summary = "A window manager for the PuTTY SSH Client. It allows you to embed PuTTY terminal instances inside of a windows form providing a better tabbed interface when multiple."
+categories = ["security", "customization", "foss-gems"]
+tags = ["security", "customization", "foss-gems", "desktop", "portable", "foss", "superputty"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jimradford/superputty"
+repository = "https://github.com/jimradford/superputty"
+version = "1.5.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/superputty"
+github_repo = "jimradford/superputty"
+github_portable_asset = "SuperPuTTY-{version}.zip"
+portable_available = true

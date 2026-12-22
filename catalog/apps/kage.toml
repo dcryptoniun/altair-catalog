@@ -1,0 +1,23 @@
+[[apps]]
+slug = "kage"
+name = "Kage"
+publisher = "tamnd"
+summary = "Clones a website into a folder you can browse offline, with every script stripped out."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://kage.tamnd.com"
+repository = "https://github.com/tamnd/kage"
+version = "0.3.12"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/kage"
+github_repo = "tamnd/kage"
+github_portable_asset = "kage_{version}_windows_amd64.zip"
+github_arm64_asset = "kage_{version}_windows_arm64.zip"
+portable_available = true

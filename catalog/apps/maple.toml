@@ -1,0 +1,22 @@
+[[apps]]
+slug = "maple"
+name = "Maple"
+publisher = "YtFlow"
+summary = "A lightweight Universal Windows proxy app based on Leaf."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/YtFlow/Maple"
+repository = "https://github.com/YtFlow/Maple"
+version = "0.9.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/maple"
+github_repo = "YtFlow/Maple"
+github_portable_asset = "Maple.App_{version}_x64_Test.zip"
+portable_available = true

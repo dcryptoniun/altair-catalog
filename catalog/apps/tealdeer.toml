@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tealdeer"
+name = "Tealdeer"
+publisher = "tealdeer-rs"
+summary = "A very fast implementation of tldr in Rust."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "tldr", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://tealdeer-rs.github.io/tealdeer/"
+repository = "https://github.com/tealdeer-rs/tealdeer"
+version = "1.9.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/tealdeer"
+github_repo = "tealdeer-rs/tealdeer"
+github_portable_asset = "tealdeer-windows-x86_64-msvc.exe"
+github_arm64_asset = "tealdeer-windows-aarch64-msvc.exe"
+portable_available = true

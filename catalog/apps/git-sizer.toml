@@ -1,0 +1,22 @@
+[[apps]]
+slug = "git-sizer"
+name = "Git Sizer"
+publisher = "github"
+summary = "Compute various size metrics for a Git repository, flagging those that might cause problems."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "git", "github"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/github/git-sizer"
+repository = "https://github.com/github/git-sizer"
+version = "1.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/git-sizer"
+github_repo = "github/git-sizer"
+github_portable_asset = "git-sizer-{version}-windows-amd64.zip"
+portable_available = true

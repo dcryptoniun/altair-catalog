@@ -1,0 +1,22 @@
+[[apps]]
+slug = "restish"
+name = "Restish"
+publisher = "rest-sh"
+summary = "Restish is a CLI for interacting with REST-ish HTTP APIs with some nice features built-in."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "cli", "rest"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://rest.sh/"
+repository = "https://github.com/rest-sh/restish"
+version = "2.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/restish"
+github_repo = "rest-sh/restish"
+github_portable_asset = "restish-{version}-windows-amd64.zip"
+portable_available = true

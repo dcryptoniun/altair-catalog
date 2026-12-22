@@ -1,0 +1,22 @@
+[[apps]]
+slug = "k0s"
+name = "k0s"
+publisher = "k0sproject"
+summary = "Zero Friction Kubernetes distribution."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "kubernetes"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://docs.k0sproject.io"
+repository = "https://github.com/k0sproject/k0s"
+version = "1.37.4+k0s.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/k0s"
+github_repo = "k0sproject/k0s"
+github_portable_asset = "k0s-v{version}-amd64.exe"
+portable_available = true

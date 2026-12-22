@@ -1,0 +1,23 @@
+[[apps]]
+slug = "lima"
+name = "Lima"
+publisher = "lima-vm"
+summary = "Linux virtual machines, with a focus on running containers."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "vm", "qemu"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://lima-vm.io"
+repository = "https://github.com/lima-vm/lima"
+version = "2.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/lima"
+github_repo = "lima-vm/lima"
+github_portable_asset = "lima-{version}-Windows-AMD64.zip"
+github_arm64_asset = "lima-{version}-Windows-ARM64.zip"
+portable_available = true

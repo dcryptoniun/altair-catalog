@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lf"
+name = "lf"
+publisher = "gokcehan"
+summary = "A terminal file manager written in Go."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "terminal"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://godoc.org/github.com/gokcehan/lf"
+repository = "https://github.com/gokcehan/lf"
+version = "r42"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/lf"
+github_repo = "gokcehan/lf"
+github_portable_asset = "lf-windows-amd64.zip"
+portable_available = true

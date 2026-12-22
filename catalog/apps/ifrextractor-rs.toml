@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ifrextractor-rs"
+name = "IFRExtractor RS"
+publisher = "LongSoft"
+summary = "Rust utility to extract UEFI IFR data into human-readable text."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://github.com/LongSoft/IFRExtractor-RS"
+repository = "https://github.com/LongSoft/IFRExtractor-RS"
+version = "1.6.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/ifrextractor-rs"
+github_repo = "LongSoft/IFRExtractor-RS"
+github_portable_asset = "ifrextractor_{version}_windows.zip"
+portable_available = true

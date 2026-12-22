@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sd"
+name = "sd"
+publisher = "chmln"
+summary = "Intuitive find & replace CLI (sed alternative)."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "command-line"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/chmln/sd"
+repository = "https://github.com/chmln/sd"
+version = "1.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/sd"
+github_repo = "chmln/sd"
+github_portable_asset = "sd-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

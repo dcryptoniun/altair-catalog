@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gping"
+name = "Gping"
+publisher = "orf"
+summary = "Ping, but with a graph."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/orf/gping"
+repository = "https://github.com/orf/gping"
+version = "1.21.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/gping"
+github_repo = "orf/gping"
+github_portable_asset = "gping-Windows-msvc-x86_64.zip"
+portable_available = true

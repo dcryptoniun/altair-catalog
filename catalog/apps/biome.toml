@@ -1,0 +1,23 @@
+[[apps]]
+slug = "biome"
+name = "Biome"
+publisher = "biomejs"
+summary = "Formatter, linter, bundler, and more for JavaScript, TypeScript, JSON, HTML, Markdown, and CSS."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "css", "formatter"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://biomejs.dev/"
+repository = "https://github.com/biomejs/biome"
+version = "2.6.11"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/biome"
+github_repo = "biomejs/biome"
+github_portable_asset = "biome-win32-x64.exe"
+github_arm64_asset = "biome-win32-arm64.exe"
+portable_available = true

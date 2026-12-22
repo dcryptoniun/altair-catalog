@@ -1,0 +1,22 @@
+[[apps]]
+slug = "horcrux"
+name = "Horcrux"
+publisher = "jesseduffield"
+summary = "A tool that splits files into encrypted fragments."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jesseduffield/horcrux"
+repository = "https://github.com/jesseduffield/horcrux"
+version = "0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/horcrux"
+github_repo = "jesseduffield/horcrux"
+github_portable_asset = "horcrux_{version}_Windows_x86_64.zip"
+portable_available = true

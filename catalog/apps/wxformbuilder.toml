@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wxformbuilder"
+name = "wxFormBuilder"
+publisher = "wxFormBuilder"
+summary = "A GUI builder for the wxWidgets framework."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "wxwidgets", "gui"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/wxFormBuilder/wxFormBuilder"
+repository = "https://github.com/wxFormBuilder/wxFormBuilder"
+version = "4.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/wxformbuilder"
+github_repo = "wxFormBuilder/wxFormBuilder"
+github_portable_asset = "wxFormBuilder-{version}-ucrt-x86_64.zip"
+portable_available = true

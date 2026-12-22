@@ -1,0 +1,22 @@
+[[apps]]
+slug = "spotbugs"
+name = "SpotBugs"
+publisher = "spotbugs"
+summary = "Static analysis tool for Java."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "findbugs", "static-analysis"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-2.1"
+homepage = "https://spotbugs.github.io/"
+repository = "https://github.com/spotbugs/spotbugs"
+version = "4.10.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/spotbugs"
+github_repo = "spotbugs/spotbugs"
+github_portable_asset = "spotbugs-{version}.zip"
+portable_available = true

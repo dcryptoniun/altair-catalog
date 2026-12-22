@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dxc"
+name = "Dxc"
+publisher = "microsoft"
+summary = "DirectXShaderCompiler is a collection of tools, libraries and tests for compiling HLSL into DXIL, SPIR-V, and other target languages."
+categories = ["developer"]
+tags = ["developer", "cli", "portable", "hlsl", "shader-programs", "directx-shader-compiler", "dxil"]
+badges = ["portable", "no-admin"]
+license = "UIUC"
+homepage = "https://github.com/microsoft/DirectXShaderCompiler"
+repository = "https://github.com/microsoft/DirectXShaderCompiler"
+version = "1.10.2611"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/dxc"
+github_repo = "microsoft/DirectXShaderCompiler"
+github_portable_asset = "dxc_2026_11_26.zip"
+portable_available = true

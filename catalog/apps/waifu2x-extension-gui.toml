@@ -1,0 +1,22 @@
+[[apps]]
+slug = "waifu2x-extension-gui"
+name = "Waifu2x-Extension-GUI"
+publisher = "AaronFeng753"
+summary = "Video, Image and GIF upscale/enlarge(Super-Resolution) and Video frame interpolation. Achieved with Waifu2x, Real-ESRGAN, Real-CUGAN, SRMD, RealSR, Anime4K, RIFE, CAIN, DAIN."
+categories = ["design", "media"]
+tags = ["design", "media", "desktop", "portable", "waifu2x", "anime4k", "super-resolution"]
+badges = ["portable", "no-admin"]
+license = "Freeware"
+homepage = "https://github.com/AaronFeng753/Waifu2x-Extension-GUI"
+repository = "https://github.com/AaronFeng753/Waifu2x-Extension-GUI"
+version = "3.144.01"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/waifu2x-extension-gui"
+github_repo = "AaronFeng753/Waifu2x-Extension-GUI"
+github_portable_asset = "Waifu2x-Extension-GUI-v{version}-Win64.7z"
+portable_available = true

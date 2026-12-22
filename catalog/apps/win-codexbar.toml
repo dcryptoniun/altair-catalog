@@ -1,0 +1,22 @@
+[[apps]]
+slug = "win-codexbar"
+name = "Win-CodexBar"
+publisher = "nesszer"
+summary = "Windows system-tray app that shows usage stats for AI coding tools (Claude, Codex, Copilot, and more)."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/nesszer/Win-CodexBar"
+repository = "https://github.com/nesszer/Win-CodexBar"
+version = "0.87.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/win-codexbar"
+github_repo = "nesszer/Win-CodexBar"
+github_portable_asset = "CodexBar-{version}-portable.exe"
+portable_available = true

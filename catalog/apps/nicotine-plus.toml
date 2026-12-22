@@ -1,0 +1,23 @@
+[[apps]]
+slug = "nicotine-plus"
+name = "Nicotine+"
+publisher = "nicotine-plus"
+summary = "Graphical client for the Soulseek file sharing network."
+categories = ["cloud", "communication", "foss-gems"]
+tags = ["cloud", "communication", "foss-gems", "desktop", "portable", "foss", "python"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://nicotine-plus.org"
+repository = "https://github.com/nicotine-plus/nicotine-plus"
+version = "3.3.11"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/nicotine-plus"
+github_repo = "nicotine-plus/nicotine-plus"
+github_portable_asset = "windows-x86_64-package.zip"
+github_arm64_asset = "windows-arm64-package.zip"
+portable_available = true

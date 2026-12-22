@@ -1,0 +1,22 @@
+[[apps]]
+slug = "stylua"
+name = "StyLua"
+publisher = "JohnnyMorganz"
+summary = "An opinionated Lua code formatter."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "lua", "formatter"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/JohnnyMorganz/StyLua"
+repository = "https://github.com/JohnnyMorganz/StyLua"
+version = "2.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/stylua"
+github_repo = "JohnnyMorganz/StyLua"
+github_portable_asset = "stylua-windows-x86_64.zip"
+portable_available = true

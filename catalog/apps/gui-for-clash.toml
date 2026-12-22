@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gui-for-clash"
+name = "GUI.for.Clash"
+publisher = "GUI-for-Cores"
+summary = "A GUI program for Clash developed by vue3 + wails."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "portable", "foss", "gui"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/GUI-for-Cores/GUI.for.Clash"
+repository = "https://github.com/GUI-for-Cores/GUI.for.Clash"
+version = "1.29.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/gui-for-clash"
+github_repo = "GUI-for-Cores/GUI.for.Clash"
+github_portable_asset = "GUI.for.Clash-windows-amd64.zip"
+github_arm64_asset = "GUI.for.Clash-windows-arm64.zip"
+portable_available = true

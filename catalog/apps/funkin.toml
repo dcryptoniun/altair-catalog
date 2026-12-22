@@ -1,0 +1,22 @@
+[[apps]]
+slug = "funkin"
+name = "Friday Night Funkin'"
+publisher = "FunkinCrew"
+summary = "Friday Night Funkin' is a rhythm game."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "haxe", "game"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.newgrounds.com/portal/view/770371"
+repository = "https://github.com/FunkinCrew/Funkin"
+version = "0.8.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "games/funkin"
+github_repo = "FunkinCrew/Funkin"
+github_portable_asset = "funkin-windows-64bit.zip"
+portable_available = true

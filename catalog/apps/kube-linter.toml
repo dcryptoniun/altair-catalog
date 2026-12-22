@@ -1,0 +1,23 @@
+[[apps]]
+slug = "kube-linter"
+name = "Kube Linter"
+publisher = "stackrox"
+summary = "Analyze Kubernetes YAML files and Helm charts, and check them against a variety of best practices, with a focus on production readiness and security."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "static-analysis"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://docs.kubelinter.io/"
+repository = "https://github.com/stackrox/kube-linter"
+version = "0.8.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/kube-linter"
+github_repo = "stackrox/kube-linter"
+github_portable_asset = "kube-linter.exe"
+github_arm64_asset = "kube-linter_arm64.exe"
+portable_available = true

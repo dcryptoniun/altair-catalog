@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nextai-translator"
+name = "NextAI Translator"
+publisher = "nextai-translator"
+summary = "Browser extension and cross-platform desktop application for translation based on ChatGPT API."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "desktop", "foss", "chatgpt", "chrome-extension"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/nextai-translator/nextai-translator"
+repository = "https://github.com/nextai-translator/nextai-translator"
+version = "0.6.85"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/nextai-translator"
+github_repo = "nextai-translator/nextai-translator"
+github_setup_asset = "NextAI.Translator_{version}_x64-setup.exe"
+portable_available = false

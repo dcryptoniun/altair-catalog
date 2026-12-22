@@ -1,0 +1,22 @@
+[[apps]]
+slug = "firebase"
+name = "Firebase"
+publisher = "firebase"
+summary = "Test, manage, and deploy Firebase project from the command line."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/firebase/firebase-tools"
+repository = "https://github.com/firebase/firebase-tools"
+version = "16.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/firebase"
+github_repo = "firebase/firebase-tools"
+github_portable_asset = "firebase-tools-win.exe"
+portable_available = true

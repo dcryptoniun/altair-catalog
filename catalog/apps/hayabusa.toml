@@ -1,0 +1,23 @@
+[[apps]]
+slug = "hayabusa"
+name = "Hayabusa"
+publisher = "Yamato-Security"
+summary = "Sigma-based threat hunting and fast forensics timeline generator for Windows event logs."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "dfir"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0-only"
+homepage = "https://github.com/Yamato-Security/hayabusa"
+repository = "https://github.com/Yamato-Security/hayabusa"
+version = "4.5.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/hayabusa"
+github_repo = "Yamato-Security/hayabusa"
+github_portable_asset = "hayabusa-{version}-win-x64.zip"
+github_arm64_asset = "hayabusa-{version}-win-aarch64.zip"
+portable_available = true

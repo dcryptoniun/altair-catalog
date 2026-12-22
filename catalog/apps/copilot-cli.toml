@@ -1,0 +1,23 @@
+[[apps]]
+slug = "copilot-cli"
+name = "Copilot CLI"
+publisher = "github"
+summary = "Brings the power of Copilot coding agent directly to your terminal."
+categories = ["ai", "developer"]
+tags = ["ai", "developer", "cli", "portable"]
+badges = ["portable", "no-admin"]
+license = "GitHub Copilot CLI License"
+homepage = "https://github.com/features/copilot/cli"
+repository = "https://github.com/github/copilot-cli"
+version = "1.0.129"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/copilot-cli"
+github_repo = "github/copilot-cli"
+github_portable_asset = "copilot-win32-x64.zip"
+github_arm64_asset = "copilot-win32-arm64.zip"
+portable_available = true

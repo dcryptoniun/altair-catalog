@@ -1,0 +1,23 @@
+[[apps]]
+slug = "mimo-code"
+name = "MiMo Code"
+publisher = "XiaomiMiMo"
+summary = "A terminal-native AI coding assistant built by Xiaomi MiMo."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "ai", "ai-agents"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://mimo.xiaomi.com/mimocode"
+repository = "https://github.com/XiaomiMiMo/MiMo-Code"
+version = "0.1.18"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/mimo-code"
+github_repo = "XiaomiMiMo/MiMo-Code"
+github_portable_asset = "mimocode-windows-x64.zip"
+github_arm64_asset = "mimocode-windows-arm64.zip"
+portable_available = true

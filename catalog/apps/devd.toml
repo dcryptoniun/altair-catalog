@@ -1,0 +1,22 @@
+[[apps]]
+slug = "devd"
+name = "Devd"
+publisher = "cortesi"
+summary = "A small, self-contained, command-line-only HTTP server for developers."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "webserver"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://corte.si/posts/devd/intro/index.html"
+repository = "https://github.com/cortesi/devd"
+version = "0.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/devd"
+github_repo = "cortesi/devd"
+github_portable_asset = "devd-{version}-windows64.zip"
+portable_available = true

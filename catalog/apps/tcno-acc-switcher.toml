@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tcno-acc-switcher"
+name = "TcNo Account Switcher"
+publisher = "TCNOco"
+summary = "A Super-fast account switcher for Steam, Battle.net, Epic Games, Origin, Riot, Ubisoft and many others!"
+categories = ["communication", "gaming", "foss-gems"]
+tags = ["communication", "gaming", "foss-gems", "desktop", "portable", "foss", "tcno-account-switcher"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/TCNOco/TcNo-Acc-Switcher"
+repository = "https://github.com/TCNOco/TcNo-Acc-Switcher"
+version = "4.0.10"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/tcno-acc-switcher"
+github_repo = "TCNOco/TcNo-Acc-Switcher"
+github_portable_asset = "TcNo-Acc-Switcher.7z"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ksnip"
+name = "ksnip"
+publisher = "ksnip"
+summary = "Screenshot tool that provides many annotation features."
+categories = ["design", "utilities", "foss-gems"]
+tags = ["design", "utilities", "foss-gems", "desktop", "portable", "foss", "screenshot"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/ksnip/ksnip"
+repository = "https://github.com/ksnip/ksnip"
+version = "1.10.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/ksnip"
+github_repo = "ksnip/ksnip"
+github_portable_asset = "ksnip-{version}-windows.zip"
+portable_available = true

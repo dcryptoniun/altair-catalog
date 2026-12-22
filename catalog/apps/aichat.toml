@@ -1,0 +1,23 @@
+[[apps]]
+slug = "aichat"
+name = "Aichat"
+publisher = "sigoden"
+summary = "A powerful chatgpt cli."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "cli", "portable", "foss", "claude"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/sigoden/aichat"
+repository = "https://github.com/sigoden/aichat"
+version = "0.30.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/aichat"
+github_repo = "sigoden/aichat"
+github_portable_asset = "aichat-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "aichat-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

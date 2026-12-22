@@ -1,0 +1,22 @@
+[[apps]]
+slug = "charm-gum"
+name = "Charm Gum"
+publisher = "charmbracelet"
+summary = "A tool for glamorous shell scripts ."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "bash", "shell"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/charmbracelet/gum"
+repository = "https://github.com/charmbracelet/gum"
+version = "2.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/charm-gum"
+github_repo = "charmbracelet/gum"
+github_portable_asset = "gum_{version}_Windows_x86_64.zip"
+portable_available = true

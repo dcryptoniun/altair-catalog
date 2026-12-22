@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lite"
+name = "Lite"
+publisher = "rxi"
+summary = "A lightweight text editor written in Lua."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/rxi/lite"
+repository = "https://github.com/rxi/lite"
+version = "1.11"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/lite"
+github_repo = "rxi/lite"
+github_portable_asset = "lite.zip"
+portable_available = true

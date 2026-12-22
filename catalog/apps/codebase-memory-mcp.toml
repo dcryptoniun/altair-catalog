@@ -1,0 +1,23 @@
+[[apps]]
+slug = "codebase-memory-mcp"
+name = "Codebase Memory MCP"
+publisher = "DeusData"
+summary = "Code intelligence knowledge graph MCP server for AI coding agents."
+categories = ["ai", "productivity", "foss-gems"]
+tags = ["ai", "productivity", "foss-gems", "cli", "portable", "foss", "claude-code"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://deusdata.github.io/codebase-memory-mcp/"
+repository = "https://github.com/DeusData/codebase-memory-mcp"
+version = "0.13.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/codebase-memory-mcp"
+github_repo = "DeusData/codebase-memory-mcp"
+github_portable_asset = "codebase-memory-mcp-windows-amd64.zip"
+github_arm64_asset = "codebase-memory-mcp-windows-arm64.zip"
+portable_available = true

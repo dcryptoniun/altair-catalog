@@ -1,0 +1,22 @@
+[[apps]]
+slug = "transgui"
+name = "Transmission Remote GUI"
+publisher = "transmission-remote-gui"
+summary = "A feature rich front-end to remotely control Transmission daemon via its RPC protocol."
+categories = ["cloud", "foss-gems"]
+tags = ["cloud", "foss-gems", "desktop", "portable", "foss", "torrent", "transmission"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/transmission-remote-gui/transgui"
+repository = "https://github.com/transmission-remote-gui/transgui"
+version = "5.18.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/transgui"
+github_repo = "transmission-remote-gui/transgui"
+github_portable_asset = "transgui-{version}-x86_64-win64.zip"
+portable_available = true

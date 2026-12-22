@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vigolium"
+name = "Vigolium"
+publisher = "vigolium"
+summary = "Web vulnerability scanner and traffic analysis CLI."
+categories = ["ai", "security", "foss-gems"]
+tags = ["ai", "security", "foss-gems", "cli", "portable", "foss", "bug-bounty"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://vigolium.com"
+repository = "https://github.com/vigolium/vigolium"
+version = "0.6.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/vigolium"
+github_repo = "vigolium/vigolium"
+github_portable_asset = "vigolium_{version}_windows_amd64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rathole"
+name = "Rathole"
+publisher = "rathole-org"
+summary = "A lightweight and high-performance reverse proxy for NAT traversal, written in Rust. An alternative to frp and ngrok."
+categories = ["cloud", "security", "foss-gems"]
+tags = ["cloud", "security", "foss-gems", "cli", "portable", "foss", "nat"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/rathole-org/rathole"
+repository = "https://github.com/rathole-org/rathole"
+version = "0.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/rathole"
+github_repo = "rathole-org/rathole"
+github_portable_asset = "rathole-x86_64-pc-windows-msvc.zip"
+portable_available = true

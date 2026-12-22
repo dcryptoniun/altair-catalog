@@ -1,0 +1,23 @@
+[[apps]]
+slug = "qsv"
+name = "qsv"
+publisher = "dathere"
+summary = "A command line CSV data-wrangling toolkit."
+categories = ["office-documents", "education", "foss-gems"]
+tags = ["office-documents", "education", "foss-gems", "cli", "portable", "foss", "csv"]
+badges = ["foss", "portable", "no-admin"]
+license = "Unlicense"
+homepage = "https://qsv.dathere.com"
+repository = "https://github.com/dathere/qsv"
+version = "30.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/qsv"
+github_repo = "dathere/qsv"
+github_portable_asset = "qsv-{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "qsv-{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

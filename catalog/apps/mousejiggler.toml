@@ -1,0 +1,23 @@
+[[apps]]
+slug = "mousejiggler"
+name = "MouseJiggler"
+publisher = "arkane-systems"
+summary = "\"Fake\" mouse input to Windows, and jiggle the mouse pointer back and forth."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss", "mouse", "idle"]
+badges = ["foss", "portable", "no-admin"]
+license = "MS-PL"
+homepage = "https://github.com/arkane-systems/mousejiggler"
+repository = "https://github.com/arkane-systems/mousejiggler"
+version = "3.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/mousejiggler"
+github_repo = "arkane-systems/mousejiggler"
+github_portable_asset = "MouseJiggler-standalone-x64.zip"
+github_arm64_asset = "MouseJiggler-standalone-arm64.zip"
+portable_available = true

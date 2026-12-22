@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cabal"
+name = "Cabal"
+publisher = "cabal-club"
+summary = "P2p/decentralized/local-first chat platform."
+categories = ["cloud", "communication", "foss-gems"]
+tags = ["cloud", "communication", "foss-gems", "desktop", "foss", "p2p", "chat"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://cabal.chat/"
+repository = "https://github.com/cabal-club/cabal-desktop"
+version = "8.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/cabal"
+github_repo = "cabal-club/cabal-desktop"
+github_setup_asset = "cabal-desktop-{version}-windows.exe"
+portable_available = false

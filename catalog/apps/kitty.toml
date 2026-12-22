@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kitty"
+name = "KiTTY Key Generator"
+publisher = "cyd01"
+summary = "A telnet / SSH client, which is a fork from version 0.73 of PuTTY."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "desktop", "portable", "foss", "ssh"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.9bis.net/kitty"
+repository = "https://github.com/cyd01/KiTTY"
+version = "0.76.1.13"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/kitty"
+github_repo = "cyd01/KiTTY"
+github_portable_asset = "kitty-bin-{version}.zip"
+portable_available = true

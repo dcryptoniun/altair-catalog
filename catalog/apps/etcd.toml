@@ -1,0 +1,22 @@
+[[apps]]
+slug = "etcd"
+name = "Etcd"
+publisher = "etcd-io"
+summary = "A distributed, reliable key-value store for the most critical data of a distributed system."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "etcd", "raft"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://etcd.io/"
+repository = "https://github.com/etcd-io/etcd"
+version = "3.7.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/etcd"
+github_repo = "etcd-io/etcd"
+github_portable_asset = "etcd-v{version}-windows-amd64.zip"
+portable_available = true

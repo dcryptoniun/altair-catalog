@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mesa3d-mingw"
+name = "Mesa3d Mingw"
+publisher = "pal1000"
+summary = "Windows builds of Mesa3D, an open source implementation of OpenGL, OpenGL ES, Vulkan and other specifications (MinGW build)."
+categories = ["gaming", "hardware", "foss-gems"]
+tags = ["gaming", "hardware", "foss-gems", "cli", "portable", "foss", "buggy"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/pal1000/mesa-dist-win"
+repository = "https://github.com/pal1000/mesa-dist-win"
+version = "26.3.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/mesa3d-mingw"
+github_repo = "pal1000/mesa-dist-win"
+github_portable_asset = "mesa3d-{version}-release-mingw.7z"
+portable_available = true

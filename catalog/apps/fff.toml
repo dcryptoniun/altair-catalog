@@ -1,0 +1,23 @@
+[[apps]]
+slug = "fff"
+name = "fff"
+publisher = "dmtrKovalenko"
+summary = "The fastest and the most accurate file search toolkit for AI agents, Neovim, Rust, C, and NodeJS."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "filesearch"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://fff.dmtrkovalenko.dev"
+repository = "https://github.com/dmtrKovalenko/fff"
+version = "0.12.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/fff"
+github_repo = "dmtrKovalenko/fff"
+github_portable_asset = "fff-mcp-x86_64-pc-windows-msvc.exe"
+github_arm64_asset = "fff-mcp-aarch64-pc-windows-msvc.exe"
+portable_available = true

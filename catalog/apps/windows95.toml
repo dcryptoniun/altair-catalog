@@ -1,0 +1,22 @@
+[[apps]]
+slug = "windows95"
+name = "Windows 95"
+publisher = "felixrieseberg"
+summary = "Windows 95 in an app. Runs on macOS, Linux, and Windows."
+categories = ["utilities"]
+tags = ["utilities", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "Freeware"
+homepage = "https://github.com/felixrieseberg/windows95"
+repository = "https://github.com/felixrieseberg/windows95"
+version = "5.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/windows95"
+github_repo = "felixrieseberg/windows95"
+github_portable_asset = "windows95-win32-x64-{version}.zip"
+portable_available = true

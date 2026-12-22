@@ -1,0 +1,22 @@
+[[apps]]
+slug = "opa"
+name = "opa"
+publisher = "open-policy-agent"
+summary = "Policy-based control for cloud native environments."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "opa", "policy"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.openpolicyagent.org"
+repository = "https://github.com/open-policy-agent/opa"
+version = "1.23.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/opa"
+github_repo = "open-policy-agent/opa"
+github_portable_asset = "opa_windows_amd64.exe"
+portable_available = true

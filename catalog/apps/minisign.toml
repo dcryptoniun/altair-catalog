@@ -1,0 +1,23 @@
+[[apps]]
+slug = "minisign"
+name = "Minisign"
+publisher = "jedisct1"
+summary = "A dead simple tool to sign files and verify signatures."
+categories = ["finance", "security", "foss-gems"]
+tags = ["finance", "security", "foss-gems", "cli", "portable", "foss", "cryptography"]
+badges = ["foss", "portable", "no-admin"]
+license = "ISC"
+homepage = "https://jedisct1.github.io/minisign/"
+repository = "https://github.com/jedisct1/minisign"
+version = "2.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/minisign"
+github_repo = "jedisct1/minisign"
+github_portable_asset = "minisign-{version}-win64.zip"
+github_arm64_asset = "minisign-{version}-win64.zip"
+portable_available = true

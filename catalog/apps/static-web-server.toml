@@ -1,0 +1,23 @@
+[[apps]]
+slug = "static-web-server"
+name = "Static Web Server"
+publisher = "static-web-server"
+summary = "A cross-platform, high-performance and asynchronous web server for static files-serving."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "rust-lang"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://static-web-server.net/"
+repository = "https://github.com/static-web-server/static-web-server"
+version = "2.44.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/static-web-server"
+github_repo = "static-web-server/static-web-server"
+github_portable_asset = "static-web-server-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "static-web-server-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vidcutter"
+name = "VidCutter"
+publisher = "ozmartian"
+summary = "A modern, simple to use, constantly evolving and fast media cutter/joiner."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss", "video-editor", "pyqt5"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/ozmartian/vidcutter"
+repository = "https://github.com/ozmartian/vidcutter"
+version = "6.0.5.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/vidcutter"
+github_repo = "ozmartian/vidcutter"
+github_setup_asset = "VidCutter-{version}-setup-win64.exe"
+portable_available = false

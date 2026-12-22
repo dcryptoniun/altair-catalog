@@ -1,0 +1,22 @@
+[[apps]]
+slug = "any-code"
+name = "Any Code"
+publisher = "anyme123"
+summary = "Professional AI code assistant desktop app supporting Claude Code, OpenAI Codex and Google Gemini CLI."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/anyme123/Any-code"
+repository = "https://github.com/anyme123/Any-code"
+version = "5.29.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/any-code"
+github_repo = "anyme123/Any-code"
+github_portable_asset = "Any_Code_{version}_x64-portable.exe"
+portable_available = true

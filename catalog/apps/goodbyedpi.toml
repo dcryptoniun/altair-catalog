@@ -1,0 +1,22 @@
+[[apps]]
+slug = "goodbyedpi"
+name = "GoodbyeDPI"
+publisher = "ValdikSS"
+summary = "Bypass Deep Packet Inspection systems found in many Internet Service Providers which block access to certain websites."
+categories = ["security", "hardware", "foss-gems"]
+tags = ["security", "hardware", "foss-gems", "desktop", "portable", "foss", "dpi"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/ValdikSS/GoodbyeDPI"
+repository = "https://github.com/ValdikSS/GoodbyeDPI"
+version = "0.2.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/goodbyedpi"
+github_repo = "ValdikSS/GoodbyeDPI"
+github_portable_asset = "goodbyedpi-{version}.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "resterm"
+name = "Resterm"
+publisher = "unkn0wn-root"
+summary = "Terminal API client for HTTP/GraphQL/gRPC with support for SSH tunnels, WebSockets, SSE, workflows, profiling, OpenAPI and response diffs."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "go"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://resterm.app"
+repository = "https://github.com/unkn0wn-root/resterm"
+version = "1.19.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/resterm"
+github_repo = "unkn0wn-root/resterm"
+github_portable_asset = "resterm_Windows_x86_64.exe"
+github_arm64_asset = "resterm_Windows_arm64.exe"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "shadowsocks"
+name = "Shadowsocks"
+publisher = "shadowsocks"
+summary = "A secure socks5 proxy, designed to protect your Internet traffic."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "desktop", "portable", "foss", "shadowsocks"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/shadowsocks/shadowsocks-windows"
+repository = "https://github.com/shadowsocks/shadowsocks-windows"
+version = "4.4.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "extras/shadowsocks"
+github_repo = "shadowsocks/shadowsocks-windows"
+github_portable_asset = "Shadowsocks-{version}.zip"
+portable_available = true

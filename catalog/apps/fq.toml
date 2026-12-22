@@ -1,0 +1,23 @@
+[[apps]]
+slug = "fq"
+name = "fq"
+publisher = "wader"
+summary = "Tool, language and decoders for working with binary data."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "jq"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://wader.github.io/fq/"
+repository = "https://github.com/wader/fq"
+version = "0.18.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/fq"
+github_repo = "wader/fq"
+github_portable_asset = "fq_{version}_windows_amd64.zip"
+github_arm64_asset = "fq_{version}_windows_arm64.zip"
+portable_available = true

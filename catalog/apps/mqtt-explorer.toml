@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mqtt-explorer"
+name = "MQTT Explorer"
+publisher = "thomasnordquist"
+summary = "A all-round MQTT client that provides a structured topic overview."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss", "mqtt", "mqtt-explorer", "homeautomation"]
+badges = ["foss", "no-admin"]
+license = "CC-BY-4.0"
+homepage = "https://mqtt-explorer.com/"
+repository = "https://github.com/thomasnordquist/MQTT-Explorer"
+version = "0.3.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/mqtt-explorer"
+github_repo = "thomasnordquist/MQTT-Explorer"
+github_setup_asset = "MQTT-Explorer-Setup-{version}.exe"
+portable_available = false

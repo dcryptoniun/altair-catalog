@@ -1,0 +1,22 @@
+[[apps]]
+slug = "perfetto"
+name = "Perfetto"
+publisher = "google"
+summary = "A production-grade open-source stack for performance instrumentation and trace analysis."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://perfetto.dev/"
+repository = "https://github.com/google/perfetto"
+version = "60.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/perfetto"
+github_repo = "google/perfetto"
+github_portable_asset = "windows-amd64.zip"
+portable_available = true

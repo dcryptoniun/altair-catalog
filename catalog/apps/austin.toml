@@ -1,0 +1,22 @@
+[[apps]]
+slug = "austin"
+name = "Austin"
+publisher = "P403n1x87"
+summary = "Python frame stack sampler for CPython."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "python", "profiling"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://pypi.org/project/austin-dist/"
+repository = "https://github.com/P403n1x87/austin"
+version = "4.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/austin"
+github_repo = "P403n1x87/austin"
+github_portable_asset = "austin-{version}-win64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "vtm"
+name = "vtm"
+publisher = "directvt"
+summary = "Text-based desktop environment."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "multiplexer"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/directvt/vtm"
+repository = "https://github.com/directvt/vtm"
+version = "2026.10.12"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/vtm"
+github_repo = "directvt/vtm"
+github_portable_asset = "vtm_windows_x86_64.7z"
+github_arm64_asset = "vtm_windows_arm64.7z"
+portable_available = true

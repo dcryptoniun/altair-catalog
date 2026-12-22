@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mediamtx"
+name = "Mediamtx"
+publisher = "bluenviron"
+summary = "Ready-to-use SRT / WebRTC / RTSP / RTMP / LL-HLS media server and media proxy that allows to read, publish and proxy video and audio streams."
+categories = ["security", "media", "foss-gems"]
+tags = ["security", "media", "foss-gems", "cli", "portable", "foss", "rtsp"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://mediamtx.org"
+repository = "https://github.com/bluenviron/mediamtx"
+version = "1.23.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/mediamtx"
+github_repo = "bluenviron/mediamtx"
+github_portable_asset = "mediamtx_v{version}_windows_amd64.zip"
+portable_available = true

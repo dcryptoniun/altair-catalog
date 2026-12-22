@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zelda64recomp"
+name = "Zelda 64 Recompiled"
+publisher = "Zelda64Recomp"
+summary = "Majora's Mask PC port with mod support."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Zelda64Recomp/Zelda64Recomp"
+repository = "https://github.com/Zelda64Recomp/Zelda64Recomp"
+version = "1.2.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "games/zelda64recomp"
+github_repo = "Zelda64Recomp/Zelda64Recomp"
+github_portable_asset = "Zelda64Recompiled-v{version}-Windows.zip"
+portable_available = true

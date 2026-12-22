@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rare"
+name = "Rare"
+publisher = "RareDevs"
+summary = "A graphical frontend for Legendary, the FOSS Epic Games Launcher alternative."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss", "games", "epic-games", "legendary"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/RareDevs/Rare"
+repository = "https://github.com/RareDevs/Rare"
+version = "1.12.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/rare"
+github_repo = "RareDevs/Rare"
+github_setup_asset = "Rare-{version}.0.msi"
+portable_available = false

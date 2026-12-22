@@ -1,0 +1,23 @@
+[[apps]]
+slug = "microsoft-coreutils-lean"
+name = "Microsoft Coreutils Lean"
+publisher = "microsoft"
+summary = "A Microsoft-maintained build of uutils/coreutils, uutils/findutils."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "cli", "portable", "foss", "command-line-tool", "coreutils"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/microsoft/coreutils"
+repository = "https://github.com/microsoft/coreutils"
+version = "2026.9.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/microsoft-coreutils-lean"
+github_repo = "microsoft/coreutils"
+github_portable_asset = "coreutils-{version}-x64.exe"
+github_arm64_asset = "coreutils-{version}-arm64.exe"
+portable_available = true

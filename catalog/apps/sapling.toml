@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sapling"
+name = "Sapling"
+publisher = "meta"
+summary = "Sapling SCM is a cross-platform, highly scalable, Git-compatible source control system."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://sapling-scm.com/"
+repository = "https://github.com/meta/sapling"
+version = "0.2.20261103.145137.6282ac56"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/sapling"
+github_repo = "meta/sapling"
+github_portable_asset = "sapling-{version}-windows-x64.zip"
+portable_available = true

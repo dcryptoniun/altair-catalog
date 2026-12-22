@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tinymist"
+name = "Tinymist"
+publisher = "Myriad-Dreamin"
+summary = "A brand-new language server for Typst."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "cli", "portable", "foss", "formatter"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://myriad-dreamin.github.io/tinymist"
+repository = "https://github.com/Myriad-Dreamin/tinymist"
+version = "0.15.14"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/tinymist"
+github_repo = "Myriad-Dreamin/tinymist"
+github_portable_asset = "tinymist-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "tinymist-aarch64-pc-windows-msvc.zip"
+portable_available = true

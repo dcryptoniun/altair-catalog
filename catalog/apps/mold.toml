@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mold"
+name = "Mold"
+publisher = "rui314"
+summary = "A high-performance drop-in replacement for existing Unix linkers, designed to speed up builds."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/rui314/mold"
+repository = "https://github.com/rui314/mold"
+version = "3.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/mold"
+github_repo = "rui314/mold"
+github_portable_asset = "mold-{version}-x86_64-windows.zip"
+portable_available = true

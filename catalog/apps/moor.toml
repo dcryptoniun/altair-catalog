@@ -1,0 +1,22 @@
+[[apps]]
+slug = "moor"
+name = "Moor"
+publisher = "walles"
+summary = "A pager designed to work without any configuration."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss", "pager", "moar", "console-application"]
+badges = ["foss", "no-admin"]
+license = "BSD-2-Clause-Views"
+homepage = "https://github.com/walles/moar/"
+repository = "https://github.com/walles/moor"
+version = "2.20.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/moor"
+github_repo = "walles/moor"
+github_setup_asset = "moor-v{version}-windows-amd64.exe"
+portable_available = false

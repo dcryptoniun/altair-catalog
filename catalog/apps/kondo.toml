@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kondo"
+name = "Kondo"
+publisher = "tbillington"
+summary = "Save disk space by cleaning non-essential files from software projects."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "cli", "portable", "foss", "command-line"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/tbillington/kondo"
+repository = "https://github.com/tbillington/kondo"
+version = "0.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/kondo"
+github_repo = "tbillington/kondo"
+github_portable_asset = "kondo-x86_64-pc-windows-msvc.zip"
+portable_available = true

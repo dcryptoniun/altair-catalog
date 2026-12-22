@@ -1,0 +1,22 @@
+[[apps]]
+slug = "curd"
+name = "Curd"
+publisher = "Wraient"
+summary = "Watch anime in cli with Anilist Integration and Discord RPC."
+categories = ["communication", "developer", "foss-gems"]
+tags = ["communication", "developer", "foss-gems", "desktop", "foss", "anilist", "anilist-api"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Wraient/curd"
+repository = "https://github.com/Wraient/curd"
+version = "2.0.17"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 62
+
+[apps.sources]
+scoop = "extras/curd"
+github_repo = "Wraient/curd"
+github_setup_asset = "curd-windows-x86_64.exe"
+portable_available = false

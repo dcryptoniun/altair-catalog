@@ -1,0 +1,22 @@
+[[apps]]
+slug = "youtube-dl"
+name = "Youtube Dl"
+publisher = "ytdl-org"
+summary = "Download videos from YouTube.com (and a few more sites) using command line."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Unlicense"
+homepage = "https://ytdl-org.github.io/youtube-dl/"
+repository = "https://github.com/ytdl-org/youtube-dl"
+version = "2021.12.17"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/youtube-dl"
+github_repo = "ytdl-org/youtube-dl"
+github_portable_asset = "youtube-dl.exe"
+portable_available = true

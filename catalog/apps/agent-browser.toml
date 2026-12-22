@@ -1,0 +1,22 @@
+[[apps]]
+slug = "agent-browser"
+name = "Agent Browser"
+publisher = "vercel-labs"
+summary = "Browser automation CLI for AI agents."
+categories = ["browsers", "productivity", "foss-gems"]
+tags = ["browsers", "productivity", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://agent-browser.dev"
+repository = "https://github.com/vercel-labs/agent-browser"
+version = "0.45.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/agent-browser"
+github_repo = "vercel-labs/agent-browser"
+github_portable_asset = "agent-browser-win32-x64.exe"
+portable_available = true

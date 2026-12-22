@@ -1,0 +1,22 @@
+[[apps]]
+slug = "presenterm"
+name = "Presenterm"
+publisher = "mfontanini"
+summary = "Terminal-based slideshow tool."
+categories = ["office-documents", "media", "foss-gems"]
+tags = ["office-documents", "media", "foss-gems", "cli", "portable", "foss", "presentation"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://mfontanini.github.io/presenterm/"
+repository = "https://github.com/mfontanini/presenterm"
+version = "0.16.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/presenterm"
+github_repo = "mfontanini/presenterm"
+github_portable_asset = "presenterm-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

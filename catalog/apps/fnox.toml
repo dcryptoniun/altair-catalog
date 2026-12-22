@@ -1,0 +1,23 @@
+[[apps]]
+slug = "fnox"
+name = "Fnox"
+publisher = "jdx"
+summary = "Encrypted/remote secret manager."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://fnox.jdx.dev"
+repository = "https://github.com/jdx/fnox"
+version = "1.54.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/fnox"
+github_repo = "jdx/fnox"
+github_portable_asset = "fnox-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "fnox-aarch64-pc-windows-msvc.zip"
+portable_available = true

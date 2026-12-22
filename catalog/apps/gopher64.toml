@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gopher64"
+name = "Gopher64"
+publisher = "gopher64"
+summary = "Highly compatible N64 emulator."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "foss", "emulator", "n64"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/gopher64/gopher64"
+repository = "https://github.com/gopher64/gopher64"
+version = "1.2.6"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/gopher64"
+github_repo = "gopher64/gopher64"
+github_setup_asset = "gopher64-windows-x86_64.exe"
+portable_available = false

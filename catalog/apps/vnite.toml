@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vnite"
+name = "Vnite"
+publisher = "ximu3"
+summary = "A unified platform to organize your game collection, track gameplay, with real-time cloud sync across devices and detailed gameplay reports."
+categories = ["gaming", "productivity", "foss-gems"]
+tags = ["gaming", "productivity", "foss-gems", "desktop", "foss", "galgame", "launcher"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/ximu3/vnite"
+repository = "https://github.com/ximu3/vnite"
+version = "4.15.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "games/vnite"
+github_repo = "ximu3/vnite"
+github_setup_asset = "vnite-{version}-setup.exe"
+portable_available = false

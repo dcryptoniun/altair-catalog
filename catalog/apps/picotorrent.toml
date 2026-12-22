@@ -1,0 +1,22 @@
+[[apps]]
+slug = "picotorrent"
+name = "PicoTorrent"
+publisher = "picotorrent"
+summary = "A tiny, hackable BitTorrent client with low memory usage, high performance and a native user interface."
+categories = ["cloud", "foss-gems"]
+tags = ["cloud", "foss-gems", "desktop", "portable", "foss", "bittorrent", "bittorrent-client"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://picotorrent.org"
+repository = "https://github.com/picotorrent/picotorrent"
+version = "0.25.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/picotorrent"
+github_repo = "picotorrent/picotorrent"
+github_portable_asset = "PicoTorrent-{version}-x64.zip"
+portable_available = true

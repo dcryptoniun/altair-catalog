@@ -1,0 +1,22 @@
+[[apps]]
+slug = "maa"
+name = "Maa Assistant Arknights"
+publisher = "MaaAssistantArknights"
+summary = "A one-click tool for the daily tasks of Arknights, supporting all clients."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "arknights", "maa"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/MaaAssistantArknights/MaaAssistantArknights"
+repository = "https://github.com/MaaAssistantArknights/MaaAssistantArknights"
+version = "6.23.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "games/maa"
+github_repo = "MaaAssistantArknights/MaaAssistantArknights"
+github_portable_asset = "MAA-v{version}-win-x64.zip"
+portable_available = true

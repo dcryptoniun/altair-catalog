@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gdrive"
+name = "Gdrive"
+publisher = "glotlabs"
+summary = "Google Drive CLI Client."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/glotlabs/gdrive"
+repository = "https://github.com/glotlabs/gdrive"
+version = "3.9.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/gdrive"
+github_repo = "glotlabs/gdrive"
+github_portable_asset = "gdrive_windows-x64.zip"
+portable_available = true

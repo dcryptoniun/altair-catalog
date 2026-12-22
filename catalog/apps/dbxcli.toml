@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dbxcli"
+name = "Dbxcli"
+publisher = "dropbox"
+summary = "A command line client for Dropbox."
+categories = ["cloud", "productivity", "foss-gems"]
+tags = ["cloud", "productivity", "foss-gems", "desktop", "portable", "foss", "dropbox"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/dropbox/dbxcli"
+repository = "https://github.com/dropbox/dbxcli"
+version = "3.8.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/dbxcli"
+github_repo = "dropbox/dbxcli"
+github_portable_asset = "dbxcli_{version}_windows_amd64.zip"
+portable_available = true

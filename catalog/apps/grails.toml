@@ -1,0 +1,22 @@
+[[apps]]
+slug = "grails"
+name = "Grails"
+publisher = "apache"
+summary = "A powerful Groovy-based web application framework for the JVM built on top of Spring Boot."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "grails", "groovy"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://grails.org"
+repository = "https://github.com/apache/grails-core"
+version = "8.1.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/grails"
+github_repo = "apache/grails-core"
+github_portable_asset = "apache-grails-{version}-bin.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "hugo"
+name = "Hugo"
+publisher = "gohugoio"
+summary = "Speedy and flexible static site generator (without Sass/SCSS support)."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "go", "hugo"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://gohugo.io"
+repository = "https://github.com/gohugoio/hugo"
+version = "0.172.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/hugo"
+github_repo = "gohugoio/hugo"
+github_portable_asset = "hugo_{version}_windows-amd64.zip"
+github_arm64_asset = "hugo_{version}_windows-arm64.zip"
+portable_available = true

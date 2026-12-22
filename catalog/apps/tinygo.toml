@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tinygo"
+name = "Tinygo"
+publisher = "tinygo-org"
+summary = "A Go compiler for small places."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "cli", "portable", "foss", "microcontroller"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://tinygo.org"
+repository = "https://github.com/tinygo-org/tinygo"
+version = "0.45.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/tinygo"
+github_repo = "tinygo-org/tinygo"
+github_portable_asset = "tinygo{version}.windows-amd64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "resvg"
+name = "Resvg"
+publisher = "linebender"
+summary = "An SVG rendering library."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "svg", "render"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/linebender/resvg"
+repository = "https://github.com/linebender/resvg"
+version = "0.51.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/resvg"
+github_repo = "linebender/resvg"
+github_portable_asset = "resvg-win-x86_64.zip"
+github_arm64_asset = "resvg-win-aarch64.zip"
+portable_available = true

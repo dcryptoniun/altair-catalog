@@ -1,0 +1,23 @@
+[[apps]]
+slug = "grex"
+name = "Grex"
+publisher = "pemistahl"
+summary = "A regular expression generator."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "command-line-tool"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://pemistahl.github.io/grex-js/"
+repository = "https://github.com/pemistahl/grex"
+version = "1.4.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/grex"
+github_repo = "pemistahl/grex"
+github_portable_asset = "grex-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "grex-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

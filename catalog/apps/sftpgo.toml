@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sftpgo"
+name = "Sftpgo"
+publisher = "drakkan"
+summary = "Fully featured and highly configurable SFTP server with optional HTTP, FTP/S and WebDAV support."
+categories = ["cloud", "security", "foss-gems"]
+tags = ["cloud", "security", "foss-gems", "cli", "portable", "foss", "sftp-server"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://sftpgo.com"
+repository = "https://github.com/drakkan/sftpgo"
+version = "2.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/sftpgo"
+github_repo = "drakkan/sftpgo"
+github_portable_asset = "sftpgo_v{version}_windows_portable.zip"
+portable_available = true

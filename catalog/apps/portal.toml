@@ -1,0 +1,23 @@
+[[apps]]
+slug = "portal"
+name = "Portal"
+publisher = "SpatiumPortae"
+summary = "Quick and easy CLI file transfer utility from any computer to another."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "cli", "portable", "foss", "filetransfer"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/SpatiumPortae/portal"
+repository = "https://github.com/SpatiumPortae/portal"
+version = "1.2.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/portal"
+github_repo = "SpatiumPortae/portal"
+github_portable_asset = "portal_{version}_Windows_x86_64.zip"
+github_arm64_asset = "portal_{version}_Windows_arm64.zip"
+portable_available = true

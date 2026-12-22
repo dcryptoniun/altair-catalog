@@ -1,0 +1,22 @@
+[[apps]]
+slug = "diff-pdf"
+name = "Diff PDF"
+publisher = "vslavik"
+summary = "A simple tool for visually comparing two PDF files."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "portable", "foss", "pdf"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://vslavik.github.io/diff-pdf/"
+repository = "https://github.com/vslavik/diff-pdf"
+version = "0.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/diff-pdf"
+github_repo = "vslavik/diff-pdf"
+github_portable_asset = "diff-pdf-win-{version}.zip"
+portable_available = true

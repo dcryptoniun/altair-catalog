@@ -1,0 +1,22 @@
+[[apps]]
+slug = "teeworlds"
+name = "Teeworlds"
+publisher = "teeworlds"
+summary = "2D retro multiplayer shooter."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss", "teeworlds"]
+badges = ["foss", "portable", "no-admin"]
+license = "Zlib"
+homepage = "https://teeworlds.com/"
+repository = "https://github.com/teeworlds/teeworlds"
+version = "0.7.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "games/teeworlds"
+github_repo = "teeworlds/teeworlds"
+github_portable_asset = "teeworlds-{version}-win64.zip"
+portable_available = true

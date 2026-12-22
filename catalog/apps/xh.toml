@@ -1,0 +1,22 @@
+[[apps]]
+slug = "xh"
+name = "xh"
+publisher = "ducaale"
+summary = "Friendly and fast tool for sending HTTP requests."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "rust", "http-client"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ducaale/xh/"
+repository = "https://github.com/ducaale/xh"
+version = "0.26.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/xh"
+github_repo = "ducaale/xh"
+github_portable_asset = "xh-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

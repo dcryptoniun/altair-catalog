@@ -1,0 +1,22 @@
+[[apps]]
+slug = "chatty"
+name = "Chatty"
+publisher = "chatty"
+summary = "Twitch Chat Client written in Java."
+categories = ["communication", "media", "foss-gems"]
+tags = ["communication", "media", "foss-gems", "desktop", "portable", "foss", "java"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://chatty.github.io"
+repository = "https://github.com/chatty/chatty"
+version = "0.28"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/chatty"
+github_repo = "chatty/chatty"
+github_portable_asset = "Chatty_{version}_win_standalone.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "lnav"
+name = "Lnav"
+publisher = "tstack"
+summary = "A log file viewer for the terminal."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "log-analysis"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://lnav.org"
+repository = "https://github.com/tstack/lnav"
+version = "0.14.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/lnav"
+github_repo = "tstack/lnav"
+github_portable_asset = "lnav-{version}-windows-x86_64.zip"
+github_arm64_asset = "lnav-{version}-windows-arm64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "serverless"
+name = "Serverless"
+publisher = "serverless"
+summary = "Framework for building and operating serverless applications."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "serverless", "serverless-framework"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://serverless.com"
+repository = "https://github.com/serverless/serverless"
+version = "3.39.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/serverless"
+github_repo = "serverless/serverless"
+github_portable_asset = "serverless-win-x64.exe"
+portable_available = true

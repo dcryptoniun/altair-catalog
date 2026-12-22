@@ -1,0 +1,23 @@
+[[apps]]
+slug = "kanata"
+name = "Kanata"
+publisher = "jtroo"
+summary = "A software keyboard remapper."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "desktop", "portable", "foss", "keyboard"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-3.0"
+homepage = "https://github.com/jtroo/kanata"
+repository = "https://github.com/jtroo/kanata"
+version = "1.13.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "extras/kanata"
+github_repo = "jtroo/kanata"
+github_portable_asset = "windows-binaries-x64.zip"
+github_arm64_asset = "windows-binaries-arm64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "s5cmd"
+name = "S5cmd"
+publisher = "peak"
+summary = "Parallel S3 and local filesystem execution tool."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "cli", "portable", "foss", "s3"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/peak/s5cmd"
+repository = "https://github.com/peak/s5cmd"
+version = "2.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/s5cmd"
+github_repo = "peak/s5cmd"
+github_portable_asset = "s5cmd_{version}_Windows-64bit.zip"
+github_arm64_asset = "s5cmd_{version}_Windows-arm64.zip"
+portable_available = true

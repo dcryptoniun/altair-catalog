@@ -1,0 +1,23 @@
+[[apps]]
+slug = "cargo-binstall"
+name = "Cargo Binstall"
+publisher = "cargo-bins"
+summary = "Binary installation for rust projects."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/cargo-bins/cargo-binstall"
+repository = "https://github.com/cargo-bins/cargo-binstall"
+version = "1.31.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/cargo-binstall"
+github_repo = "cargo-bins/cargo-binstall"
+github_portable_asset = "cargo-binstall-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "cargo-binstall-aarch64-pc-windows-msvc.zip"
+portable_available = true

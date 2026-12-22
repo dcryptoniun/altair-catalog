@@ -1,0 +1,23 @@
+[[apps]]
+slug = "brotli"
+name = "Brotli"
+publisher = "google"
+summary = "Lossless compression algorithm."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://brotli.org/"
+repository = "https://github.com/google/brotli"
+version = "1.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/brotli"
+github_repo = "google/brotli"
+github_portable_asset = "brotli-x64-windows-static.zip"
+github_arm64_asset = "brotli-arm64-windows-static.zip"
+portable_available = true

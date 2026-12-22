@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hydra"
+name = "Hydra"
+publisher = "hydralauncher"
+summary = "Open-source gaming platform."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://hydralauncher.gg"
+repository = "https://github.com/hydralauncher/hydra"
+version = "4.4.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "games/hydra"
+github_repo = "hydralauncher/hydra"
+github_portable_asset = "hydralauncher-{version}-portable.exe"
+portable_available = true

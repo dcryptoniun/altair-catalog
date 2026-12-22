@@ -1,0 +1,23 @@
+[[apps]]
+slug = "fvm"
+name = "fvm"
+publisher = "btwld"
+summary = "Flutter Version Management: A simple CLI to manage Flutter SDK versions."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "flutter", "cli"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://fvm.app/"
+repository = "https://github.com/btwld/fvm"
+version = "4.3.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/fvm"
+github_repo = "btwld/fvm"
+github_portable_asset = "fvm-{version}-windows-x64.zip"
+github_arm64_asset = "fvm-{version}-windows-arm64.zip"
+portable_available = true

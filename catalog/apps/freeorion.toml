@@ -1,0 +1,22 @@
+[[apps]]
+slug = "freeorion"
+name = "FreeOrion Windowed"
+publisher = "freeorion"
+summary = "Turn-based space empire and galactic conquest (4X) game."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "foss", "game", "freeorion"]
+badges = ["foss", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://freeorion.org/"
+repository = "https://github.com/freeorion/freeorion"
+version = "0.5.1.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/freeorion"
+github_repo = "freeorion/freeorion"
+github_setup_asset = "FreeOrion_v{version}_Win32_Setup.exe"
+portable_available = false

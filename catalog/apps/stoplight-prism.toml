@@ -1,0 +1,22 @@
+[[apps]]
+slug = "stoplight-prism"
+name = "Stoplight Prism"
+publisher = "stoplightio"
+summary = "OpenAPI file based API server for mocking, transformations, validations and more."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "oas"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://stoplight.io/open-source/prism"
+repository = "https://github.com/stoplightio/prism"
+version = "5.15.11"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/stoplight-prism"
+github_repo = "stoplightio/prism"
+github_portable_asset = "prism-cli-win.exe"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "universal-gcode-sender"
+name = "Universal G Code Sender"
+publisher = "winder"
+summary = "Full featured gcode platform used for interfacing with advanced CNC controllers."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "grbl", "java"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://winder.github.io/ugs_website/"
+repository = "https://github.com/winder/Universal-G-Code-Sender"
+version = "2.1.30"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/universal-gcode-sender"
+github_repo = "winder/Universal-G-Code-Sender"
+github_portable_asset = "win64-ugs-platform-app-{version}.zip"
+portable_available = true

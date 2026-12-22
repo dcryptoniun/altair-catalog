@@ -1,0 +1,23 @@
+[[apps]]
+slug = "avrdude"
+name = "Avrdude"
+publisher = "avrdudes"
+summary = "AVRDUDE is software for programming Atmel AVR Microcontrollers."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "cli", "portable", "foss", "avrdude"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/avrdudes/avrdude"
+repository = "https://github.com/avrdudes/avrdude"
+version = "8.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/avrdude"
+github_repo = "avrdudes/avrdude"
+github_portable_asset = "avrdude-v{version}-windows-x64.zip"
+github_arm64_asset = "avrdude-v{version}-windows-arm64.zip"
+portable_available = true

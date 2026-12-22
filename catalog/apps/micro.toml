@@ -1,0 +1,23 @@
+[[apps]]
+slug = "micro"
+name = "Micro"
+publisher = "micro-editor"
+summary = "A terminal-based text editor that aims to be easy to use and intuitive, while also taking advantage of the full capabilities of modern terminals."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "micro"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://micro-editor.github.io/"
+repository = "https://github.com/micro-editor/micro"
+version = "2.0.15"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/micro"
+github_repo = "micro-editor/micro"
+github_portable_asset = "micro-{version}-win64.zip"
+github_arm64_asset = "micro-{version}-win-arm64.zip"
+portable_available = true

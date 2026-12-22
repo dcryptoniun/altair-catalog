@@ -1,0 +1,22 @@
+[[apps]]
+slug = "daggerfallunity"
+name = "Daggerfall Unity"
+publisher = "Interkarma"
+summary = "Open source recreation of Daggerfall in the Unity engine."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Interkarma/daggerfall-unity"
+repository = "https://github.com/Interkarma/daggerfall-unity"
+version = "1.1.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "games/daggerfallunity"
+github_repo = "Interkarma/daggerfall-unity"
+github_portable_asset = "dfu_windows_64bit-v{version}.zip"
+portable_available = true

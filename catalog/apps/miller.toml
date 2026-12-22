@@ -1,0 +1,23 @@
+[[apps]]
+slug = "miller"
+name = "Miller"
+publisher = "johnkerl"
+summary = "Like awk, sed, cut, join, and sort for data formats such as CSV, TSV, JSON, JSON Lines, and positionally-indexed."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "cli", "portable", "foss", "data-processing"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://miller.readthedocs.io"
+repository = "https://github.com/johnkerl/miller"
+version = "6.25.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/miller"
+github_repo = "johnkerl/miller"
+github_portable_asset = "miller-{version}-windows-amd64.zip"
+github_arm64_asset = "miller-{version}-windows-arm64.zip"
+portable_available = true

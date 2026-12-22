@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tgrep"
+name = "Tgrep"
+publisher = "microsoft"
+summary = "Trigram-indexed grep with a client/server architecture for fast regex search in large codebases locally."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/microsoft/tgrep"
+repository = "https://github.com/microsoft/tgrep"
+version = "1.3.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/tgrep"
+github_repo = "microsoft/tgrep"
+github_portable_asset = "tgrep-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "tgrep-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

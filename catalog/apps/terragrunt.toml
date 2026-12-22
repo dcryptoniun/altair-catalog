@@ -1,0 +1,22 @@
+[[apps]]
+slug = "terragrunt"
+name = "Terragrunt"
+publisher = "gruntwork-io"
+summary = "Thin wrapper for Terraform that provides extra tools for keeping Terraform configurations DRY, working with multiple Terraform modules, and managing remote state."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "terraform", "devops"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://terragrunt.com"
+repository = "https://github.com/gruntwork-io/terragrunt"
+version = "1.2.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/terragrunt"
+github_repo = "gruntwork-io/terragrunt"
+github_portable_asset = "terragrunt_windows_amd64.exe"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "quarkus-cli"
+name = "Quarkus CLI"
+publisher = "quarkusio"
+summary = "A CLI for Quarkus Java framework."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "kubernetes", "java"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://quarkus.io/"
+repository = "https://github.com/quarkusio/quarkus"
+version = "4.0.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/quarkus-cli"
+github_repo = "quarkusio/quarkus"
+github_portable_asset = "quarkus-cli-{version}.zip"
+portable_available = true

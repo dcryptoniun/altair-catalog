@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ludo"
+name = "Ludo"
+publisher = "libretro"
+summary = "Minimalist styled front-end for retro video game emulators."
+categories = ["gaming", "media", "foss-gems"]
+tags = ["gaming", "media", "foss-gems", "desktop", "portable", "foss", "libretro"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://ludo.libretro.com/"
+repository = "https://github.com/libretro/ludo"
+version = "0.22.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "games/ludo"
+github_repo = "libretro/ludo"
+github_portable_asset = "Ludo-Windows-x86_64-{version}.zip"
+portable_available = true

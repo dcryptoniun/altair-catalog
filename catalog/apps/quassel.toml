@@ -1,0 +1,22 @@
+[[apps]]
+slug = "quassel"
+name = "Quassel"
+publisher = "quassel"
+summary = "Modern, cross-platform, distributed IRC client based on the Qt framework."
+categories = ["communication", "foss-gems"]
+tags = ["communication", "foss-gems", "desktop", "portable", "foss", "quassel", "irc"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://quassel-irc.org"
+repository = "https://github.com/quassel/quassel"
+version = "0.14.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "extras/quassel"
+github_repo = "quassel/quassel"
+github_portable_asset = "quassel-windows-{version}.7z"
+portable_available = true

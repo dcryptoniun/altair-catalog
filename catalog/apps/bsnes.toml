@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bsnes"
+name = "bsnes"
+publisher = "bsnes-emu"
+summary = "Super Nintendo Entertainment System (SNES) emulator."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "emulator", "emulation"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/bsnes-emu/bsnes"
+repository = "https://github.com/bsnes-emu/bsnes"
+version = "115"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/bsnes"
+github_repo = "bsnes-emu/bsnes"
+github_portable_asset = "bsnes_v{version}-windows.zip"
+portable_available = true

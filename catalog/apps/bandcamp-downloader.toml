@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bandcamp-downloader"
+name = "Bandcamp Downloader"
+publisher = "Otiel"
+summary = "A Windows app used to download albums from Bandcamp."
+categories = ["cloud", "media", "foss-gems"]
+tags = ["cloud", "media", "foss-gems", "desktop", "portable", "foss", "bandcamp"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Otiel/BandcampDownloader"
+repository = "https://github.com/Otiel/BandcampDownloader"
+version = "1.5.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/bandcamp-downloader"
+github_repo = "Otiel/BandcampDownloader"
+github_portable_asset = "BandcampDownloader.zip"
+portable_available = true

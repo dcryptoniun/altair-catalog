@@ -1,0 +1,23 @@
+[[apps]]
+slug = "jellyfin-mpv-shim"
+name = "Jellyfin MPV Shim"
+publisher = "jellyfin"
+summary = "A fully featured, cross-platform desktop and cast client for Jellyfin."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss", "jellyfin-client", "jellyfin", "mpv"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jellyfin/jellyfin-mpv-shim"
+repository = "https://github.com/jellyfin/jellyfin-mpv-shim"
+version = "3.3.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "extras/jellyfin-mpv-shim"
+github_repo = "jellyfin/jellyfin-mpv-shim"
+github_setup_asset = "jellyfin-mpv-shim_{version}_installer.exe"
+github_arm64_asset = "jellyfin-mpv-shim_{version}_ARM64_installer.exe"
+portable_available = false

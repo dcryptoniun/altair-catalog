@@ -1,0 +1,23 @@
+[[apps]]
+slug = "trippy"
+name = "Trippy"
+publisher = "fujiapple852"
+summary = "Trippy combines the functionality of traceroute and ping and is designed to assist with the analysis of networking issues."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "mtr"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://trippy.rs/"
+repository = "https://github.com/fujiapple852/trippy"
+version = "0.13.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/trippy"
+github_repo = "fujiapple852/trippy"
+github_portable_asset = "trippy-{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "trippy-{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

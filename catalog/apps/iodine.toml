@@ -1,0 +1,23 @@
+[[apps]]
+slug = "iodine"
+name = "Iodine"
+publisher = "yarrick"
+summary = "Tunnel IPv4 data through a DNS server."
+categories = ["cloud", "security", "foss-gems"]
+tags = ["cloud", "security", "foss-gems", "cli", "portable", "foss", "dns-tunnel"]
+badges = ["foss", "portable", "no-admin"]
+license = "ISC"
+homepage = "https://code.kryo.se/iodine/"
+repository = "https://github.com/yarrick/iodine"
+version = "0.9.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/iodine"
+github_repo = "yarrick/iodine"
+github_portable_asset = "iodine-{version}-windows-x86_64.zip"
+github_arm64_asset = "iodine-{version}-windows-aarch64.zip"
+portable_available = true

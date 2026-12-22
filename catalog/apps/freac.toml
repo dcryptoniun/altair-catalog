@@ -1,0 +1,22 @@
+[[apps]]
+slug = "freac"
+name = "freac - free audio converter"
+publisher = "enzo1982"
+summary = "Audio converter and CD ripper with support for various popular formats and encoders."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "portable", "foss", "audio"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://www.freac.org"
+repository = "https://github.com/enzo1982/freac"
+version = "1.1.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/freac"
+github_repo = "enzo1982/freac"
+github_portable_asset = "freac-{version}-windows-x64.zip"
+portable_available = true

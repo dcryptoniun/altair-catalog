@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zizmor"
+name = "Zizmor"
+publisher = "zizmorcore"
+summary = "A static analysis tool for GitHub Actions that finds common security issues such as template injection, credential leakage, excessive permissions, and impostor commits."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "github-actions"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://docs.zizmor.sh/"
+repository = "https://github.com/zizmorcore/zizmor"
+version = "1.33.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/zizmor"
+github_repo = "zizmorcore/zizmor"
+github_portable_asset = "zizmor-x86_64-pc-windows-msvc.zip"
+portable_available = true

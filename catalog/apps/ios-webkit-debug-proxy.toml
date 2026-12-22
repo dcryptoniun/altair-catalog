@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ios-webkit-debug-proxy"
+name = "iOS Webkit Debug Proxy"
+publisher = "google"
+summary = "A DevTools proxy (Chrome Remote Debugging Protocol) for iOS devices (Safari Remote Web Inspector)."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/google/ios-webkit-debug-proxy"
+repository = "https://github.com/google/ios-webkit-debug-proxy"
+version = "1.9.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/ios-webkit-debug-proxy"
+github_repo = "google/ios-webkit-debug-proxy"
+github_portable_asset = "ios-webkit-debug-proxy-{version}-win64-bin.zip"
+portable_available = true

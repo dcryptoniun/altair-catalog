@@ -1,0 +1,22 @@
+[[apps]]
+slug = "premake"
+name = "Premake"
+publisher = "premake"
+summary = "Automatically generate build configurations for multiple and widely used toolsets using one universal definition."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "premake", "lua"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://premake.github.io/"
+repository = "https://github.com/premake/premake-core"
+version = "5.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/premake"
+github_repo = "premake/premake-core"
+github_portable_asset = "premake-{version}-windows.zip"
+portable_available = true

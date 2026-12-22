@@ -1,0 +1,23 @@
+[[apps]]
+slug = "lazyssh"
+name = "Lazyssh"
+publisher = "Adembc"
+summary = "A terminal-based SSH manager."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "go"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/Adembc/lazyssh"
+repository = "https://github.com/Adembc/lazyssh"
+version = "0.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/lazyssh"
+github_repo = "Adembc/lazyssh"
+github_portable_asset = "lazyssh_Windows_x86_64.zip"
+github_arm64_asset = "lazyssh_Windows_arm64.zip"
+portable_available = true

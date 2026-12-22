@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hadolint"
+name = "Hadolint"
+publisher = "hadolint"
+summary = "Dockerfile linter, validate inline bash, written in Haskell."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "dockerfile", "linter"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/hadolint/hadolint"
+repository = "https://github.com/hadolint/hadolint"
+version = "2.17.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/hadolint"
+github_repo = "hadolint/hadolint"
+github_portable_asset = "hadolint-Windows-x86_64.exe"
+portable_available = true

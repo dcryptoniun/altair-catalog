@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fheroes2"
+name = "fheroes2"
+publisher = "ihhub"
+summary = "Recreation of the Heroes of Might and Magic II game engine."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "homm2", "cpp"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/ihhub/fheroes2"
+repository = "https://github.com/ihhub/fheroes2"
+version = "1.1.18"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "games/fheroes2"
+github_repo = "ihhub/fheroes2"
+github_portable_asset = "fheroes2_windows_x64_SDL2.zip"
+portable_available = true

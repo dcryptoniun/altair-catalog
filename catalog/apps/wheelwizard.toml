@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wheelwizard"
+name = "Wheel Wizard"
+publisher = "TeamWheelWizard"
+summary = "Mario Kart Wii mod manager and launcher, purpose-built for the Retro Rewind custom track distribution with several online features."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/TeamWheelWizard/WheelWizard"
+repository = "https://github.com/TeamWheelWizard/WheelWizard"
+version = "2.4.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/wheelwizard"
+github_repo = "TeamWheelWizard/WheelWizard"
+github_setup_asset = "WheelWizardWindows.exe"
+portable_available = false

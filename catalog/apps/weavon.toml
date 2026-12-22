@@ -1,0 +1,22 @@
+[[apps]]
+slug = "weavon"
+name = "Weavon"
+publisher = "weavon"
+summary = "A fast, single-binary document converter and publishing tool."
+categories = ["ai", "office-documents", "foss-gems"]
+tags = ["ai", "office-documents", "foss-gems", "cli", "portable", "foss", "citeproc"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://weavon.org"
+repository = "https://github.com/weavon/weavon"
+version = "0.3.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/weavon"
+github_repo = "weavon/weavon"
+github_portable_asset = "weavon-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

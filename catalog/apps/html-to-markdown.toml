@@ -1,0 +1,23 @@
+[[apps]]
+slug = "html-to-markdown"
+name = "HTML To Markdown"
+publisher = "JohannesKaufmann"
+summary = "A robust html-to-markdown converter that transforms HTML (even entire websites) into clean, readable Markdown."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "go"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://html-to-markdown.com"
+repository = "https://github.com/JohannesKaufmann/html-to-markdown"
+version = "2.5.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/html-to-markdown"
+github_repo = "JohannesKaufmann/html-to-markdown"
+github_portable_asset = "html-to-markdown_Windows_x86_64.zip"
+github_arm64_asset = "html-to-markdown_Windows_arm64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "asset-ripper"
+name = "AssetRipper"
+publisher = "AssetRipper"
+summary = "AssetRipper is a powerful tool for loading and converting Unity engine assets."
+categories = ["gaming", "media", "foss-gems"]
+tags = ["gaming", "media", "foss-gems", "desktop", "portable", "foss", "unity"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/AssetRipper/AssetRipper"
+repository = "https://github.com/AssetRipper/AssetRipper"
+version = "2.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "games/asset-ripper"
+github_repo = "AssetRipper/AssetRipper"
+github_portable_asset = "AssetRipper_win_x64.zip"
+github_arm64_asset = "AssetRipper_win_arm64.zip"
+portable_available = true

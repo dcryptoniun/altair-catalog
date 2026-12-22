@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ffuf"
+name = "Ffuf"
+publisher = "ffuf"
+summary = "Fast web fuzzer written in Go."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "fuzzer", "pentesting"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ffuf/ffuf"
+repository = "https://github.com/ffuf/ffuf"
+version = "2.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/ffuf"
+github_repo = "ffuf/ffuf"
+github_portable_asset = "ffuf_{version}_windows_amd64.zip"
+github_arm64_asset = "ffuf_{version}_windows_arm64.zip"
+portable_available = true

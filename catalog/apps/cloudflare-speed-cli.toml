@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cloudflare-speed-cli"
+name = "Cloudflare Speed CLI"
+publisher = "kavehtehrani"
+summary = "CLI for internet speed test via Cloudflare, with a TUI interface."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss", "cloudflare", "linux-cli"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/kavehtehrani/cloudflare-speed-cli"
+repository = "https://github.com/kavehtehrani/cloudflare-speed-cli"
+version = "1.0.12"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/cloudflare-speed-cli"
+github_repo = "kavehtehrani/cloudflare-speed-cli"
+github_portable_asset = "cloudflare-speed-cli-x86_64-pc-windows-msvc.zip"
+portable_available = true

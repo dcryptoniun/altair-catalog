@@ -1,0 +1,23 @@
+[[apps]]
+slug = "zls"
+name = "zls"
+publisher = "zigtools"
+summary = "Zig language LSP server."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "zig", "zls"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://zigtools.org/zls/install/"
+repository = "https://github.com/zigtools/zls"
+version = "0.17.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/zls"
+github_repo = "zigtools/zls"
+github_portable_asset = "zls-x86_64-windows.zip"
+github_arm64_asset = "zls-aarch64-windows.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "taplo"
+name = "Taplo"
+publisher = "tamasfe"
+summary = "A TOML toolkit written in Rust."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "toml", "toml-parser"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://taplo.tamasfe.dev/"
+repository = "https://github.com/tamasfe/taplo"
+version = "0.10.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/taplo"
+github_repo = "tamasfe/taplo"
+github_portable_asset = "taplo-windows-x86_64.zip"
+github_arm64_asset = "taplo-windows-aarch64.zip"
+portable_available = true

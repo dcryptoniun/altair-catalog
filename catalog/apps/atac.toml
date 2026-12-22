@@ -1,0 +1,23 @@
+[[apps]]
+slug = "atac"
+name = "ATAC"
+publisher = "Julien-cpsn"
+summary = "Arguably a Terminal API Client based on well-known clients such as Postman, Insomnia, or even Bruno."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "api", "insomnia"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Julien-cpsn/ATAC"
+repository = "https://github.com/Julien-cpsn/ATAC"
+version = "0.24.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/atac"
+github_repo = "Julien-cpsn/ATAC"
+github_portable_asset = "atac-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "atac-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

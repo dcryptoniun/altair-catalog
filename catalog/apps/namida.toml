@@ -1,0 +1,22 @@
+[[apps]]
+slug = "namida"
+name = "Namida"
+publisher = "namidaco"
+summary = "Multiplatform desktop and mobile media player with YouTube support."
+categories = ["media", "utilities"]
+tags = ["media", "utilities", "desktop", "portable", "flutter", "android", "ios"]
+badges = ["portable", "no-admin"]
+license = "Proprietary"
+homepage = "https://github.com/namidaco/namida"
+repository = "https://github.com/namidaco/namida"
+version = "8.6.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/namida"
+github_repo = "namidaco/namida"
+github_portable_asset = "Namida-x86_64-{version}-Portable.zip"
+portable_available = true

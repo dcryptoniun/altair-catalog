@@ -1,0 +1,23 @@
+[[apps]]
+slug = "golangci-lint"
+name = "Golangci Lint"
+publisher = "golangci"
+summary = "Go language linters aggregator."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "go", "golang"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://golangci-lint.run/"
+repository = "https://github.com/golangci/golangci-lint"
+version = "2.16.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/golangci-lint"
+github_repo = "golangci/golangci-lint"
+github_portable_asset = "golangci-lint-{version}-windows-amd64.zip"
+github_arm64_asset = "golangci-lint-{version}-windows-arm64.zip"
+portable_available = true

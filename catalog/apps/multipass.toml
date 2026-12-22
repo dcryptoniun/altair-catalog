@@ -1,0 +1,22 @@
+[[apps]]
+slug = "multipass"
+name = "Multipass"
+publisher = "canonical"
+summary = "A lightweight VM manager, designed for developers who want a fresh Ubuntu environment with a single command."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss", "cloud", "virtual-machine"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://multipass.run"
+repository = "https://github.com/canonical/multipass"
+version = "1.17.2"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/multipass"
+github_repo = "canonical/multipass"
+github_setup_asset = "multipass-{version}+win-win64.msi"
+portable_available = false

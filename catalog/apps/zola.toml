@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zola"
+name = "Zola"
+publisher = "getzola"
+summary = "A fast static site generator in a single binary with everything built-in."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "static", "site-generator"]
+badges = ["foss", "portable", "no-admin"]
+license = "EUPL-1.2"
+homepage = "https://www.getzola.org"
+repository = "https://github.com/getzola/zola"
+version = "0.23.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/zola"
+github_repo = "getzola/zola"
+github_portable_asset = "zola-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

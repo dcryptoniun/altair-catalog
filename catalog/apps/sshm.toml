@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sshm"
+name = "Sshm"
+publisher = "Gu1llaum-3"
+summary = "SSHM is a beautiful command-line tool that transforms how you manage and connect to your SSH hosts."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Gu1llaum-3/sshm"
+repository = "https://github.com/Gu1llaum-3/sshm"
+version = "1.12.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/sshm"
+github_repo = "Gu1llaum-3/sshm"
+github_portable_asset = "sshm_Windows_x86_64.zip"
+portable_available = true

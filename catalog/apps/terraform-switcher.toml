@@ -1,0 +1,22 @@
+[[apps]]
+slug = "terraform-switcher"
+name = "Terraform Switcher"
+publisher = "warrensbox"
+summary = "A command line tool to switch between different versions of terraform."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "cli", "portable", "foss", "terraform"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://tfswitch.warrensbox.com"
+repository = "https://github.com/warrensbox/terraform-switcher"
+version = "1.22.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/terraform-switcher"
+github_repo = "warrensbox/terraform-switcher"
+github_portable_asset = "terraform-switcher_v{version}_windows_amd64.zip"
+portable_available = true

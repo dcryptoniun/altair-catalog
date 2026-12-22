@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pyzo"
+name = "Pyzo"
+publisher = "pyzo"
+summary = "The Interactive editor for scientific Python."
+categories = ["education", "developer", "foss-gems"]
+tags = ["education", "developer", "foss-gems", "desktop", "portable", "foss", "python"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://pyzo.org/"
+repository = "https://github.com/pyzo/pyzo"
+version = "4.22.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 62
+
+[apps.sources]
+scoop = "extras/pyzo"
+github_repo = "pyzo/pyzo"
+github_portable_asset = "pyzo-{version}-win64.zip"
+portable_available = true

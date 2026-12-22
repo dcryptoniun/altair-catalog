@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pathofbuilding-community"
+name = "Path of Building Community"
+publisher = "PathOfBuildingCommunity"
+summary = "Offline build planner for Path of Exile, Community Fork."
+categories = ["gaming", "productivity", "foss-gems"]
+tags = ["gaming", "productivity", "foss-gems", "desktop", "portable", "foss", "pathofexile"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/PathOfBuildingCommunity/PathOfBuilding"
+repository = "https://github.com/PathOfBuildingCommunity/PathOfBuilding"
+version = "2.69.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "games/pathofbuilding-community"
+github_repo = "PathOfBuildingCommunity/PathOfBuilding"
+github_portable_asset = "PathOfBuildingCommunity-Portable.zip"
+portable_available = true

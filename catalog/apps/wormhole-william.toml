@@ -1,0 +1,23 @@
+[[apps]]
+slug = "wormhole-william"
+name = "Wormhole William"
+publisher = "psanford"
+summary = "End-to-end encrypted file transfer. A magic wormhole CLI and API in Go."
+categories = ["cloud", "security", "foss-gems"]
+tags = ["cloud", "security", "foss-gems", "cli", "portable", "foss", "go"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/psanford/wormhole-william"
+repository = "https://github.com/psanford/wormhole-william"
+version = "1.0.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/wormhole-william"
+github_repo = "psanford/wormhole-william"
+github_portable_asset = "wormhole-william-windows-amd64.exe"
+github_arm64_asset = "wormhole-william-windows-arm64.exe"
+portable_available = true

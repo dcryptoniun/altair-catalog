@@ -1,0 +1,22 @@
+[[apps]]
+slug = "alien"
+name = "Alien"
+publisher = "chrxh"
+summary = "ALIEN is a CUDA-powered artificial life simulation program."
+categories = ["education", "foss-gems"]
+tags = ["education", "foss-gems", "desktop", "foss", "artificial-life", "open-ended-evolution", "agent-based-simulation"]
+badges = ["foss", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/chrxh/alien"
+repository = "https://github.com/chrxh/alien"
+version = "4.12.3"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/alien"
+github_repo = "chrxh/alien"
+github_setup_asset = "alien-installer.msi"
+portable_available = false

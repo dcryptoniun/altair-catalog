@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cs-demo-manager"
+name = "CS Demo Manager"
+publisher = "akiver"
+summary = "Companion application for your Counter-Strike demos."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss", "csgo", "counter-strike"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://cs-demo-manager.com"
+repository = "https://github.com/akiver/cs-demo-manager"
+version = "3.21.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/cs-demo-manager"
+github_repo = "akiver/cs-demo-manager"
+github_setup_asset = "CS-Demo-Manager-Setup-{version}.exe"
+portable_available = false

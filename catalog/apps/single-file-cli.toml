@@ -1,0 +1,22 @@
+[[apps]]
+slug = "single-file-cli"
+name = "Single File CLI"
+publisher = "gildas-lormeau"
+summary = "A command-line tool that allows you to save a web page with all its resources in a single HTML file."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss", "cli", "nodejs"]
+badges = ["foss", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/gildas-lormeau/single-file-cli"
+repository = "https://github.com/gildas-lormeau/single-file-cli"
+version = "2.38.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/single-file-cli"
+github_repo = "gildas-lormeau/single-file-cli"
+github_setup_asset = "single-file.exe"
+portable_available = false

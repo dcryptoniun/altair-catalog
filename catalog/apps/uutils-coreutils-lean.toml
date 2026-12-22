@@ -1,0 +1,23 @@
+[[apps]]
+slug = "uutils-coreutils-lean"
+name = "Uutils Coreutils Lean"
+publisher = "uutils"
+summary = "A cross-platform Rust reimplementation of GNU coreutils (binaries compiled with MSVC), with some options or behaviors potentially differing from GNU coreutils."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://uutils.org/coreutils/"
+repository = "https://github.com/uutils/coreutils"
+version = "0.13.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/uutils-coreutils-lean"
+github_repo = "uutils/coreutils"
+github_portable_asset = "coreutils-{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "coreutils-{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

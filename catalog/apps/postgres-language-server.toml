@@ -1,0 +1,23 @@
+[[apps]]
+slug = "postgres-language-server"
+name = "Postgres Language Server"
+publisher = "supabase-community"
+summary = "A collection of language tools and a Language Server Protocol (LSP) implementation for Postgres."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "language-server-protocol", "postgres"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://pg-language-server.com/latest/"
+repository = "https://github.com/supabase-community/postgres-language-server"
+version = "0.28.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/postgres-language-server"
+github_repo = "supabase-community/postgres-language-server"
+github_portable_asset = "postgres-language-server_x86_64-pc-windows-msvc.exe"
+github_arm64_asset = "postgres-language-server_aarch64-pc-windows-msvc.exe"
+portable_available = true

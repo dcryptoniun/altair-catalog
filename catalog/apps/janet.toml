@@ -1,0 +1,22 @@
+[[apps]]
+slug = "janet"
+name = "Janet"
+publisher = "janet-lang"
+summary = "Lisp-like, embeddable, functional and imperative programming language and bytecode interpreter."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "foss", "language", "vm", "lisp"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://janet-lang.org"
+repository = "https://github.com/janet-lang/janet"
+version = "1.43.1"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/janet"
+github_repo = "janet-lang/janet"
+github_setup_asset = "janet-{version}-windows-x64-installer.msi"
+portable_available = false

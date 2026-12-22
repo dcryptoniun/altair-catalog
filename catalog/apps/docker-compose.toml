@@ -1,0 +1,23 @@
+[[apps]]
+slug = "docker-compose"
+name = "Docker Compose"
+publisher = "docker"
+summary = "Define and run multi-container applications with Docker."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "docker", "docker-compose"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://docs.docker.com/compose/"
+repository = "https://github.com/docker/compose"
+version = "5.8.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/docker-compose"
+github_repo = "docker/compose"
+github_portable_asset = "docker-compose-windows-x86_64.exe"
+github_arm64_asset = "docker-compose-windows-aarch64.exe"
+portable_available = true

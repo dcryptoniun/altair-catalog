@@ -1,0 +1,22 @@
+[[apps]]
+slug = "opensca-cli"
+name = "OpenSCA CLI"
+publisher = "XmirrorSecurity"
+summary = "OpenSCA-cli is a supply-chain security tool for security researchers and developers."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "portable", "foss", "sca"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://opensca.xmirror.cn"
+repository = "https://github.com/XmirrorSecurity/OpenSCA-cli"
+version = "3.0.12"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/opensca-cli"
+github_repo = "XmirrorSecurity/OpenSCA-cli"
+github_portable_asset = "opensca-cli-v{version}-windows-amd64.zip"
+portable_available = true

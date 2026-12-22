@@ -1,0 +1,22 @@
+[[apps]]
+slug = "clink"
+name = "Clink"
+publisher = "chrisant996"
+summary = "Powerful Bash-style command line editing for cmd.exe."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://chrisant996.github.io/clink/"
+repository = "https://github.com/chrisant996/clink"
+version = "1.9.37"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/clink"
+github_repo = "chrisant996/clink"
+github_portable_asset = "clink.{version}.7ac257.zip"
+portable_available = true

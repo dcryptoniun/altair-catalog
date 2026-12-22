@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hub"
+name = "hub"
+publisher = "mislav"
+summary = "An extension to command-line git that helps with everyday GitHub tasks without ever leaving the terminal."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "go"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://hub.github.com/"
+repository = "https://github.com/mislav/hub"
+version = "2.14.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/hub"
+github_repo = "mislav/hub"
+github_portable_asset = "hub-windows-amd64-{version}.zip"
+portable_available = true

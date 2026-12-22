@@ -1,0 +1,22 @@
+[[apps]]
+slug = "spotdl"
+name = "Spotdl"
+publisher = "spotDL"
+summary = "Download your Spotify playlists and songs along with album art and metadata (from YouTube if a match is found)."
+categories = ["cloud", "media", "foss-gems"]
+tags = ["cloud", "media", "foss-gems", "cli", "portable", "foss", "mp3"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://spotdl.readthedocs.io/en/latest/"
+repository = "https://github.com/spotDL/spotify-downloader"
+version = "4.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/spotdl"
+github_repo = "spotDL/spotify-downloader"
+github_portable_asset = "spotdl-{version}-win32.exe"
+portable_available = true

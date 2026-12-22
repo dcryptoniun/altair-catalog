@@ -1,0 +1,22 @@
+[[apps]]
+slug = "magicavoxel"
+name = "MagicaVoxel"
+publisher = "ephtracy"
+summary = "8-bit voxel art editor and GPU based interactive path tracing renderer."
+categories = ["hardware", "developer"]
+tags = ["hardware", "developer", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "Freeware"
+homepage = "https://ephtracy.github.io/"
+repository = "https://github.com/ephtracy/ephtracy.github.io"
+version = "0.99.7.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/magicavoxel"
+github_repo = "ephtracy/ephtracy.github.io"
+github_portable_asset = "MagicaVoxel-{version}-win64.zip"
+portable_available = true

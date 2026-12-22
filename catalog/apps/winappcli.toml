@@ -1,0 +1,23 @@
+[[apps]]
+slug = "winappcli"
+name = "winappCli"
+publisher = "microsoft"
+summary = "The Windows App Development CLI for managing SDKs, packaging, app identity, manifests, certificates, and build tools."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "electron"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/microsoft/winappCli"
+repository = "https://github.com/microsoft/winappCli"
+version = "0.9.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/winappcli"
+github_repo = "microsoft/winappCli"
+github_portable_asset = "winappcli-x64.zip"
+github_arm64_asset = "winappcli-arm64.zip"
+portable_available = true

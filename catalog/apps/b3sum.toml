@@ -1,0 +1,22 @@
+[[apps]]
+slug = "b3sum"
+name = "B3sum"
+publisher = "BLAKE3-team"
+summary = "Command line utility prints the BLAKE3 hashes of files or of standard input."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/BLAKE3-team/BLAKE3"
+repository = "https://github.com/BLAKE3-team/BLAKE3"
+version = "1.8.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/b3sum"
+github_repo = "BLAKE3-team/BLAKE3"
+github_portable_asset = "b3sum_windows_x64_bin.exe"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "snapraid"
+name = "Snapraid"
+publisher = "amadvance"
+summary = "A backup program for disk arrays."
+categories = ["backup-sync", "foss-gems"]
+tags = ["backup-sync", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://www.snapraid.it"
+repository = "https://github.com/amadvance/snapraid"
+version = "15.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/snapraid"
+github_repo = "amadvance/snapraid"
+github_portable_asset = "snapraid-{version}-windows-x64.zip"
+portable_available = true

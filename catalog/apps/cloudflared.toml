@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cloudflared"
+name = "Cloudflared"
+publisher = "cloudflare"
+summary = "Command-line client to interact with Cloudflare Tunnel, Cloudflare Access, start up a DNS over HTTPS resolver and more."
+categories = ["cloud", "security", "foss-gems"]
+tags = ["cloud", "security", "foss-gems", "cli", "portable", "foss", "cloudflare"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/"
+repository = "https://github.com/cloudflare/cloudflared"
+version = "2026.12.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/cloudflared"
+github_repo = "cloudflare/cloudflared"
+github_portable_asset = "cloudflared-windows-amd64.exe"
+portable_available = true

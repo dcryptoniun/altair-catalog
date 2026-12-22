@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jira-cli"
+name = "Jira CLI"
+publisher = "ankitpokhrel"
+summary = "Feature-rich Interactive Jira Command Line."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss", "go"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ankitpokhrel/jira-cli"
+repository = "https://github.com/ankitpokhrel/jira-cli"
+version = "1.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/jira-cli"
+github_repo = "ankitpokhrel/jira-cli"
+github_portable_asset = "jira_{version}_windows_x86_64.zip"
+portable_available = true

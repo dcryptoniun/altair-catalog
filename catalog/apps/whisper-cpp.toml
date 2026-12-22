@@ -1,0 +1,23 @@
+[[apps]]
+slug = "whisper-cpp"
+name = "Whisper.cpp"
+publisher = "ggml-org"
+summary = "High-performance inference of OpenAI's Whisper automatic speech recognition (ASR) model."
+categories = ["ai", "utilities", "foss-gems"]
+tags = ["ai", "utilities", "foss-gems", "cli", "portable", "foss", "openai"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ggml-org/whisper.cpp"
+repository = "https://github.com/ggml-org/whisper.cpp"
+version = "1.9.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/whisper-cpp"
+github_repo = "ggml-org/whisper.cpp"
+github_portable_asset = "whisper-bin-x64.zip"
+github_arm64_asset = "whisper-bin-win-cpu-arm64.zip"
+portable_available = true

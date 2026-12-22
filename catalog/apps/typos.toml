@@ -1,0 +1,22 @@
+[[apps]]
+slug = "typos"
+name = "Typos"
+publisher = "crate-ci"
+summary = "Source code spell checker."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "spell-checker", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/crate-ci/typos"
+repository = "https://github.com/crate-ci/typos"
+version = "1.53.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/typos"
+github_repo = "crate-ci/typos"
+github_portable_asset = "typos-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

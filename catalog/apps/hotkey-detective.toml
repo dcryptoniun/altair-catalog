@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hotkey-detective"
+name = "Hotkey Detective"
+publisher = "ITachiLab"
+summary = "A small program for investigating stolen key combinations under Windows 7 and later."
+categories = ["customization", "utilities", "foss-gems"]
+tags = ["customization", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/ITachiLab/hotkey-detective"
+repository = "https://github.com/ITachiLab/hotkey-detective"
+version = "1.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/hotkey-detective"
+github_repo = "ITachiLab/hotkey-detective"
+github_portable_asset = "hotkey-detective-{version}.zip"
+portable_available = true

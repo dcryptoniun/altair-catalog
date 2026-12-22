@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dnscrypt-proxy"
+name = "Dnscrypt Proxy"
+publisher = "DNSCrypt"
+summary = "A flexible DNS proxy, with support for encrypted DNS protocols."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "cli", "portable", "foss", "dnscrypt", "dnscrypt-proxy2"]
+badges = ["foss", "portable", "no-admin"]
+license = "ISC"
+homepage = "https://dnscrypt.info"
+repository = "https://github.com/DNSCrypt/dnscrypt-proxy"
+version = "2.1.22"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/dnscrypt-proxy"
+github_repo = "DNSCrypt/dnscrypt-proxy"
+github_portable_asset = "dnscrypt-proxy-win64-{version}.zip"
+portable_available = true

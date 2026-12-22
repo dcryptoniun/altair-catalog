@@ -1,0 +1,22 @@
+[[apps]]
+slug = "superslicer"
+name = "SuperSlicer"
+publisher = "supermerill"
+summary = "G-code generator for 3D printers (Prusa, Voron, Creality, etc.)."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/supermerill/SuperSlicer"
+repository = "https://github.com/supermerill/SuperSlicer"
+version = "2.5.59.13"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "extras/superslicer"
+github_repo = "supermerill/SuperSlicer"
+github_portable_asset = "SuperSlicer_{version}_win64_240701.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "conan"
+name = "Conan"
+publisher = "conan-io"
+summary = "The open-source, decentralized C/C++ package manager."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "package-manager"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://conan.io"
+repository = "https://github.com/conan-io/conan"
+version = "2.36.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/conan"
+github_repo = "conan-io/conan"
+github_portable_asset = "conan-{version}-windows-x86_64.zip"
+github_arm64_asset = "conan-{version}-windows-arm64.zip"
+portable_available = true

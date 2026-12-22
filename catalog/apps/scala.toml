@@ -1,0 +1,22 @@
+[[apps]]
+slug = "scala"
+name = "Scala"
+publisher = "scala"
+summary = "A modern multi-paradigm programming language designed to express common programming patterns in a concise, elegant, and type-safe way."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "foss", "scala", "scala3", "epfl"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.scala-lang.org/"
+repository = "https://github.com/scala/scala3"
+version = "3.10.1"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/scala"
+github_repo = "scala/scala3"
+github_setup_asset = "scala3-{version}.msi"
+portable_available = false

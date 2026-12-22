@@ -1,0 +1,22 @@
+[[apps]]
+slug = "unciv"
+name = "Unciv - FOSS Civ V"
+publisher = "yairm210"
+summary = "Open source, mod-friendly Android + Desktop remake of Civ V, made with LibGDX."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "civilization-v", "android"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/yairm210/UnCiv"
+repository = "https://github.com/yairm210/Unciv"
+version = "5.0.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "games/unciv"
+github_repo = "yairm210/Unciv"
+github_portable_asset = "Unciv-Windows64.zip"
+portable_available = true

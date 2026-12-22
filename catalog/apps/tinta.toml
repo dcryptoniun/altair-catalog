@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tinta"
+name = "Tinta"
+publisher = "oipoistar"
+summary = "Fast, lightweight Markdown and Mermaid viewer."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "foss", "cpp", "desktop-app"]
+badges = ["foss", "no-admin"]
+license = "MIT"
+homepage = "https://tinta.cc"
+repository = "https://github.com/oipoistar/tinta"
+version = "4.3.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/tinta"
+github_repo = "oipoistar/tinta"
+github_setup_asset = "tinta.exe"
+portable_available = false

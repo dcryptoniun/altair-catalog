@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hexyl"
+name = "Hexyl"
+publisher = "sharkdp"
+summary = "Hex viewer, which uses colored output to distinguish different categories of bytes."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "command-line"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/sharkdp/hexyl"
+repository = "https://github.com/sharkdp/hexyl"
+version = "0.17.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/hexyl"
+github_repo = "sharkdp/hexyl"
+github_portable_asset = "hexyl-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "video-compare"
+name = "Video Compare"
+publisher = "pixop"
+summary = "Split screen video comparison tool using FFmpeg and SDL2."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "portable", "foss", "ffmpeg"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/pixop/video-compare"
+repository = "https://github.com/pixop/video-compare"
+version = "20261123"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/video-compare"
+github_repo = "pixop/video-compare"
+github_portable_asset = "video-compare-{version}-win10-x86_64.zip"
+portable_available = true

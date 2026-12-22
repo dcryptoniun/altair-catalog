@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bob"
+name = "bob"
+publisher = "MordechaiHadad"
+summary = "A version manager for neovim."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "neovim"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/MordechaiHadad/bob"
+repository = "https://github.com/MordechaiHadad/bob"
+version = "4.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/bob"
+github_repo = "MordechaiHadad/bob"
+github_portable_asset = "bob-windows-x86_64.zip"
+portable_available = true

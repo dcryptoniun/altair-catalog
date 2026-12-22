@@ -1,0 +1,22 @@
+[[apps]]
+slug = "devspace"
+name = "Devspace"
+publisher = "devspace-sh"
+summary = "DevSpace is an open-source developer tool for Kubernetes that lets you develop and deploy cloud-native software faster."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "cli", "portable", "foss", "kubernetes"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://devspace.sh"
+repository = "https://github.com/devspace-sh/devspace"
+version = "6.3.21"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/devspace"
+github_repo = "devspace-sh/devspace"
+github_portable_asset = "devspace-windows-amd64.exe"
+portable_available = true

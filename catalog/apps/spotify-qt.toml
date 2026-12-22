@@ -1,0 +1,22 @@
+[[apps]]
+slug = "spotify-qt"
+name = "spotify-qt"
+publisher = "kraxarn"
+summary = "Lightweight Spotify client using Qt."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "portable", "foss", "qt"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/kraxarn/spotify-qt"
+repository = "https://github.com/kraxarn/spotify-qt"
+version = "4.0.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/spotify-qt"
+github_repo = "kraxarn/spotify-qt"
+github_portable_asset = "spotify-qt-v{version}-win64.zip"
+portable_available = true

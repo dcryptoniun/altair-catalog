@@ -1,0 +1,22 @@
+[[apps]]
+slug = "winsw"
+name = "Winsw"
+publisher = "winsw"
+summary = "A wrapper executable that can be used to host any executable as a Windows service."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "windows-service"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://winsw.github.io/"
+repository = "https://github.com/winsw/winsw"
+version = "2.15.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/winsw"
+github_repo = "winsw/winsw"
+github_portable_asset = "WinSW-x64.exe"
+portable_available = true

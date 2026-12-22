@@ -1,0 +1,23 @@
+[[apps]]
+slug = "sql-studio"
+name = "SQL Studio"
+publisher = "frectonz"
+summary = "Single binary SQL database explorer for SQLite, libSQL, PostgreSQL, MySQL/MariaDB, ClickHouse, DuckDB and Microsoft SQL Server."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/frectonz/sql-studio"
+repository = "https://github.com/frectonz/sql-studio"
+version = "0.1.54"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/sql-studio"
+github_repo = "frectonz/sql-studio"
+github_portable_asset = "sql-studio-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "sql-studio-aarch64-pc-windows-msvc.zip"
+portable_available = true

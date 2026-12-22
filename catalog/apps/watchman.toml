@@ -1,0 +1,22 @@
+[[apps]]
+slug = "watchman"
+name = "Watchman"
+publisher = "meta"
+summary = "A file watching service by Facebook."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://facebook.github.io/watchman/"
+repository = "https://github.com/meta/watchman"
+version = "2026.12.14.00"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/watchman"
+github_repo = "meta/watchman"
+github_portable_asset = "watchman-v{version}-windows.zip"
+portable_available = true

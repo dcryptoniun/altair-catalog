@@ -1,0 +1,22 @@
+[[apps]]
+slug = "iap-desktop"
+name = "IAP Desktop"
+publisher = "GoogleCloudPlatform"
+summary = "Zero-trust Remote Desktop and SSH access to Linux and Windows VMs on Google Cloud."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "desktop", "foss", "gcp", "rdp"]
+badges = ["foss", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/GoogleCloudPlatform/iap-desktop/"
+repository = "https://github.com/GoogleCloudPlatform/iap-desktop"
+version = "2.51.1839"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/iap-desktop"
+github_repo = "GoogleCloudPlatform/iap-desktop"
+github_setup_asset = "IapDesktop.msi"
+portable_available = false

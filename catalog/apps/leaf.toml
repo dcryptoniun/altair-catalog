@@ -1,0 +1,22 @@
+[[apps]]
+slug = "leaf"
+name = "Leaf"
+publisher = "eycorsican"
+summary = "A versatile and efficient proxy framework."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/eycorsican/leaf"
+repository = "https://github.com/eycorsican/leaf"
+version = "0.14.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/leaf"
+github_repo = "eycorsican/leaf"
+github_portable_asset = "leaf-x86_64-pc-windows-gnu.zip"
+portable_available = true

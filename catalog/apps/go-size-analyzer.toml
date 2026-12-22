@@ -1,0 +1,23 @@
+[[apps]]
+slug = "go-size-analyzer"
+name = "Go Size Analyzer"
+publisher = "Zxilly"
+summary = "A tool for analyzing the dependencies in compiled Golang binaries."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "binary"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://gsa.zxilly.dev/"
+repository = "https://github.com/Zxilly/go-size-analyzer"
+version = "1.15.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/go-size-analyzer"
+github_repo = "Zxilly/go-size-analyzer"
+github_portable_asset = "go-size-analyzer_{version}_windows_amd64.zip"
+github_arm64_asset = "go-size-analyzer_{version}_windows_arm64.zip"
+portable_available = true

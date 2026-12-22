@@ -1,0 +1,22 @@
+[[apps]]
+slug = "k6"
+name = "k6"
+publisher = "grafana"
+summary = "Load and performance regression testing tool for cloud native backend infrastructure."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "golang", "load-testing"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://k6.io"
+repository = "https://github.com/grafana/k6"
+version = "2.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/k6"
+github_repo = "grafana/k6"
+github_portable_asset = "k6-v{version}-windows-amd64.zip"
+portable_available = true

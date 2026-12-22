@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pegasus"
+name = "Pegasus Frontend"
+publisher = "mmatyas"
+summary = "Graphical frontend for browsing your game library and launching all kinds of emulators from the same place."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "emulator", "frontend"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://pegasus-frontend.org"
+repository = "https://github.com/mmatyas/pegasus-frontend"
+version = "alpha16-82-gc3462e68"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/pegasus"
+github_repo = "mmatyas/pegasus-frontend"
+github_portable_asset = "pegasus-fe_{version}_win-mingw-static.zip"
+portable_available = true

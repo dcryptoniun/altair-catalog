@@ -1,0 +1,23 @@
+[[apps]]
+slug = "legendary"
+name = "Legendary"
+publisher = "legendary-gl"
+summary = "Free and open-source replacement for the Epic Games Launcher."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "cli", "foss", "epicgames-launcher", "epic-games", "epic-games-client"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/derrod/legendary"
+repository = "https://github.com/legendary-gl/legendary"
+version = "0.21.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "games/legendary"
+github_repo = "legendary-gl/legendary"
+github_setup_asset = "legendary_windows_x64.exe"
+github_arm64_asset = "legendary_windows_arm64.exe"
+portable_available = false

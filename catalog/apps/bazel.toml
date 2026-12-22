@@ -1,0 +1,23 @@
+[[apps]]
+slug = "bazel"
+name = "Bazel"
+publisher = "bazelbuild"
+summary = "A fast, scalable, multi-language and extensible build system."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "bazel", "build"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://bazel.build"
+repository = "https://github.com/bazelbuild/bazel"
+version = "9.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/bazel"
+github_repo = "bazelbuild/bazel"
+github_portable_asset = "bazel-{version}-windows-x86_64.zip"
+github_arm64_asset = "bazel-{version}-windows-arm64.zip"
+portable_available = true

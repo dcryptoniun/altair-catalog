@@ -1,0 +1,23 @@
+[[apps]]
+slug = "euro-office"
+name = "Euro-Office"
+publisher = "Euro-Office"
+summary = "Office suite that combines text, spreadsheet, presentation and PDF editors allowing to create, view and edit documents."
+categories = ["office-documents", "utilities", "foss-gems"]
+tags = ["office-documents", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/Euro-Office/DesktopEditors"
+repository = "https://github.com/Euro-Office/DesktopEditors"
+version = "9.3.10"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "extras/euro-office"
+github_repo = "Euro-Office/DesktopEditors"
+github_portable_asset = "Euro-Office-DesktopEditors-{version}-0-windows-x64.zip"
+github_arm64_asset = "Euro-Office-DesktopEditors-{version}-0-windows-arm64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hlae"
+name = "HLAE"
+publisher = "advancedfx"
+summary = "Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine-based movie making."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss", "movie-making", "source-engine"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/advancedfx/advancedfx"
+repository = "https://github.com/advancedfx/advancedfx"
+version = "2.193.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "games/hlae"
+github_repo = "advancedfx/advancedfx"
+github_portable_asset = "hlae_2_193_2.zip"
+portable_available = true

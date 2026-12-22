@@ -1,0 +1,22 @@
+[[apps]]
+slug = "moon"
+name = "Moon"
+publisher = "moonrepo"
+summary = "A task runner and monorepo management tool for the web ecosystem, written in Rust."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "build-system", "build-tool"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://moonrepo.dev/moon"
+repository = "https://github.com/moonrepo/moon"
+version = "2.6.10"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/moon"
+github_repo = "moonrepo/moon"
+github_portable_asset = "moon_cli-x86_64-pc-windows-msvc.zip"
+portable_available = true

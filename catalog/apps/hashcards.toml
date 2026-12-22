@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hashcards"
+name = "Hashcards"
+publisher = "eudoxia0"
+summary = "A plain text-based spaced repetition system."
+categories = ["education", "utilities", "foss-gems"]
+tags = ["education", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/eudoxia0/hashcards"
+repository = "https://github.com/eudoxia0/hashcards"
+version = "0.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/hashcards"
+github_repo = "eudoxia0/hashcards"
+github_portable_asset = "hashcards-v{version}-windows-amd64.zip"
+portable_available = true

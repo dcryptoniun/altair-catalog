@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hmcl"
+name = "HMCL"
+publisher = "HMCL-dev"
+summary = "Unofficial Minecraft Launcher which is multi-functional, cross-platform and popular."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss", "javafx", "minecraft-launcher", "minecraft"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/HMCL-dev/HMCL"
+repository = "https://github.com/HMCL-dev/HMCL"
+version = "3.17.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "games/hmcl"
+github_repo = "HMCL-dev/HMCL"
+github_setup_asset = "HMCL-{version}.exe"
+portable_available = false

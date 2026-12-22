@@ -1,0 +1,22 @@
+[[apps]]
+slug = "shadowsocks-rust"
+name = "Shadowsocks Rust"
+publisher = "shadowsocks"
+summary = "A Rust port of shadowsocks."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "shadowsocks"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://shadowsocks.org"
+repository = "https://github.com/shadowsocks/shadowsocks-rust"
+version = "1.25.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/shadowsocks-rust"
+github_repo = "shadowsocks/shadowsocks-rust"
+github_portable_asset = "shadowsocks-v{version}.x86_64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hakuneko"
+name = "HakuNeko"
+publisher = "manga-download"
+summary = "Manga and anime downloader."
+categories = ["cloud", "office-documents", "foss-gems"]
+tags = ["cloud", "office-documents", "foss-gems", "desktop", "portable", "foss", "manga"]
+badges = ["foss", "portable", "no-admin"]
+license = "Unlicense"
+homepage = "https://hakuneko.download"
+repository = "https://github.com/manga-download/hakuneko"
+version = "6.1.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/hakuneko"
+github_repo = "manga-download/hakuneko"
+github_portable_asset = "hakuneko-desktop_{version}_windows-portable_amd64.zip"
+portable_available = true

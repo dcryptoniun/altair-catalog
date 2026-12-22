@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vapoursynth"
+name = "Vapoursynth"
+publisher = "vapoursynth"
+summary = "A video processing framework with simplicity in mind."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-2.1"
+homepage = "https://www.vapoursynth.com/"
+repository = "https://github.com/vapoursynth/vapoursynth"
+version = "73"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/vapoursynth"
+github_repo = "vapoursynth/vapoursynth"
+github_portable_asset = "VapourSynth64-Portable-{version}.zip"
+portable_available = true

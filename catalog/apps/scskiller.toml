@@ -1,0 +1,22 @@
+[[apps]]
+slug = "scskiller"
+name = "SCSKiller"
+publisher = "BlueHeisenberg"
+summary = "Kill shader compilation stutter before you play."
+categories = ["gaming", "hardware", "foss-gems"]
+tags = ["gaming", "hardware", "foss-gems", "desktop", "portable", "foss", "amd"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/BlueHeisenberg/SCSKiller"
+repository = "https://github.com/BlueHeisenberg/SCSKiller"
+version = "1.4.10"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "games/scskiller"
+github_repo = "BlueHeisenberg/SCSKiller"
+github_portable_asset = "SCSKiller-{version}-Portable.zip"
+portable_available = true

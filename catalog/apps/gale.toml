@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gale"
+name = "Gale"
+publisher = "Kesomannen"
+summary = "Modern mod manager for Thunderstore."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss", "mod-manager", "modding"]
+badges = ["foss", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Kesomannen/gale"
+repository = "https://github.com/Kesomannen/gale"
+version = "1.24.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = true
+popularity_score = 66
+
+[apps.sources]
+scoop = "games/gale"
+github_repo = "Kesomannen/gale"
+github_setup_asset = "Gale_{version}_x64_en-US.msi"
+portable_available = false

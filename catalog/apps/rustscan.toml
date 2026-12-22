@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rustscan"
+name = "RustScan"
+publisher = "bee-san"
+summary = "Extremely fast port scanner powered by Rust with automatic Nmap integration."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "pentesting"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/bee-san/RustScan"
+repository = "https://github.com/bee-san/RustScan"
+version = "2.4.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/rustscan"
+github_repo = "bee-san/RustScan"
+github_portable_asset = "x86_64-windows-rustscan.exe.zip"
+portable_available = true

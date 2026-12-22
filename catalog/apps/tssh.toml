@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tssh"
+name = "Tssh"
+publisher = "trzsz"
+summary = "A highly OpenSSH-compatible client with extended features."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "rz"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://trzsz.github.io/tssh"
+repository = "https://github.com/trzsz/trzsz-ssh"
+version = "0.1.29"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 69
+
+[apps.sources]
+scoop = "main/tssh"
+github_repo = "trzsz/trzsz-ssh"
+github_portable_asset = "tssh_{version}_windows_x86_64.zip"
+github_arm64_asset = "tssh_{version}_windows_aarch64.zip"
+portable_available = true

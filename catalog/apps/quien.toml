@@ -1,0 +1,23 @@
+[[apps]]
+slug = "quien"
+name = "Quien"
+publisher = "retlehs"
+summary = "A better whois and domain intelligence toolkit."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "cli", "portable", "foss", "dns"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://benword.com/quien-a-better-whois-and-domain-intelligence-toolkit"
+repository = "https://github.com/retlehs/quien"
+version = "0.12.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "main/quien"
+github_repo = "retlehs/quien"
+github_portable_asset = "quien_windows_amd64.zip"
+github_arm64_asset = "quien_windows_arm64.zip"
+portable_available = true

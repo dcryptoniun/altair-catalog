@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ghdl"
+name = "Ghdl"
+publisher = "ghdl"
+summary = "Free and open-source analyzer, compiler, simulator and (experimental) synthesizer for VHDL."
+categories = ["hardware", "media", "foss-gems"]
+tags = ["hardware", "media", "foss-gems", "cli", "portable", "foss", "vhdl"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/ghdl/ghdl/"
+repository = "https://github.com/ghdl/ghdl"
+version = "6.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "main/ghdl"
+github_repo = "ghdl/ghdl"
+github_portable_asset = "ghdl-mcode-{version}-ucrt64.zip"
+portable_available = true

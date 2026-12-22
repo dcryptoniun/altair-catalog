@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tartube"
+name = "Tartube"
+publisher = "axcore"
+summary = "GUI front-end for youtube-dl, partly based on youtube-dl-gui."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-2.1"
+homepage = "https://github.com/axcore/tartube"
+repository = "https://github.com/axcore/tartube"
+version = "2.5.253"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 70
+
+[apps.sources]
+scoop = "extras/tartube"
+github_repo = "axcore/tartube"
+github_portable_asset = "tartube-{version}-64bit-mswin-portable.zip"
+portable_available = true

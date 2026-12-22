@@ -1,0 +1,23 @@
+[[apps]]
+slug = "vivetool"
+name = "Vivetool"
+publisher = "thebookisclosed"
+summary = "App for using new feature control APIs available in Windows 10 version 2004 or newer."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/thebookisclosed/ViVe"
+repository = "https://github.com/thebookisclosed/ViVe"
+version = "0.3.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 73
+
+[apps.sources]
+scoop = "main/vivetool"
+github_repo = "thebookisclosed/ViVe"
+github_portable_asset = "ViVeTool-v{version}-IntelAmd.zip"
+github_arm64_asset = "ViVeTool-v{version}-SnapdragonArm64.zip"
+portable_available = true

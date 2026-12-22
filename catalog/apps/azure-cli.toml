@@ -1,0 +1,22 @@
+[[apps]]
+slug = "azure-cli"
+name = "Azure CLI"
+publisher = "Azure"
+summary = "A cross-platform command-line tool to connect to Azure and execute administrative commands on Azure resources."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "azure"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://aka.ms/cli"
+repository = "https://github.com/Azure/azure-cli"
+version = "2.94.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 71
+
+[apps.sources]
+scoop = "main/azure-cli"
+github_repo = "Azure/azure-cli"
+github_portable_asset = "azure-cli-{version}-x64.zip"
+portable_available = true

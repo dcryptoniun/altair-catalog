@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pastel"
+name = "Pastel"
+publisher = "sharkdp"
+summary = "A command-line tool to generate, analyze, convert and manipulate colors."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "cli", "portable", "foss", "command-line"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/sharkdp/pastel"
+repository = "https://github.com/sharkdp/pastel"
+version = "0.12.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/pastel"
+github_repo = "sharkdp/pastel"
+github_portable_asset = "pastel-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

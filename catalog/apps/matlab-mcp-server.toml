@@ -1,0 +1,22 @@
+[[apps]]
+slug = "matlab-mcp-server"
+name = "Matlab MCP Server"
+publisher = "matlab"
+summary = "MCP (Model Context Protocol) server for MATLAB that enables AI-driven workflows."
+categories = ["ai", "education", "foss-gems"]
+tags = ["ai", "education", "foss-gems", "cli", "portable", "foss", "engineering-tools"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://www.mathworks.com/products/matlab-mcp-server.html"
+repository = "https://github.com/matlab/matlab-mcp-server"
+version = "0.17.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/matlab-mcp-server"
+github_repo = "matlab/matlab-mcp-server"
+github_portable_asset = "matlab-mcp-server-windows-x64.exe"
+portable_available = true

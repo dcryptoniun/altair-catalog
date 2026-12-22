@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dolt"
+name = "Dolt"
+publisher = "dolthub"
+summary = "Dolt is a SQL database that you can fork, clone, branch, merge, push and pull just like a git repository."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "database", "data-version-control"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.dolthub.com"
+repository = "https://github.com/dolthub/dolt"
+version = "2.8.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/dolt"
+github_repo = "dolthub/dolt"
+github_portable_asset = "dolt-windows-amd64.zip"
+portable_available = true

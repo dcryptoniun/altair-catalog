@@ -1,0 +1,23 @@
+[[apps]]
+slug = "lux"
+name = "lux"
+publisher = "iawia002"
+summary = "A fast, simple and clean video downloader built with Go."
+categories = ["cloud", "media", "foss-gems"]
+tags = ["cloud", "media", "foss-gems", "cli", "portable", "foss", "downloader"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/iawia002/lux"
+repository = "https://github.com/iawia002/lux"
+version = "0.24.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/lux"
+github_repo = "iawia002/lux"
+github_portable_asset = "lux_{version}_Windows_x86_64.zip"
+github_arm64_asset = "lux_{version}_Windows_arm64.zip"
+portable_available = true

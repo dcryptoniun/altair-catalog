@@ -1,0 +1,23 @@
+[[apps]]
+slug = "rust-analyzer"
+name = "Rust Analyzer"
+publisher = "rust-lang"
+summary = "A Rust compiler front-end for IDEs."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "cli", "portable", "foss", "lsp-server", "rust"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://rust-analyzer.github.io/"
+repository = "https://github.com/rust-lang/rust-analyzer"
+version = "2026-12-21"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 74
+
+[apps.sources]
+scoop = "main/rust-analyzer"
+github_repo = "rust-lang/rust-analyzer"
+github_portable_asset = "rust-analyzer-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "rust-analyzer-aarch64-pc-windows-msvc.zip"
+portable_available = true

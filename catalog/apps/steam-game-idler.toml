@@ -1,0 +1,22 @@
+[[apps]]
+slug = "steam-game-idler"
+name = "Steam Game Idler"
+publisher = "zevnda"
+summary = "Farm Steam trading cards, manage achievements, and idle games automatically — an all-in-one alternative to ArchiSteamFarm, Steam Achievement Manager, and Idle Master."
+categories = ["gaming", "finance", "foss-gems"]
+tags = ["gaming", "finance", "foss-gems", "desktop", "portable", "foss", "steam"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/zevnda/steam-game-idler"
+repository = "https://github.com/zevnda/steam-game-idler"
+version = "6.6.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 65
+
+[apps.sources]
+scoop = "games/steam-game-idler"
+github_repo = "zevnda/steam-game-idler"
+github_portable_asset = "Steam.Game.Idler_{version}_x64-portable.zip"
+portable_available = true

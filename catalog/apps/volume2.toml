@@ -1,0 +1,22 @@
+[[apps]]
+slug = "volume2"
+name = "Volume²"
+publisher = "irzyxa"
+summary = "An advanced Windows volume control, which can be used as a complete replacement for the standard Windows volume control."
+categories = ["customization", "media"]
+tags = ["customization", "media", "desktop", "portable", "volume-control", "volume-slider", "volume-skins"]
+badges = ["portable", "no-admin"]
+license = "Freeware"
+homepage = "https://irzyxa.blogspot.com/"
+repository = "https://github.com/irzyxa/Volume2"
+version = "26.3.0.480"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 67
+
+[apps.sources]
+scoop = "extras/volume2"
+github_repo = "irzyxa/Volume2"
+github_portable_asset = "Volume2_26_3_0_480_x64.zip"
+portable_available = true
