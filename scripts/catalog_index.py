@@ -10,9 +10,12 @@ duplicate apps by slug, alias, WinGet ID, Scoop package, Chocolatey ID, GitHub
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
+import os
 import re
 import sys
+import tempfile
 import tomllib
 from pathlib import Path
 from typing import Any
@@ -20,6 +23,7 @@ from urllib.parse import urlparse
 
 DEFAULT_CATALOG_DIR = Path("catalog")
 DEFAULT_INDEX_PATH = Path(".cache/catalog_index.json")
+STANDARD_SCOOP_BUCKETS = ("main/", "extras/", "games/", "versions/")
 
 
 def normalize_name(raw: str) -> str:
@@ -41,32 +45,50 @@ def normalize_homepage(raw: str) -> str:
 def extract_github_slug(raw: str) -> str | None:
     text = raw.strip().rstrip("/").removesuffix(".git")
     m = re.match(r"^(?:https?://github\.com/)?([A-Za-z0-9._-]+/[A-Za-z0-9._-]+)$", text)
-    if m:
-        return m.group(1).lower()
-    return None
+    if not m:
+        return None
+    slug = m.group(1).lower()
+    if ".." in slug or any(part in (".", "..") for part in slug.split("/")):
+        return None
+    return slug
+
+
+def catalog_source_files(catalog_dir: Path) -> list[Path]:
+    files: list[Path] = []
+    curated = catalog_dir / "curated.toml"
+    if curated.exists():
+        files.append(curated)
+    apps_dir = catalog_dir / "apps"
+    if apps_dir.is_dir():
+        files.extend(sorted(apps_dir.glob("*.toml")))
+    return files
+
+
+def compute_catalog_fingerprint(catalog_dir: Path) -> str:
+    h = hashlib.sha256()
+    for path in catalog_source_files(catalog_dir):
+        stat = path.stat()
+        rel = path.relative_to(catalog_dir).as_posix()
+        h.update(f"{rel}:{stat.st_size}:{stat.st_mtime_ns}:".encode("utf-8"))
+        h.update(path.read_bytes())
+        h.update(b"\n")
+    return h.hexdigest()
 
 
 def load_apps_with_origin(catalog_dir: Path) -> list[tuple[str, dict[str, Any]]]:
     entries: list[tuple[str, dict[str, Any]]] = []
-    curated = catalog_dir / "curated.toml"
-    if curated.exists():
-        data = tomllib.loads(curated.read_text(encoding="utf-8"))
-        for app in data.get("apps", []):
-            entries.append((str(curated), app))
-
-    apps_dir = catalog_dir / "apps"
-    if apps_dir.is_dir():
-        for file in sorted(apps_dir.glob("*.toml")):
-            data = tomllib.loads(file.read_text(encoding="utf-8"))
-            if "apps" in data:
-                for app in data["apps"]:
-                    entries.append((str(file), app))
-            elif "slug" in data:
-                entries.append((str(file), data))
+    for file in catalog_source_files(catalog_dir):
+        data = tomllib.loads(file.read_text(encoding="utf-8"))
+        if "apps" in data:
+            for app in data["apps"]:
+                entries.append((str(file), app))
+        elif "slug" in data:
+            entries.append((str(file), data))
     return entries
 
 
-def build_index(catalog_dir: Path) -> dict[str, Any]:
+def build_index(catalog_dir: Path, source_fingerprint: str | None = None) -> dict[str, Any]:
+    fingerprint = source_fingerprint if source_fingerprint is not None else compute_catalog_fingerprint(catalog_dir)
     entries = load_apps_with_origin(catalog_dir)
     records: dict[str, dict[str, str]] = {}
     by_slug: dict[str, str] = {}
@@ -116,6 +138,7 @@ def build_index(catalog_dir: Path) -> dict[str, Any]:
             by_homepage[norm_home] = slug
 
     return {
+        "source_fingerprint": fingerprint,
         "app_count": len(records),
         "records": records,
         "by_slug": by_slug,
@@ -138,6 +161,9 @@ def lookup_matches(index: dict[str, Any], query: str) -> list[tuple[str, dict[st
     norm_h = normalize_homepage(raw)
     gh = extract_github_slug(raw)
     scoop_short = lower.rsplit("/", 1)[-1]
+    is_explicit_github = lower.startswith(("https://github.com/", "http://github.com/")) or lower.endswith(".git")
+    is_standard_scoop = lower.startswith(STANDARD_SCOOP_BUCKETS)
+    scoop_exact = index["by_scoop"].get(lower) if not is_explicit_github else None
 
     hits: list[tuple[str, str]] = []
     seen: set[str] = set()
@@ -150,12 +176,16 @@ def lookup_matches(index: dict[str, Any], query: str) -> list[tuple[str, dict[st
     add("slug", index["by_slug"].get(lower))
     add("alias", index["by_alias"].get(lower))
     add("winget", index["by_winget"].get(lower))
-    if gh and not lower.startswith(("main/", "extras/", "games/", "versions/")):
-        add("github_repo", index["by_github"].get(gh))
-    add("scoop", index["by_scoop"].get(lower) or (None if gh else index["by_scoop"].get(scoop_short)))
+    if scoop_exact:
+        add("scoop", scoop_exact)
+    elif is_standard_scoop:
+        add("scoop", index["by_scoop"].get(scoop_short))
+    else:
+        if gh:
+            add("github_repo", index["by_github"].get(gh))
+        else:
+            add("scoop", index["by_scoop"].get(scoop_short))
     add("choco", index["by_choco"].get(lower))
-    if gh:
-        add("github_repo", index["by_github"].get(gh))
     if norm_n:
         add("name", index["by_name"].get(norm_n))
     if norm_h:
@@ -166,13 +196,34 @@ def lookup_matches(index: dict[str, Any], query: str) -> list[tuple[str, dict[st
 
 def save_index(index: dict[str, Any], out_path: Path) -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(index, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    payload = json.dumps(index, indent=2, sort_keys=True) + "\n"
+    fd, tmp_name = tempfile.mkstemp(
+        dir=out_path.parent,
+        prefix=f".{out_path.name}.",
+        suffix=".tmp",
+    )
+    tmp_path = Path(tmp_name)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as fh:
+            fh.write(payload)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.replace(tmp_path, out_path)
+    except Exception:
+        tmp_path.unlink(missing_ok=True)
+        raise
 
 
 def load_or_build(catalog_dir: Path, index_path: Path, rebuild: bool = False) -> dict[str, Any]:
+    current_fingerprint = compute_catalog_fingerprint(catalog_dir)
     if not rebuild and index_path.is_file():
-        return json.loads(index_path.read_text(encoding="utf-8"))
-    idx = build_index(catalog_dir)
+        try:
+            cached = json.loads(index_path.read_text(encoding="utf-8"))
+            if isinstance(cached, dict) and cached.get("source_fingerprint") == current_fingerprint:
+                return cached
+        except (OSError, json.JSONDecodeError, ValueError):
+            pass
+    idx = build_index(catalog_dir, source_fingerprint=current_fingerprint)
     save_index(idx, index_path)
     return idx
 

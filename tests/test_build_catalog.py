@@ -19,6 +19,7 @@ def make_app(slug: str, **overrides: object) -> dict:
         "summary": "A verified utility for Windows desktops.",
         "categories": ["utilities"],
         "badges": ["verified"],
+        "license": "MIT",
         "homepage": "https://example.com/",
         "sources": {"winget": f"Example.{slug.title()}"},
     }

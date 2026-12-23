@@ -15,6 +15,7 @@ import subprocess
 import sys
 import tomllib
 from pathlib import Path
+from urllib.parse import urlparse
 
 FALLBACK_CATEGORIES = {
     "browsers",
@@ -45,6 +46,30 @@ VALID_BADGES = {
     "self-updating",
     "no-admin",
 }
+
+VALID_SCOOP_BUCKETS = ("main/", "extras/", "games/", "versions/")
+
+VALID_ASSET_EXTENSIONS = (
+    ".exe",
+    ".msi",
+    ".msix",
+    ".msixbundle",
+    ".appx",
+    ".appxbundle",
+    ".zip",
+    ".7z",
+)
+
+
+def _is_https_url(value: object) -> bool:
+    if not isinstance(value, str):
+        return False
+    url = value.strip()
+    if not url.startswith("https://") or any(ch.isspace() or ord(ch) < 32 for ch in url):
+        return False
+    parsed = urlparse(url)
+    return parsed.scheme == "https" and bool(parsed.netloc)
+
 
 SCHEMA_SQL = """
 CREATE TABLE IF NOT EXISTS apps (
@@ -158,7 +183,8 @@ def load_enrichment(path: str | None) -> dict[str, dict]:
         data = json.loads(p.read_text(encoding="utf-8"))
         pkgs = data.get("packages", {})
         return pkgs if isinstance(pkgs, dict) else {}
-    except Exception:
+    except Exception as exc:
+        print(f"WARNING: Failed to load enrichment file '{p}': {exc}", file=sys.stderr)
         return {}
 
 
@@ -179,11 +205,13 @@ def validate_catalog(
     seen_names: dict[str, str] = {}
     seen_homepages: dict[str, str] = {}
     slug_re = re.compile(r"^[a-z0-9][a-z0-9-]{1,63}$")
-    gh_re = re.compile(r"^[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$")
+    gh_re = re.compile(r"^(?!.*\.\.)(?!\./)(?!.*/\.$)[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$")
+    hex_color_re = re.compile(r"^#[0-9A-Fa-f]{6}$")
 
     valid_categories: set[str] = set()
     if categories:
         seen_cats: set[str] = set()
+        seen_cat_aliases: dict[str, str] = {}
         for idx, cat in enumerate(categories):
             cslug = str(cat.get("slug", "")).strip()
             if not cslug or not slug_re.match(cslug):
@@ -193,6 +221,22 @@ def validate_catalog(
                 errors.append(f"Duplicate category slug '{cslug}'")
             seen_cats.add(cslug)
             valid_categories.add(cslug)
+            cat_aliases = cat.get("aliases", [])
+            if not isinstance(cat_aliases, list):
+                errors.append(f"Category '{cslug}' field 'aliases' must be a list of slug strings")
+            else:
+                for alias in cat_aliases:
+                    a_s = str(alias).strip()
+                    if not slug_re.match(a_s):
+                        errors.append(f"Category '{cslug}' has invalid alias '{alias}'")
+                    elif a_s == cslug:
+                        warnings.append(f"Category '{cslug}' repeats its own slug in aliases")
+                    elif a_s in seen_cat_aliases and seen_cat_aliases[a_s] != cslug:
+                        errors.append(
+                            f"Category '{cslug}' alias '{a_s}' duplicates alias already claimed by '{seen_cat_aliases[a_s]}'"
+                        )
+                    else:
+                        seen_cat_aliases[a_s] = cslug
             for field in ("display_name", "short_name"):
                 if not str(cat.get(field, "")).strip():
                     errors.append(f"Category '{cslug}' missing required '{field}'")
@@ -204,6 +248,11 @@ def validate_catalog(
                     loc_tbl = i18n.get(loc)
                     if not isinstance(loc_tbl, dict) or not str(loc_tbl.get("display_name", "")).strip():
                         warnings.append(f"Category '{cslug}' missing '{loc}' translation (will fall back to en-US)")
+        for alias_slug in sorted(seen_cat_aliases):
+            if alias_slug in seen_cats:
+                errors.append(
+                    f"Category alias '{alias_slug}' (for '{seen_cat_aliases[alias_slug]}') collides with an existing category slug"
+                )
     else:
         valid_categories = set(FALLBACK_CATEGORIES)
 
@@ -237,7 +286,7 @@ def validate_catalog(
                     else:
                         seen_aliases[a_s] = slug
 
-        for req in ("name", "publisher", "summary"):
+        for req in ("name", "publisher", "summary", "license"):
             if not str(app.get(req, "")).strip():
                 errors.append(f"App '{slug}' missing non-empty '{req}'")
         if len(str(app.get("summary", "")).strip()) < 12:
@@ -251,8 +300,8 @@ def validate_catalog(
             seen_names[norm_name] = slug
 
         homepage = str(app.get("homepage", "")).strip()
-        if not (homepage.startswith("https://") or homepage.startswith("http://")):
-            errors.append(f"App '{slug}' missing valid http(s):// homepage URL")
+        if not _is_https_url(app.get("homepage")):
+            errors.append(f"App '{slug}' missing valid https:// homepage URL")
         else:
             hp_norm = homepage.split("://", 1)[1].rstrip("/").lower().removeprefix("www.")
             prev_hp = seen_homepages.get(hp_norm)
@@ -260,14 +309,50 @@ def validate_catalog(
                 warnings.append(f"App '{slug}' shares homepage '{homepage}' with '{prev_hp}'")
             seen_homepages[hp_norm] = slug
 
+        if "repository" in app and app.get("repository") is not None:
+            if not _is_https_url(app.get("repository")):
+                errors.append(f"App '{slug}' repository URL must use https://")
+
+        media = app.get("media")
+        if media is not None:
+            if not isinstance(media, dict):
+                errors.append(f"App '{slug}' field 'media' must be a table")
+            else:
+                icon = media.get("icon")
+                if icon is not None and not _is_https_url(icon):
+                    errors.append(f"App '{slug}' media.icon URL must use https://")
+                screenshots = media.get("screenshots")
+                if screenshots is not None:
+                    if not isinstance(screenshots, list):
+                        errors.append(f"App '{slug}' field 'media.screenshots' must be a list")
+                    else:
+                        for ss in screenshots:
+                            if not _is_https_url(ss):
+                                errors.append(f"App '{slug}' media.screenshots entry must use https://")
+
+        if "popularity_score" in app and app.get("popularity_score") is not None:
+            pop = app.get("popularity_score")
+            if isinstance(pop, bool) or not isinstance(pop, int) or pop < 0:
+                errors.append(f"App '{slug}' popularity_score must be a non-negative integer")
+
         cats = app.get("categories", [])
-        if not cats:
+        if not isinstance(cats, list):
+            errors.append(f"App '{slug}' field 'categories' must be a list")
+            cats = []
+        elif not cats:
             errors.append(f"App '{slug}' must belong to at least one category")
         for cat in cats:
             if cat not in valid_categories:
                 errors.append(f"App '{slug}' has invalid category '{cat}'")
 
+        tags = app.get("tags", [])
+        if not isinstance(tags, list):
+            errors.append(f"App '{slug}' field 'tags' must be a list")
+
         badges = app.get("badges", [])
+        if not isinstance(badges, list):
+            errors.append(f"App '{slug}' field 'badges' must be a list")
+            badges = []
         for badge in badges:
             if badge not in VALID_BADGES:
                 errors.append(f"App '{slug}' has invalid badge '{badge}'")
@@ -275,6 +360,9 @@ def validate_catalog(
             errors.append(f"App '{slug}' carries 'no-admin' badge while no_admin_required is false")
 
         sources = app.get("sources", {})
+        if not isinstance(sources, dict):
+            errors.append(f"App '{slug}' field 'sources' must be a table")
+            sources = {}
         if not any(sources.get(k) for k in ("winget", "scoop", "choco", "github_repo")):
             errors.append(f"App '{slug}' has no package source (winget/scoop/choco/github_repo)")
 
@@ -293,7 +381,7 @@ def validate_catalog(
         if gh_repo is not None:
             gh_s = str(gh_repo).strip()
             if not gh_re.match(gh_s):
-                errors.append(f"App '{slug}' has invalid github_repo '{gh_repo}' (expected clean owner/repo)")
+                errors.append(f"App '{slug}' has invalid github_repo '{gh_repo}' (expected clean owner/repo without '..' or '.' segments)")
             else:
                 prev_gh = seen_github_repos.get(gh_s.lower())
                 if prev_gh and prev_gh != slug:
@@ -312,17 +400,31 @@ def validate_catalog(
                     or any(ch.isspace() or ord(ch) < 32 for ch in pat_s)
                     or "/" in pat_s
                     or "\\" in pat_s
+                    or ".." in pat_s
                     or pat_s.startswith("-")
                 ):
                     errors.append(
-                        f"App '{slug}' has invalid {asset_field} '{asset_pat}' (expected filename/pattern without spaces, slashes, URLs, or leading '-')"
+                        f"App '{slug}' has invalid {asset_field} '{asset_pat}' (expected filename/pattern without spaces, slashes, '..', URLs, or leading '-')"
+                    )
+                elif not pat_s.lower().endswith(VALID_ASSET_EXTENSIONS):
+                    errors.append(
+                        f"App '{slug}' {asset_field} '{asset_pat}' must end with a valid Windows asset extension ({', '.join(VALID_ASSET_EXTENSIONS)})"
                     )
 
         scoop_id = sources.get("scoop")
         if scoop_id is not None:
             sc_s = str(scoop_id).strip()
-            if not sc_s or any(ch.isspace() for ch in sc_s) or sc_s.startswith("-"):
-                errors.append(f"App '{slug}' has invalid scoop ID '{scoop_id}'")
+            if (
+                not sc_s
+                or any(ch.isspace() for ch in sc_s)
+                or sc_s.startswith("-")
+                or sc_s.count("/") != 1
+                or not sc_s.startswith(VALID_SCOOP_BUCKETS)
+                or not sc_s.split("/", 1)[1]
+            ):
+                errors.append(
+                    f"App '{slug}' has invalid scoop ID '{scoop_id}' (expected bucket/package with bucket in {', '.join(VALID_SCOOP_BUCKETS)})"
+                )
             else:
                 sc_short = sc_s.rsplit("/", 1)[-1].lower()
                 prev = seen_scoop_ids.get(sc_short)
@@ -345,7 +447,7 @@ def validate_catalog(
                     )
                 seen_choco_ids[ch_s.lower()] = slug
 
-    for idx, alias_slug in enumerate(sorted(seen_aliases)):
+    for alias_slug in sorted(seen_aliases):
         if alias_slug in seen_slugs:
             errors.append(
                 f"Alias '{alias_slug}' (for '{seen_aliases[alias_slug]}') collides with an existing app slug"
@@ -360,7 +462,14 @@ def validate_catalog(
         if pslug in seen_packs:
             errors.append(f"Duplicate starter pack slug: '{pslug}'")
         seen_packs.add(pslug)
-        for app_slug in pack.get("app_slugs", []):
+        accent_hex = pack.get("accent_hex", "")
+        if not isinstance(accent_hex, str) or not hex_color_re.match(accent_hex.strip()):
+            errors.append(f"Starter pack '{pslug}' has invalid accent_hex '{accent_hex}' (expected #RRGGBB)")
+        app_slugs = pack.get("app_slugs", [])
+        if not isinstance(app_slugs, list):
+            errors.append(f"Starter pack '{pslug}' field 'app_slugs' must be a list")
+            app_slugs = []
+        for app_slug in app_slugs:
             if app_slug not in seen_slugs:
                 errors.append(f"Starter pack '{pslug}' references unknown app slug '{app_slug}'")
         i18n = pack.get("i18n", {})
@@ -383,13 +492,25 @@ def validate_catalog(
         seen_cols.add(cid)
         if not str(col.get("title", "")).strip():
             errors.append(f"Discover collection '{cid}' missing required 'title'")
-        for app_slug in col.get("priority_slugs", []):
+        priority_slugs = col.get("priority_slugs", [])
+        if not isinstance(priority_slugs, list):
+            errors.append(f"Discover collection '{cid}' field 'priority_slugs' must be a list")
+            priority_slugs = []
+        for app_slug in priority_slugs:
             if app_slug not in seen_slugs:
                 errors.append(f"Discover collection '{cid}' references unknown app slug '{app_slug}'")
-        for cat in col.get("category_slugs", []):
+        category_slugs = col.get("category_slugs", [])
+        if not isinstance(category_slugs, list):
+            errors.append(f"Discover collection '{cid}' field 'category_slugs' must be a list")
+            category_slugs = []
+        for cat in category_slugs:
             if cat not in valid_categories:
                 errors.append(f"Discover collection '{cid}' references unknown category '{cat}'")
-        for badge in col.get("required_badges", []):
+        required_badges = col.get("required_badges", [])
+        if not isinstance(required_badges, list):
+            errors.append(f"Discover collection '{cid}' field 'required_badges' must be a list")
+            required_badges = []
+        for badge in required_badges:
             if badge not in VALID_BADGES:
                 errors.append(f"Discover collection '{cid}' references invalid badge '{badge}'")
         i18n = col.get("i18n", {})

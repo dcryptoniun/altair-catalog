@@ -31,10 +31,92 @@ def collect_winget_ids(catalog_dir: Path) -> list[str]:
     ids: list[str] = []
     for app in apps:
         wid = str((app.get("sources") or {}).get("winget") or "").strip()
-        if wid and wid not in seen:
-            seen.add(wid)
+        wid_key = wid.lower()
+        if wid and wid_key not in seen:
+            seen.add(wid_key)
             ids.append(wid)
     return ids
+
+
+KNOWN_TOP_SECTIONS = {
+    "Version",
+    "Publisher",
+    "Publisher Url",
+    "Publisher Support Url",
+    "Author",
+    "Moniker",
+    "Description",
+    "Homepage",
+    "License",
+    "License Url",
+    "Privacy Url",
+    "Copyright",
+    "Copyright Url",
+    "Release Notes",
+    "Release Notes Url",
+    "Purchase Url",
+    "Installation Notes",
+    "Documentations",
+    "Tags",
+    "Agreements",
+    "Installer",
+}
+
+FREE_TEXT_SECTIONS = {
+    "Description",
+    "Release Notes",
+    "Installation Notes",
+    "Agreements",
+}
+
+
+def parse_winget_show_output(stdout: str) -> dict[str, str]:
+    """Parse top-level Version and direct Installer metadata without block bleed."""
+    entry: dict[str, str] = {}
+    current_section: str | None = None
+    installer_indent: int | None = None
+
+    for line in stdout.splitlines():
+        stripped = line.strip()
+        if not stripped:
+            continue
+        indent = len(line) - len(line.lstrip(" \t"))
+        if indent == 0:
+            if ":" not in line:
+                continue
+            k, v = line.split(":", 1)
+            k_clean = k.strip()
+            v_clean = v.strip()
+            if current_section in FREE_TEXT_SECTIONS and k_clean not in KNOWN_TOP_SECTIONS:
+                continue
+            if k_clean == "Installer" and v_clean:
+                continue
+            if k_clean == "Version" and current_section in FREE_TEXT_SECTIONS:
+                continue
+            current_section = k_clean
+            installer_indent = None
+            if k_clean == "Version" and v_clean and "version" not in entry:
+                entry["version"] = v_clean
+        else:
+            if current_section != "Installer":
+                continue
+            if installer_indent is None:
+                installer_indent = indent
+            if indent != installer_indent or ":" not in stripped:
+                continue
+            k, v = stripped.split(":", 1)
+            k_clean = k.strip()
+            v_clean = v.strip()
+            if not v_clean:
+                continue
+            if k_clean == "Installer Type" and "installer_type" not in entry:
+                entry["installer_type"] = v_clean
+            elif k_clean == "Installer Url" and "installer_url" not in entry:
+                entry["installer_url"] = v_clean
+            elif k_clean == "Installer SHA256" and "installer_sha256" not in entry:
+                entry["installer_sha256"] = v_clean
+
+    return entry
 
 
 def query_winget_show(winget_bin: str, package_id: str) -> tuple[str, dict[str, str] | None]:
@@ -53,25 +135,7 @@ def query_winget_show(winget_bin: str, package_id: str) -> tuple[str, dict[str, 
     if proc.returncode != 0:
         return package_id, None
 
-    raw: dict[str, str] = {}
-    for line in proc.stdout.splitlines():
-        if ":" not in line:
-            continue
-        k, v = line.split(":", 1)
-        k_clean = k.strip()
-        v_clean = v.strip()
-        if k_clean and v_clean:
-            raw[k_clean] = v_clean
-
-    entry: dict[str, str] = {}
-    if raw.get("Version"):
-        entry["version"] = raw["Version"]
-    if raw.get("Installer Type"):
-        entry["installer_type"] = raw["Installer Type"]
-    if raw.get("Installer Url"):
-        entry["installer_url"] = raw["Installer Url"]
-    if raw.get("Installer SHA256"):
-        entry["installer_sha256"] = raw["Installer SHA256"]
+    entry = parse_winget_show_output(proc.stdout)
     if entry:
         entry["updated_at"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     return package_id, entry or None
