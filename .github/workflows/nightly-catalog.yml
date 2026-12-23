@@ -12,16 +12,21 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
+  # NOTE: Action refs remain on major tags; pin to verified full commit SHAs via network lookup or Dependabot.
   enrich-winget:
     name: Enrich Versions & Hashes via winget show
     runs-on: windows-latest
     continue-on-error: true
+    outputs:
+      enrichment_uploaded: ${{ steps.upload.outputs.artifact-id != '' }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
@@ -32,7 +37,8 @@ jobs:
         run: python scripts/enrich_winget.py --catalog-dir catalog --out dist/winget_enrichment.json
 
       - name: Upload enrichment payload
-        if: always()
+        id: upload
+        if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4
         with:
           name: winget-enrichment
@@ -42,11 +48,15 @@ jobs:
   publish-catalog:
     name: Build & Publish catalog.sqlite.zst + manifest.json
     needs: enrich-winget
-    if: always()
+    if: ${{ !cancelled() && (needs.enrich-winget.result == 'success' || needs.enrich-winget.result == 'failure' || needs.enrich-winget.result == 'skipped') }}
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
@@ -56,7 +66,11 @@ jobs:
       - name: Install zstd
         run: sudo apt-get update && sudo apt-get install -y zstd
 
+      - name: Run build script unit tests
+        run: python3 -m unittest discover -s tests
+
       - name: Download WinGet enrichment metadata (if available)
+        if: ${{ needs.enrich-winget.outputs.enrichment_uploaded == 'true' }}
         continue-on-error: true
         uses: actions/download-artifact@v4
         with:
@@ -65,9 +79,15 @@ jobs:
 
       - name: Build catalog.sqlite.zst and manifest.json
         id: build
+        env:
+          GITHUB_RUN_NUMBER: ${{ github.run_number }}
         run: |
-          VER="$(date -u +%Y.%m.%d)-${{ github.run_number }}"
-          python3 scripts/build_catalog.py --version "$VER" --out-dir dist --enrichment dist/winget_enrichment.json
+          VER="$(date -u +%Y.%m.%d)-${GITHUB_RUN_NUMBER}"
+          ENRICH_ARGS=()
+          if [ -f dist/winget_enrichment.json ]; then
+            ENRICH_ARGS=(--enrichment dist/winget_enrichment.json)
+          fi
+          python3 scripts/build_catalog.py --version "$VER" --out-dir dist "${ENRICH_ARGS[@]}"
           echo "version=$VER" >> "$GITHUB_OUTPUT"
 
       - name: Publish catalog release feed
@@ -92,9 +112,11 @@ jobs:
         continue-on-error: true
         env:
           WEBSITE_DISPATCH_TOKEN: ${{ secrets.WEBSITE_DISPATCH_TOKEN }}
+          CATALOG_VERSION: ${{ steps.build.outputs.version }}
         run: |
+          payload="$(python3 -c 'import json, os; print(json.dumps({"event_type": "catalog_updated", "client_payload": {"version": os.environ["CATALOG_VERSION"]}}))')"
           curl -fsSL -X POST \
             -H "Accept: application/vnd.github+json" \
             -H "Authorization: Bearer $WEBSITE_DISPATCH_TOKEN" \
             https://api.github.com/repos/dcryptoniun/altair-website/dispatches \
-            -d '{"event_type":"catalog_updated","client_payload":{"version":"${{ steps.build.outputs.version }}"}}'
+            -d "$payload"

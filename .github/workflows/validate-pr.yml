@@ -4,13 +4,19 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
+  # NOTE: Action refs remain on major tags; pin to verified full commit SHAs via network lookup or Dependabot.
   validate:
     name: Validate TOML Schema & SQLite Build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5

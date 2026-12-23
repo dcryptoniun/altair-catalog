@@ -767,7 +767,7 @@ description = "办公套件、PDF 编辑与阅读工具及电子书管理应用�
 
 [[categories]]
 slug = "backup-sync"
-aliases = ["backup", "sync", "file-transfer"]
+aliases = ["backup", "sync"]
 icon = "cloud"
 order = 135
 quick_discover = false
