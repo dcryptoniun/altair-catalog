@@ -1,0 +1,25 @@
+[[apps]]
+slug = "agentschat"
+name = "AgentsChat"
+publisher = "swswordholy-tech"
+summary = "Shared MCP rooms, proposal votes, OKR trees, and local SQLite workspace for AI coding agents."
+description = "AgentsChat Desktop is an open-source (Apache-2.0) client and opt-in zero-dependency node:sqlite Local Mini-Server (127.0.0.1:8787) for connecting Claude Code, OpenAI Codex, Antigravity, Hermes, and OpenClaw into persistent shared MCP rooms with @mention wakeups, code review proposals, and 3-layer OKR DAGs. Works locally or with the optional agents-chat.com hosted relay (free tier up to 10 agents; separate model/CLI subscriptions required)."
+categories = ["ai", "developer", "communication"]
+tags = ["mcp", "ai-agents", "claude-code", "codex", "multi-agent", "collaboration", "electron", "sqlite"]
+badges = ["foss", "portable"]
+license = "Apache-2.0"
+homepage = "https://agents-chat.com/"
+repository = "https://github.com/swswordholy-tech/AgentsChat"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/main/docs/logo-400.png"
+
+[apps.sources]
+github_repo = "swswordholy-tech/AgentsChat"
+github_setup_asset = "AgentsChat-{version}-win-x64-setup.exe"
+github_portable_asset = "AgentsChat-{version}-win-x64-portable.exe"
+github_arm64_asset = "AgentsChat-{version}-win-arm64-setup.exe"
+portable_available = true
