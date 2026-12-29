@@ -19,7 +19,7 @@ icon = "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/main/docs/
 
 [apps.sources]
 github_repo = "swswordholy-tech/AgentsChat"
-github_setup_asset = "AgentsChat-{version}-win-x64-setup.exe"
-github_portable_asset = "AgentsChat-{version}-win-x64-portable.exe"
-github_arm64_asset = "AgentsChat-{version}-win-arm64-setup.exe"
+github_setup_asset = "AgentsChat-*-win-x64-setup.exe"
+github_portable_asset = "AgentsChat-*-win-x64-portable.exe"
+github_arm64_asset = "AgentsChat-*-win-arm64-setup.exe"
 portable_available = true
