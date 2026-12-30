@@ -39,7 +39,7 @@ The rolling release feed (`catalog.sqlite.zst` + `manifest.json`) is built and p
 
 - `catalog/categories.toml` — Externalized category definitions, aliases, Lucide icons, and multi-locale translations (`meta.categories_json`)
 - `catalog/discover_collections.toml` — Discover storefront editorial collection rules & multi-locale metadata (`meta.discover_collections_json`)
-- `catalog/curated.toml` — Core bundled curated Windows applications
+- `catalog/curated.toml` — Core curated Windows applications
 - `catalog/apps/*.toml` — Categorized & individual community app manifests (**recommended 1-PR path** with zero merge conflicts)
 - `catalog/starter_packs.toml` — Curated Starter Packs referencing validated app slugs + multi-locale `i18n` (`meta.starter_packs_i18n_json`)
 - `scripts/enrich_winget.py` — Live `winget show` version, installer type, and SHA-256 enrichment generator
