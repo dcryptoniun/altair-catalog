@@ -13,14 +13,27 @@ Community-curated application manifests (verified Windows apps — live counts a
 - **Endpoints (HTTPS-only):**
   - **Manifest:** `https://github.com/dcryptoniun/altair-catalog/releases/latest/download/manifest.json`
   - **Database:** `https://github.com/dcryptoniun/altair-catalog/releases/latest/download/catalog.sqlite.zst`
-- **Schedule & Manual Sync:**
-  - `.github/workflows/nightly-catalog.yml` runs a Windows `winget show` metadata enrichment pass (`scripts/enrich_winget.py`), validates all manifests, rebuilds SQLite + FTS5, compresses `.zst`, computes a 64-char SHA-256 checksum into `manifest.json`, and publishes a rolling nightly release.
-  - Altair App Store (`v0.5.0+`) auto-syncs at startup (`auto_sync_remote_catalog`) or on demand via **Settings → Packages & Hooks → Sync Catalog Now** or headless CLI:
-    ```powershell
-    altair sync
-    altair sync --url https://github.com/dcryptoniun/altair-catalog/releases/latest/download/manifest.json
-    ```
+- **Client Sync (Altair App Store `v0.5.0+`):** Auto-syncs at startup (`auto_sync_remote_catalog`) or on demand via **Settings → Packages & Hooks → Sync Catalog Now** or headless CLI:
+  ```powershell
+  altair sync
+  altair sync --url https://github.com/dcryptoniun/altair-catalog/releases/latest/download/manifest.json
+  ```
 - **Security & Integrity (v0.5.1+):** Altair enforces `https://` feed URLs, bounded download & zstd decompression limits, mandatory SHA-256 verification against `manifest.json`, read-only SQLite `PRAGMA integrity_check`, schema validation, and automatic `.bak` rollback on swap failure.
+
+## Catalog Refresh & Build Timing
+
+The rolling release feed (`catalog.sqlite.zst` + `manifest.json`) is built and published by [`.github/workflows/nightly-catalog.yml`](.github/workflows/nightly-catalog.yml):
+
+| Trigger | Timing / Behavior |
+| :--- | :--- |
+| **Scheduled nightly build** | `cron: "0 2 * * *"` — **02:00 UTC daily** (**07:30 IST**). Note that GitHub Actions may queue `schedule` runs during peak load (recent runs have fired around **08:06–09:18 UTC** / **13:36–14:48 IST**). |
+| **App manifest PR merges (`catalog/**`)** | **Batched — does not trigger an immediate rebuild.** Newly merged apps go live on the next scheduled nightly build (or sooner via manual dispatch below). |
+| **Pipeline changes (`scripts/**`, workflow file)** | Triggers an immediate rebuild on push to `main`. |
+| **Manual trigger (`workflow_dispatch`)** | Maintainers can publish immediately from **Actions → Nightly Catalog Build & Publish → Run workflow**. |
+
+- **Typical build duration:** **~5–7 minutes** end-to-end (Windows `winget show` metadata enrichment via `scripts/enrich_winget.py` → Ubuntu schema validation, unit tests, SQLite + FTS5 build, `.zst` compression, SHA-256 `manifest.json`, and GitHub Release publish as `catalog-YYYY.MM.DD-<run>`).
+- **Concurrency:** Runs are queued sequentially (`group: nightly-catalog`, `cancel-in-progress: false`) so publishes never cancel or overwrite one another mid-flight.
+- **When merged apps appear everywhere:** Once a nightly (or manual) release publishes, the live README count badges, `releases/latest/download/*` endpoints, and **Altair App Store** (`altair sync` / next startup) all pick up the new apps. The workflow also sends a `catalog_updated` repository dispatch to rebuild [`dcryptoniun/altair-website`](https://github.com/dcryptoniun/altair-website) automatically (when `WEBSITE_DISPATCH_TOKEN` is configured).
 
 ## Repository Structure
 
