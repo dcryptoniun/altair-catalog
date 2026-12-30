@@ -22,7 +22,7 @@ Follow these rules whenever adding, modifying, or reviewing application manifest
 
 - Only accept applications from the **official upstream publisher or maintainer** — reject third-party repacks, adware/PUP-bundled installers, malware mirrors, abandonware, or empty placeholder stubs.
 - Require an authentic `https://` official `homepage`, a clear non-trivial `summary` (`12+` chars), accurate `license`, valid categories, and strictly verified `badges`.
-- Always sync matching category lists and schema updates with **`dcryptoniun/AltairAppStore`** (`crates/altair-core/src/models.rs` and `assets/catalog/curated.toml`).
+- This repository is the **sole source of truth** for curated apps, categories, Discover collections, and Starter Packs — always sync schema changes with **`dcryptoniun/AltairAppStore`** (`crates/altair-core/src/models.rs` and `crates/altair-core/src/taxonomy.rs`).
 
 ## Duplicate App Guard (Mandatory Before Adding Apps / Committing / Opening PRs)
 
