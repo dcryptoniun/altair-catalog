@@ -46,6 +46,11 @@ name = "新装 Windows 必备包"
 tagline = "全新 Windows 11 装机必备的效率升级组合"
 description = "集成 PowerToys、Everything、NanaZip、VLC、ShareX 与 LocalSend，全面替换系统默认工具。"
 
+[packs.i18n.th-TH]
+name = "ชุดแอปจำเป็นสำหรับ Windows ใหม่"
+tagline = "อัปเกรดที่ควรมีหลังติดตั้ง Windows 11 ใหม่"
+description = "แทนที่เครื่องมือเริ่มต้นที่ทำงานช้าด้วย Microsoft PowerToys, Everything สำหรับค้นหาไฟล์ทันที, NanaZip สำหรับไฟล์บีบอัด, VLC สำหรับเล่นสื่อ, ShareX สำหรับจับภาพหน้าจอ และ LocalSend สำหรับแชร์ไฟล์แบบ AirDrop"
+
 [[packs]]
 slug = "privacy-hardened-setup"
 name = "Privacy Hardened Setup"
@@ -93,6 +98,11 @@ description = "Браузер LibreWolf, менеджер паролів Bitward
 name = "隐私加固套装"
 tagline = "零遥测、开源安全与端到端加密通讯"
 description = "包含 LibreWolf、Bitwarden、Proton VPN、Signal 与 VeraCrypt，全方位保护浏览与磁盘安全。"
+
+[packs.i18n.th-TH]
+name = "ชุดเสริมความเป็นส่วนตัว"
+tagline = "ไม่มีการส่งข้อมูลการใช้งาน เครื่องมือรักษาความปลอดภัยแบบโอเพนซอร์ส และการสื่อสารแบบเข้ารหัส"
+description = "ท่องเว็บด้วย LibreWolf จัดเก็บข้อมูลเข้าสู่ระบบใน Bitwarden เชื่อมต่อผ่าน Proton VPN แชทอย่างเป็นส่วนตัวด้วย Signal และเข้ารหัสดิสก์ด้วย VeraCrypt"
 
 [[packs]]
 slug = "developer-workstation"
@@ -142,6 +152,11 @@ name = "开发者工作站"
 tagline = "高性能编辑器、Git、离线 API 客户端与容器环境"
 description = "一键安装 Windows Terminal、Git、Zed、VS Code、Bruno、ripgrep 与 Docker Desktop。"
 
+[packs.i18n.th-TH]
+name = "ชุดเครื่องมือสำหรับนักพัฒนา"
+tagline = "เครื่องมือความเร็วสูงที่เรนเดอร์ด้วย GPU ชุดเครื่องมือ Rust และไคลเอนต์ API แบบออฟไลน์"
+description = "ติดตั้ง Windows Terminal, Git, Zed, Visual Studio Code, ไคลเอนต์ API Bruno, ripgrep และ Docker Desktop พร้อมกันในชุดเดียว"
+
 [[packs]]
 slug = "creator-streamer-studio"
 name = "Creator & Streamer Studio"
@@ -189,6 +204,11 @@ description = "Повний набір із OBS Studio, Audacity, Blender, Krita
 name = "创作与直播工作室"
 tagline = "开源录屏、3D 渲染、音频剪辑与数字绘画套件"
 description = "包含 OBS Studio、Audacity、Blender、Krita 与 Inkscape，无任何订阅费用。"
+
+[packs.i18n.th-TH]
+name = "สตูดิโอสำหรับครีเอเตอร์และสตรีมเมอร์"
+tagline = "ชุดเครื่องมือโอเพนซอร์สสำหรับบันทึก เรนเดอร์ 3D จัดการเสียง และวาดภาพ"
+description = "ครบชุดด้วย OBS Studio, Audacity, Blender, Krita และ Inkscape โดยไม่ต้องสมัครบริการแบบสมาชิก"
 
 [[packs]]
 slug = "rust-cli-power-pack"
@@ -238,6 +258,11 @@ name = "Rust 与终端增强包"
 tagline = "以现代 Rust 命令行工具替换传统慢速终端组件"
 description = "为 Windows Terminal 配备 Starship、ripgrep、fd、bat、eza、zoxide、fzf 与 lazygit。"
 
+[packs.i18n.th-TH]
+name = "ชุดเครื่องมือ Rust และเทอร์มินัล"
+tagline = "เครื่องมือ CLI สมัยใหม่ที่พัฒนาด้วย Rust ช่วยให้ทำงานเร็วขึ้นและแทนเครื่องมือเชลล์แบบเดิม"
+description = "เพิ่ม Starship prompt, ripgrep, fd, bat, eza, zoxide, fzf และ lazygit ให้ Windows Terminal ใช้งานแบบพกพาได้และไม่ส่งข้อมูลการใช้งาน"
+
 [[packs]]
 slug = "hardware-tuning-diagnostics"
 name = "PC Diagnostics & Tuning"
@@ -286,6 +311,11 @@ name = "PC 硬件诊断与调优"
 tagline = "传感器监测、磁盘 SMART 健康、启动盘制作与风扇调速"
 description = "包含 HWiNFO、CPU-Z、GPU-Z、CrystalDiskInfo、Fan Control、WizTree 与 Rufus。"
 
+[packs.i18n.th-TH]
+name = "ชุดตรวจสอบและปรับแต่งพีซี"
+tagline = "ตรวจเซนเซอร์ฮาร์ดแวร์ สุขภาพไดรฟ์ด้วย SMART สร้าง USB สำหรับบูต และควบคุมพัดลมให้เงียบ"
+description = "ชุดเครื่องมือจำเป็นสำหรับประกอบพีซีและตรวจแก้ปัญหา ได้แก่ HWiNFO, CPU-Z, GPU-Z, CrystalDiskInfo, Fan Control, WizTree และ Rufus"
+
 [[packs]]
 slug = "retro-gaming-streaming"
 name = "Gaming & Streaming Rig"
@@ -333,3 +363,8 @@ description = "Об'єднує Steam, Playnite, Heroic, Sunshine, Moonlight, Dol
 name = "游戏与串流套件"
 tagline = "Playnite 聚合库、低延迟串流与主流开源模拟器"
 description = "集成 Steam、Playnite、Heroic、Sunshine、Moonlight、Dolphin 与 PCSX2。"
+
+[packs.i18n.th-TH]
+name = "ชุดเล่นเกมและสตรีมมิง"
+tagline = "ศูนย์รวมเกม Playnite สตรีมมิงความหน่วงต่ำ และอีมูเลเตอร์โอเพนซอร์สชั้นนำ"
+description = "รวม Steam, Playnite, Heroic, Sunshine เป็นโฮสต์, Moonlight เป็นไคลเอนต์, Dolphin และ PCSX2 เพื่อเล่นเกมได้ทั้งบนโซฟาและที่โต๊ะคอม"

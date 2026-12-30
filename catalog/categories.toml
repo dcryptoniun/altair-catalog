@@ -50,6 +50,11 @@ display_name = "浏览器与隐私"
 short_name = "浏览器"
 description = "注重隐私的网页浏览器与防追踪工具。"
 
+[categories.i18n.th-TH]
+display_name = "เบราว์เซอร์และความเป็นส่วนตัว"
+short_name = "เบราว์เซอร์"
+description = "เว็บเบราว์เซอร์ที่เน้นความเป็นส่วนตัวและเครื่องมือป้องกันการติดตาม"
+
 [[categories]]
 slug = "developer"
 aliases = ["developer-terminal", "dev", "terminal"]
@@ -99,6 +104,11 @@ description = "Редактори коду, термінали, Git-клієнт
 display_name = "开发与终端"
 short_name = "开发"
 description = "代码编辑器、终端、Git 客户端及开发者命令行工具。"
+
+[categories.i18n.th-TH]
+display_name = "เครื่องมือนักพัฒนาและเทอร์มินัล"
+short_name = "นักพัฒนา"
+description = "โปรแกรมแก้ไขโค้ด เทอร์มินัล ไคลเอนต์ Git และเครื่องมือบรรทัดคำสั่งสำหรับนักพัฒนา"
 
 [[categories]]
 slug = "media"
@@ -150,6 +160,11 @@ display_name = "媒体与娱乐"
 short_name = "媒体"
 description = "视频播放器、推流工具、音频编辑与格式转换器。"
 
+[categories.i18n.th-TH]
+display_name = "สื่อและความบันเทิง"
+short_name = "สื่อ"
+description = "โปรแกรมเล่นวิดีโอ เครื่องมือสตรีมมิง โปรแกรมตัดต่อเสียง และเครื่องมือแปลงไฟล์"
+
 [[categories]]
 slug = "design"
 aliases = ["design-creativity", "creative"]
@@ -199,6 +214,11 @@ description = "3D-моделювання, векторна графіка, об�
 display_name = "设计与创意"
 short_name = "设计"
 description = "3D 建模、矢量绘图、图像编辑与数字绘画工具。"
+
+[categories.i18n.th-TH]
+display_name = "การออกแบบและงานสร้างสรรค์"
+short_name = "ออกแบบ"
+description = "สร้างโมเดล 3D วาดภาพเวกเตอร์ แก้ไขรูปภาพ และวาดภาพดิจิทัล"
 
 [[categories]]
 slug = "productivity"
@@ -250,6 +270,11 @@ display_name = "效率与笔记"
 short_name = "效率"
 description = "笔记记录、知识库、办公套件与任务规划工具。"
 
+[categories.i18n.th-TH]
+display_name = "การทำงานและจดบันทึก"
+short_name = "การทำงาน"
+description = "เครื่องมือจดบันทึก ฐานความรู้ ชุดโปรแกรมสำนักงาน และเครื่องมือวางแผนงาน"
+
 [[categories]]
 slug = "utilities"
 aliases = ["system", "system-utilities"]
@@ -299,6 +324,11 @@ description = "Пошук файлів, архіватори, лаунчери, 
 display_name = "系统与实用工具"
 short_name = "工具"
 description = "文件搜索、压缩归档、快速启动器与桌面辅助工具。"
+
+[categories.i18n.th-TH]
+display_name = "ระบบและยูทิลิตี"
+short_name = "ยูทิลิตี"
+description = "เครื่องมือค้นหาไฟล์ บีบอัดไฟล์ เปิดแอป จัดการคลิปบอร์ด และอำนวยความสะดวกบนเดสก์ท็อป"
 
 [[categories]]
 slug = "customization"
@@ -350,6 +380,11 @@ display_name = "个性化与界面"
 short_name = "主题与界面"
 description = "任务栏美化、窗口平铺管理、壁纸与桌面外观定制。"
 
+[categories.i18n.th-TH]
+display_name = "การปรับแต่งและหน้าตา"
+short_name = "ธีมและ UI"
+description = "ปรับแต่งแถบงาน จัดการหน้าต่าง จัดการภาพพื้นหลัง และเปลี่ยนรูปลักษณ์ของเชลล์"
+
 [[categories]]
 slug = "hardware"
 aliases = ["hardware-drivers", "drivers", "diagnostics"]
@@ -399,6 +434,11 @@ description = "Датчики, криві вентиляторів, SMART дис
 display_name = "硬件与诊断"
 short_name = "硬件"
 description = "硬件传感器、风扇调速、磁盘健康检测与基准测试。"
+
+[categories.i18n.th-TH]
+display_name = "ฮาร์ดแวร์และการวินิจฉัย"
+short_name = "ฮาร์ดแวร์"
+description = "ตรวจเซนเซอร์ ปรับความเร็วพัดลมตามอุณหภูมิ ตรวจสุขภาพไดรฟ์ด้วย SMART ทดสอบประสิทธิภาพ และเครื่องมือ USB"
 
 [[categories]]
 slug = "gaming"
@@ -450,6 +490,11 @@ display_name = "游戏与模拟器"
 short_name = "游戏"
 description = "游戏启动器、低延迟串流及开源模拟器。"
 
+[categories.i18n.th-TH]
+display_name = "เกมและอีมูเลเตอร์"
+short_name = "เกม"
+description = "ตัวเปิดเกม สตรีมมิงที่มีความหน่วงต่ำ โอเวอร์เลย์ และอีมูเลเตอร์"
+
 [[categories]]
 slug = "security"
 aliases = ["security-networking", "networking"]
@@ -499,6 +544,11 @@ description = "Менеджери паролів, шифрування, VPN, б�
 display_name = "安全与网络"
 short_name = "安全"
 description = "密码管理器、磁盘加密、VPN、防火墙及抓包分析工具。"
+
+[categories.i18n.th-TH]
+display_name = "ความปลอดภัยและเครือข่าย"
+short_name = "ความปลอดภัย"
+description = "โปรแกรมจัดการรหัสผ่าน เครื่องมือเข้ารหัส VPN ไฟร์วอลล์ และเครื่องมือจัดการแพ็กเก็ตเครือข่าย"
 
 [[categories]]
 slug = "communication"
@@ -550,6 +600,11 @@ display_name = "通讯与协作"
 short_name = "聊天"
 description = "加密即时通讯、邮件客户端、语音通话与团队协作。"
 
+[categories.i18n.th-TH]
+display_name = "การสื่อสาร"
+short_name = "แชท"
+description = "การส่งข้อความแบบเข้ารหัส ไคลเอนต์อีเมล แชทเสียง และเครื่องมือทำงานร่วมกันในทีม"
+
 [[categories]]
 slug = "ai"
 aliases = ["ai-local-models", "llm"]
@@ -599,6 +654,11 @@ description = "Локальні запуски LLM, інтерфейси інф�
 display_name = "AI 与本地模型"
 short_name = "AI"
 description = "本地大模型运行器、推理前端与离线 AI 助手。"
+
+[categories.i18n.th-TH]
+display_name = "AI และโมเดลบนเครื่อง"
+short_name = "AI"
+description = "เครื่องมือรัน LLM บนเครื่อง อินเทอร์เฟซสำหรับรันโมเดล AI และผู้ช่วย AI แบบออฟไลน์"
 
 [[categories]]
 slug = "cloud"
@@ -650,6 +710,11 @@ display_name = "文件传输与云存储"
 short_name = "传输"
 description = "局域网互传、P2P 同步、云盘挂载及 SFTP/FTP 客户端。"
 
+[categories.i18n.th-TH]
+display_name = "การถ่ายโอนไฟล์และคลาวด์"
+short_name = "ถ่ายโอนไฟล์"
+description = "แชร์ไฟล์ผ่าน LAN ซิงก์แบบ P2P เชื่อมต่อพื้นที่คลาวด์เป็นไดรฟ์ และเครื่องมือ SFTP/FTP"
+
 [[categories]]
 slug = "education"
 aliases = ["education-science", "science", "study"]
@@ -699,6 +764,11 @@ description = "Флеш-картки, наукові графіки, читал�
 display_name = "教育与科学"
 short_name = "教育"
 description = "记忆卡片、科学绘图、文献阅读与学习研究工具。"
+
+[categories.i18n.th-TH]
+display_name = "การศึกษาและวิทยาศาสตร์"
+short_name = "การศึกษา"
+description = "แฟลชการ์ด เครื่องมือสร้างกราฟทางวิทยาศาสตร์ โปรแกรมอ่านเอกสารอ้างอิง และเครื่องมือช่วยเรียนรู้"
 
 [[categories]]
 slug = "finance"
@@ -750,6 +820,11 @@ display_name = "财务与记账"
 short_name = "财务"
 description = "个人记账、本地预算管理与资产追踪工具。"
 
+[categories.i18n.th-TH]
+display_name = "การเงินและการจัดการงบประมาณ"
+short_name = "การเงิน"
+description = "บัญชีส่วนบุคคล การจัดการงบประมาณที่เก็บข้อมูลบนเครื่องเป็นหลัก และเครื่องมือติดตามพอร์ตลงทุน"
+
 [[categories]]
 slug = "foss-gems"
 aliases = ["open-source-gems", "foss"]
@@ -799,6 +874,11 @@ description = "Видатні інді- та спільнотні програм
 display_name = "开源精品"
 short_name = "开源精品"
 description = "社区维护的优秀独立开源 Windows 应用。"
+
+[categories.i18n.th-TH]
+display_name = "แอปโอเพนซอร์สโดดเด่น"
+short_name = "FOSS แนะนำ"
+description = "แอปโอเพนซอร์สบน Windows ที่โดดเด่นจากนักพัฒนาอิสระและชุมชนผู้ดูแล"
 
 [[categories]]
 slug = "office-documents"
@@ -850,6 +930,11 @@ display_name = "办公与文档"
 short_name = "文档"
 description = "办公套件、PDF 编辑与阅读工具及电子书管理应用。"
 
+[categories.i18n.th-TH]
+display_name = "สำนักงานและเอกสาร"
+short_name = "สำนักงาน"
+description = "ชุดโปรแกรมสำนักงาน โปรแกรมแก้ไข PDF โปรแกรมดูเอกสาร และคลังอีบุ๊ก"
+
 [[categories]]
 slug = "backup-sync"
 aliases = ["backup", "sync"]
@@ -899,3 +984,8 @@ description = "Локальний обмін файлами, зашифрова�
 display_name = "备份与文件同步"
 short_name = "备份同步"
 description = "局域网文件传输、加密文件夹同步与云端备份工具。"
+
+[categories.i18n.th-TH]
+display_name = "สำรองข้อมูลและซิงก์ไฟล์"
+short_name = "สำรองและซิงก์"
+description = "แชร์ไฟล์ในเครือข่ายท้องถิ่น ซิงก์โฟลเดอร์แบบเข้ารหัส และเครื่องมือสำรองข้อมูลบนคลาวด์"

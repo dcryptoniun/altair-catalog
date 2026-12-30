@@ -57,6 +57,10 @@ subtitle = "Чисті заміни для щоденних завдань у Wi
 title = "Windows 必备升级"
 subtitle = "日常 Windows 任务的清爽高效替代工具"
 
+[collections.i18n.th-TH]
+title = "อัปเกรด Windows ที่จำเป็น"
+subtitle = "ทางเลือกที่เรียบง่ายสำหรับงานประจำวันบน Windows"
+
 [[collections]]
 id = "foss-picks"
 order = 20
@@ -101,6 +105,10 @@ subtitle = "Прозоре програмне забезпечення від с
 title = "100% 开源精选"
 subtitle = "可审计、由社区持续维护的开源软件"
 
+[collections.i18n.th-TH]
+title = "แอปโอเพนซอร์ส 100% ที่คัดสรร"
+subtitle = "ซอฟต์แวร์ที่ตรวจสอบได้และดูแลโดยชุมชน"
+
 [[collections]]
 id = "ai-dev-workstation"
 order = 30
@@ -144,3 +152,7 @@ subtitle = "Локальні LLM, Rust-редактори та CLI-утиліт�
 [collections.i18n.zh-CN]
 title = "AI 与开发者工作站"
 subtitle = "本地大模型、现代编辑器与命令行工具"
+
+[collections.i18n.th-TH]
+title = "ชุดเครื่องมือ AI และนักพัฒนา"
+subtitle = "LLM บนเครื่อง โปรแกรมแก้ไขโค้ดที่พัฒนาด้วย Rust และเครื่องมือ CLI"
