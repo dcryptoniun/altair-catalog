@@ -6,6 +6,11 @@ description = "Replaces sluggish defaults with Microsoft PowerToys, Everything i
 app_slugs = ["powertoys", "everything", "nanazip", "vlc", "sharex", "localsend"]
 accent_hex = "#38BDF8"
 
+[packs.i18n.tr-TR]
+name = "Yeni Windows kurulumu için temel araçlar"
+tagline = "Windows 11’i yeni kuranlar için vazgeçilmez uygulamalar"
+description = "Microsoft PowerToys ile Windows’u özelleştirin, Everything ile anında arayın, NanaZip ile arşivleri açın, VLC ile video oynatın, ShareX ile ekran görüntüsü alın ve LocalSend ile dosya paylaşın."
+
 [packs.i18n.de-DE]
 name = "Windows-Basisausstattung"
 tagline = "Unverzichtbare Upgrades für jedes frische Windows 11"
@@ -58,6 +63,11 @@ tagline = "Zero telemetry, open-source security & encrypted comms"
 description = "Browse with LibreWolf, store credentials in Bitwarden, tunnel traffic via Proton VPN, chat privately on Signal, and encrypt disks with VeraCrypt."
 app_slugs = ["librewolf", "bitwarden", "protonvpn", "signal", "veracrypt"]
 accent_hex = "#22C55E"
+
+[packs.i18n.tr-TR]
+name = "Gizlilik odaklı kurulum"
+tagline = "Telemetri yok, açık kaynaklı güvenlik araçları ve şifreli iletişim var"
+description = "LibreWolf ile gezinin, parolalarınızı Bitwarden’da saklayın, trafiğinizi Proton VPN üzerinden yönlendirin, Signal ile özel sohbetler yapın ve disklerinizi VeraCrypt ile şifreleyin."
 
 [packs.i18n.de-DE]
 name = "Datenschutz-Setup"
@@ -112,6 +122,11 @@ description = "Installs Windows Terminal, Git, Zed, Visual Studio Code, Bruno AP
 app_slugs = ["windows-terminal", "git", "zed", "vscode", "bruno", "ripgrep", "docker-desktop"]
 accent_hex = "#6366F1"
 
+[packs.i18n.tr-TR]
+name = "Geliştirici iş istasyonu"
+tagline = "GPU hızlandırmalı araçlar, Rust araç zinciri ve çevrimdışı API istemcisi"
+description = "Windows Terminal, Git, Zed, Visual Studio Code, Bruno API istemcisi, ripgrep ve Docker Desktop’ı tek seferde kurun."
+
 [packs.i18n.de-DE]
 name = "Entwickler-Arbeitsplatz"
 tagline = "Schnelle Editoren, Git, API-Client und Container-Tools"
@@ -164,6 +179,11 @@ tagline = "Open-source recording, 3D rendering, audio & painting suite"
 description = "Complete studio stack with OBS Studio, Audacity, Blender, Krita, and Inkscape—zero subscriptions."
 app_slugs = ["obs-studio", "audacity", "blender", "krita", "inkscape"]
 accent_hex = "#F59E0B"
+
+[packs.i18n.tr-TR]
+name = "İçerik üretimi ve yayın stüdyosu"
+tagline = "Kayıt, 3B görüntü oluşturma, ses ve çizim için açık kaynaklı araçlar"
+description = "OBS Studio, Audacity, Blender, Krita ve Inkscape ile abonelik gerektirmeyen eksiksiz bir stüdyo kurun."
 
 [packs.i18n.de-DE]
 name = "Creator- & Streamer-Studio"
@@ -218,6 +238,11 @@ description = "Equips Windows Terminal with Starship prompt, ripgrep, fd, bat, e
 app_slugs = ["windows-terminal", "starship", "ripgrep", "fd", "bat", "eza", "zoxide", "fzf", "lazygit"]
 accent_hex = "#F97316"
 
+[packs.i18n.tr-TR]
+name = "Rust ve terminal araçları"
+tagline = "Eski kabuk araçlarına Rust ile yazılmış hızlı ve modern alternatifler"
+description = "Windows Terminal’i Starship istemi, ripgrep, fd, bat, eza, zoxide, fzf ve lazygit ile donatın. Taşınabilir, telemetri içermez."
+
 [packs.i18n.de-DE]
 name = "Rust- & Terminal-Power-Pack"
 tagline = "Moderne Rust-CLI-Tools statt träger Shell-Klassiker"
@@ -271,6 +296,11 @@ description = "Essential rig builder and troubleshooter kit: HWiNFO, CPU-Z, GPU-
 app_slugs = ["hwinfo", "cpuz", "gpuz", "crystaldiskinfo", "fancontrol", "wiztree", "rufus"]
 accent_hex = "#14B8A6"
 
+[packs.i18n.tr-TR]
+name = "Bilgisayar tanılama ve ince ayar"
+tagline = "Donanım sensörleri, SMART ile disk takibi, önyüklenebilir USB bellekler ve sessiz fan kontrolü"
+description = "Bilgisayar toplamak ve sorun gidermek için temel araçlar: HWiNFO, CPU-Z, GPU-Z, CrystalDiskInfo, Fan Control, WizTree ve Rufus."
+
 [packs.i18n.de-DE]
 name = "PC-Diagnose & Tuning"
 tagline = "Sensoren, Laufwerks-SMART-Werte, Boot-USBs & Lüfterkurven"
@@ -323,6 +353,11 @@ tagline = "Playnite hub, low-latency streaming & flagship open emulators"
 description = "Combines Steam, Playnite, Heroic, Sunshine host, Moonlight client, Dolphin, and PCSX2 for couch or desk play."
 app_slugs = ["steam", "playnite", "heroic", "sunshine", "moonlight", "dolphin-emulator", "pcsx2"]
 accent_hex = "#EC4899"
+
+[packs.i18n.tr-TR]
+name = "Oyun ve yayın sistemi"
+tagline = "Playnite oyun merkezi, düşük gecikmeli yayın ve öne çıkan açık kaynaklı emülatörler"
+description = "İster koltukta ister masa başında oynayın: Steam, Playnite, Heroic, Sunshine sunucusu, Moonlight istemcisi, Dolphin ve PCSX2 bir arada."
 
 [packs.i18n.de-DE]
 name = "Gaming- & Streaming-Setup"

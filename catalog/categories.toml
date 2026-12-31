@@ -10,6 +10,11 @@ display_name = "Browsers & Privacy"
 short_name = "Browsers"
 description = "Privacy-first web browsers and tracking protection tools."
 
+[categories.i18n.tr-TR]
+display_name = "Tarayıcılar ve gizlilik"
+short_name = "Tarayıcılar"
+description = "Gizliliği ön planda tutan tarayıcılar ve izlenmeyi önleyen araçlar."
+
 [categories.i18n.de-DE]
 display_name = "Browser & Datenschutz"
 short_name = "Browser"
@@ -64,6 +69,11 @@ quick_discover = true
 display_name = "Developer & Terminal"
 short_name = "Dev"
 description = "Code editors, terminals, Git clients, and developer CLI utilities."
+
+[categories.i18n.tr-TR]
+display_name = "Geliştirme araçları ve terminal"
+short_name = "Geliştirme"
+description = "Kod düzenleyicileri, terminaller, Git istemcileri ve geliştiricilere yönelik komut satırı araçları."
 
 [categories.i18n.de-DE]
 display_name = "Entwicklung & Terminal"
@@ -120,6 +130,11 @@ display_name = "Media & Entertainment"
 short_name = "Media"
 description = "Video players, streaming tools, audio editors, and converters."
 
+[categories.i18n.tr-TR]
+display_name = "Medya ve eğlence"
+short_name = "Medya"
+description = "Video oynatıcılar, yayın araçları, ses düzenleyicileri ve dönüştürücüler."
+
 [categories.i18n.de-DE]
 display_name = "Medien & Unterhaltung"
 short_name = "Medien"
@@ -174,6 +189,11 @@ quick_discover = false
 display_name = "Design & Creativity"
 short_name = "Design"
 description = "3D modeling, vector illustration, image editing, and digital painting."
+
+[categories.i18n.tr-TR]
+display_name = "Tasarım ve yaratıcılık"
+short_name = "Tasarım"
+description = "3B modelleme, vektörel çizim, görüntü düzenleme ve dijital resim araçları."
 
 [categories.i18n.de-DE]
 display_name = "Design & Kreativität"
@@ -230,6 +250,11 @@ display_name = "Productivity & Notes"
 short_name = "Productivity"
 description = "Note-taking, knowledge bases, office suites, and task planners."
 
+[categories.i18n.tr-TR]
+display_name = "Üretkenlik ve notlar"
+short_name = "Üretkenlik"
+description = "Not alma uygulamaları, bilgi tabanları, ofis paketleri ve görev planlayıcıları."
+
 [categories.i18n.de-DE]
 display_name = "Produktivität & Notizen"
 short_name = "Produktivität"
@@ -284,6 +309,11 @@ quick_discover = true
 display_name = "System & Utilities"
 short_name = "Utilities"
 description = "File search, archivers, launchers, clipboard, and desktop helpers."
+
+[categories.i18n.tr-TR]
+display_name = "Sistem ve yardımcı araçlar"
+short_name = "Araçlar"
+description = "Dosya arama ve arşivleme, uygulama başlatma, pano ve masaüstü yönetimi araçları."
 
 [categories.i18n.de-DE]
 display_name = "System & Werkzeuge"
@@ -340,6 +370,11 @@ display_name = "Customization & UI"
 short_name = "Themes & UI"
 description = "Taskbar tweaks, window managers, wallpaper engines, and shell skins."
 
+[categories.i18n.tr-TR]
+display_name = "Kişiselleştirme ve arayüz"
+short_name = "Temalar ve arayüz"
+description = "Görev çubuğu ayarları, pencere yöneticileri, hareketli duvar kâğıtları ve arayüz temaları."
+
 [categories.i18n.de-DE]
 display_name = "Anpassung & Oberfläche"
 short_name = "Themes & UI"
@@ -394,6 +429,11 @@ quick_discover = true
 display_name = "Hardware & Diagnostics"
 short_name = "Hardware"
 description = "Sensors, fan curves, drive SMART health, benchmarks, and USB tools."
+
+[categories.i18n.tr-TR]
+display_name = "Donanım ve tanılama"
+short_name = "Donanım"
+description = "Sensör izleme, fan eğrisi ayarlama, SMART ile disk sağlığı takibi, performans testi ve USB araçları."
 
 [categories.i18n.de-DE]
 display_name = "Hardware & Diagnose"
@@ -450,6 +490,11 @@ display_name = "Gaming & Emulators"
 short_name = "Gaming"
 description = "Game launchers, low-latency streaming, overlays, and emulators."
 
+[categories.i18n.tr-TR]
+display_name = "Oyunlar ve emülatörler"
+short_name = "Oyun"
+description = "Oyun başlatıcıları, düşük gecikmeli yayın araçları, oyun içi katmanlar ve emülatörler."
+
 [categories.i18n.de-DE]
 display_name = "Spiele & Emulatoren"
 short_name = "Gaming"
@@ -504,6 +549,11 @@ quick_discover = true
 display_name = "Security & Networking"
 short_name = "Security"
 description = "Password managers, encryption, VPNs, firewalls, and packet tools."
+
+[categories.i18n.tr-TR]
+display_name = "Güvenlik ve ağ"
+short_name = "Güvenlik"
+description = "Parola yöneticileri, şifreleme araçları, VPN’ler, güvenlik duvarları ve ağ paketi araçları."
 
 [categories.i18n.de-DE]
 display_name = "Sicherheit & Netzwerk"
@@ -560,6 +610,11 @@ display_name = "Communication"
 short_name = "Chat"
 description = "Encrypted messaging, email clients, voice chat, and team collaboration."
 
+[categories.i18n.tr-TR]
+display_name = "İletişim"
+short_name = "Sohbet"
+description = "Şifreli mesajlaşma, e-posta, sesli sohbet ve ekip çalışması uygulamaları."
+
 [categories.i18n.de-DE]
 display_name = "Kommunikation"
 short_name = "Chat"
@@ -614,6 +669,11 @@ quick_discover = true
 display_name = "AI & Local Models"
 short_name = "AI"
 description = "Local LLM runners, inference frontends, and offline AI assistants."
+
+[categories.i18n.tr-TR]
+display_name = "Yapay zekâ ve yerel modeller"
+short_name = "Yapay zekâ"
+description = "Büyük dil modellerini yerel olarak çalıştıran araçlar, çıkarım arayüzleri ve çevrimdışı yapay zekâ asistanları."
 
 [categories.i18n.de-DE]
 display_name = "KI & lokale Modelle"
@@ -670,6 +730,11 @@ display_name = "File Transfer & Cloud"
 short_name = "Transfer"
 description = "LAN file sharing, P2P sync, cloud mount clients, and SFTP/FTP tools."
 
+[categories.i18n.tr-TR]
+display_name = "Dosya aktarımı ve bulut"
+short_name = "Aktarım"
+description = "Yerel ağda dosya paylaşımı, eşler arası eşitleme, bulut sürücüsü bağlama ve SFTP/FTP araçları."
+
 [categories.i18n.de-DE]
 display_name = "Dateitransfer & Cloud"
 short_name = "Transfer"
@@ -724,6 +789,11 @@ quick_discover = true
 display_name = "Education & Science"
 short_name = "Education"
 description = "Flashcards, scientific graphing, reference readers, and study tools."
+
+[categories.i18n.tr-TR]
+display_name = "Eğitim ve bilim"
+short_name = "Eğitim"
+description = "Bilgi kartları, bilimsel grafik çizimi, kaynak okuma ve ders çalışma araçları."
 
 [categories.i18n.de-DE]
 display_name = "Bildung & Wissenschaft"
@@ -780,6 +850,11 @@ display_name = "Finance & Budgeting"
 short_name = "Finance"
 description = "Personal accounting, local-first budgeting, and portfolio trackers."
 
+[categories.i18n.tr-TR]
+display_name = "Finans ve bütçe"
+short_name = "Finans"
+description = "Kişisel muhasebe, verileri cihazda tutan bütçe uygulamaları ve portföy takip araçları."
+
 [categories.i18n.de-DE]
 display_name = "Finanzen & Budget"
 short_name = "Finanzen"
@@ -834,6 +909,11 @@ quick_discover = true
 display_name = "Open Source Gems"
 short_name = "FOSS Gems"
 description = "Standout indie and community-maintained open-source Windows apps."
+
+[categories.i18n.tr-TR]
+display_name = "Açık kaynak seçkisi"
+short_name = "Açık kaynak"
+description = "Bağımsız geliştiricilerin ve toplulukların öne çıkan açık kaynaklı Windows uygulamaları."
 
 [categories.i18n.de-DE]
 display_name = "Open-Source-Perlen"
@@ -890,6 +970,11 @@ display_name = "Office & Documents"
 short_name = "Office"
 description = "Office suites, PDF editors, document viewers, and e-book libraries."
 
+[categories.i18n.tr-TR]
+display_name = "Ofis ve belgeler"
+short_name = "Ofis"
+description = "Ofis paketleri, PDF düzenleyicileri, belge görüntüleyicileri ve e-kitap arşivleri."
+
 [categories.i18n.de-DE]
 display_name = "Büro & Dokumente"
 short_name = "Büro"
@@ -944,6 +1029,11 @@ quick_discover = false
 display_name = "Backup & File Sync"
 short_name = "Backup & Sync"
 description = "Local file sharing, encrypted folder synchronization, and cloud backup tools."
+
+[categories.i18n.tr-TR]
+display_name = "Yedekleme ve dosya eşitleme"
+short_name = "Yedekle ve eşitle"
+description = "Yerel dosya paylaşımı, şifreli klasör eşitleme ve buluta yedekleme araçları."
 
 [categories.i18n.de-DE]
 display_name = "Backup & Dateisync"
