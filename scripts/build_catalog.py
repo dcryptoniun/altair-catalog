@@ -36,7 +36,7 @@ FALLBACK_CATEGORIES = {
     "foss-gems",
 }
 
-SUPPORTED_I18N_LOCALES = ("de-DE", "es-ES", "fr-FR", "hi-IN", "ja-JP", "pt-BR", "uk-UA", "zh-CN")
+SUPPORTED_I18N_LOCALES = ("de-DE", "es-ES", "fr-FR", "hi-IN", "ja-JP", "pt-BR", "th-TH", "tr-TR", "uk-UA", "zh-CN")
 
 VALID_BADGES = {
     "foss",
