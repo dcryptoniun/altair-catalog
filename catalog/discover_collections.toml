@@ -25,6 +25,10 @@ category_slugs = ["utilities", "media", "browsers"]
 required_badges = []
 backfill_from_curated = true
 
+[collections.i18n.tr-TR]
+title = "Windows için temel araçlar"
+subtitle = "Windows’ta günlük işler için sade alternatifler"
+
 [collections.i18n.de-DE]
 title = "Wichtige Windows-Upgrades"
 subtitle = "Saubere Alternativen für alltägliche Windows-Aufgaben"
@@ -73,6 +77,10 @@ category_slugs = []
 required_badges = ["foss"]
 backfill_from_curated = true
 
+[collections.i18n.tr-TR]
+title = "%100 açık kaynak seçkisi"
+subtitle = "Topluluğun geliştirdiği, kodunu inceleyebileceğiniz yazılımlar"
+
 [collections.i18n.de-DE]
 title = "100 % Open-Source-Tipps"
 subtitle = "Prüfbare, von der Community gepflegte Software"
@@ -120,6 +128,10 @@ priority_slugs = []
 category_slugs = ["ai", "developer"]
 required_badges = []
 backfill_from_curated = true
+
+[collections.i18n.tr-TR]
+title = "Yapay zekâ ve yazılım geliştirme"
+subtitle = "Yerel dil modelleri, Rust tabanlı düzenleyiciler ve komut satırı araçları"
 
 [collections.i18n.de-DE]
 title = "KI- & Entwickler-Arbeitsplatz"
