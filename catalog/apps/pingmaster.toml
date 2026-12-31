@@ -6,15 +6,26 @@ summary = "Tells whether your router, your provider or a single site is down, an
 description = "Pingmaster lives in the system tray and watches your connection. When something fails it tells apart your router, your Internet provider and the site itself, warns you and writes the outage down for later reports. It shows latency and network speed in a widget or inside the taskbar, and can watch up to about 100 servers by ping, port, web, certificate and DNS. Free to use, closed source. In English and Spanish."
 categories = ["utilities"]
 tags = ["network", "ping", "latency", "uptime", "outage", "server-monitoring", "bandwidth", "tray"]
-badges = ["self-updating"]
+badges = ["self-updating", "no-admin"]
 license = "Proprietary (free to use)"
-homepage = "https://barnesinside.is-a.dev/pingmaster/"
+homepage = "https://barnesinside.is-a.dev/en/pingmaster/"
 repository = "https://github.com/blacknoize404/Pingmaster"
 installer_type = "exe"
 self_updating = true
-no_admin_required = false
+no_admin_required = true
 
 [apps.sources]
 github_repo = "blacknoize404/Pingmaster"
 github_setup_asset = "Pingmaster-{version}-windows-x64-setup.exe"
 portable_available = false
+
+[apps.media]
+icon = "https://raw.githubusercontent.com/blacknoize404/Pingmaster/main/docs/images/pingmaster-icon-256.png"
+screenshots = [
+  "https://raw.githubusercontent.com/blacknoize404/Pingmaster/main/docs/images/pingmaster-servers.webp",
+  "https://raw.githubusercontent.com/blacknoize404/Pingmaster/main/docs/images/pingmaster-report.webp",
+  "https://raw.githubusercontent.com/blacknoize404/Pingmaster/main/docs/images/pingmaster-options.webp",
+  "https://raw.githubusercontent.com/blacknoize404/Pingmaster/main/docs/images/pingmaster-chart.webp",
+  "https://raw.githubusercontent.com/blacknoize404/Pingmaster/main/docs/images/pingmaster-widget.webp",
+  "https://raw.githubusercontent.com/blacknoize404/Pingmaster/main/docs/images/pingmaster-minimal.webp",
+]
