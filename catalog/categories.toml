@@ -55,6 +55,11 @@ display_name = "浏览器与隐私"
 short_name = "浏览器"
 description = "注重隐私的网页浏览器与防追踪工具。"
 
+[categories.i18n.zh-TW]
+display_name = "瀏覽器與隱私"
+short_name = "瀏覽器"
+description = "重視隱私的網頁瀏覽器與防追蹤工具。"
+
 [categories.i18n.th-TH]
 display_name = "เบราว์เซอร์และความเป็นส่วนตัว"
 short_name = "เบราว์เซอร์"
@@ -114,6 +119,11 @@ description = "Редактори коду, термінали, Git-клієнт
 display_name = "开发与终端"
 short_name = "开发"
 description = "代码编辑器、终端、Git 客户端及开发者命令行工具。"
+
+[categories.i18n.zh-TW]
+display_name = "開發工具與終端機"
+short_name = "開發工具"
+description = "程式碼編輯器、終端機、Git 用戶端與命令列開發工具。"
 
 [categories.i18n.th-TH]
 display_name = "เครื่องมือนักพัฒนาและเทอร์มินัล"
@@ -175,6 +185,11 @@ display_name = "媒体与娱乐"
 short_name = "媒体"
 description = "视频播放器、推流工具、音频编辑与格式转换器。"
 
+[categories.i18n.zh-TW]
+display_name = "影音與娛樂"
+short_name = "影音"
+description = "影片播放器、串流工具、音訊編輯器與影音轉檔工具。"
+
 [categories.i18n.th-TH]
 display_name = "สื่อและความบันเทิง"
 short_name = "สื่อ"
@@ -234,6 +249,11 @@ description = "3D-моделювання, векторна графіка, об�
 display_name = "设计与创意"
 short_name = "设计"
 description = "3D 建模、矢量绘图、图像编辑与数字绘画工具。"
+
+[categories.i18n.zh-TW]
+display_name = "設計與創作"
+short_name = "設計"
+description = "3D 建模、向量繪圖、影像編輯與數位繪畫工具。"
 
 [categories.i18n.th-TH]
 display_name = "การออกแบบและงานสร้างสรรค์"
@@ -295,6 +315,11 @@ display_name = "效率与笔记"
 short_name = "效率"
 description = "笔记记录、知识库、办公套件与任务规划工具。"
 
+[categories.i18n.zh-TW]
+display_name = "工作效率與筆記"
+short_name = "工作效率"
+description = "筆記軟體、知識庫、辦公室套件與工作規劃工具。"
+
 [categories.i18n.th-TH]
 display_name = "การทำงานและจดบันทึก"
 short_name = "การทำงาน"
@@ -354,6 +379,11 @@ description = "Пошук файлів, архіватори, лаунчери, 
 display_name = "系统与实用工具"
 short_name = "工具"
 description = "文件搜索、压缩归档、快速启动器与桌面辅助工具。"
+
+[categories.i18n.zh-TW]
+display_name = "系統與公用程式"
+short_name = "公用程式"
+description = "檔案搜尋、壓縮與解壓縮、快速啟動、剪貼簿管理及桌面輔助工具。"
 
 [categories.i18n.th-TH]
 display_name = "ระบบและยูทิลิตี"
@@ -415,6 +445,11 @@ display_name = "个性化与界面"
 short_name = "主题与界面"
 description = "任务栏美化、窗口平铺管理、壁纸与桌面外观定制。"
 
+[categories.i18n.zh-TW]
+display_name = "個人化與介面"
+short_name = "主題與介面"
+description = "自訂工作列、管理視窗排列、設定動態桌布與變更桌面外觀。"
+
 [categories.i18n.th-TH]
 display_name = "การปรับแต่งและหน้าตา"
 short_name = "ธีมและ UI"
@@ -474,6 +509,11 @@ description = "Датчики, криві вентиляторів, SMART дис
 display_name = "硬件与诊断"
 short_name = "硬件"
 description = "硬件传感器、风扇调速、磁盘健康检测与基准测试。"
+
+[categories.i18n.zh-TW]
+display_name = "硬體與診斷"
+short_name = "硬體"
+description = "感測器監控、風扇轉速曲線調整、硬碟 SMART 檢測、效能評測與 USB 裝置管理工具。"
 
 [categories.i18n.th-TH]
 display_name = "ฮาร์ดแวร์และการวินิจฉัย"
@@ -535,6 +575,11 @@ display_name = "游戏与模拟器"
 short_name = "游戏"
 description = "游戏启动器、低延迟串流及开源模拟器。"
 
+[categories.i18n.zh-TW]
+display_name = "遊戲與模擬器"
+short_name = "遊戲"
+description = "遊戲啟動器、低延遲串流工具、遊戲內覆疊介面與模擬器。"
+
 [categories.i18n.th-TH]
 display_name = "เกมและอีมูเลเตอร์"
 short_name = "เกม"
@@ -594,6 +639,11 @@ description = "Менеджери паролів, шифрування, VPN, б�
 display_name = "安全与网络"
 short_name = "安全"
 description = "密码管理器、磁盘加密、VPN、防火墙及抓包分析工具。"
+
+[categories.i18n.zh-TW]
+display_name = "資訊安全與網路"
+short_name = "資安"
+description = "密碼管理員、加密工具、VPN、防火牆與網路封包分析工具。"
 
 [categories.i18n.th-TH]
 display_name = "ความปลอดภัยและเครือข่าย"
@@ -655,6 +705,11 @@ display_name = "通讯与协作"
 short_name = "聊天"
 description = "加密即时通讯、邮件客户端、语音通话与团队协作。"
 
+[categories.i18n.zh-TW]
+display_name = "通訊與協作"
+short_name = "聊天"
+description = "加密即時通訊、電子郵件用戶端、語音聊天與團隊協作工具。"
+
 [categories.i18n.th-TH]
 display_name = "การสื่อสาร"
 short_name = "แชท"
@@ -714,6 +769,11 @@ description = "Локальні запуски LLM, інтерфейси інф�
 display_name = "AI 与本地模型"
 short_name = "AI"
 description = "本地大模型运行器、推理前端与离线 AI 助手。"
+
+[categories.i18n.zh-TW]
+display_name = "AI 與本機模型"
+short_name = "AI"
+description = "在本機執行大型語言模型的工具、推論介面與離線 AI 助理。"
 
 [categories.i18n.th-TH]
 display_name = "AI และโมเดลบนเครื่อง"
@@ -775,6 +835,11 @@ display_name = "文件传输与云存储"
 short_name = "传输"
 description = "局域网互传、P2P 同步、云盘挂载及 SFTP/FTP 客户端。"
 
+[categories.i18n.zh-TW]
+display_name = "檔案傳輸與雲端儲存"
+short_name = "檔案傳輸"
+description = "區域網路檔案分享、P2P 同步、雲端硬碟掛載與 SFTP/FTP 傳輸工具。"
+
 [categories.i18n.th-TH]
 display_name = "การถ่ายโอนไฟล์และคลาวด์"
 short_name = "ถ่ายโอนไฟล์"
@@ -834,6 +899,11 @@ description = "Флеш-картки, наукові графіки, читал�
 display_name = "教育与科学"
 short_name = "教育"
 description = "记忆卡片、科学绘图、文献阅读与学习研究工具。"
+
+[categories.i18n.zh-TW]
+display_name = "教育與科學"
+short_name = "教育"
+description = "學習字卡、科學繪圖、文獻閱讀與其他學習工具。"
 
 [categories.i18n.th-TH]
 display_name = "การศึกษาและวิทยาศาสตร์"
@@ -895,6 +965,11 @@ display_name = "财务与记账"
 short_name = "财务"
 description = "个人记账、本地预算管理与资产追踪工具。"
 
+[categories.i18n.zh-TW]
+display_name = "理財與預算"
+short_name = "理財"
+description = "個人記帳、投資組合追蹤，以及優先在本機儲存資料的預算管理工具。"
+
 [categories.i18n.th-TH]
 display_name = "การเงินและการจัดการงบประมาณ"
 short_name = "การเงิน"
@@ -954,6 +1029,11 @@ description = "Видатні інді- та спільнотні програм
 display_name = "开源精品"
 short_name = "开源精品"
 description = "社区维护的优秀独立开源 Windows 应用。"
+
+[categories.i18n.zh-TW]
+display_name = "開源軟體精選"
+short_name = "開源精選"
+description = "由獨立開發者或社群維護的優質 Windows 開源應用程式。"
 
 [categories.i18n.th-TH]
 display_name = "แอปโอเพนซอร์สโดดเด่น"
@@ -1015,6 +1095,11 @@ display_name = "办公与文档"
 short_name = "文档"
 description = "办公套件、PDF 编辑与阅读工具及电子书管理应用。"
 
+[categories.i18n.zh-TW]
+display_name = "辦公與文件"
+short_name = "辦公"
+description = "辦公室套件、PDF 編輯器、文件檢視器與電子書管理工具。"
+
 [categories.i18n.th-TH]
 display_name = "สำนักงานและเอกสาร"
 short_name = "สำนักงาน"
@@ -1074,6 +1159,11 @@ description = "Локальний обмін файлами, зашифрова�
 display_name = "备份与文件同步"
 short_name = "备份同步"
 description = "局域网文件传输、加密文件夹同步与云端备份工具。"
+
+[categories.i18n.zh-TW]
+display_name = "備份與檔案同步"
+short_name = "備份與同步"
+description = "區域網路檔案分享、資料夾加密同步與雲端備份工具。"
 
 [categories.i18n.th-TH]
 display_name = "สำรองข้อมูลและซิงก์ไฟล์"
