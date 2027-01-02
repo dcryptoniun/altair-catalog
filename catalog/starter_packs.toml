@@ -6,6 +6,11 @@ description = "Replaces sluggish defaults with Microsoft PowerToys, Everything i
 app_slugs = ["powertoys", "everything", "nanazip", "vlc", "sharex", "localsend"]
 accent_hex = "#38BDF8"
 
+[packs.i18n.el-GR]
+name = "Τα βασικά για νέα Windows"
+tagline = "Απαραίτητες αναβαθμίσεις για κάθε καθαρή εγκατάσταση των Windows 11"
+description = "Αντικαθιστά τις αργές προεπιλογές με Microsoft PowerToys, άμεση αναζήτηση Everything, συμπίεση NanaZip, αναπαραγωγή VLC, στιγμιότυπα ShareX και κοινή χρήση τύπου AirDrop με το LocalSend."
+
 [packs.i18n.tr-TR]
 name = "Yeni Windows kurulumu için temel araçlar"
 tagline = "Windows 11’i yeni kuranlar için vazgeçilmez uygulamalar"
@@ -68,6 +73,11 @@ tagline = "Zero telemetry, open-source security & encrypted comms"
 description = "Browse with LibreWolf, store credentials in Bitwarden, tunnel traffic via Proton VPN, chat privately on Signal, and encrypt disks with VeraCrypt."
 app_slugs = ["librewolf", "bitwarden", "protonvpn", "signal", "veracrypt"]
 accent_hex = "#22C55E"
+
+[packs.i18n.el-GR]
+name = "Ενισχυμένο απόρρητο"
+tagline = "Καμία τηλεμετρία, ασφάλεια ανοιχτού κώδικα και κρυπτογραφημένη επικοινωνία"
+description = "Περιηγηθείτε με LibreWolf, φυλάξτε τους κωδικούς σας στο Bitwarden, συνδεθείτε μέσω Proton VPN, συνομιλήστε ιδιωτικά στο Signal και κρυπτογραφήστε δίσκους με VeraCrypt."
 
 [packs.i18n.tr-TR]
 name = "Gizlilik odaklı kurulum"
@@ -132,6 +142,11 @@ description = "Installs Windows Terminal, Git, Zed, Visual Studio Code, Bruno AP
 app_slugs = ["windows-terminal", "git", "zed", "vscode", "bruno", "ripgrep", "docker-desktop"]
 accent_hex = "#6366F1"
 
+[packs.i18n.el-GR]
+name = "Σταθμός εργασίας προγραμματιστή"
+tagline = "Γρήγορα εργαλεία με γραφικά από την GPU, εργαλεία Rust και πρόγραμμα API χωρίς σύνδεση"
+description = "Εγκαθιστά με μία κίνηση τα Windows Terminal, Git, Zed, Visual Studio Code, Bruno για API, ripgrep και Docker Desktop."
+
 [packs.i18n.tr-TR]
 name = "Geliştirici iş istasyonu"
 tagline = "GPU hızlandırmalı araçlar, Rust araç zinciri ve çevrimdışı API istemcisi"
@@ -194,6 +209,11 @@ tagline = "Open-source recording, 3D rendering, audio & painting suite"
 description = "Complete studio stack with OBS Studio, Audacity, Blender, Krita, and Inkscape—zero subscriptions."
 app_slugs = ["obs-studio", "audacity", "blender", "krita", "inkscape"]
 accent_hex = "#F59E0B"
+
+[packs.i18n.el-GR]
+name = "Στούντιο για δημιουργούς και streamers"
+tagline = "Εγγραφή, τρισδιάστατα γραφικά, ήχος και ζωγραφική με ανοιχτό κώδικα"
+description = "Ολοκληρωμένο στούντιο με OBS Studio, Audacity, Blender, Krita και Inkscape, χωρίς καμία συνδρομή."
 
 [packs.i18n.tr-TR]
 name = "İçerik üretimi ve yayın stüdyosu"
@@ -258,6 +278,11 @@ description = "Equips Windows Terminal with Starship prompt, ripgrep, fd, bat, e
 app_slugs = ["windows-terminal", "starship", "ripgrep", "fd", "bat", "eza", "zoxide", "fzf", "lazygit"]
 accent_hex = "#F97316"
 
+[packs.i18n.el-GR]
+name = "Πακέτο ισχύος για Rust και τερματικό"
+tagline = "Σύγχρονα και γρήγορα εργαλεία σε Rust στη θέση των παλιών εργαλείων κελύφους"
+description = "Εξοπλίζει το Windows Terminal με την προτροπή Starship και τα ripgrep, fd, bat, eza, zoxide, fzf και lazygit. Φορητά και χωρίς τηλεμετρία."
+
 [packs.i18n.tr-TR]
 name = "Rust ve terminal araçları"
 tagline = "Eski kabuk araçlarına Rust ile yazılmış hızlı ve modern alternatifler"
@@ -321,6 +346,11 @@ description = "Essential rig builder and troubleshooter kit: HWiNFO, CPU-Z, GPU-
 app_slugs = ["hwinfo", "cpuz", "gpuz", "crystaldiskinfo", "fancontrol", "wiztree", "rufus"]
 accent_hex = "#14B8A6"
 
+[packs.i18n.el-GR]
+name = "Διαγνωστικά και ρύθμιση υπολογιστή"
+tagline = "Αισθητήρες υλικού, υγεία δίσκων SMART, USB εκκίνησης και αθόρυβοι ανεμιστήρες"
+description = "Απαραίτητα για όσους στήνουν ή επισκευάζουν υπολογιστές: HWiNFO, CPU-Z, GPU-Z, CrystalDiskInfo, Fan Control, WizTree και Rufus."
+
 [packs.i18n.tr-TR]
 name = "Bilgisayar tanılama ve ince ayar"
 tagline = "Donanım sensörleri, SMART ile disk takibi, önyüklenebilir USB bellekler ve sessiz fan kontrolü"
@@ -383,6 +413,11 @@ tagline = "Playnite hub, low-latency streaming & flagship open emulators"
 description = "Combines Steam, Playnite, Heroic, Sunshine host, Moonlight client, Dolphin, and PCSX2 for couch or desk play."
 app_slugs = ["steam", "playnite", "heroic", "sunshine", "moonlight", "dolphin-emulator", "pcsx2"]
 accent_hex = "#EC4899"
+
+[packs.i18n.el-GR]
+name = "Παιχνίδια και ροή"
+tagline = "Κέντρο παιχνιδιών Playnite, ροή με χαμηλή καθυστέρηση και κορυφαίοι ανοιχτοί εξομοιωτές"
+description = "Συνδυάζει τα Steam, Playnite, Heroic, Sunshine για μετάδοση, Moonlight για λήψη, Dolphin και PCSX2, για παιχνίδι στον καναπέ ή στο γραφείο."
 
 [packs.i18n.tr-TR]
 name = "Oyun ve yayın sistemi"
