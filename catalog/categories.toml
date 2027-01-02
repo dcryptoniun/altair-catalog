@@ -10,6 +10,11 @@ display_name = "Browsers & Privacy"
 short_name = "Browsers"
 description = "Privacy-first web browsers and tracking protection tools."
 
+[categories.i18n.el-GR]
+display_name = "Προγράμματα περιήγησης και απόρρητο"
+short_name = "Περιήγηση"
+description = "Προγράμματα περιήγησης που σέβονται το απόρρητο και εργαλεία προστασίας από την παρακολούθηση."
+
 [categories.i18n.tr-TR]
 display_name = "Tarayıcılar ve gizlilik"
 short_name = "Tarayıcılar"
@@ -74,6 +79,11 @@ quick_discover = true
 display_name = "Developer & Terminal"
 short_name = "Dev"
 description = "Code editors, terminals, Git clients, and developer CLI utilities."
+
+[categories.i18n.el-GR]
+display_name = "Ανάπτυξη και τερματικό"
+short_name = "Ανάπτυξη"
+description = "Επεξεργαστές κώδικα, τερματικά, προγράμματα Git και εργαλεία γραμμής εντολών για προγραμματιστές."
 
 [categories.i18n.tr-TR]
 display_name = "Geliştirme araçları ve terminal"
@@ -140,6 +150,11 @@ display_name = "Media & Entertainment"
 short_name = "Media"
 description = "Video players, streaming tools, audio editors, and converters."
 
+[categories.i18n.el-GR]
+display_name = "Πολυμέσα και ψυχαγωγία"
+short_name = "Πολυμέσα"
+description = "Αναπαραγωγή βίντεο, εργαλεία ροής, επεξεργασία ήχου και μετατροπή αρχείων."
+
 [categories.i18n.tr-TR]
 display_name = "Medya ve eğlence"
 short_name = "Medya"
@@ -204,6 +219,11 @@ quick_discover = false
 display_name = "Design & Creativity"
 short_name = "Design"
 description = "3D modeling, vector illustration, image editing, and digital painting."
+
+[categories.i18n.el-GR]
+display_name = "Σχεδίαση και δημιουργία"
+short_name = "Σχεδίαση"
+description = "Τρισδιάστατη μοντελοποίηση, διανυσματικό σχέδιο, επεξεργασία εικόνας και ψηφιακή ζωγραφική."
 
 [categories.i18n.tr-TR]
 display_name = "Tasarım ve yaratıcılık"
@@ -270,6 +290,11 @@ display_name = "Productivity & Notes"
 short_name = "Productivity"
 description = "Note-taking, knowledge bases, office suites, and task planners."
 
+[categories.i18n.el-GR]
+display_name = "Παραγωγικότητα και σημειώσεις"
+short_name = "Παραγωγικότητα"
+description = "Σημειώσεις, βάσεις γνώσεων, σουίτες γραφείου και οργάνωση εργασιών."
+
 [categories.i18n.tr-TR]
 display_name = "Üretkenlik ve notlar"
 short_name = "Üretkenlik"
@@ -334,6 +359,11 @@ quick_discover = true
 display_name = "System & Utilities"
 short_name = "Utilities"
 description = "File search, archivers, launchers, clipboard, and desktop helpers."
+
+[categories.i18n.el-GR]
+display_name = "Σύστημα και βοηθήματα"
+short_name = "Βοηθήματα"
+description = "Αναζήτηση αρχείων, συμπίεση, γρήγορη εκκίνηση, πρόχειρο και βοηθήματα για την επιφάνεια εργασίας."
 
 [categories.i18n.tr-TR]
 display_name = "Sistem ve yardımcı araçlar"
@@ -400,6 +430,11 @@ display_name = "Customization & UI"
 short_name = "Themes & UI"
 description = "Taskbar tweaks, window managers, wallpaper engines, and shell skins."
 
+[categories.i18n.el-GR]
+display_name = "Προσαρμογή και εμφάνιση"
+short_name = "Εμφάνιση"
+description = "Ρυθμίσεις γραμμής εργασιών, διαχείριση παραθύρων, κινούμενα φόντα και θέματα για τα Windows."
+
 [categories.i18n.tr-TR]
 display_name = "Kişiselleştirme ve arayüz"
 short_name = "Temalar ve arayüz"
@@ -464,6 +499,11 @@ quick_discover = true
 display_name = "Hardware & Diagnostics"
 short_name = "Hardware"
 description = "Sensors, fan curves, drive SMART health, benchmarks, and USB tools."
+
+[categories.i18n.el-GR]
+display_name = "Υλικό και διαγνωστικά"
+short_name = "Υλικό"
+description = "Αισθητήρες, καμπύλες ανεμιστήρων, υγεία δίσκων SMART, μετρήσεις επιδόσεων και εργαλεία USB."
 
 [categories.i18n.tr-TR]
 display_name = "Donanım ve tanılama"
@@ -530,6 +570,11 @@ display_name = "Gaming & Emulators"
 short_name = "Gaming"
 description = "Game launchers, low-latency streaming, overlays, and emulators."
 
+[categories.i18n.el-GR]
+display_name = "Παιχνίδια και εξομοιωτές"
+short_name = "Παιχνίδια"
+description = "Εκκίνηση παιχνιδιών, ροή με χαμηλή καθυστέρηση, επικαλύψεις οθόνης και εξομοιωτές."
+
 [categories.i18n.tr-TR]
 display_name = "Oyunlar ve emülatörler"
 short_name = "Oyun"
@@ -594,6 +639,11 @@ quick_discover = true
 display_name = "Security & Networking"
 short_name = "Security"
 description = "Password managers, encryption, VPNs, firewalls, and packet tools."
+
+[categories.i18n.el-GR]
+display_name = "Ασφάλεια και δίκτυο"
+short_name = "Ασφάλεια"
+description = "Διαχείριση κωδικών, κρυπτογράφηση, VPN, τείχη προστασίας και ανάλυση πακέτων."
 
 [categories.i18n.tr-TR]
 display_name = "Güvenlik ve ağ"
@@ -660,6 +710,11 @@ display_name = "Communication"
 short_name = "Chat"
 description = "Encrypted messaging, email clients, voice chat, and team collaboration."
 
+[categories.i18n.el-GR]
+display_name = "Επικοινωνία"
+short_name = "Συνομιλία"
+description = "Κρυπτογραφημένα μηνύματα, email, φωνητική συνομιλία και ομαδική συνεργασία."
+
 [categories.i18n.tr-TR]
 display_name = "İletişim"
 short_name = "Sohbet"
@@ -724,6 +779,11 @@ quick_discover = true
 display_name = "AI & Local Models"
 short_name = "AI"
 description = "Local LLM runners, inference frontends, and offline AI assistants."
+
+[categories.i18n.el-GR]
+display_name = "Τεχνητή νοημοσύνη και τοπικά μοντέλα"
+short_name = "AI"
+description = "Εκτέλεση LLM στον υπολογιστή σας, περιβάλλοντα χρήσης για μοντέλα και βοηθοί AI χωρίς σύνδεση."
 
 [categories.i18n.tr-TR]
 display_name = "Yapay zekâ ve yerel modeller"
@@ -790,6 +850,11 @@ display_name = "File Transfer & Cloud"
 short_name = "Transfer"
 description = "LAN file sharing, P2P sync, cloud mount clients, and SFTP/FTP tools."
 
+[categories.i18n.el-GR]
+display_name = "Μεταφορά αρχείων και cloud"
+short_name = "Μεταφορά"
+description = "Κοινή χρήση αρχείων στο τοπικό δίκτυο, συγχρονισμός P2P, σύνδεση με cloud και εργαλεία SFTP/FTP."
+
 [categories.i18n.tr-TR]
 display_name = "Dosya aktarımı ve bulut"
 short_name = "Aktarım"
@@ -854,6 +919,11 @@ quick_discover = true
 display_name = "Education & Science"
 short_name = "Education"
 description = "Flashcards, scientific graphing, reference readers, and study tools."
+
+[categories.i18n.el-GR]
+display_name = "Εκπαίδευση και επιστήμη"
+short_name = "Εκπαίδευση"
+description = "Κάρτες μελέτης, επιστημονικά γραφήματα, ανάγνωση βιβλιογραφίας και εργαλεία μελέτης."
 
 [categories.i18n.tr-TR]
 display_name = "Eğitim ve bilim"
@@ -920,6 +990,11 @@ display_name = "Finance & Budgeting"
 short_name = "Finance"
 description = "Personal accounting, local-first budgeting, and portfolio trackers."
 
+[categories.i18n.el-GR]
+display_name = "Οικονομικά και προϋπολογισμός"
+short_name = "Οικονομικά"
+description = "Προσωπικά λογιστικά, προϋπολογισμός με τοπική αποθήκευση και παρακολούθηση επενδύσεων."
+
 [categories.i18n.tr-TR]
 display_name = "Finans ve bütçe"
 short_name = "Finans"
@@ -984,6 +1059,11 @@ quick_discover = true
 display_name = "Open Source Gems"
 short_name = "FOSS Gems"
 description = "Standout indie and community-maintained open-source Windows apps."
+
+[categories.i18n.el-GR]
+display_name = "Διαμάντια ανοιχτού κώδικα"
+short_name = "Διαμάντια FOSS"
+description = "Ξεχωριστές ανεξάρτητες εφαρμογές ανοιχτού κώδικα για Windows, με τη φροντίδα της κοινότητας."
 
 [categories.i18n.tr-TR]
 display_name = "Açık kaynak seçkisi"
@@ -1050,6 +1130,11 @@ display_name = "Office & Documents"
 short_name = "Office"
 description = "Office suites, PDF editors, document viewers, and e-book libraries."
 
+[categories.i18n.el-GR]
+display_name = "Γραφείο και έγγραφα"
+short_name = "Γραφείο"
+description = "Σουίτες γραφείου, επεξεργασία PDF, προβολή εγγράφων και βιβλιοθήκες e-book."
+
 [categories.i18n.tr-TR]
 display_name = "Ofis ve belgeler"
 short_name = "Ofis"
@@ -1114,6 +1199,11 @@ quick_discover = false
 display_name = "Backup & File Sync"
 short_name = "Backup & Sync"
 description = "Local file sharing, encrypted folder synchronization, and cloud backup tools."
+
+[categories.i18n.el-GR]
+display_name = "Αντίγραφα ασφαλείας και συγχρονισμός"
+short_name = "Αντίγραφα"
+description = "Τοπική κοινή χρήση αρχείων, κρυπτογραφημένος συγχρονισμός φακέλων και αντίγραφα ασφαλείας στο cloud."
 
 [categories.i18n.tr-TR]
 display_name = "Yedekleme ve dosya eşitleme"
