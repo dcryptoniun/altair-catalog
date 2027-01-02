@@ -25,6 +25,10 @@ category_slugs = ["utilities", "media", "browsers"]
 required_badges = []
 backfill_from_curated = true
 
+[collections.i18n.el-GR]
+title = "Απαραίτητες αναβαθμίσεις για τα Windows"
+subtitle = "Καλύτερες εναλλακτικές για τις καθημερινές δουλειές στα Windows"
+
 [collections.i18n.tr-TR]
 title = "Windows için temel araçlar"
 subtitle = "Windows’ta günlük işler için sade alternatifler"
@@ -81,6 +85,10 @@ category_slugs = []
 required_badges = ["foss"]
 backfill_from_curated = true
 
+[collections.i18n.el-GR]
+title = "Επιλογές 100% ανοιχτού κώδικα"
+subtitle = "Λογισμικό που μπορεί να ελέγξει ο καθένας και συντηρεί η κοινότητα"
+
 [collections.i18n.tr-TR]
 title = "%100 açık kaynak seçkisi"
 subtitle = "Topluluğun geliştirdiği, kodunu inceleyebileceğiniz yazılımlar"
@@ -136,6 +144,10 @@ priority_slugs = []
 category_slugs = ["ai", "developer"]
 required_badges = []
 backfill_from_curated = true
+
+[collections.i18n.el-GR]
+title = "Σταθμός εργασίας για AI και ανάπτυξη"
+subtitle = "Τοπικά LLM, επεξεργαστές σε Rust και εργαλεία γραμμής εντολών"
 
 [collections.i18n.tr-TR]
 title = "Yapay zekâ ve yazılım geliştirme"
